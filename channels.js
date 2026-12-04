@@ -1796,13 +1796,6 @@ window.CHANNELS = [
     "title": "Nostalgic Soundscapes S02E03 | Dimensions | PS2 Console inspired Retro Ambient",
     "dur": 3616,
     "type": "Visualizer"
-   },
-   {
-    "id": "VCZwz9ck3m4",
-    "artist": "Retrovex Ambient",
-    "title": "Dimensions - 8 hour Mix [ PS2 Ambient ]",
-    "dur": 28801,
-    "type": "Visualizer"
    }
   ]
  }
