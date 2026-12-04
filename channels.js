@@ -1,6 +1,6 @@
 // Channel lineup, generated from the "Music TV programming" Sheet (4 Dec 2026).
-// Every row with a YouTube link is included, whatever its status, so the prototype has enough to play.
-// Channels with no videos yet (Strobe, Paracetamol) stay hidden until they get some.
+// Every row with a YouTube link is included unless its status is "Removed".
+// A channel with no videos stays hidden until it gets some.
 //
 // dur = length in seconds. Unknown lengths fall back to DEFAULT_DUR until you run
 // menu -> "Measure all channels" once and save the result as durations.js.
