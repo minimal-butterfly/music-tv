@@ -2963,6 +2963,455 @@ window.CHANNELS = [
     "id": "VubH7FuW6TQ",
     "artist": "Daft Punk",
     "title": "Indo Silver Club"
+   },
+   {
+    "id": "mmi60Bd4jSs",
+    "artist": "Daft Punk",
+    "title": "Da Funk",
+    "year": 1997,
+    "director": "Spike Jonze"
+   },
+   {
+    "id": "K0HSD_i2DvA",
+    "artist": "Daft Punk",
+    "title": "Around the World",
+    "year": 1997,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "DBHipNYuAZk",
+    "artist": "Daft Punk",
+    "title": "Burnin'",
+    "year": 1997,
+    "director": "Seb Janiak"
+   },
+   {
+    "id": "uURB-vo9rZ4",
+    "artist": "Daft Punk",
+    "title": "Revolution 909",
+    "year": 1998,
+    "director": "Roman Coppola"
+   },
+   {
+    "id": "6TOXw9zQCAc",
+    "artist": "Daft Punk",
+    "title": "Fresh",
+    "year": 1998
+   },
+   {
+    "id": "FGBhQbmPwH8",
+    "artist": "Daft Punk",
+    "title": "One More Time",
+    "year": 2000,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "L93-7vRfxNs",
+    "artist": "Daft Punk",
+    "title": "Aerodynamic",
+    "year": 2001,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "FxzBvqY5PP0",
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "year": 2001,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "gAjR4_CbPpQ",
+    "artist": "Daft Punk",
+    "title": "Harder, Better, Faster, Stronger",
+    "year": 2001,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "sOS9aOIXPEk",
+    "artist": "Daft Punk",
+    "title": "Something About Us",
+    "year": 2003,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "dKJfJMMsqX4",
+    "artist": "Daft Punk",
+    "title": "Face to Face",
+    "year": 2003,
+    "director": "Leiji Matsumoto"
+   },
+   {
+    "id": "sFZjqVnWBhc",
+    "artist": "Daft Punk",
+    "title": "Robot Rock",
+    "year": 2005,
+    "director": "Daft Punk"
+   },
+   {
+    "id": "D8K90hX4PrE",
+    "artist": "Daft Punk",
+    "title": "Technologic",
+    "year": 2005,
+    "director": "Daft Punk"
+   },
+   {
+    "id": "StACmxSQKY8",
+    "artist": "Daft Punk",
+    "title": "Television Rules the Nation",
+    "year": 2005
+   },
+   {
+    "id": "QwRlt1XyOg0",
+    "artist": "Daft Punk",
+    "title": "The Prime Time of Your Life",
+    "year": 2006,
+    "director": "Tony Gardner"
+   },
+   {
+    "id": "a5uQMwRMHcs",
+    "artist": "Daft Punk",
+    "title": "Instant Crush (feat. Julian Casablancas)",
+    "year": 2013,
+    "director": "Warren Fu"
+   },
+   {
+    "id": "NF-kLy44Hls",
+    "artist": "Daft Punk",
+    "title": "Lose Yourself to Dance (feat. Pharrell Williams & Nile Rodgers)",
+    "year": 2013
+   },
+   {
+    "id": "ZbbTmR6Xaag",
+    "artist": "Daft Punk",
+    "title": "Contact",
+    "year": 2025,
+    "director": "Epic Games & Magnopus"
+   },
+   {
+    "id": "GEnx9xS79Lc",
+    "artist": "Kraftwerk",
+    "title": "The Model",
+    "year": 1978
+   },
+   {
+    "id": "QVKs1gIIjyk",
+    "artist": "Kraftwerk",
+    "title": "Computer Love",
+    "year": 1981
+   },
+   {
+    "id": "6ozWOe9WEU8",
+    "artist": "Kraftwerk",
+    "title": "Pocket Calculator",
+    "year": 1981
+   },
+   {
+    "id": "rTe7U92ecX8",
+    "artist": "Kraftwerk",
+    "title": "Tour de France",
+    "year": 1983
+   },
+   {
+    "id": "JNl6-Lt6ETY",
+    "artist": "Kraftwerk",
+    "title": "Musique Non Stop",
+    "year": 1986,
+    "director": "Rebecca Allen"
+   },
+   {
+    "id": "28f6znYxFfM",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Technopolis",
+    "year": 1979
+   },
+   {
+    "id": "QGRzouEKxWc",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Technopolis / Rydeen (Yoru no Hit Studio, 1980)",
+    "year": 1980,
+    "type": "Live performance"
+   },
+   {
+    "id": "tYQfsdZrR28",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Firecracker (live at NHK Hall, 1980)",
+    "year": 1980,
+    "type": "Live performance"
+   },
+   {
+    "id": "NhefSjvWF8w",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Behind the Mask",
+    "year": 1979,
+    "type": "Visualizer"
+   },
+   {
+    "id": "YkTyQ0kgmzs",
+    "artist": "Afrika Bambaataa & The Soulsonic Force",
+    "title": "Renegades of Funk",
+    "year": 1983
+   },
+   {
+    "id": "cqXLFt3Yfcg",
+    "artist": "Afrika Bambaataa & The Soulsonic Force",
+    "title": "Unity Part 1 (with James Brown)",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2Pjyu6BpJF0",
+    "artist": "Egyptian Lover",
+    "title": "Freak-A-Holic",
+    "year": 1986
+   },
+   {
+    "id": "yfeVYNEFzOY",
+    "artist": "Egyptian Lover",
+    "title": "Girls",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ZoF8ZraJTS4",
+    "artist": "Egyptian Lover",
+    "title": "Computer Love (Sweet Dreams)",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "VsBRhM0TCGg",
+    "artist": "Egyptian Lover",
+    "title": "The Lover",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hBRW1Kbu5Q0",
+    "artist": "Egyptian Lover",
+    "title": "Cyborg",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wdbf7-tlDV8",
+    "artist": "Drexciya",
+    "title": "Bubble Metropolis",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "3QOjXdie30I",
+    "artist": "Drexciya",
+    "title": "Positron Island",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "R9hFNUIiUKg",
+    "artist": "Drexciya",
+    "title": "Aquabahn",
+    "year": 1995,
+    "type": "Visualizer"
+   },
+   {
+    "id": "tF9rKnOqWfk",
+    "artist": "Drexciya",
+    "title": "Andreaen Sand Dunes",
+    "year": 1999,
+    "type": "Visualizer"
+   },
+   {
+    "id": "BeMs83vo8CE",
+    "artist": "Drexciya",
+    "title": "Digital Tsunami",
+    "year": 2002,
+    "type": "Visualizer"
+   },
+   {
+    "id": "mwM7LrMdupc",
+    "artist": "Drexciya",
+    "title": "Welcome to Drexciya",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "swKfiRjUuIY",
+    "artist": "Drexciya",
+    "title": "Take Your Mind",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "h7CZM77cxow",
+    "artist": "Drexciya",
+    "title": "You Don't Know",
+    "type": "Visualizer"
+   },
+   {
+    "id": "Dv-uZoJO3Kw",
+    "artist": "Drexciya",
+    "title": "Black Sea (Aqualung Version)",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9_hlcb727JI",
+    "artist": "Japanese Telecom",
+    "title": "Japanese Animation"
+   },
+   {
+    "id": "5tznHYcwEKU",
+    "artist": "Japanese Telecom",
+    "title": "Remote Transmitter",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "HGVMx_ib2Pw",
+    "artist": "Japanese Telecom",
+    "title": "Cigarette Lighter",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "mIJcVBhtdDU",
+    "artist": "Japanese Telecom",
+    "title": "Japanese Matrix",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "CSQDOiyACCM",
+    "artist": "Japanese Telecom",
+    "title": "Kubi",
+    "type": "Visualizer"
+   },
+   {
+    "id": "xFuSdO_-Esg",
+    "artist": "DJ Stingray",
+    "title": "Boiler Room Cologne",
+    "type": "Live set"
+   },
+   {
+    "id": "g4-sacPhr_g",
+    "artist": "DJ Stingray",
+    "title": "SECTION. presents DJ Stingray 313",
+    "year": 2026,
+    "type": "Live set"
+   },
+   {
+    "id": "5F6Mvl6pimk",
+    "artist": "DJ Stingray",
+    "title": "b2b DJ Mell G, RA Live @ Listen Festival",
+    "year": 2025,
+    "type": "Live set"
+   },
+   {
+    "id": "s25JnECb_3Y",
+    "artist": "I-F",
+    "title": "Boiler Room x Dekmantel DJ set",
+    "year": 2017,
+    "type": "Live set"
+   },
+   {
+    "id": "bxCFaKHNOp8",
+    "artist": "I-F",
+    "title": "Boiler Room x Expedition Festival Rotterdam",
+    "year": 2014,
+    "type": "Live set"
+   },
+   {
+    "id": "xlXFHyOpfsQ",
+    "artist": "I-F",
+    "title": "Secret Desire",
+    "type": "Visualizer"
+   },
+   {
+    "id": "3lQ1I0eceBo",
+    "artist": "I-F",
+    "title": "Playstation No.1 (Instrumental)",
+    "type": "Visualizer"
+   },
+   {
+    "id": "2CXq1rsoojo",
+    "artist": "Miss Kittin & The Hacker",
+    "title": "1982",
+    "year": 1997
+   },
+   {
+    "id": "Q38CTU6BlRk",
+    "artist": "Miss Kittin & The Hacker",
+    "title": "Frank Sinatra",
+    "year": 1997
+   },
+   {
+    "id": "qLVhctlfiWk",
+    "artist": "Miss Kittin & The Hacker",
+    "title": "Stock Exchange",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "OBvKtcZqk-8",
+    "artist": "Miss Kittin & The Hacker",
+    "title": "19",
+    "year": 2022,
+    "director": "Régis Brochier"
+   },
+   {
+    "id": "Q008_iKQHvg",
+    "artist": "Miss Kittin & The Hacker",
+    "title": "Ostbahnhof",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "tx77D-hrIr4",
+    "artist": "Miss Kittin",
+    "title": "Maneki Neko",
+    "year": 2013,
+    "director": "San Charoenchai"
+   },
+   {
+    "id": "oko3X25GcFI",
+    "artist": "Miss Kittin",
+    "title": "Professional Distortion",
+    "year": 2008
+   },
+   {
+    "id": "HCRXf_D0y7U",
+    "artist": "Miss Kittin",
+    "title": "Requiem for a Hit",
+    "year": 2004,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wd5zVMBVCII",
+    "artist": "The Hacker",
+    "title": "Fadin' Away",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "8Jo0p2m0A8A",
+    "artist": "The Hacker",
+    "title": "Fadin' Away (Dima aka Vitalic Remix)",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "mMJ3NyyvgHE",
+    "artist": "The Hacker",
+    "title": "Nothing Lasts",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ICpr951WlJc",
+    "artist": "The Hacker",
+    "title": "We Come Alive (with Rein)",
+    "year": 2026,
+    "type": "Visualizer"
    }
   ]
  },
