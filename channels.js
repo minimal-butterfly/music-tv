@@ -297,13 +297,6 @@ window.CHANNELS = [
     "director": "David LaChapelle"
    },
    {
-    "id": "bx3s99FNXzI",
-    "artist": "LeAnn Rimes",
-    "title": "Can't Fight The Moonlight",
-    "year": 2000,
-    "dur": 223
-   },
-   {
     "id": "CsJi7OQBJYA",
     "artist": "Shygirl",
     "title": "Coochie (a bedtime story)",
