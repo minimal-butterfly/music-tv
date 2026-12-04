@@ -295,6 +295,39 @@ window.CHANNELS = [
     "title": "Dirrty (feat. Redman)",
     "year": 2002,
     "director": "David LaChapelle"
+   },
+   {
+    "id": "bx3s99FNXzI",
+    "artist": "LeAnn Rimes",
+    "title": "Can't Fight The Moonlight",
+    "year": 2000,
+    "dur": 223
+   },
+   {
+    "id": "CsJi7OQBJYA",
+    "artist": "Shygirl",
+    "title": "Coochie (a bedtime story)",
+    "year": 2022
+   },
+   {
+    "id": "w24EE2ns2UM",
+    "artist": "Tinashe",
+    "title": "Crash Out",
+    "year": 2026
+   },
+   {
+    "id": "ICGSngMW_18",
+    "artist": "Tinashe",
+    "title": "Nobody Wanna Dance Anymore",
+    "year": 2026,
+    "dur": 189,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2D-UTGXnTdc",
+    "artist": "Ayesha Erotica & Mo Beats",
+    "title": "Yummy (Righteous Remix)",
+    "type": "Visualizer"
    }
   ]
  },
