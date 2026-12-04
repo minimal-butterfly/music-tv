@@ -1355,13 +1355,6 @@ window.CHANNELS = [
     "director": "Mathew Dryhurst"
    },
    {
-    "id": "2lXD0vv-ds8",
-    "artist": "Flying Lotus",
-    "title": "Never Catch Me (feat. Kendrick Lamar)",
-    "year": 2014,
-    "director": "Hiro Murai"
-   },
-   {
     "id": "GlhV-OKHecI",
     "artist": "Squarepusher",
     "title": "Terminal Slam",
@@ -1382,13 +1375,6 @@ window.CHANNELS = [
     "title": "Silent Shout",
     "year": 2006,
     "director": "Andreas Nilsson"
-   },
-   {
-    "id": "EPFvbc4onks",
-    "artist": "Hannah Diamond",
-    "title": "Every Night",
-    "year": 2014,
-    "dur": 213
    },
    {
     "id": "nhbGVa0Y60w",
