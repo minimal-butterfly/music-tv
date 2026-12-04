@@ -624,12 +624,6 @@ window.CHANNELS = [
     "year": 1985
    },
    {
-    "id": "WPw7nlluRdc",
-    "artist": "Lebanon Hanover",
-    "title": "Gallowdance",
-    "year": 2013
-   },
-   {
     "id": "hbbbark8k7w",
     "artist": "Boy Harsher",
     "title": "Fate",
@@ -654,13 +648,6 @@ window.CHANNELS = [
     "artist": "Drab Majesty",
     "title": "39 By Design",
     "year": 2016
-   },
-   {
-    "id": "-XEavwcHU78",
-    "artist": "Twin Tribes",
-    "title": "Monolith",
-    "year": 2023,
-    "director": "Sultan Mars"
    },
    {
     "id": "TnpwuRlXbhk",
