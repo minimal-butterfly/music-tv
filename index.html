@@ -31,14 +31,13 @@ body{isolation:isolate}
 <body>
 
 <style>
-.app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
-  padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:var(--ink);color:var(--bg);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .45s,color .45s}
+.app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
+  padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .top{display:block}
-.bar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px}
 .bar .chno{justify-self:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar .menu-btn{justify-self:end;margin-right:-8px}
-.motto{margin:0;text-align:center;font-weight:800;font-size:14px;line-height:1.2;white-space:nowrap}
-@media (max-width:360px){.motto{font-size:12px}}
 .chno{font-weight:800;font-size:13px;opacity:.7;letter-spacing:.02em}
 .logo{line-height:.9;white-space:nowrap}
 .logo--stencil{font-family:Anton,Impact,sans-serif;text-transform:uppercase;transform:skewX(-8deg);letter-spacing:-.01em}
@@ -48,18 +47,18 @@ body{isolation:isolate}
 .logo--gothic{font-family:UnifrakturMaguntia,serif;color:var(--ink);text-shadow:0 0 .18em var(--acc)}
 .logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
 .top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
-.tag{display:none;margin:12px 0 0;max-width:24ch;font-size:17px;opacity:.85}
+.tag{margin:6px 0 0;max-width:40ch;font-size:16px;opacity:.85}
 @media (orientation:portrait) and (max-width:700px){
   .top .logo{font-size:clamp(64px,24vw,120px);margin-top:6px}
-  .tag{display:block}
+  .tag{margin-top:12px;max-width:24ch;font-size:17px}
 }
 .menu-btn svg{width:28px;height:28px}
 </style>
+<p class="netbar" id="netbar">Untitled TV - No Algorithm</p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
       <div class="chno" id="chno">CH 1</div>
-      <p class="motto" id="motto">No algorithm. Just taste.</p>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
@@ -70,7 +69,7 @@ body{isolation:isolate}
 
 <style>
 .stage{display:grid;place-items:center;min-height:0}
-.tv{position:relative;width:min(100%,calc((100dvh - 250px) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
+.tv{position:relative;width:min(100%,calc((100dvh - 300px) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
 .tv iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .hit{position:absolute;inset:0;z-index:2;touch-action:none;cursor:pointer}
 .bug{position:absolute;top:4%;right:3%;z-index:3;font-size:clamp(14px,3vw,26px);opacity:.88;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
@@ -118,7 +117,8 @@ body{isolation:isolate}
 <style>
 /* Phone on its side: the set goes full screen, branding moves onto the picture */
 @media (orientation:landscape) and (max-height:540px){
-  .app{padding:0;gap:0;grid-template-rows:1fr}
+  .netbar{display:none}
+  .app{height:100dvh;padding:0;gap:0;grid-template-rows:1fr}
   .top,.now{display:none}
   .tv{width:min(100vw,calc(100dvh * 16 / 9));box-shadow:none}
 }
@@ -247,7 +247,7 @@ const bad = new Set();            // videos that failed here (blocked / removed)
 let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false;
 
 document.title = NAME;
-if (window.NETWORK_MOTTO) $('motto').textContent = window.NETWORK_MOTTO;
+$('netbar').textContent = NAME + ' - ' + (window.NETWORK_MOTTO || 'No Algorithm');
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
 if (location.protocol === 'file:') $('warn').style.display = 'block';
 
