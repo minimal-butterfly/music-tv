@@ -242,13 +242,6 @@ window.CHANNELS = [
     "dur": 215
    },
    {
-    "id": "qrO4YZeyl0I",
-    "artist": "Lady Gaga",
-    "title": "Bad Romance",
-    "year": 2009,
-    "director": "Francis Lawrence"
-   },
-   {
     "id": "JtH68PJIQLE",
     "artist": "Grimes",
     "title": "Oblivion",
@@ -270,33 +263,10 @@ window.CHANNELS = [
     "director": "Julien Temple"
    },
    {
-    "id": "nZXRV4MezEw",
-    "artist": "Cher",
-    "title": "Believe",
-    "year": 1998,
-    "director": "Nigel Dick"
-   },
-   {
     "id": "i3Jv9fNPjgk",
     "artist": "Azealia Banks",
     "title": "'212",
     "year": 2011
-   },
-   {
-    "id": "WDZJPJV__bQ",
-    "artist": "Beyoncé",
-    "title": "Formation",
-    "year": 2016,
-    "director": "Melina Matsoukas",
-    "dur": 288
-   },
-   {
-    "id": "CvBfHwUxHIk",
-    "artist": "Rihanna",
-    "title": "Umbrella (feat. JAY-Z)",
-    "year": 2007,
-    "director": "Chris Applebaum",
-    "dur": 255
    },
    {
     "id": "FPoKiGQzbSQ",
@@ -320,37 +290,11 @@ window.CHANNELS = [
     "year": 2018
    },
    {
-    "id": "cE6wxDqdOV0",
-    "artist": "Lana Del Rey",
-    "title": "Video Games",
-    "year": 2011
-   },
-   {
-    "id": "ewRjZoRtu0Y",
-    "artist": "M.I.A.",
-    "title": "Paper Planes",
-    "year": 2008
-   },
-   {
     "id": "4Rg3sAb8Id8",
     "artist": "Christina Aguilera",
     "title": "Dirrty (feat. Redman)",
     "year": 2002,
     "director": "David LaChapelle"
-   },
-   {
-    "id": "tGRzz0oqgUE",
-    "artist": "Janelle Monáe",
-    "title": "Make Me Feel",
-    "year": 2018,
-    "director": "Alan Ferguson"
-   },
-   {
-    "id": "uco-2V4ytYQ",
-    "artist": "Goldfrapp",
-    "title": "Ooh La La",
-    "year": 2005,
-    "director": "Dawn Shadforth"
    }
   ]
  },
@@ -531,13 +475,6 @@ window.CHANNELS = [
     "year": 1990
    },
    {
-    "id": "oIIxlgcuQRU",
-    "artist": "Yeah Yeah Yeahs",
-    "title": "Maps",
-    "year": 2003,
-    "director": "Patrick Daughters"
-   },
-   {
     "id": "n6P0SitRwy8",
     "artist": "Nirvana",
     "title": "Heart-Shaped Box",
@@ -571,25 +508,6 @@ window.CHANNELS = [
     "year": 1994,
     "dur": 325,
     "type": "Live performance"
-   },
-   {
-    "id": "JXkN3nJyWEA",
-    "artist": "Dinosaur Jr",
-    "title": "Feel the Pain",
-    "year": 1994
-   },
-   {
-    "id": "s88r_q7oufE",
-    "artist": "Queens of the Stone Age",
-    "title": "No One Knows",
-    "year": 2002
-   },
-   {
-    "id": "cJaGsk3e5ME",
-    "artist": "Interpol",
-    "title": "Obstacle 1",
-    "year": 2002,
-    "director": "Floria Sigismondi"
    },
    {
     "id": "xM-FpzLASA4",
@@ -1656,6 +1574,279 @@ window.CHANNELS = [
     "title": "Live in a cave, Lanzarote 1989",
     "year": 1989,
     "type": "Live performance"
+   },
+   {
+    "id": "rJqoviiatHQ",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.8",
+    "dur": 405,
+    "type": "Visualizer"
+   },
+   {
+    "id": "cbWH7oYFGJ8",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.1",
+    "dur": 255,
+    "type": "Visualizer"
+   },
+   {
+    "id": "pOIMQeFPfL8",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.2",
+    "dur": 285,
+    "type": "Visualizer"
+   },
+   {
+    "id": "S6OJmcu-Epg",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.3",
+    "dur": 319,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hfBrnH3-aJQ",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.4",
+    "dur": 320,
+    "type": "Visualizer"
+   },
+   {
+    "id": "-RBGG9WoYw8",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.5",
+    "dur": 299,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ktMKgzHnERo",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.6",
+    "dur": 177,
+    "type": "Visualizer"
+   },
+   {
+    "id": "79yVk9_M91c",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.7",
+    "dur": 320,
+    "type": "Visualizer"
+   },
+   {
+    "id": "kj5kTX00QbA",
+    "artist": "William Basinski",
+    "title": "El Camino Real 1.9",
+    "dur": 620,
+    "type": "Visualizer"
+   },
+   {
+    "id": "iThhLjlzOxk",
+    "artist": "William Basinski",
+    "title": "El Camino Real",
+    "dur": 3000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "o4R9w-AKHxI",
+    "artist": "Autechre",
+    "title": "Overand",
+    "dur": 454,
+    "type": "Visualizer"
+   },
+   {
+    "id": "l2QKkABbFPk",
+    "artist": "Rafael Anton Irisarri",
+    "title": "Displacement",
+    "dur": 252,
+    "type": "Visualizer"
+   },
+   {
+    "id": "F5SykQQzJ28",
+    "artist": "Lawrence English",
+    "title": "Even The Horizon Knows Its Bounds (excerpt II) (feat. Chris Abrahams & Jim O'Rourke)",
+    "dur": 260,
+    "type": "Visualizer"
+   },
+   {
+    "id": "cI9aTVOOkyI",
+    "artist": "Siavash Amini",
+    "title": "What Wind Whispered To The Trees",
+    "dur": 388,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QiDbkQkb9mA",
+    "artist": "Ryuichi Sakamoto",
+    "title": "Life, Life (immersion 2023)",
+    "dur": 262,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ZFXwlZx4MGY",
+    "artist": "Dead Can Dance",
+    "title": "Ascension",
+    "dur": 185,
+    "type": "Visualizer"
+   },
+   {
+    "id": "EP1P0EnEBn8",
+    "artist": "Dalhous",
+    "title": "Transference",
+    "dur": 256,
+    "type": "Visualizer"
+   },
+   {
+    "id": "rRKx5fabdf4",
+    "artist": "Bobby Krlic",
+    "title": "Attestupan",
+    "dur": 212,
+    "type": "Visualizer"
+   },
+   {
+    "id": "uCaWHlhD-0A",
+    "artist": "Oneohtrix Point Never",
+    "title": "Months",
+    "dur": 186,
+    "type": "Visualizer"
+   },
+   {
+    "id": "fjTjln54Phc",
+    "artist": "Tim Hecker",
+    "title": "Whitecaps of White Noise I",
+    "dur": 450,
+    "type": "Visualizer"
+   },
+   {
+    "id": "b236Lg3PYAw",
+    "artist": "Tim Hecker",
+    "title": "Dungeoneering",
+    "dur": 325,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6Sh2JrFZLiA",
+    "artist": "Thomas Köner",
+    "title": "Montenegro Hour Eleven",
+    "dur": 299,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Zw73vBHNinA",
+    "artist": "Thomas Köner",
+    "title": "Century Park Shanghai",
+    "dur": 307,
+    "type": "Visualizer"
+   },
+   {
+    "id": "uUmntJHSX4g",
+    "artist": "Psychic TV",
+    "title": "Thee Blood: Thee Room",
+    "dur": 545,
+    "type": "Visualizer"
+   },
+   {
+    "id": "rgWjxXlbj78",
+    "artist": "Dali Muru & The Polyphonic Swarm",
+    "title": "Un Cavretico",
+    "dur": 267,
+    "type": "Visualizer"
+   },
+   {
+    "id": "qVttsRMbXv8",
+    "artist": "Low Flung",
+    "title": "Oil in the Mangroves, Pt. 2",
+    "dur": 1224,
+    "type": "Visualizer"
+   },
+   {
+    "id": "8CD5EhwFkMM",
+    "artist": "Enya",
+    "title": "Dan y Dŵr (2009 Remaster)",
+    "dur": 103,
+    "type": "Visualizer"
+   },
+   {
+    "id": "_zy6QHuyCds",
+    "artist": "Enya",
+    "title": "Eclipse (2009 Remaster)",
+    "dur": 93,
+    "type": "Visualizer"
+   },
+   {
+    "id": "SSfiN0vVXqA",
+    "artist": "Yann Novak",
+    "title": "Snowfall",
+    "dur": 3600,
+    "type": "Visualizer"
+   },
+   {
+    "id": "xNpuXF5rwXs",
+    "artist": "Ian William Craig",
+    "title": "Drifting to Void on All Sides",
+    "dur": 255,
+    "type": "Visualizer"
+   },
+   {
+    "id": "1Wb95euPuSc",
+    "artist": "Joe Hisaishi",
+    "title": "HANA-BI",
+    "dur": 223,
+    "type": "Visualizer"
+   },
+   {
+    "id": "xbdwnEc3EcE",
+    "artist": "Alva Noto",
+    "title": "Xerrox Monophaser 2",
+    "dur": 332,
+    "type": "Visualizer"
+   },
+   {
+    "id": "i8FAq6OgWpI",
+    "artist": "Coil",
+    "title": "Queens Of The Circulating Library",
+    "dur": 2965,
+    "type": "Visualizer"
+   },
+   {
+    "id": "oQZ0fbEnOyU",
+    "artist": "Robin Guthrie & Harold Budd",
+    "title": "Bordeaux",
+    "dur": 1287,
+    "type": "Visualizer"
+   },
+   {
+    "id": "a1uxPMCxiZk",
+    "artist": "Abul Mogard & Rafael Anton Irisarri",
+    "title": "Over the Domes",
+    "dur": 508,
+    "type": "Visualizer"
+   },
+   {
+    "id": "WzwLZKCvA3o",
+    "artist": "Brian Eno",
+    "title": "New Space Music (Bonus Track)",
+    "dur": 3686,
+    "type": "Visualizer"
+   },
+   {
+    "id": "phnBNqLE2vA",
+    "artist": "Skee Mask",
+    "title": "Pool",
+    "dur": 5830,
+    "type": "Visualizer"
+   },
+   {
+    "id": "GV6LjklKmuY",
+    "artist": "Retrovex Ambient",
+    "title": "Nostalgic Soundscapes S02E03 | Dimensions | PS2 Console inspired Retro Ambient",
+    "dur": 3616,
+    "type": "Visualizer"
+   },
+   {
+    "id": "VCZwz9ck3m4",
+    "artist": "Retrovex Ambient",
+    "title": "Dimensions - 8 hour Mix [ PS2 Ambient ]",
+    "dur": 28801,
+    "type": "Visualizer"
    }
   ]
  }
