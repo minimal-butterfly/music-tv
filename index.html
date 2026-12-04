@@ -31,7 +31,7 @@ body{isolation:isolate}
 <body>
 
 <style>
-.netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:var(--ink);color:var(--bg);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .45s,color .45s}
+.netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
   padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .top{display:block}
