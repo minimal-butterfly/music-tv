@@ -22,6 +22,10 @@ body{background:var(--bg);color:var(--ink);font:16px/1.4 'Inter Tight',system-ui
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;min-width:44px}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* animated channel background: a faint GIF layer over the channel colour */
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--bgimg,none) center/var(--bgsize,cover);image-rendering:pixelated;opacity:var(--bgfade,.45);transition:opacity .45s}
+body{isolation:isolate}
+@media (prefers-reduced-motion:reduce){body::before{display:none}}
 </style>
 </head>
 <body>
@@ -299,6 +303,10 @@ addEventListener('resize', () => theme());
 function theme() {
   const c = CH[cur], r = document.documentElement.style;
   r.setProperty('--bg', c.theme.bg); r.setProperty('--ink', c.theme.ink); r.setProperty('--acc', c.theme.accent);
+  const t = c.theme;
+  r.setProperty('--bgimg', t.bgImage ? 'url(' + t.bgImage + ')' : 'none');
+  r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
+  r.setProperty('--bgfade', t.bgFade ?? .45);
   document.querySelector('meta[name=theme-color]').content = c.theme.bg;
   $('chno').textContent = 'CH ' + (cur + 1) + (c.curator ? ' · picked by ' + c.curator : '');
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);

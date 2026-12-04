@@ -22,7 +22,10 @@ window.CHANNELS = [
    "bg": "#ff5aa5",
    "ink": "#140a10",
    "accent": "#fff23a",
-   "logo": "bubble"
+   "logo": "bubble",
+   "bgImage": "bg/divas.gif",
+   "bgTile": 192,
+   "bgFade": 0.4
   },
   "videos": [
    {
@@ -296,7 +299,9 @@ window.CHANNELS = [
    "bg": "#120f0c",
    "ink": "#f3efe6",
    "accent": "#ff6a1f",
-   "logo": "stencil"
+   "logo": "stencil",
+   "bgImage": "bg/feedback.gif",
+   "bgFade": 0.35
   },
   "videos": [
    {
@@ -479,7 +484,10 @@ window.CHANNELS = [
    "bg": "#2a0a10",
    "ink": "#f2e6e8",
    "accent": "#c2183c",
-   "logo": "gothic"
+   "logo": "gothic",
+   "bgImage": "bg/leather.gif",
+   "bgTile": 128,
+   "bgFade": 0.4
   },
   "videos": [
    {
@@ -609,7 +617,9 @@ window.CHANNELS = [
    "bg": "#0a0a0a",
    "ink": "#bdbdbd",
    "accent": "#e8e8e8",
-   "logo": "harsh"
+   "logo": "harsh",
+   "bgImage": "bg/dungeon.gif",
+   "bgFade": 0.6
   },
   "videos": [
    {
@@ -735,7 +745,9 @@ window.CHANNELS = [
    "bg": "#f4f4f4",
    "ink": "#0a0a0a",
    "accent": "#0a0a0a",
-   "logo": "wide"
+   "logo": "wide",
+   "bgImage": "bg/strobe.gif",
+   "bgFade": 0.45
   },
   "videos": [
    {
@@ -823,7 +835,9 @@ window.CHANNELS = [
    "bg": "#2130ff",
    "ink": "#f4f6ff",
    "accent": "#d8ff2e",
-   "logo": "wide"
+   "logo": "wide",
+   "bgImage": "bg/robots.gif",
+   "bgFade": 0.35
   },
   "videos": [
    {
@@ -924,7 +938,9 @@ window.CHANNELS = [
    "bg": "#00d1b2",
    "ink": "#041a16",
    "accent": "#ffffff",
-   "logo": "wide"
+   "logo": "wide",
+   "bgImage": "bg/hyper.gif",
+   "bgFade": 0.35
   },
   "videos": [
    {
@@ -1071,7 +1087,10 @@ window.CHANNELS = [
    "bg": "#a9d6e5",
    "ink": "#0d2630",
    "accent": "#ffffff",
-   "logo": "bubble"
+   "logo": "bubble",
+   "bgImage": "bg/paracetamol.gif",
+   "bgTile": 320,
+   "bgFade": 0.45
   },
   "videos": [
    {
