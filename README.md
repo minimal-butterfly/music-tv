@@ -13,7 +13,17 @@ npx serve .          # or: python3 -m http.server 8000
 
 Then open the address it prints. To try it on your phone, open the same address using your computer's local network IP.
 
-## Put it online for friends (free, on Netlify)
+## Where it's live now: GitHub Pages
+
+The site is served free from GitHub Pages at https://minimal-butterfly.github.io/music-tv/
+(Settings → Pages → Deploy from a branch → `main` / root). Every push to `main` goes live in
+a minute or two, with no deploy limit. The suggestion form is hidden there, because GitHub
+Pages can't receive form posts; it shows up again automatically on a `*.netlify.app` address.
+
+## Put it online for friends (on Netlify)
+
+Netlify's free plan allows about 20 production deploys a month (15 of its 300 credits each),
+so batch lineup changes before pushing if you host it there.
 
 Netlify hosts the site and collects video suggestions. No server or database needed.
 

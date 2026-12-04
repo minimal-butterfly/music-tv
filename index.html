@@ -201,6 +201,7 @@ body{isolation:isolate}
   </div>
   <h2>About</h2>
   <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
+  <div id="sugWrap">
   <h2>Suggest a video</h2>
   <p>Something that belongs on one of the channels? Send it in. Every suggestion is checked by hand before it goes on air.</p>
   <form class="sug" id="sug" name="suggest-video" method="POST" data-netlify="true" netlify-honeypot="bot-field">
@@ -215,6 +216,7 @@ body{isolation:isolate}
     <div class="row"><button class="pill" type="submit">Send suggestion</button></div>
     <div id="sStatus" aria-live="polite"></div>
   </form>
+  </div>
   <div id="tools" hidden>
   <h2>Measure all channels</h2>
   <p>Plays every video in the lineup for a moment to read its exact length, then gives you a durations.js file to save next to index.html. Takes a few minutes. Videos that won't play here are listed too.</p>
@@ -437,7 +439,8 @@ document.addEventListener('keydown', e => {
 /* ── admin tools: open the site once with #admin to show them on this device ── */
 try { if (location.hash === '#admin') localStorage.setItem('admin', '1'); if (localStorage.getItem('admin') === '1') $('tools').hidden = false; } catch (e) {}
 
-/* ── suggestions: stored by Netlify Forms, reviewed by hand ── */
+/* ── suggestions: stored by Netlify Forms, reviewed by hand. Hidden on other hosts (e.g. GitHub Pages), which can't receive them ── */
+if (!/netlify\.app$/.test(location.hostname)) $('sugWrap').hidden = true;
 for (const c of window.CHANNELS || []) { const o = document.createElement('option'); o.value = c.name; o.textContent = c.name; $('sChannel').append(o); }
 $('sug').addEventListener('submit', async e => {
   e.preventDefault();
