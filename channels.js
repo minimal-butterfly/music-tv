@@ -316,6 +316,13 @@ window.CHANNELS = [
     "artist": "Ayesha Erotica & Mo Beats",
     "title": "Yummy (Righteous Remix)",
     "type": "Visualizer"
+   },
+   {
+    "id": "6E-_ArdP4uM",
+    "artist": "CupcakKe",
+    "title": "UFO",
+    "year": 2025,
+    "dur": 163
    }
   ]
  },
