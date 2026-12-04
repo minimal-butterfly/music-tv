@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Untitled TV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a TV set, not a website — one picture, nothing else competing.
+   IDEA: flipping channels on an old set; every channel is its own station with its own ident.
+   PICTURE: the video itself, framed by the channel's colour field.
+   COLOUR & TYPE: each channel owns bg / ink / accent + a logo style; UI text is Inter Tight.
+   LAYOUT: portrait = logo / screen / now-playing; phone landscape = screen only, TV-style overlays. */
+:root{--bg:#0c0c0c;--ink:#f3efe6;--acc:#ff3b1f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 'Inter Tight',system-ui,sans-serif;overflow:hidden;transition:background .45s,color .45s;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;min-width:44px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
+  padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.top{display:block}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
+.bar .chno{justify-self:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .menu-btn{justify-self:end;margin-right:-8px}
+.motto{margin:0;text-align:center;font-weight:800;font-size:14px;line-height:1.2;white-space:nowrap}
+@media (max-width:360px){.motto{font-size:12px}}
+.chno{font-weight:800;font-size:13px;opacity:.7;letter-spacing:.02em}
+.logo{line-height:.9;white-space:nowrap}
+.logo--stencil{font-family:Anton,Impact,sans-serif;text-transform:uppercase;transform:skewX(-8deg);letter-spacing:-.01em}
+.logo--stencil::after{content:"";display:inline-block;width:.32em;height:.32em;margin-left:.08em;background:var(--acc)}
+.logo--bubble{font-family:'Bagel Fat One',system-ui,sans-serif;text-transform:lowercase;color:var(--ink);text-shadow:.06em .06em 0 var(--acc)}
+.logo--wide{font-family:Unbounded,system-ui,sans-serif;font-weight:900;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px var(--ink);letter-spacing:.04em}
+.logo--gothic{font-family:UnifrakturMaguntia,serif;color:var(--ink);text-shadow:0 0 .18em var(--acc)}
+.logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
+.top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
+.tag{display:none;margin:12px 0 0;max-width:24ch;font-size:17px;opacity:.85}
+@media (orientation:portrait) and (max-width:700px){
+  .top .logo{font-size:clamp(64px,24vw,120px);margin-top:6px}
+  .tag{display:block}
+}
+.menu-btn svg{width:28px;height:28px}
+</style>
+<div class="app" id="app">
+  <header class="top">
+    <div class="bar">
+      <div class="chno" id="chno">CH 1</div>
+      <p class="motto" id="motto">No algorithm. Just taste.</p>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div class="logo" id="logo"></div>
+    <p class="tag" id="tag"></p>
+  </header>
+
+<style>
+.stage{display:grid;place-items:center;min-height:0}
+.tv{position:relative;width:min(100%,calc((100dvh - 250px) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
+.tv iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.hit{position:absolute;inset:0;z-index:2;touch-action:none;cursor:pointer}
+.bug{position:absolute;top:4%;right:3%;z-index:3;font-size:clamp(14px,3vw,26px);opacity:.88;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh{color:#fff;-webkit-text-stroke-color:#fff}
+.lower{position:absolute;left:3%;bottom:7%;z-index:3;max-width:70%;pointer-events:none;transform:translateX(-120%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.lower.show{transform:none}
+.lower b{display:inline-block;background:var(--acc);color:var(--bg);padding:4px 10px;font-weight:800;font-size:clamp(14px,2.2vw,22px)}
+.lower span{display:block;width:fit-content;background:var(--bg);color:var(--ink);padding:3px 10px;font-size:clamp(12px,1.6vw,16px)}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
+</style>
+  <main class="stage">
+    <div class="tv" id="tv">
+      <div id="yt"></div>
+      <div class="hit" id="hit" role="button" tabindex="0" aria-label="Show credits. Swipe up or down to change channel"></div>
+      <div class="bug logo" id="bug"></div>
+      <div class="lower" id="lower"><b id="lArtist"></b><span id="lTitle"></span></div>
+      <div class="prog" id="prog"></div>
+    </div>
+  </main>
+
+<style>
+.now{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:end}
+.artist{font-weight:800;font-size:clamp(22px,5.5vw,30px);line-height:1.05;text-wrap:balance}
+.title{font-size:17px;opacity:.9}
+.more{grid-column:1/-1;font-size:14px;opacity:.75;display:none}
+.now.open .more{display:block}
+.more a{color:inherit}
+.next{grid-column:1/-1;font-size:14px;opacity:.7;margin-top:6px}
+.flip{display:flex;flex-direction:column;gap:2px;grid-row:1/3;grid-column:2}
+.flip button{border:2px solid currentColor;display:grid;place-items:center}
+.flip svg{width:20px;height:20px}
+</style>
+  <footer class="now" id="now" aria-live="polite">
+    <div class="artist" id="artist">Off air</div>
+    <div class="flip">
+      <button id="up" aria-label="Previous channel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
+      <button id="down" aria-label="Next channel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
+    </div>
+    <div class="title" id="title"></div>
+    <div class="more" id="more"></div>
+    <div class="next" id="next"></div>
+  </footer>
+</div>
+
+<style>
+/* Phone on its side: the set goes full screen, branding moves onto the picture */
+@media (orientation:landscape) and (max-height:540px){
+  .app{padding:0;gap:0;grid-template-rows:1fr}
+  .top,.now{display:none}
+  .tv{width:min(100vw,calc(100dvh * 16 / 9));box-shadow:none}
+}
+@media not ((orientation:landscape) and (max-height:540px)){ .lower{display:none} }
+</style>
+
+<style>
+.ident{position:fixed;inset:0;z-index:20;display:grid;place-items:center;align-content:center;gap:18px;text-align:center;background:var(--bg);color:var(--ink);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;padding:24px}
+.ident.show{opacity:1;visibility:visible}
+.ident::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 2px,transparent 2px 4px);animation:roll 1.2s steps(6) infinite}
+@keyframes roll{to{background-position:0 24px}}
+.ident .logo{font-size:clamp(64px,22vw,180px);display:inline-block}
+.ident.show .logo{animation:punch .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes punch{from{transform:scale(.6);opacity:0}}
+.ident .logo--stencil{transform:skewX(-8deg)}
+.ident p{margin:0;max-width:32ch;font-size:17px}
+.ident small{font-weight:800;font-size:13px;opacity:.75}
+</style>
+<div class="ident" id="ident" aria-hidden="true">
+  <small id="iNo"></small>
+  <div class="logo" id="iLogo"></div>
+  <p id="iLine"></p>
+</div>
+
+<style>
+.splash{position:fixed;inset:0;z-index:30;background:#0c0c0c;color:#f3efe6;display:grid;place-items:center;align-content:center;gap:22px;padding:24px;text-align:center}
+.splash h1{margin:0;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.splash p{margin:0;max-width:34ch;opacity:.8}
+.power{width:112px;height:112px;border-radius:50%;border:3px solid #f3efe6;display:grid;place-items:center;transition:transform .15s,background .15s}
+.power:hover{background:#ff3b1f;border-color:#ff3b1f}
+.power:active{transform:scale(.94)}
+.power svg{width:46px;height:46px}
+.warn{background:#ff3b1f;color:#0c0c0c;padding:10px 14px;font-weight:600;max-width:42ch;display:none}
+.splash.gone{display:none}
+</style>
+<div class="splash" id="splash">
+  <h1 id="netName">Untitled TV</h1>
+  <p>Music television, programmed by people. No ads, no algorithm.</p>
+  <button class="power" id="power" aria-label="Turn on">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
+  </button>
+  <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
+.sheet.open{transform:none}
+.sheet header{display:flex;justify-content:space-between;align-items:center}
+.sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
+.chlist{list-style:none;margin:0;padding:0}
+.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.chlist .n{grid-row:1/3;font-weight:800;opacity:.6;padding-top:4px}
+.chlist .nm{font-weight:800;font-size:20px}
+.chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chlist button[aria-current=true] .nm{color:var(--acc)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
+.sheet p{margin:6px 0;font-size:15px;opacity:.85}
+.sheet input,.sheet textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:10px;background:transparent;color:inherit;border:2px solid currentColor;border-radius:0}
+.sheet textarea{font-size:13px;font-family:ui-monospace,monospace;height:180px;margin-top:10px}
+#mStatus{font-size:14px;min-height:1.4em}
+.sug{display:grid;gap:10px}.sug label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.sug select{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:10px;background:var(--bg);color:inherit;border:2px solid currentColor;border-radius:0}
+.sug textarea{height:70px;margin:0;font:16px/1.4 inherit;font-family:inherit}
+.sug .hp{position:absolute;left:-9999px}
+#sStatus{font-size:14px;min-height:1.4em}
+#probe{position:fixed;left:-9999px;top:0;width:320px;height:180px}
+</style>
+<aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
+  <header>
+    <strong id="sheetName">Untitled TV</strong>
+    <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </header>
+  <h2>Channels</h2>
+  <ul class="chlist" id="chlist"></ul>
+  <h2>Sound and sharing</h2>
+  <div class="row">
+    <button class="pill" id="muteBtn">Mute</button>
+    <button class="pill" id="shareBtn">Copy channel link</button>
+  </div>
+  <h2>About</h2>
+  <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
+  <h2>Suggest a video</h2>
+  <p>Something that belongs on one of the channels? Send it in. Every suggestion is checked by hand before it goes on air.</p>
+  <form class="sug" id="sug" name="suggest-video" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="suggest-video">
+    <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+    <label>Channel <select name="channel" id="sChannel" required></select></label>
+    <label>YouTube link <input name="youtube_url" id="sUrl" type="url" inputmode="url" required placeholder="https://www.youtube.com/watch?v=…"></label>
+    <label>Artist <input name="artist" required autocomplete="off"></label>
+    <label>Title <input name="title" required autocomplete="off"></label>
+    <label>Your name <input name="from" autocomplete="name"></label>
+    <label>Why it fits (optional) <textarea name="note"></textarea></label>
+    <div class="row"><button class="pill" type="submit">Send suggestion</button></div>
+    <div id="sStatus" aria-live="polite"></div>
+  </form>
+  <div id="tools" hidden>
+  <h2>Measure all channels</h2>
+  <p>Plays every video in the lineup for a moment to read its exact length, then gives you a durations.js file to save next to index.html. Takes a few minutes. Videos that won't play here are listed too.</p>
+  <div class="row"><button class="pill" id="aGo">Measure all channels</button></div>
+  <h2>Measure a playlist</h2>
+  <p>Paste a YouTube playlist link, or video links one per line. You get a list with exact durations to paste into channels.js. Videos that won't embed are left out.</p>
+  <input id="mIn" placeholder="https://www.youtube.com/playlist?list=…" autocomplete="off">
+  <div class="row" style="margin-top:10px"><button class="pill" id="mGo">Measure</button><button class="pill" id="mCopy">Copy result</button></div>
+  <div id="mStatus"></div>
+  <textarea id="mOut" readonly aria-label="Measured videos"></textarea>
+  </div>
+</aside>
+<div id="probe"><div id="probeEl"></div></div>
+
+<script src="channels.js"></script>
+<script src="durations.js" onerror="window.DURATIONS=window.DURATIONS||{}"></script>
+<script>
+{
+const DEF = window.DEFAULT_DUR || 240;
+const CH = [];
+function loadLineup() {                       // (re)build the playable lineup from window.CHANNELS
+  const DUR = window.DURATIONS || {};
+  for (const c of window.CHANNELS || []) for (const v of c.videos) v.dur = DUR[v.id] || v.dur || DEF;
+  CH.length = 0; CH.push(...(window.CHANNELS || []).filter(c => c.videos.length));   // empty channels stay hidden
+}
+loadLineup();
+const NAME = window.NETWORK_NAME || 'Untitled TV';
+const $ = id => document.getElementById(id);
+const bad = new Set();            // videos that failed here (blocked / removed)
+let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false;
+
+document.title = NAME;
+if (window.NETWORK_MOTTO) $('motto').textContent = window.NETWORK_MOTTO;
+$('netName').textContent = NAME; $('sheetName').textContent = NAME;
+if (location.protocol === 'file:') $('warn').style.display = 'block';
+
+/* ── schedule: shared clock + seeded shuffle ──
+   Every viewer computes the same schedule from the same seed, so everyone sees the same video.
+   Each day starts fresh at DAY_START (UTC hour). Each pass through a channel ("cycle"):
+   - plays at most MAX_PER_ARTIST videos per artist, picked at random from that artist's videos
+   - shuffles them, then keeps the same artist at least ARTIST_GAP videos apart (across cycles too)
+   - slips in a detour from another channel after every N videos */
+const DETOUR = Math.max(0, window.DETOUR_EVERY || 0);
+const GAP = window.ARTIST_GAP ?? 3, MAXA = window.MAX_PER_ARTIST ?? 1, DAY_START = (window.DAY_START_UTC ?? 5) * 36e5;
+const hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const who = v => (v.artist || '').trim().toLowerCase();
+function shuffle(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function cycle(c, r, recent) {
+  const ch = CH[c], cap = ch.maxPerArtist ?? MAXA, gap = ch.artistGap ?? GAP, every = ch.detourEvery ?? DETOUR;
+  const by = {};
+  for (const v of ch.videos) if (!bad.has(v.id)) (by[who(v)] = by[who(v)] || []).push(v);
+  const pool = shuffle(Object.values(by).flatMap(vs => shuffle(vs, r).slice(0, cap)), r);
+  const others = CH.flatMap((o, j) => {             // detours: random channel → random artist → random video
+    if (j === c) return [];
+    const g = {}; for (const v of o.videos) if (!bad.has(v.id)) (g[who(v)] = g[who(v)] || []).push({ ...v, from: o.name });
+    const arts = Object.values(g); return arts.length ? [arts] : [];
+  });
+  const pickOther = () => { const arts = others[Math.floor(r() * others.length)], vs = arts[Math.floor(r() * arts.length)]; return vs[Math.floor(r() * vs.length)]; };
+  const out = [], last = () => recent.concat(out.map(who)).slice(-gap);
+  let since = 0;
+  while (pool.length) {
+    let i = pool.findIndex(v => !last().includes(who(v))); if (i < 0) i = 0;
+    out.push(pool.splice(i, 1)[0]);
+    if (every && others.length && ++since % every === 0) {
+      let d = null; for (let t = 0; t < 6 && !d; t++) { const x = pickOther(); if (!last().includes(who(x))) d = x; }
+      out.push(d || pickOther());
+    }
+  }
+  return out;
+}
+const sched = {};
+function schedule(c, now) {
+  const day = Math.floor((now - DAY_START) / 864e5), key = c + ':' + day + ':' + [...bad].join(',');
+  let s = sched[key];
+  if (!s) s = sched[key] = { items: [], end: day * 864e5 + DAY_START, n: 0 };
+  while (!s.items.length || s.items[s.items.length - 1].start <= now) {
+    const r = rng(hash(CH[c].id + ':' + day + ':' + s.n++));
+    const seq = cycle(c, r, s.items.slice(-GAP).map(x => who(x.v)));
+    if (!seq.length) return null;
+    for (const v of seq) { s.items.push({ v, start: s.end }); s.end += v.dur * 1000; }
+  }
+  return s;
+}
+function slotAt(c, now = Date.now()) {
+  const s = schedule(c, now); if (!s) return null;
+  let i = s.items.length - 1; while (i > 0 && s.items[i].start > now) i--;
+  const it = s.items[i], nx = s.items[i + 1];
+  return { v: it.v, off: (now - it.start) / 1000, end: it.start + it.v.dur * 1000, next: nx && nx.v };
+}
+
+/* ── theme + text ── */
+function setLogo(el, c) { el.className = el.className.replace(/\blogo--\w+/g, '').trim() + ' logo--' + c.theme.logo; el.textContent = c.name; }
+function fit(el, max) {                       // shrink a logo until it fits its row
+  el.style.fontSize = ''; let s = parseFloat(getComputedStyle(el).fontSize);
+  while (el.offsetWidth > max && s > 22) { s -= 2; el.style.fontSize = s + 'px'; }
+}
+addEventListener('resize', () => theme());
+function theme() {
+  const c = CH[cur], r = document.documentElement.style;
+  r.setProperty('--bg', c.theme.bg); r.setProperty('--ink', c.theme.ink); r.setProperty('--acc', c.theme.accent);
+  document.querySelector('meta[name=theme-color]').content = c.theme.bg;
+  $('chno').textContent = 'CH ' + (cur + 1) + (c.curator ? ' · picked by ' + c.curator : '');
+  setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
+  fit($('logo'), document.querySelector('.top').clientWidth - 8); fit($('iLogo'), innerWidth - 48);
+  $('iNo').textContent = 'CH ' + (cur + 1);
+  $('tag').textContent = c.tagline || '';
+  renderList();
+}
+function credits() {
+  if (!slot) { $('artist').textContent = 'Off air'; $('title').textContent = 'No playable videos on this channel'; return; }
+  const v = slot.v;
+  const det = v.from ? 'Detour from ' + v.from + ' · ' : '';
+  $('artist').textContent = v.artist; $('title').textContent = det + v.title;
+  $('lArtist').textContent = v.artist; $('lTitle').textContent = det + v.title + (v.year ? ' (' + v.year + ')' : '');
+  const more = $('more'); more.textContent = '';
+  const bits = [v.type, v.year, v.director && 'Dir. ' + v.director].filter(Boolean).join(' · ');
+  if (bits) more.append(bits + ' · ');
+  const a = document.createElement('a'); a.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Watch on YouTube';
+  more.append(a);
+  $('next').textContent = slot.next && slot.next.id !== v.id ? 'Next: ' + (slot.next.from ? 'a detour' : slot.next.artist + ', ' + slot.next.title) : '';
+}
+function renderList() {
+  $('chlist').innerHTML = '';
+  CH.forEach((c, i) => {
+    const s = slotAt(i), li = document.createElement('li'), b = document.createElement('button');
+    b.setAttribute('aria-current', i === cur);
+    b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span>';
+    b.querySelector('.n').textContent = String(i + 1).padStart(2, '0');
+    b.querySelector('.nm').textContent = c.name;
+    b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
+    b.onclick = () => { closeMenu(); tune(i); };
+    li.append(b); $('chlist').append(li);
+  });
+}
+function showLower() { $('lower').classList.add('show'); clearTimeout(lowerT); lowerT = setTimeout(() => $('lower').classList.remove('show'), 7000); }
+
+/* ── ident: covers the second YouTube needs to load ── */
+function ident(line, hold) {
+  $('iLine').textContent = line || CH[cur].tagline || '';
+  $('ident').classList.add('show');
+  clearTimeout(identT);
+  if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1500);
+}
+
+/* ── playback ── */
+function play() {
+  slot = slotAt(cur); credits();
+  if (!slot || !ready) return;
+  player.loadVideoById({ videoId: slot.v.id, startSeconds: Math.floor(slot.off) });
+  showLower();
+}
+function tune(i) {
+  cur = (i + CH.length) % CH.length;
+  try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
+  history.replaceState(null, '', '#' + CH[cur].id);
+  theme(); if (on) ident(); play();
+}
+function onState(e) {
+  if (e.data === YT.PlayerState.PLAYING && slot) {
+    const exp = slotAt(cur);                     // drift check: keep everyone on the same second
+    if (exp && exp.v.id === slot.v.id && Math.abs(player.getCurrentTime() - exp.off) > 4) player.seekTo(exp.off, true);
+  }
+  if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) {
+    const n = slot.next;                          // short gap → hold on the ident
+    ident(n ? 'Up next: ' + (n.from ? 'a detour' : n.artist + ', ' + n.title) : '', true);
+  }
+}
+function onErr() { if (slot) { bad.add(slot.v.id); play(); } }
+
+setInterval(() => {
+  if (!slot) return;
+  if (Date.now() >= slot.end) {
+    if (pending) applyLineup();                // new songs land between videos, never mid-video
+    $('ident').classList.remove('show'); play();
+  }
+  const p = 1 - (slot.end - Date.now()) / (slot.v.dur * 1000);
+  $('prog').style.width = Math.max(0, Math.min(1, p)) * 100 + '%';
+}, 500);
+setInterval(renderList, 15000);
+
+/* ── live lineup: check for a new channels.js every minute ── */
+let lastSrc = null, pending = null;
+async function checkLineup() {
+  if (!location.protocol.startsWith('http')) return;
+  try {
+    const [c, d] = await Promise.all(['channels.js', 'durations.js'].map(f =>
+      fetch(f + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : '')));
+    const src = c + '\n' + d;
+    if (lastSrc === null) { lastSrc = src; return; }
+    if (src !== lastSrc && c) { lastSrc = src; pending = { c, d }; }
+  } catch (e) {}
+}
+function applyLineup() {
+  const keep = CH[cur] && CH[cur].id;
+  try { new Function(pending.c)(); if (pending.d) new Function(pending.d)(); } catch (e) { pending = null; return; }
+  pending = null; loadLineup();
+  for (const k in sched) delete sched[k];
+  cur = Math.max(0, CH.findIndex(c => c.id === keep));
+  theme(); renderList();
+}
+checkLineup(); setInterval(checkLineup, 60000);
+
+/* ── controls ── */
+$('power').onclick = () => {
+  on = true; $('splash').classList.add('gone');
+  if (ready) { player.unMute(); player.setVolume(100); player.playVideo(); }
+  ident();
+};
+$('up').onclick = () => tune(cur - 1);
+$('down').onclick = () => tune(cur + 1);
+let y0 = null;
+$('hit').addEventListener('touchstart', e => { y0 = e.touches[0].clientY; }, { passive: true });
+$('hit').addEventListener('touchend', e => {
+  if (y0 === null) return;
+  const dy = e.changedTouches[0].clientY - y0; y0 = null;
+  if (Math.abs(dy) > 45) tune(cur + (dy < 0 ? 1 : -1)); else tapInfo();
+});
+$('hit').addEventListener('click', e => { if (e.pointerType !== 'touch') tapInfo(); });
+function tapInfo() { $('now').classList.toggle('open'); showLower(); }
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,textarea')) return;
+  if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); tune(cur - 1); }
+  else if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); tune(cur + 1); }
+  else if (/^[1-9]$/.test(e.key) && +e.key <= CH.length) tune(+e.key - 1);
+  else if (e.key === 'm') toggleMute();
+  else if (e.key === 'i' || e.key === 'Enter') tapInfo();
+  else if (e.key === 'Escape') closeMenu();
+});
+/* ── admin tools: open the site once with #admin to show them on this device ── */
+try { if (location.hash === '#admin') localStorage.setItem('admin', '1'); if (localStorage.getItem('admin') === '1') $('tools').hidden = false; } catch (e) {}
+
+/* ── suggestions: stored by Netlify Forms, reviewed by hand ── */
+for (const c of window.CHANNELS || []) { const o = document.createElement('option'); o.value = c.name; o.textContent = c.name; $('sChannel').append(o); }
+$('sug').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.currentTarget, url = $('sUrl').value.trim();
+  if (!ytId(url)) { $('sStatus').textContent = "That doesn't look like a YouTube video link."; return; }
+  $('sChannel').value = $('sChannel').value || CH[cur].name;
+  $('sStatus').textContent = 'Sending…';
+  try {
+    const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() });
+    if (!r.ok) throw new Error(r.status);
+    f.reset(); $('sChannel').value = CH[cur].name;
+    $('sStatus').textContent = 'Thank you. It will be checked before it goes on air.';
+  } catch (err) { $('sStatus').textContent = "Couldn't send it right now. Try again later."; }
+});
+function openMenu() { renderList(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
+function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
+$('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
+function toggleMute() { if (!ready) return; muted = !muted; muted ? player.mute() : player.unMute(); $('muteBtn').textContent = muted ? 'Unmute' : 'Mute'; }
+$('muteBtn').onclick = toggleMute;
+function copy(text, btn) {
+  const done = () => { const t = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = t, 1400); };
+  navigator.clipboard.writeText(text).then(done).catch(() => { $('mOut').value = text; $('mOut').select(); });
+}
+$('shareBtn').onclick = e => copy(location.href.split('#')[0] + '#' + CH[cur].id, e.currentTarget);
+
+/* ── start ── */
+const fromHash = CH.findIndex(c => '#' + c.id === location.hash);
+let saved = -1; try { saved = CH.findIndex(c => c.id === localStorage.getItem('ch')); } catch (e) {}
+cur = fromHash >= 0 ? fromHash : Math.max(0, saved);
+theme(); slot = slotAt(cur); credits();
+window.addEventListener('hashchange', () => { if (location.hash === '#admin') { try { localStorage.setItem('admin', '1'); } catch (e) {} $('tools').hidden = false; return; } const i = CH.findIndex(c => '#' + c.id === location.hash); if (i >= 0 && i !== cur) tune(i); });
+
+window.onYouTubeIframeAPIReady = () => {
+  const vars = { autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, iv_load_policy: 3, disablekb: 1, fs: 0 };
+  if (location.protocol.startsWith('http')) vars.origin = location.origin;
+  player = new YT.Player('yt', { playerVars: vars, events: {
+    onReady: () => { ready = true; play(); if (on) { player.unMute(); player.playVideo(); } },
+    onStateChange: onState, onError: onErr } });
+};
+const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.body.append(s);
+
+/* ── tool: measure a playlist (exact durations + embeddability) ── */
+let probe = null, waiter = null;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+function until(test, ms) { return new Promise(res => { const t = setTimeout(() => { waiter = null; res(null); }, ms); waiter = ev => { if (test(ev)) { clearTimeout(t); waiter = null; res(ev); } }; }); }
+function getProbe() {
+  if (probe) return Promise.resolve(probe);
+  return new Promise(res => {
+    probe = new YT.Player('probeEl', { width: 320, height: 180, playerVars: { mute: 1, controls: 0, playsinline: 1 },
+      events: { onReady: () => res(probe), onStateChange: e => waiter && waiter(e), onError: e => waiter && waiter({ error: e.data }) } });
+  });
+}
+const ytId = s => (s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || s.match(/^([\w-]{11})$/) || [])[1];
+function clean(title, author) {
+  const t = title.replace(/\s*[\(\[][^)\]]*(official|video|4k|hd|remaster|lyric|audio|version|director)[^)\]]*[\)\]]/gi, '').trim();
+  const m = t.split(/\s[-–—]\s/);
+  return m.length > 1 ? { artist: m[0].trim(), title: m.slice(1).join(' - ').trim() }
+                      : { artist: author.replace(/VEVO$|\s*-\s*Topic$|\s*Official$/i, '').trim(), title: t };
+}
+$('mGo').onclick = async () => {
+  if (!ready) { $('mStatus').textContent = 'YouTube is still loading. Try again in a moment.'; return; }
+  const raw = $('mIn').value.trim(); if (!raw) return;
+  const p = await getProbe(); let ids = [];
+  const list = (raw.match(/[?&]list=([\w-]+)/) || [])[1] || (/^(PL|UU|OL|RD)[\w-]+$/.test(raw) ? raw : null);
+  $('mStatus').textContent = 'Reading the list…';
+  if (list) { p.cuePlaylist({ list, listType: 'playlist' }); await until(e => e.data === 5, 8000); await wait(400); ids = p.getPlaylist() || []; }
+  else ids = raw.split(/[\s,]+/).map(ytId).filter(Boolean);
+  if (!ids.length) { $('mStatus').textContent = "Couldn't find any videos in that."; return; }
+  const out = [], skipped = [];
+  for (let i = 0; i < ids.length; i++) {
+    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + '…';
+    p.loadVideoById(ids[i]);
+    const ev = await until(e => e.error || e.data === 1, 15000);
+    if (!ev || ev.error) { skipped.push(ids[i]); continue; }
+    await wait(300);
+    const d = p.getVideoData(), dur = Math.round(p.getDuration());
+    p.pauseVideo();
+    const c = clean(d.title || '', d.author || '');
+    out.push({ id: ids[i], artist: c.artist, title: c.title, year: null, director: '', dur });
+  }
+  p.stopVideo();
+  $('mOut').value = 'videos: [\n' + out.map(v => '  ' + JSON.stringify(v).replace(/"(\w+)":/g, '$1: ') + ',').join('\n') + '\n],' +
+    (skipped.length ? '\n// left out (won\'t embed here or not found): ' + skipped.join(', ') : '');
+  $('mStatus').textContent = out.length + ' measured' + (skipped.length ? ', ' + skipped.length + ' left out' : '') + '. Check artist and title, then add year and director.';
+};
+$('mCopy').onclick = e => copy($('mOut').value, e.currentTarget);
+$('aGo').onclick = async () => {
+  if (!ready) { $('mStatus').textContent = 'YouTube is still loading. Try again in a moment.'; return; }
+  const p = await getProbe(), ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
+  const out = {}, failed = [];
+  for (let i = 0; i < ids.length; i++) {
+    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + '…';
+    p.loadVideoById(ids[i]);
+    const ev = await until(e => e.error || e.data === 1, 15000);
+    if (!ev || ev.error) { failed.push(ids[i] + (ev && ev.error ? ' (error ' + ev.error + ')' : ' (timed out)')); continue; }
+    await wait(300); out[ids[i]] = Math.round(p.getDuration()); p.pauseVideo();
+  }
+  p.stopVideo();
+  $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + '. Save as durations.js next to index.html.\n' +
+    'window.DURATIONS = ' + JSON.stringify(out, null, 1) + ';\n' + (failed.length ? '// Would not play here (blocked, removed or age-restricted): ' + failed.join(', ') + '\n' : '');
+  $('mStatus').textContent = Object.keys(out).length + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result into durations.js.';
+};
+}
+</script>
+</body>
+</html>
