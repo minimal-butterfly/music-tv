@@ -799,6 +799,20 @@ window.CHANNELS = [
     "artist": "Kælan Mikla",
     "title": "Kalt",
     "year": 2015
+   },
+   {
+    "id": "4WzNvsREvX4",
+    "artist": "Boy Harsher",
+    "title": "Westerners",
+    "year": 2017,
+    "director": "Una Blue"
+   },
+   {
+    "id": "3_2GlKk08xQ",
+    "artist": "Nitzer Ebb",
+    "title": "Murderous",
+    "year": 1987,
+    "dur": 232
    }
   ]
  },
@@ -1018,13 +1032,6 @@ window.CHANNELS = [
     "type": "Live performance"
    },
    {
-    "id": "DGWL7YI_2rI",
-    "artist": "Ben Klock",
-    "title": "Boiler Room Berlin",
-    "year": 2012,
-    "type": "Live set"
-   },
-   {
     "id": "BxswjGQvqX8",
     "artist": "Paula Temple",
     "title": "Hybrid live set, Dour 2016",
@@ -1136,7 +1143,8 @@ window.CHANNELS = [
     "id": "FdOfhuYW_OI",
     "artist": "Tham",
     "title": "Hoer x Griessmuehle - Tham / December 31 / 3pm-4pm",
-    "year": 2020
+    "year": 2020,
+    "dur": 3614
    }
   ]
  },
