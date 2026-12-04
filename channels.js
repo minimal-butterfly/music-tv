@@ -1427,13 +1427,6 @@ window.CHANNELS = [
     "type": "Live set"
    },
    {
-    "id": "R64GM-cj5I0",
-    "artist": "A. G. Cook",
-    "title": "Jumper",
-    "year": 2020,
-    "director": "A. G. Cook & Aaron Chan"
-   },
-   {
     "id": "5ntcVE3AQsg",
     "artist": "Floating Points",
     "title": "Silhouettes",
