@@ -1733,13 +1733,6 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "uUmntJHSX4g",
-    "artist": "Psychic TV",
-    "title": "Thee Blood: Thee Room",
-    "dur": 545,
-    "type": "Visualizer"
-   },
-   {
     "id": "rgWjxXlbj78",
     "artist": "Dali Muru & The Polyphonic Swarm",
     "title": "Un Cavretico",
