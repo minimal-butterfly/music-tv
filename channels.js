@@ -92,118 +92,92 @@ window.CHANNELS = [
    {
     "id": "WJW-VvmRKsE",
     "artist": "Charli xcx",
-    "title": "360",
-    "year": 2024
+    "title": "360"
    },
    {
     "id": "l227G1KSWks",
     "artist": "Kelela",
-    "title": "Frontline",
-    "year": 2018
+    "title": "Frontline"
    },
    {
     "id": "4zEQJrggKgk",
     "artist": "Caroline Polachek",
-    "title": "Billions",
-    "year": 2022,
-    "dur": 296
+    "title": "Billions"
    },
    {
     "id": "VIKQBN6mckQ",
     "artist": "Rochelle Jordan",
-    "title": "Doing It Too",
-    "year": 2025
+    "title": "Doing It Too"
    },
    {
     "id": "OAwaNWGLM0c",
     "artist": "Janet Jackson",
-    "title": "Rhythm Nation",
-    "year": 1989
+    "title": "Rhythm Nation"
    },
    {
     "id": "f5qICl3Fr3w",
     "artist": "Gwen Stefani",
-    "title": "What You Waiting For?",
-    "year": 2004,
-    "dur": 319
+    "title": "What You Waiting For?"
    },
    {
     "id": "Mzybwwf2HoQ",
     "artist": "Britney Spears",
-    "title": "I'm A Slave 4 U",
-    "year": 2001
+    "title": "I'm A Slave 4 U"
    },
    {
     "id": "hsm4poTWjMs",
     "artist": "Cardi B",
-    "title": "WAP (feat. Megan Thee Stallion)",
-    "year": 2020
+    "title": "WAP (feat. Megan Thee Stallion)"
    },
    {
     "id": "loB0kmz_0MM",
     "artist": "Björk",
-    "title": "Jóga",
-    "year": 1997,
-    "director": "Michel Gondry"
+    "title": "Jóga"
    },
    {
     "id": "7DypKkvstgI",
     "artist": "FKA twigs",
-    "title": "Striptease",
-    "year": 2025
+    "title": "Striptease"
    },
    {
     "id": "UmPgMc3R8zg",
     "artist": "Stevie Nicks",
-    "title": "Edge of Seventeen",
-    "year": 1981
+    "title": "Edge of Seventeen"
    },
    {
     "id": "Zh4t2TaeA38",
     "artist": "Tinashe",
-    "title": "Melatonin",
-    "year": 2026,
-    "dur": 230
+    "title": "Melatonin"
    },
    {
     "id": "pHCdS7O248g",
     "artist": "Blondie",
-    "title": "Rapture",
-    "year": 1981,
-    "dur": 298
+    "title": "Rapture"
    },
    {
     "id": "PVGVoT339-c",
     "artist": "Kelela",
-    "title": "the bridge (feat. PinkPantheress)",
-    "year": 2026,
-    "dur": 274
+    "title": "the bridge (feat. PinkPantheress)"
    },
    {
     "id": "9yEjT_pIkhU",
     "artist": "Bat For Lashes",
-    "title": "Daniel",
-    "year": 2009,
-    "dur": 226
+    "title": "Daniel"
    },
    {
     "id": "CcNo07Xp8aQ",
     "artist": "Robyn",
-    "title": "Dancing On My Own",
-    "year": 2010
+    "title": "Dancing On My Own"
    },
    {
     "id": "X9j_IreT5yI",
     "artist": "Moloko",
-    "title": "Forever More",
-    "year": 2003
+    "title": "Forever More"
    },
    {
     "id": "_KztNIg4cvE",
     "artist": "Crystal Waters",
-    "title": "Gypsy Woman (She's Homeless)",
-    "year": 1991,
-    "dur": 225
+    "title": "Gypsy Woman (She's Homeless)"
    },
    {
     "id": "hxgcz_6GKX0",
@@ -244,6 +218,73 @@ window.CHANNELS = [
     "id": "TGwZ7MNtBFU",
     "artist": "Gwen Stefani",
     "title": "Cool"
+   },
+   {
+    "id": "nAerTAjLpF0",
+    "artist": "Grace Jones",
+    "title": "Slave to the Rhythm",
+    "year": 1985,
+    "director": "Jean-Paul Goude"
+   },
+   {
+    "id": "ysIl0qMK1ps",
+    "artist": "Róisín Murphy",
+    "title": "Overpowered",
+    "year": 2007
+   },
+   {
+    "id": "qeMFqkcPYcg",
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)",
+    "year": 1983,
+    "dur": 215
+   },
+   {
+    "id": "qrO4YZeyl0I",
+    "artist": "Lady Gaga",
+    "title": "Bad Romance",
+    "year": 2009,
+    "director": "Francis Lawrence"
+   },
+   {
+    "id": "9RBzsjga73s",
+    "artist": "Christine and the Queens",
+    "title": "Christine (Tilted)",
+    "year": 2014
+   },
+   {
+    "id": "JtH68PJIQLE",
+    "artist": "Grimes",
+    "title": "Oblivion",
+    "year": 2012,
+    "director": "Emily Kai Bock & Claire Boucher"
+   },
+   {
+    "id": "kEmWsCJzIs4",
+    "artist": "Shygirl",
+    "title": "Firefly",
+    "year": 2022,
+    "dur": 206
+   },
+   {
+    "id": "4TYv2PhG89A",
+    "artist": "Sade",
+    "title": "Smooth Operator",
+    "year": 1984,
+    "director": "Julien Temple"
+   },
+   {
+    "id": "nZXRV4MezEw",
+    "artist": "Cher",
+    "title": "Believe",
+    "year": 1998,
+    "director": "Nigel Dick"
+   },
+   {
+    "id": "i3Jv9fNPjgk",
+    "artist": "Azealia Banks",
+    "title": "212",
+    "year": 2011
    }
   ]
  },
@@ -293,57 +334,42 @@ window.CHANNELS = [
    {
     "id": "1gxZIL4zpIQ",
     "artist": "Deftones",
-    "title": "Back To School (Mini Maggit)",
-    "year": 2000,
-    "dur": 258
+    "title": "Back To School (Mini Maggit)"
    },
    {
     "id": "jgjBNhhbOjU",
     "artist": "Curve",
-    "title": "Horror Head",
-    "year": 1992
+    "title": "Horror Head"
    },
    {
     "id": "IZ3i80B0qKg",
     "artist": "Kim Gordon",
-    "title": "BYE BYE",
-    "year": 2024,
-    "director": "Clara Balzary"
+    "title": "BYE BYE"
    },
    {
     "id": "O_IIAYZL1R4",
     "artist": "Deftones",
-    "title": "Digital Bath",
-    "year": 2000
+    "title": "Digital Bath"
    },
    {
     "id": "2eBZqmL8ehg",
     "artist": "Sneaker Pimps",
-    "title": "6 Underground",
-    "year": 1996,
-    "director": "Toby Tremlett",
-    "dur": 236
+    "title": "6 Underground"
    },
    {
     "id": "aW2PcOyAWwM",
     "artist": "Cat Power",
-    "title": "Cross Bones Style",
-    "year": 1998,
-    "director": "Brett Vapnek",
-    "dur": 209
+    "title": "Cross Bones Style"
    },
    {
     "id": "tSRYvYN1ayw",
     "artist": "Lamb",
-    "title": "Gorecki",
-    "year": 1997,
-    "dur": 228
+    "title": "Gorecki"
    },
    {
     "id": "7EgB__YratE",
     "artist": "The Jesus and Mary Chain",
-    "title": "Just Like Honey",
-    "year": 1985
+    "title": "Just Like Honey"
    },
    {
     "id": "9ygsixNsPSc",
@@ -363,8 +389,7 @@ window.CHANNELS = [
    {
     "id": "2Chgc6vwmuo",
     "artist": "Ministry",
-    "title": "Stigmata",
-    "year": 1988
+    "title": "Stigmata"
    },
    {
     "id": "4D2qcbu26gs",
@@ -380,6 +405,69 @@ window.CHANNELS = [
     "id": "WZWFcjNCHAw",
     "artist": "Helena Baz",
     "title": "The Floor"
+   },
+   {
+    "id": "gU7tX5YJghc",
+    "artist": "My Bloody Valentine",
+    "title": "Soon",
+    "year": 1990,
+    "director": "Angus Cameron"
+   },
+   {
+    "id": "SDTSUwIZdMk",
+    "artist": "Sonic Youth",
+    "title": "Kool Thing",
+    "year": 1990
+   },
+   {
+    "id": "BxwAPBxc0lU",
+    "artist": "Slowdive",
+    "title": "Sugar for the Pill",
+    "year": 2017
+   },
+   {
+    "id": "lbq4G1TjKYg",
+    "artist": "PJ Harvey",
+    "title": "Down by the Water",
+    "year": 1995
+   },
+   {
+    "id": "tPgf_btTFlc",
+    "artist": "Pixies",
+    "title": "Here Comes Your Man",
+    "year": 1989
+   },
+   {
+    "id": "O3dWBLoU--E",
+    "artist": "Hole",
+    "title": "Celebrity Skin",
+    "year": 1998
+   },
+   {
+    "id": "4aeETEoNfOg",
+    "artist": "The Smashing Pumpkins",
+    "title": "1979",
+    "year": 1996,
+    "director": "Jonathan Dayton & Valerie Faris"
+   },
+   {
+    "id": "RBtlPT23PTM",
+    "artist": "Beach House",
+    "title": "Space Song",
+    "year": 2015
+   },
+   {
+    "id": "6KnYw4EwYGc",
+    "artist": "Cocteau Twins",
+    "title": "Heaven or Las Vegas",
+    "year": 1990
+   },
+   {
+    "id": "oIIxlgcuQRU",
+    "artist": "Yeah Yeah Yeahs",
+    "title": "Maps",
+    "year": 2003,
+    "director": "Patrick Daughters"
    }
   ]
  },
@@ -403,16 +491,12 @@ window.CHANNELS = [
    {
     "id": "VEAuMiKqP-4",
     "artist": "Depeche Mode",
-    "title": "Behind The Wheel",
-    "year": 1987,
-    "director": "Anton Corbijn"
+    "title": "Behind The Wheel"
    },
    {
     "id": "xik-y0xlpZ0",
     "artist": "The Cure",
-    "title": "A Forest",
-    "year": 1980,
-    "director": "David G. Hillier"
+    "title": "A Forest"
    },
    {
     "id": "ao-Sahfy7Hg",
@@ -443,6 +527,77 @@ window.CHANNELS = [
     "id": "Qxqq5vahHKk",
     "artist": "Bauhaus",
     "title": "She's In Parties"
+   },
+   {
+    "id": "ENISCG2a15g",
+    "artist": "Clock DVA",
+    "title": "The Hacker",
+    "year": 1989
+   },
+   {
+    "id": "aArkIaPqV3c",
+    "artist": "The Sisters of Mercy",
+    "title": "This Corrosion",
+    "year": 1987
+   },
+   {
+    "id": "8YomqbrjUPs",
+    "artist": "Clan of Xymox",
+    "title": "A Day",
+    "year": 1985
+   },
+   {
+    "id": "WPw7nlluRdc",
+    "artist": "Lebanon Hanover",
+    "title": "Gallowdance",
+    "year": 2013
+   },
+   {
+    "id": "hbbbark8k7w",
+    "artist": "Boy Harsher",
+    "title": "Fate",
+    "year": 2018,
+    "director": "Bryan M. Ferguson"
+   },
+   {
+    "id": "m1cRGVaJF7Y",
+    "artist": "Front 242",
+    "title": "Headhunter",
+    "year": 1988,
+    "director": "Anton Corbijn"
+   },
+   {
+    "id": "91GTuZWCQmY",
+    "artist": "Molchat Doma",
+    "title": "Sudno",
+    "year": 2019
+   },
+   {
+    "id": "Yqn9fXzYWoo",
+    "artist": "Drab Majesty",
+    "title": "39 By Design",
+    "year": 2016
+   },
+   {
+    "id": "68F5HwpnTDA",
+    "artist": "Cold Cave",
+    "title": "Glory",
+    "year": 2017,
+    "director": "Amy Lee"
+   },
+   {
+    "id": "ixw_bLVUL34",
+    "artist": "She Wants Revenge",
+    "title": "Tear You Apart",
+    "year": 2005,
+    "dur": 274
+   },
+   {
+    "id": "-XEavwcHU78",
+    "artist": "Twin Tribes",
+    "title": "Monolith",
+    "year": 2023,
+    "director": "Sultan Mars"
    }
   ]
  },
@@ -496,15 +651,79 @@ window.CHANNELS = [
    {
     "id": "-qxa91EwFco",
     "artist": "Death Grips",
-    "title": "Beware",
-    "year": 2011,
-    "director": "Flatlander"
+    "title": "Beware"
    },
    {
     "id": "HRcgQ_e3w4g",
     "artist": "Throbbing Gristle",
-    "title": "Discipline (live)",
+    "title": "Discipline (live)"
+   },
+   {
+    "id": "Xs6m9HeWXck",
+    "artist": "Swans",
+    "title": "Oxygen (live at Pitchfork 2013)",
+    "year": 2013,
     "type": "Live performance"
+   },
+   {
+    "id": "sESn4nuSDWE",
+    "artist": "Lingua Ignota",
+    "title": "Do You Doubt Me Traitor (live)",
+    "year": 2019,
+    "type": "Live performance"
+   },
+   {
+    "id": "MaxmYOjNXzQ",
+    "artist": "Pharmakon",
+    "title": "Somatic",
+    "year": 2017
+   },
+   {
+    "id": "eZ2lBvcUMYs",
+    "artist": "Godflesh",
+    "title": "Christbait Rising",
+    "year": 1989
+   },
+   {
+    "id": "Ri8gHEURCmA",
+    "artist": "Deafheaven",
+    "title": "Dream House (live, Paris 2013)",
+    "year": 2013,
+    "type": "Live performance"
+   },
+   {
+    "id": "CweBj4pvcfg",
+    "artist": "Einstürzende Neubauten",
+    "title": "Halber Mensch",
+    "year": 1985,
+    "director": "Sogo Ishii"
+   },
+   {
+    "id": "zFwPBhKwZLc",
+    "artist": "Portishead",
+    "title": "Machine Gun",
+    "year": 2008
+   },
+   {
+    "id": "ED1qih0yXpE",
+    "artist": "Author & Punisher",
+    "title": "Thrush",
+    "year": 2025,
+    "director": "Lucile Lejoly"
+   },
+   {
+    "id": "npOmrRkrpIc",
+    "artist": "Puce Mary",
+    "title": "Live at Ende Tymes X",
+    "year": 2019,
+    "type": "Live set"
+   },
+   {
+    "id": "7ek3K0HhzCk",
+    "artist": "Sunn O)))",
+    "title": "Troubled Air",
+    "year": 2019,
+    "type": "Visualizer"
    }
   ]
  },
@@ -520,7 +739,82 @@ window.CHANNELS = [
    "logo": "wide"
   },
   "detourEvery": 2,
-  "videos": []
+  "videos": [
+   {
+    "id": "N098hQN6fPE",
+    "artist": "Jeff Mills",
+    "title": "The Bells (live, Barbican 2017)",
+    "year": 2017,
+    "dur": 324,
+    "type": "Live performance"
+   },
+   {
+    "id": "DGWL7YI_2rI",
+    "artist": "Ben Klock",
+    "title": "Boiler Room Berlin",
+    "year": 2012,
+    "type": "Live set"
+   },
+   {
+    "id": "BxswjGQvqX8",
+    "artist": "Paula Temple",
+    "title": "Hybrid live set, Dour 2016",
+    "year": 2016,
+    "type": "Live set"
+   },
+   {
+    "id": "Ww9VtKqprUY",
+    "artist": "Surgeon",
+    "title": "Boiler Room x Dekmantel (live)",
+    "year": 2014,
+    "dur": 3297,
+    "type": "Live set"
+   },
+   {
+    "id": "NUOlLkVfjDE",
+    "artist": "Blawan",
+    "title": "Boiler Room London",
+    "year": 2012,
+    "dur": 3931,
+    "type": "Live set"
+   },
+   {
+    "id": "ZyOqiIKoMQw",
+    "artist": "Ellen Allien",
+    "title": "Boiler Room Berlin",
+    "year": 2012,
+    "type": "Live set"
+   },
+   {
+    "id": "ic7P_qWkdE8",
+    "artist": "Marcel Dettmann",
+    "title": "Boiler Room Berlin",
+    "year": 2012,
+    "type": "Live set"
+   },
+   {
+    "id": "1Ndpi6xph_U",
+    "artist": "Robert Hood",
+    "title": "Junction 2: Connections",
+    "year": 2020,
+    "type": "Live set"
+   },
+   {
+    "id": "vQANrgpnztw",
+    "artist": "SPFDJ",
+    "title": "Boiler Room Berlin: Intrepid Skin",
+    "year": 2022,
+    "dur": 4372,
+    "type": "Live set"
+   },
+   {
+    "id": "XyUmOeBUasA",
+    "artist": "DVS1",
+    "title": "Boiler Room x Decibel Festival",
+    "year": 2012,
+    "type": "Live set"
+   }
+  ]
  },
  {
   "id": "robots",
@@ -536,24 +830,91 @@ window.CHANNELS = [
   "detourEvery": 2,
   "videos": [
    {
+    "id": "OFoxh3dhp_Y",
+    "artist": "DJ Assault",
+    "title": "Sex On The Beach"
+   },
+   {
+    "id": "dU2ilEANNjA",
+    "artist": "Kraftwerk",
+    "title": "The Robots",
+    "year": 1978
+   },
+   {
+    "id": "Bh9I5k8NeeE",
+    "artist": "Cybotron",
+    "title": "Clear",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9J3lwZjHenA",
+    "artist": "Afrika Bambaataa & The Soulsonic Force",
+    "title": "Planet Rock",
+    "year": 1982
+   },
+   {
+    "id": "6mGD2oIlzN4",
+    "artist": "Egyptian Lover",
+    "title": "Egypt, Egypt",
+    "year": 1984
+   },
+   {
+    "id": "OdJy_g1G7Ho",
+    "artist": "Helena Hauff",
+    "title": "Boiler Room x Dekmantel",
+    "year": 2017,
+    "type": "Live set"
+   },
+   {
+    "id": "4913D3PgkhM",
+    "artist": "DJ Stingray",
+    "title": "Boiler Room x Dekmantel",
+    "year": 2016,
+    "type": "Live set"
+   },
+   {
+    "id": "oRSijEW_cDM",
+    "artist": "Gesaffelstein",
+    "title": "Pursuit",
+    "year": 2013
+   },
+   {
+    "id": "qmsbP13xu6k",
+    "artist": "Mr. Oizo",
+    "title": "Flat Beat",
+    "year": 1999,
+    "director": "Quentin Dupieux"
+   },
+   {
+    "id": "0S43IwBF0uM",
+    "artist": "The Chemical Brothers",
+    "title": "Star Guitar",
+    "year": 2002,
+    "director": "Michel Gondry",
+    "dur": 239
+   },
+   {
+    "id": "grGqWwGAdq8",
+    "artist": "Dopplereffekt",
+    "title": "Live at the British Library",
+    "year": 2023,
+    "type": "Live set"
+   },
+   {
     "id": "tIAZTV_sYtk",
     "artist": "I-F",
-    "title": "Space Invaders Are Smoking Grass",
-    "year": 1997,
-    "dur": 368
+    "title": "Space Invaders Are Smoking Grass"
    },
    {
     "id": "zz3-ZUG4_18",
     "artist": "Daft Punk",
-    "title": "Rollin' & Scratchin' (live, Los Angeles 1997)",
-    "year": 1997,
-    "type": "Live performance"
+    "title": "Rollin' & Scratchin' (live, Los Angeles 1997)"
    },
    {
     "id": "VubH7FuW6TQ",
     "artist": "Daft Punk",
-    "title": "Indo Silver Club",
-    "year": 1996
+    "title": "Indo Silver Club"
    }
   ]
  },
@@ -570,9 +931,36 @@ window.CHANNELS = [
   },
   "videos": [
    {
+    "id": "h-9UvrLyj3k",
+    "artist": "Aphex Twin",
+    "title": "Come to Daddy",
+    "year": 1997,
+    "director": "Chris Cunningham"
+   },
+   {
+    "id": "ev3vENli7wQ",
+    "artist": "Autechre",
+    "title": "Gantz Graf",
+    "year": 2002,
+    "director": "Alex Rutterford"
+   },
+   {
+    "id": "9JE6rUwfckI",
+    "artist": "Björk",
+    "title": "All Is Full of Love",
+    "year": 1999,
+    "director": "Chris Cunningham"
+   },
+   {
     "id": "pcHI5d5ZK7w",
     "artist": "Eartheater",
     "title": "Wasp In The Fig"
+   },
+   {
+    "id": "m_S0qCeA-pc",
+    "artist": "SOPHIE",
+    "title": "It's Okay to Cry",
+    "year": 2017
    },
    {
     "id": "KNmyFPPGoL4",
@@ -582,9 +970,7 @@ window.CHANNELS = [
    {
     "id": "rtYrwiKISBw",
     "artist": "Ouri",
-    "title": "Paris (ft. Oli XL)",
-    "year": 2025,
-    "director": "Ouri"
+    "title": "Paris (ft. Oli XL)"
    },
    {
     "id": "STP4cCpyScE",
@@ -605,6 +991,77 @@ window.CHANNELS = [
     "id": "afhy9n3e-uQ",
     "artist": "Tiffany Day",
     "title": "Everything I've Ever Wanted"
+   },
+   {
+    "id": "gfGz4MTQ28I",
+    "artist": "Arca",
+    "title": "Nonbinary",
+    "year": 2020,
+    "director": "Frederik Heyman"
+   },
+   {
+    "id": "td-e4i2BL_Q",
+    "artist": "Oneohtrix Point Never",
+    "title": "Sticky Drama",
+    "year": 2015,
+    "director": "Jon Rafman"
+   },
+   {
+    "id": "r4sROgbaeOs",
+    "artist": "Holly Herndon",
+    "title": "Eternal",
+    "year": 2019,
+    "director": "Mathew Dryhurst"
+   },
+   {
+    "id": "2lXD0vv-ds8",
+    "artist": "Flying Lotus",
+    "title": "Never Catch Me (feat. Kendrick Lamar)",
+    "year": 2014,
+    "director": "Hiro Murai"
+   },
+   {
+    "id": "GlhV-OKHecI",
+    "artist": "Squarepusher",
+    "title": "Terminal Slam",
+    "year": 2020,
+    "director": "Daito Manabe",
+    "dur": 278
+   },
+   {
+    "id": "EBAzlNJonO8",
+    "artist": "Fever Ray",
+    "title": "If I Had a Heart",
+    "year": 2009,
+    "director": "Andreas Nilsson"
+   },
+   {
+    "id": "mWzZnxPAQhs",
+    "artist": "The Knife",
+    "title": "Silent Shout",
+    "year": 2006,
+    "director": "Andreas Nilsson"
+   },
+   {
+    "id": "EPFvbc4onks",
+    "artist": "Hannah Diamond",
+    "title": "Every Night",
+    "year": 2014,
+    "dur": 213
+   },
+   {
+    "id": "nhbGVa0Y60w",
+    "artist": "Machine Girl",
+    "title": "Psychic Attack",
+    "year": 2024,
+    "director": "Zev Deans"
+   },
+   {
+    "id": "cxPBqUh3kSU",
+    "artist": "Jlin",
+    "title": "Carbon 7 (161)",
+    "year": 2017,
+    "director": "Joji Koyama"
    }
   ]
  },
@@ -619,6 +1076,76 @@ window.CHANNELS = [
    "accent": "#ffffff",
    "logo": "bubble"
   },
-  "videos": []
+  "videos": [
+   {
+    "id": "InyT9Gyoz_o",
+    "artist": "Max Richter",
+    "title": "On the Nature of Daylight",
+    "year": 2004,
+    "dur": 397
+   },
+   {
+    "id": "JAYb8ZyjzD0",
+    "artist": "Sigur Rós",
+    "title": "Hoppípolla",
+    "year": 2005,
+    "director": "Arni & Kinski",
+    "dur": 292
+   },
+   {
+    "id": "A2zKARkpDW4",
+    "artist": "Boards of Canada",
+    "title": "Dayvan Cowboy",
+    "year": 2006
+   },
+   {
+    "id": "z9tECKZ60zk",
+    "artist": "Ryuichi Sakamoto",
+    "title": "Merry Christmas Mr. Lawrence (Playing the Piano 2022)",
+    "year": 2022,
+    "type": "Live performance"
+   },
+   {
+    "id": "jzcWhWrDnAY",
+    "artist": "Ólafur Arnalds",
+    "title": "saman",
+    "year": 2018
+   },
+   {
+    "id": "dIwwjy4slI8",
+    "artist": "Nils Frahm",
+    "title": "Says",
+    "year": 2013,
+    "director": "Romain Assénat & Ana Silva"
+   },
+   {
+    "id": "NSzjzjT6WV4",
+    "artist": "Arvo Pärt",
+    "title": "Spiegel im Spiegel (Max Ruisi & Siwan Rhys)",
+    "year": 2026,
+    "director": "Jessie Rodger",
+    "type": "Live performance"
+   },
+   {
+    "id": "OlaTeXX3uH8",
+    "artist": "Brian Eno",
+    "title": "An Ending (Ascent)",
+    "year": 2019
+   },
+   {
+    "id": "kFRdoYfZYUY",
+    "artist": "Hania Rani",
+    "title": "Live from Studio S2",
+    "year": 2021,
+    "type": "Live set"
+   },
+   {
+    "id": "ViHikTJ5niI",
+    "artist": "Laraaji",
+    "title": "Flow Goes The Universe (live, Sydney Opera House)",
+    "year": 2025,
+    "type": "Live performance"
+   }
+  ]
  }
 ];
