@@ -661,20 +661,6 @@ window.CHANNELS = [
     "year": 2016
    },
    {
-    "id": "68F5HwpnTDA",
-    "artist": "Cold Cave",
-    "title": "Glory",
-    "year": 2017,
-    "director": "Amy Lee"
-   },
-   {
-    "id": "ixw_bLVUL34",
-    "artist": "She Wants Revenge",
-    "title": "Tear You Apart",
-    "year": 2005,
-    "dur": 274
-   },
-   {
     "id": "-XEavwcHU78",
     "artist": "Twin Tribes",
     "title": "Monolith",
@@ -1414,21 +1400,6 @@ window.CHANNELS = [
     "director": "Zev Deans"
    },
    {
-    "id": "cxPBqUh3kSU",
-    "artist": "Jlin",
-    "title": "Carbon 7 (161)",
-    "year": 2017,
-    "director": "Joji Koyama"
-   },
-   {
-    "id": "z97qLNXeAMQ",
-    "artist": "100 gecs",
-    "title": "money machine",
-    "year": 2019,
-    "director": "Gabe Howell",
-    "dur": 151
-   },
-   {
     "id": "4sk0uDbM5lc",
     "artist": "Jon Hopkins",
     "title": "Emerald Rush",
@@ -1449,12 +1420,6 @@ window.CHANNELS = [
     "year": 1998,
     "director": "Walter Stern",
     "dur": 285
-   },
-   {
-    "id": "_3T8KznhThQ",
-    "artist": "Yaeji",
-    "title": "Raingurl",
-    "year": 2017
    },
    {
     "id": "W25FTlO42VY",
