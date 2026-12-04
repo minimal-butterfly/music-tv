@@ -394,6 +394,825 @@ window.CHANNELS = [
     "title": "BFF",
     "year": 2018,
     "dur": 215
+   },
+   {
+    "id": "cOqr_x_9fMc",
+    "artist": "Madonna",
+    "title": "Everybody",
+    "year": 1982,
+    "director": "Ed Steinberg"
+   },
+   {
+    "id": "pufec0Hps00",
+    "artist": "Madonna",
+    "title": "Burning Up",
+    "year": 1983,
+    "director": "Steve Barron"
+   },
+   {
+    "id": "ThHz9wlBeLU",
+    "artist": "Madonna",
+    "title": "Lucky Star",
+    "year": 1984,
+    "director": "Arthur Pierson"
+   },
+   {
+    "id": "rSaC-YbSDpo",
+    "artist": "Madonna",
+    "title": "Borderline",
+    "year": 1984,
+    "director": "Mary Lambert"
+   },
+   {
+    "id": "s__rX_WL100",
+    "artist": "Madonna",
+    "title": "Like a Virgin",
+    "year": 1984,
+    "director": "Mary Lambert"
+   },
+   {
+    "id": "6p-lDYPR2P8",
+    "artist": "Madonna",
+    "title": "Material Girl",
+    "year": 1985,
+    "director": "Mary Lambert"
+   },
+   {
+    "id": "DHutZXREZ0E",
+    "artist": "Madonna",
+    "title": "Crazy for You",
+    "year": 1985,
+    "director": "Harold Becker"
+   },
+   {
+    "id": "52iW3lcpK5M",
+    "artist": "Madonna",
+    "title": "Into the Groove",
+    "year": 1985,
+    "director": "Susan Seidelman"
+   },
+   {
+    "id": "mWtpd8mS5jw",
+    "artist": "Madonna",
+    "title": "Dress You Up",
+    "year": 1985,
+    "director": "Daniel Kleinman"
+   },
+   {
+    "id": "IzAO9A9GjgI",
+    "artist": "Madonna",
+    "title": "Live to Tell",
+    "year": 1986,
+    "director": "James Foley"
+   },
+   {
+    "id": "G333Is7VPOg",
+    "artist": "Madonna",
+    "title": "Papa Don't Preach",
+    "year": 1986,
+    "director": "James Foley"
+   },
+   {
+    "id": "snsTmi9N9Gs",
+    "artist": "Madonna",
+    "title": "Open Your Heart",
+    "year": 1986,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "hprvTQTLdrc",
+    "artist": "Madonna",
+    "title": "Express Yourself",
+    "year": 1989,
+    "director": "David Fincher"
+   },
+   {
+    "id": "vSycbDch2Es",
+    "artist": "Madonna",
+    "title": "Dear Jessie",
+    "year": 1989,
+    "director": "Derek Hayes"
+   },
+   {
+    "id": "GuJQSAiODqI",
+    "artist": "Madonna",
+    "title": "Vogue",
+    "year": 1990,
+    "director": "David Fincher"
+   },
+   {
+    "id": "KaOftMiyDp0",
+    "artist": "Madonna",
+    "title": "Holiday",
+    "year": 1983
+   },
+   {
+    "id": "ypokLDY_j6M",
+    "artist": "Madonna",
+    "title": "Gambler",
+    "year": 1985,
+    "director": "Harold Becker"
+   },
+   {
+    "id": "P51LunEV3Sk",
+    "artist": "Madonna",
+    "title": "True Blue",
+    "year": 1986,
+    "director": "James Foley"
+   },
+   {
+    "id": "zpzdgmqIHOQ",
+    "artist": "Madonna",
+    "title": "La Isla Bonita",
+    "year": 1987,
+    "director": "Mary Lambert"
+   },
+   {
+    "id": "r0qDBYiOBrc",
+    "artist": "Madonna",
+    "title": "Who's That Girl",
+    "year": 1987,
+    "director": "Peter Rosenthal"
+   },
+   {
+    "id": "8q2WS6ahCnY",
+    "artist": "Madonna",
+    "title": "Cherish",
+    "year": 1989,
+    "director": "Herb Ritts"
+   },
+   {
+    "id": "qvVvN0QvzTk",
+    "artist": "Madonna",
+    "title": "Oh Father",
+    "year": 1989,
+    "director": "David Fincher"
+   },
+   {
+    "id": "Np_Y740aReI",
+    "artist": "Madonna",
+    "title": "Justify My Love",
+    "year": 1990,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "WyhdvRWEWRw",
+    "artist": "Madonna",
+    "title": "Erotica",
+    "year": 1992,
+    "director": "Fabien Baron"
+   },
+   {
+    "id": "sJV29ZQIUhs",
+    "artist": "Madonna",
+    "title": "Deeper and Deeper",
+    "year": 1992,
+    "director": "Bobby Woods"
+   },
+   {
+    "id": "OsHnROYjdgo",
+    "artist": "Madonna",
+    "title": "Bad Girl",
+    "year": 1993,
+    "director": "David Fincher"
+   },
+   {
+    "id": "P0kJ3r9j5MQ",
+    "artist": "Madonna",
+    "title": "Fever",
+    "year": 1993,
+    "director": "Stéphane Sednaoui"
+   },
+   {
+    "id": "15kWlTrpt5k",
+    "artist": "Madonna",
+    "title": "Rain",
+    "year": 1993,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "R0cfZczo4yk",
+    "artist": "Madonna",
+    "title": "I'll Remember",
+    "year": 1994,
+    "director": "Alek Keshishian"
+   },
+   {
+    "id": "EPHUZenprKc",
+    "artist": "Madonna",
+    "title": "Secret",
+    "year": 1994,
+    "director": "Melodie McDaniel"
+   },
+   {
+    "id": "XDeiovnCv1o",
+    "artist": "Madonna",
+    "title": "Take a Bow",
+    "year": 1994,
+    "director": "Michael Haussman"
+   },
+   {
+    "id": "CSaFgAwnRSc",
+    "artist": "Madonna",
+    "title": "Bedtime Story",
+    "year": 1995,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "XPL_qGqSJxA",
+    "artist": "Madonna",
+    "title": "Human Nature",
+    "year": 1995,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "zyFzpBAZICc",
+    "artist": "Madonna",
+    "title": "You'll See",
+    "year": 1995,
+    "director": "Michael Haussman"
+   },
+   {
+    "id": "x3ov9USxVxY",
+    "artist": "Madonna",
+    "title": "Ray of Light",
+    "year": 1998,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "6rsdGjNWiIw",
+    "artist": "Madonna",
+    "title": "Drowned World/Substitute for Love",
+    "year": 1998,
+    "director": "Walter Stern"
+   },
+   {
+    "id": "NHydngA5C4E",
+    "artist": "Madonna",
+    "title": "The Power of Good-Bye",
+    "year": 1998,
+    "director": "Matthew Rolston"
+   },
+   {
+    "id": "cAVx9RKaLPU",
+    "artist": "Madonna",
+    "title": "Nothing Really Matters",
+    "year": 1999,
+    "director": "Johan Renck"
+   },
+   {
+    "id": "Sdz2oW0NMFk",
+    "artist": "Madonna",
+    "title": "Music",
+    "year": 2000,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "gLFWRDsx5AI",
+    "artist": "Madonna",
+    "title": "Don't Tell Me",
+    "year": 2000,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "Dsh0TfIKhoE",
+    "artist": "Madonna",
+    "title": "Beautiful Stranger",
+    "year": 1999,
+    "director": "Brett Ratner"
+   },
+   {
+    "id": "X4RDB-mMDJg",
+    "artist": "Madonna",
+    "title": "American Pie",
+    "year": 2000,
+    "director": "Philipp Stölzl"
+   },
+   {
+    "id": "qYwgG2oyUbA",
+    "artist": "Madonna",
+    "title": "What It Feels Like for a Girl",
+    "year": 2001,
+    "director": "Guy Ritchie"
+   },
+   {
+    "id": "VlbaJA7aO9M",
+    "artist": "Madonna",
+    "title": "Die Another Day",
+    "year": 2002,
+    "director": "Traktor"
+   },
+   {
+    "id": "LYduJw5LyFM",
+    "artist": "Madonna",
+    "title": "American Life",
+    "year": 2003,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "uaNLvjCkYDE",
+    "artist": "Madonna",
+    "title": "Hollywood",
+    "year": 2003,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "YUtvUFsPA6Y",
+    "artist": "Madonna",
+    "title": "Love Profusion",
+    "year": 2004,
+    "director": "Luc Besson"
+   },
+   {
+    "id": "rdccTOcX7o4",
+    "artist": "Madonna",
+    "title": "Sorry",
+    "year": 2006,
+    "director": "Jamie King"
+   },
+   {
+    "id": "ObjtMmTRyrM",
+    "artist": "Madonna",
+    "title": "Get Together",
+    "year": 2006,
+    "director": "Eugene Riecansky"
+   },
+   {
+    "id": "Rx0mYN32Kps",
+    "artist": "Madonna",
+    "title": "Jump",
+    "year": 2006,
+    "director": "Jonas Åkerlund & Brett Capseed"
+   },
+   {
+    "id": "aAQZPBwz2CI",
+    "artist": "Madonna",
+    "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
+    "year": 2008,
+    "director": "Jonas & François"
+   },
+   {
+    "id": "aQRLSBUNupg",
+    "artist": "Madonna",
+    "title": "Give It 2 Me (feat. Pharrell)",
+    "year": 2008,
+    "director": "Tom Munro & Nathan Rissman"
+   },
+   {
+    "id": "Hf42_fRUOAs",
+    "artist": "Madonna",
+    "title": "Miles Away",
+    "year": 2009,
+    "director": "Nathan Rissman"
+   },
+   {
+    "id": "lWTDR6ztcnQ",
+    "artist": "Madonna",
+    "title": "Celebration",
+    "year": 2009,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "cItHOl5LRWg",
+    "artist": "Madonna",
+    "title": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.)",
+    "year": 2012,
+    "director": "Megaforce"
+   },
+   {
+    "id": "tYkwziTrv5o",
+    "artist": "Madonna",
+    "title": "Girl Gone Wild",
+    "year": 2012,
+    "director": "Mert and Marcus"
+   },
+   {
+    "id": "KVhgGWzJzfM",
+    "artist": "Madonna",
+    "title": "Turn Up the Radio",
+    "year": 2012,
+    "director": "Tom Munro"
+   },
+   {
+    "id": "u9h7Teiyvc8",
+    "artist": "Madonna",
+    "title": "Living for Love",
+    "year": 2015,
+    "director": "J.A.C.K."
+   },
+   {
+    "id": "GgDxv0Qg_Rg",
+    "artist": "Madonna",
+    "title": "Ghosttown",
+    "year": 2015,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "7hPMmzKs62w",
+    "artist": "Madonna",
+    "title": "Bitch I'm Madonna (feat. Nicki Minaj)",
+    "year": 2015,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "xAxNaLAR2to",
+    "artist": "Madonna",
+    "title": "Medellín (with Maluma)",
+    "year": 2019,
+    "director": "Diana Kunst & Mau Morgó"
+   },
+   {
+    "id": "KpBEtsrwng4",
+    "artist": "Madonna",
+    "title": "Crave (feat. Swae Lee)",
+    "year": 2019,
+    "director": "Nuno Xico"
+   },
+   {
+    "id": "6Uagw4zser8",
+    "artist": "Madonna",
+    "title": "Dark Ballet",
+    "year": 2019,
+    "director": "Emmanuel Adjei"
+   },
+   {
+    "id": "zv-sdTOw5cs",
+    "artist": "Madonna",
+    "title": "God Control",
+    "year": 2019,
+    "director": "Jonas Åkerlund"
+   },
+   {
+    "id": "8g-tXgvJlBQ",
+    "artist": "Madonna",
+    "title": "Angel",
+    "year": 1985
+   },
+   {
+    "id": "MksQE6RveJw",
+    "artist": "Madonna",
+    "title": "The Look of Love",
+    "year": 1987,
+    "director": "James Foley"
+   },
+   {
+    "id": "RhXDO2a3-sE",
+    "artist": "Madonna",
+    "title": "This Used to Be My Playground",
+    "year": 1992,
+    "director": "Alek Keshishian"
+   },
+   {
+    "id": "5Mln4XgMPmM",
+    "artist": "Madonna",
+    "title": "I Want You (feat. Massive Attack)",
+    "year": 1995,
+    "director": "Earle Sebastian"
+   },
+   {
+    "id": "TY1UdLLw7TQ",
+    "artist": "Madonna",
+    "title": "Love Don't Live Here Anymore",
+    "year": 1996,
+    "director": "Jean-Baptiste Mondino"
+   },
+   {
+    "id": "lTLq2bIrndU",
+    "artist": "Madonna",
+    "title": "You Must Love Me",
+    "year": 1996,
+    "director": "Alan Parker"
+   },
+   {
+    "id": "KD_1Z8iUDho",
+    "artist": "Madonna",
+    "title": "Don't Cry for Me Argentina",
+    "year": 1996,
+    "director": "Alan Parker"
+   },
+   {
+    "id": "3I_PTstznZk",
+    "artist": "Madonna",
+    "title": "Hey You",
+    "year": 2007,
+    "director": "Madonna & Johan Söderberg"
+   },
+   {
+    "id": "qOJB-6fVMEQ",
+    "artist": "Madonna",
+    "title": "I Rise",
+    "year": 2019,
+    "director": "Peter Matkiwsky"
+   },
+   {
+    "id": "nU2eApGw_TU",
+    "artist": "Madonna",
+    "title": "Batuka",
+    "year": 2019,
+    "director": "Emmanuel Adjei"
+   },
+   {
+    "id": "aYQW2VyTURk",
+    "artist": "Madonna",
+    "title": "Hung Up on Tokischa",
+    "year": 2022,
+    "director": "Sasha Kasiuha"
+   },
+   {
+    "id": "EHrt-gFgvXo",
+    "artist": "Madonna",
+    "title": "Bring Your Love (with Sabrina Carpenter)",
+    "year": 2026,
+    "director": "TORSO"
+   },
+   {
+    "id": "vmI3BB86RZs",
+    "artist": "Janet Jackson",
+    "title": "Dream Street",
+    "year": 1984,
+    "director": "Debbie Allen"
+   },
+   {
+    "id": "r9uizdKZAGE",
+    "artist": "Janet Jackson",
+    "title": "What Have You Done for Me Lately",
+    "year": 1986,
+    "director": "Brian Jones & Piers Ashworth"
+   },
+   {
+    "id": "EaleKN9GQ54",
+    "artist": "Janet Jackson",
+    "title": "When I Think of You",
+    "year": 1986,
+    "director": "Julien Temple"
+   },
+   {
+    "id": "GPTK7LOj24k",
+    "artist": "Janet Jackson",
+    "title": "Let's Wait Awhile",
+    "year": 1987,
+    "director": "Dominic Sena"
+   },
+   {
+    "id": "IVF0zcqr9Dg",
+    "artist": "Janet Jackson",
+    "title": "Miss You Much",
+    "year": 1989,
+    "director": "Dominic Sena"
+   },
+   {
+    "id": "UFX3gQHIroU",
+    "artist": "Janet Jackson",
+    "title": "Escapade",
+    "year": 1990,
+    "director": "Peter Smillie"
+   },
+   {
+    "id": "JgeAUejUZhg",
+    "artist": "Janet Jackson",
+    "title": "Alright",
+    "year": 1990,
+    "director": "Julien Temple"
+   },
+   {
+    "id": "-5ecZWwO_hQ",
+    "artist": "Janet Jackson",
+    "title": "Come Back to Me",
+    "year": 1990,
+    "director": "Dominic Sena"
+   },
+   {
+    "id": "qH-rPt1ftSo",
+    "artist": "Janet Jackson",
+    "title": "Black Cat",
+    "year": 1990,
+    "director": "Wayne Isham"
+   },
+   {
+    "id": "n0dqk6Vybeo",
+    "artist": "Janet Jackson",
+    "title": "Love Will Never Do (Without You)",
+    "year": 1990,
+    "director": "Herb Ritts"
+   },
+   {
+    "id": "LH8xbDGv7oY",
+    "artist": "Janet Jackson",
+    "title": "Control",
+    "year": 1986,
+    "director": "Mary Lambert"
+   },
+   {
+    "id": "asm1cdhoTeM",
+    "artist": "Janet Jackson",
+    "title": "The Best Things in Life Are Free (with Luther Vandross)",
+    "year": 1992,
+    "director": "Paris Barclay"
+   },
+   {
+    "id": "2b_KfAGiglc",
+    "artist": "Janet Jackson",
+    "title": "That's the Way Love Goes",
+    "year": 1993,
+    "director": "René Elizondo Jr."
+   },
+   {
+    "id": "DwSc-BLyLuw",
+    "artist": "Janet Jackson",
+    "title": "If (All Dance Version)",
+    "year": 1993,
+    "director": "Dominic Sena"
+   },
+   {
+    "id": "qUHtwV8wkOU",
+    "artist": "Janet Jackson",
+    "title": "Again",
+    "year": 1993,
+    "director": "René Elizondo Jr."
+   },
+   {
+    "id": "2KqPDeMCrIQ",
+    "artist": "Janet Jackson",
+    "title": "Because of Love",
+    "year": 1994,
+    "director": "Beth McCarthy-Miller"
+   },
+   {
+    "id": "rrQrxtT3WfQ",
+    "artist": "Janet Jackson",
+    "title": "Any Time, Any Place",
+    "year": 1994,
+    "director": "Keir McFarlane"
+   },
+   {
+    "id": "utxsSg1n_SQ",
+    "artist": "Janet Jackson",
+    "title": "You Want This",
+    "year": 1994
+   },
+   {
+    "id": "eADpxPUq_0w",
+    "artist": "Janet Jackson",
+    "title": "Whoops Now",
+    "year": 1995,
+    "director": "Yuri Elizondo"
+   },
+   {
+    "id": "0P4A1K4lXDo",
+    "artist": "Janet Jackson",
+    "title": "Scream (with Michael Jackson)",
+    "year": 1995,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "AtoyLKHmy1c",
+    "artist": "Janet Jackson",
+    "title": "Runaway",
+    "year": 1995,
+    "director": "Marcus Nispel"
+   },
+   {
+    "id": "DLjtdiNLK10",
+    "artist": "Janet Jackson",
+    "title": "Twenty Foreplay",
+    "year": 1996,
+    "director": "Keir McFarlane"
+   },
+   {
+    "id": "7SXKHiPQPhk",
+    "artist": "Janet Jackson",
+    "title": "Together Again",
+    "year": 1997,
+    "director": "Seb Janiak"
+   },
+   {
+    "id": "euWjl-dBG9w",
+    "artist": "Janet Jackson",
+    "title": "I Get Lonely",
+    "year": 1998,
+    "director": "Paul Hunter"
+   },
+   {
+    "id": "sO2-iFjjht4",
+    "artist": "Janet Jackson",
+    "title": "Go Deep",
+    "year": 1998,
+    "director": "Jonathan Dayton & Valerie Faris"
+   },
+   {
+    "id": "p7AAGXetiXs",
+    "artist": "Janet Jackson",
+    "title": "You",
+    "year": 1998,
+    "director": "David Mallet"
+   },
+   {
+    "id": "VjuHhfVoGkg",
+    "artist": "Janet Jackson",
+    "title": "Every Time",
+    "year": 1998,
+    "director": "Matthew Rolston & Howard Schatz"
+   },
+   {
+    "id": "pXaZXcvxDu0",
+    "artist": "Janet Jackson",
+    "title": "Doesn't Really Matter",
+    "year": 2000,
+    "director": "Joseph Kahn"
+   },
+   {
+    "id": "J551f-TyqjY",
+    "artist": "Janet Jackson",
+    "title": "All for You",
+    "year": 2001,
+    "director": "Dave Meyers"
+   },
+   {
+    "id": "jWd9IgPktA4",
+    "artist": "Janet Jackson",
+    "title": "Someone to Call My Lover",
+    "year": 2001,
+    "director": "Francis Lawrence"
+   },
+   {
+    "id": "iYxxAARt2Gc",
+    "artist": "Janet Jackson",
+    "title": "Just a Little While",
+    "year": 2004,
+    "director": "Dave Meyers"
+   },
+   {
+    "id": "txzzpvGjMgM",
+    "artist": "Janet Jackson",
+    "title": "All Nite (Don't Stop)",
+    "year": 2004,
+    "director": "Francis Lawrence"
+   },
+   {
+    "id": "PYCAvP57MzA",
+    "artist": "Janet Jackson",
+    "title": "Call on Me (feat. Nelly)",
+    "year": 2006,
+    "director": "Hype Williams"
+   },
+   {
+    "id": "bHaEgO1FMeA",
+    "artist": "Janet Jackson",
+    "title": "So Excited (feat. Khia)",
+    "year": 2006,
+    "director": "Joseph Kahn"
+   },
+   {
+    "id": "wU0ucfoBcXM",
+    "artist": "Janet Jackson",
+    "title": "Feedback",
+    "year": 2008,
+    "director": "Saam Farahmand"
+   },
+   {
+    "id": "XY7Qc_VMKmk",
+    "artist": "Janet Jackson",
+    "title": "Rock with U",
+    "year": 2008
+   },
+   {
+    "id": "nbZAyU1hz4k",
+    "artist": "Janet Jackson",
+    "title": "Make Me",
+    "year": 2009,
+    "director": "Robert Hales"
+   },
+   {
+    "id": "u1zkbt89ecI",
+    "artist": "Janet Jackson",
+    "title": "Nothing",
+    "year": 2010,
+    "director": "Tim Palen"
+   },
+   {
+    "id": "2_t0ffY3JvE",
+    "artist": "Janet Jackson",
+    "title": "No Sleeep (feat. J. Cole)",
+    "year": 2015,
+    "director": "Dave Meyers"
+   },
+   {
+    "id": "apWCDxj0jtg",
+    "artist": "Janet Jackson",
+    "title": "Dammn Baby",
+    "year": 2016
+   },
+   {
+    "id": "seh_fZJqB94",
+    "artist": "Janet Jackson",
+    "title": "Made for Now (with Daddy Yankee)",
+    "year": 2018
+   },
+   {
+    "id": "Hce2pQvJ6eA",
+    "artist": "Janet Jackson",
+    "title": "I Want You",
+    "year": 2004
    }
   ]
  },
@@ -594,6 +1413,219 @@ window.CHANNELS = [
     "artist": "Wolf Alice",
     "title": "Moaning Lisa Smile",
     "year": 2015
+   },
+   {
+    "id": "xTgKRCXybSM",
+    "artist": "A Perfect Circle",
+    "title": "Judith",
+    "year": 2000,
+    "director": "David Fincher"
+   },
+   {
+    "id": "u9MAg9E5K3w",
+    "artist": "A Perfect Circle",
+    "title": "3 Libras",
+    "year": 2000
+   },
+   {
+    "id": "KUiFBp6cCV8",
+    "artist": "A Perfect Circle",
+    "title": "Thinking of You",
+    "year": 2001
+   },
+   {
+    "id": "s-GsLh6dazI",
+    "artist": "A Perfect Circle",
+    "title": "Weak and Powerless",
+    "year": 2003
+   },
+   {
+    "id": "KO3l733WRN0",
+    "artist": "A Perfect Circle",
+    "title": "The Outsider (Director's Cut)",
+    "year": 2004
+   },
+   {
+    "id": "dunKAwRN3P8",
+    "artist": "A Perfect Circle",
+    "title": "Imagine",
+    "year": 2004
+   },
+   {
+    "id": "vFw9fHN6Bhc",
+    "artist": "A Perfect Circle",
+    "title": "Passive",
+    "year": 2004
+   },
+   {
+    "id": "SDvfbvuJtS8",
+    "artist": "A Perfect Circle",
+    "title": "The Doomed",
+    "year": 2017
+   },
+   {
+    "id": "BIsH686xWl0",
+    "artist": "A Perfect Circle",
+    "title": "Disillusioned",
+    "year": 2018
+   },
+   {
+    "id": "-aOyAvbj2Fg",
+    "artist": "A Perfect Circle",
+    "title": "TalkTalk",
+    "year": 2018
+   },
+   {
+    "id": "UkHSmDxX1t4",
+    "artist": "A Perfect Circle",
+    "title": "So Long, and Thanks for All the Fish",
+    "year": 2018,
+    "director": "Kyle Cogan"
+   },
+   {
+    "id": "Q8C7Ke-62ok",
+    "artist": "Sonic Youth",
+    "title": "Teen Age Riot",
+    "year": 1988,
+    "director": "Sonic Youth"
+   },
+   {
+    "id": "7XdYnh729IQ",
+    "artist": "Sonic Youth",
+    "title": "Dirty Boots",
+    "year": 1990,
+    "director": "Tamra Davis"
+   },
+   {
+    "id": "3-jp4hk7VIU",
+    "artist": "Sonic Youth",
+    "title": "Mildred Pierce",
+    "year": 1990,
+    "director": "Dave Markey"
+   },
+   {
+    "id": "N3gN9Up6hmc",
+    "artist": "Sonic Youth",
+    "title": "100%",
+    "year": 1992,
+    "director": "Spike Jonze & Tamra Davis"
+   },
+   {
+    "id": "WS5-uNL9h_Q",
+    "artist": "Sonic Youth",
+    "title": "Drunken Butterfly",
+    "year": 1992
+   },
+   {
+    "id": "Y21VecIIdBI",
+    "artist": "Sonic Youth",
+    "title": "Superstar",
+    "year": 1994,
+    "director": "Dave Markey"
+   },
+   {
+    "id": "2CXD8PK6Djc",
+    "artist": "Sonic Youth",
+    "title": "Sunday",
+    "year": 1998,
+    "director": "Harmony Korine"
+   },
+   {
+    "id": "rP3ovD8ZSS4",
+    "artist": "Sonic Youth",
+    "title": "Incinerate",
+    "year": 2006
+   },
+   {
+    "id": "y2Gf0MmRz9g",
+    "artist": "Sonic Youth",
+    "title": "Death Valley '69 (with Lydia Lunch)",
+    "year": 1985,
+    "director": "Richard Kern & Judith Barry"
+   },
+   {
+    "id": "Y8MFqJ22kSs",
+    "artist": "Sonic Youth",
+    "title": "Disappearer",
+    "year": 1990,
+    "director": "Tony Oursler"
+   },
+   {
+    "id": "reSOp1domrU",
+    "artist": "Sonic Youth",
+    "title": "Tunic (Song for Karen)",
+    "year": 1990,
+    "director": "Tony Oursler"
+   },
+   {
+    "id": "eWzIlCJAw-o",
+    "artist": "Sonic Youth",
+    "title": "Youth Against Fascism",
+    "year": 1992,
+    "director": "Nick Egan"
+   },
+   {
+    "id": "RIIEbrMXs20",
+    "artist": "Sonic Youth",
+    "title": "Sugar Kane",
+    "year": 1992,
+    "director": "Nick Egan"
+   },
+   {
+    "id": "8JGBNkLM9_8",
+    "artist": "Sonic Youth",
+    "title": "Bull in the Heather",
+    "year": 1994,
+    "director": "Tamra Davis"
+   },
+   {
+    "id": "fJWJcSTPNpM",
+    "artist": "Sonic Youth",
+    "title": "Little Trouble Girl",
+    "year": 1995,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "dPgkeQkjD8w",
+    "artist": "Ike Yard",
+    "title": "Night After Night",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2CL5qx22bOg",
+    "artist": "Ike Yard",
+    "title": "M. Kurtz",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "qxw3LY0QCA0",
+    "artist": "Ike Yard",
+    "title": "NCR",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "NL-BHfLhnFg",
+    "artist": "Ike Yard",
+    "title": "Loss",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TGqROBZhQuU",
+    "artist": "Ike Yard",
+    "title": "Kino",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "WtLY5kWtr7E",
+    "artist": "Ike Yard",
+    "title": "War=Strong",
+    "year": 1981,
+    "type": "Visualizer"
    }
   ]
  },
@@ -813,6 +1845,317 @@ window.CHANNELS = [
     "artist": "SPK",
     "title": "Flesh and Steel",
     "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QrrEo3hZABU",
+    "artist": "Nine Inch Nails",
+    "title": "Down in It",
+    "year": 1989,
+    "director": "Eric Zimmerman"
+   },
+   {
+    "id": "kuoFiIFkdAA",
+    "artist": "Nine Inch Nails",
+    "title": "Wish",
+    "year": 1992,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "GHPkJkBS1vE",
+    "artist": "Nine Inch Nails",
+    "title": "March of the Pigs",
+    "year": 1994,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "PTFwQP86BRs",
+    "artist": "Nine Inch Nails",
+    "title": "Closer (Director's Cut)",
+    "year": 1994,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "P6eYUoA9Di8",
+    "artist": "Nine Inch Nails",
+    "title": "Hurt",
+    "year": 1995,
+    "director": "Simon Maxwell"
+   },
+   {
+    "id": "dn3j6-yQKWQ",
+    "artist": "Nine Inch Nails",
+    "title": "The Perfect Drug",
+    "year": 1997,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "P9BfvPjsXXw",
+    "artist": "Nine Inch Nails",
+    "title": "We're in This Together",
+    "year": 1999,
+    "director": "Mark Pellington"
+   },
+   {
+    "id": "G4lTMOmH8Dw",
+    "artist": "Nine Inch Nails",
+    "title": "Into the Void",
+    "year": 2000,
+    "director": "Walter Stern"
+   },
+   {
+    "id": "omWQzYycyJk",
+    "artist": "Nine Inch Nails",
+    "title": "Starsuckers, Inc.",
+    "year": 2000,
+    "director": "Robert Hales"
+   },
+   {
+    "id": "GBFwXoyjU2E",
+    "artist": "Nine Inch Nails",
+    "title": "Deep",
+    "year": 2001,
+    "director": "Enda McCallion"
+   },
+   {
+    "id": "xwhBRJStz7w",
+    "artist": "Nine Inch Nails",
+    "title": "The Hand That Feeds",
+    "year": 2005,
+    "director": "Rob Sheridan"
+   },
+   {
+    "id": "wwvLlEtxX3o",
+    "artist": "Nine Inch Nails",
+    "title": "Only",
+    "year": 2005,
+    "director": "David Fincher"
+   },
+   {
+    "id": "qSsRt_1l740",
+    "artist": "Nine Inch Nails",
+    "title": "Survivalism",
+    "year": 2007,
+    "director": "Rob Sheridan, Alex Lieu & Trent Reznor"
+   },
+   {
+    "id": "1RN6pT3zL44",
+    "artist": "Nine Inch Nails",
+    "title": "Came Back Haunted",
+    "year": 2013,
+    "director": "David Lynch"
+   },
+   {
+    "id": "SnMyroAH0rg",
+    "artist": "Nine Inch Nails",
+    "title": "As Alive As You Need Me to Be",
+    "year": 2025
+   },
+   {
+    "id": "ZeSN4PntOos",
+    "artist": "Boy Harsher",
+    "title": "Motion",
+    "year": 2017,
+    "director": "MJ Bernier"
+   },
+   {
+    "id": "YdZwVbPMtvQ",
+    "artist": "Boy Harsher",
+    "title": "Send Me a Vision",
+    "year": 2019
+   },
+   {
+    "id": "6Tu7ZjmdSYc",
+    "artist": "Boy Harsher",
+    "title": "Pain",
+    "year": 2016,
+    "type": "Visualizer"
+   },
+   {
+    "id": "13zBeWHNXDU",
+    "artist": "Boy Harsher",
+    "title": "Tower",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "3vfzZg7hl7Y",
+    "artist": "Boy Harsher",
+    "title": "Machina (feat. Mariana Saldaña)",
+    "year": 2022
+   },
+   {
+    "id": "oYz-8ElDHBQ",
+    "artist": "Boy Harsher",
+    "title": "Jeans",
+    "year": 2026,
+    "director": "Boy Harsher"
+   },
+   {
+    "id": "CxDwfZ_ftvg",
+    "artist": "Boy Harsher",
+    "title": "Hard Beat",
+    "year": 2026
+   },
+   {
+    "id": "3aXGJZmOxBM",
+    "artist": "Front 242",
+    "title": "Welcome to Paradise",
+    "year": 1988,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hnaZ83UD6Z0",
+    "artist": "Boy Harsher",
+    "title": "Autonomy (feat. Lucy & Cooper B. Handy)",
+    "year": 2022
+   },
+   {
+    "id": "n4oFcaVY8iQ",
+    "artist": "Front 242",
+    "title": "Tragedy >For You<",
+    "year": 1990,
+    "director": "Anton Corbijn"
+   },
+   {
+    "id": "SiubPx6tjSk",
+    "artist": "Front 242",
+    "title": "Rhythm of Time",
+    "year": 1991,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "rhJZrRV5YKo",
+    "artist": "Bauhaus",
+    "title": "Ziggy Stardust",
+    "year": 1982
+   },
+   {
+    "id": "OMOKpcY12jI",
+    "artist": "Bauhaus",
+    "title": "Bela Lugosi's Dead (Riverside)",
+    "year": 1982,
+    "type": "Live performance"
+   },
+   {
+    "id": "sCluiViSnNA",
+    "artist": "Bauhaus",
+    "title": "Telegram Sam",
+    "year": 1980
+   },
+   {
+    "id": "AXlFjRcV0FY",
+    "artist": "Bauhaus",
+    "title": "Ziggy Stardust (Top of the Pops)",
+    "year": 1982,
+    "type": "Live performance"
+   },
+   {
+    "id": "duR7mRzx-M8",
+    "artist": "Bauhaus",
+    "title": "Lagartija Nick",
+    "year": 1982
+   },
+   {
+    "id": "YRNu8S-YoMM",
+    "artist": "Bauhaus",
+    "title": "Dark Entries",
+    "year": 1980
+   },
+   {
+    "id": "dRG40b2UI38",
+    "artist": "Bauhaus",
+    "title": "Bite My Hip",
+    "year": 2018,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2FReAJa_7L8",
+    "artist": "Bauhaus",
+    "title": "The Passion of Lovers",
+    "year": 1981,
+    "type": "Visualizer"
+   },
+   {
+    "id": "s4toCYyP5aw",
+    "artist": "Bauhaus",
+    "title": "Kick in the Eye",
+    "year": 1981,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UEI2-fUAxkU",
+    "artist": "Bauhaus",
+    "title": "Spirit",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "k8CJGFMa4pY",
+    "artist": "Front 242",
+    "title": "Religion",
+    "year": 1993
+   },
+   {
+    "id": "io46cpsWDew",
+    "artist": "Front 242",
+    "title": "Animal",
+    "year": 1993
+   },
+   {
+    "id": "XP7TxTAmKXU",
+    "artist": "The Chameleons",
+    "title": "Up the Down Escalator (Generation 80, Belgian TV)",
+    "year": 1983,
+    "type": "Live performance"
+   },
+   {
+    "id": "snSULNyVHC4",
+    "artist": "The Chameleons",
+    "title": "Swamp Thing",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "_iLPE9303lg",
+    "artist": "The Chameleons",
+    "title": "Tears",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "__XFTCHte90",
+    "artist": "The Chameleons",
+    "title": "Soul in Isolation",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "AZBbrvetWCE",
+    "artist": "The Chameleons",
+    "title": "Second Skin",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "tLR3Q47-gMg",
+    "artist": "The Chameleons",
+    "title": "Don't Fall",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "p0lVAvwOW2Y",
+    "artist": "The Chameleons",
+    "title": "Up the Down Escalator",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "3nY_lIuAGIs",
+    "artist": "The Chameleons",
+    "title": "Singing Rule Britannia",
+    "year": 1985,
     "type": "Visualizer"
    }
   ]
@@ -1036,6 +2379,275 @@ window.CHANNELS = [
     "title": "Mekano (full 7\", 1979)",
     "year": 1979,
     "type": "Visualizer"
+   },
+   {
+    "id": "8oW-d71G78M",
+    "artist": "Godflesh",
+    "title": "Avalanche Master Song",
+    "year": 1990
+   },
+   {
+    "id": "ra9bprHxcqE",
+    "artist": "Godflesh",
+    "title": "Slavestate",
+    "year": 1991
+   },
+   {
+    "id": "xT0puCcvHZU",
+    "artist": "Godflesh",
+    "title": "Crush My Soul",
+    "year": 1995
+   },
+   {
+    "id": "jjlBOPLWZyw",
+    "artist": "Author & Punisher",
+    "title": "Terrorbird",
+    "year": 2012
+   },
+   {
+    "id": "wwnbz0IQGvc",
+    "artist": "Author & Punisher",
+    "title": "Shame",
+    "year": 2015
+   },
+   {
+    "id": "X5a7df6O5PE",
+    "artist": "Coil",
+    "title": "Windowpane",
+    "year": 1990,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "49MYJkEazIg",
+    "artist": "Chelsea Wolfe",
+    "title": "Feral Love",
+    "year": 2013
+   },
+   {
+    "id": "2sb5TszDqYE",
+    "artist": "Chelsea Wolfe",
+    "title": "16 Psyche",
+    "year": 2017
+   },
+   {
+    "id": "sWehEZQzvPA",
+    "artist": "Chelsea Wolfe",
+    "title": "Spun",
+    "year": 2017
+   },
+   {
+    "id": "L0o2GraeMlo",
+    "artist": "Chelsea Wolfe",
+    "title": "Whispers in the Echo Chamber",
+    "year": 2023,
+    "director": "George Gallardo Kattah"
+   },
+   {
+    "id": "JTm1aClf-fg",
+    "artist": "Chelsea Wolfe",
+    "title": "Tunnel Lights",
+    "year": 2023,
+    "director": "George Gallardo Kattah"
+   },
+   {
+    "id": "a4KJRuADHQE",
+    "artist": "Chelsea Wolfe",
+    "title": "Everything Turns Blue",
+    "year": 2024
+   },
+   {
+    "id": "Sa37foVGI84",
+    "artist": "Chelsea Wolfe",
+    "title": "Place in the Sun (Unbound)",
+    "year": 2024
+   },
+   {
+    "id": "jOeJ9CTEZ-A",
+    "artist": "Ethel Cain",
+    "title": "Perverts",
+    "year": 2025,
+    "director": "Hayden Anhedonia",
+    "type": "Visualizer"
+   },
+   {
+    "id": "HLABpljsrIk",
+    "artist": "Ethel Cain",
+    "title": "Vacillator",
+    "year": 2025,
+    "director": "Hayden Anhedonia & Silken Weinberg"
+   },
+   {
+    "id": "qvIURYg4qY4",
+    "artist": "Ethel Cain",
+    "title": "Thatorchia",
+    "year": 2025,
+    "director": "Hayden Anhedonia",
+    "type": "Visualizer"
+   },
+   {
+    "id": "fjWvi4jWSfM",
+    "artist": "SPK",
+    "title": "Junk Funk",
+    "year": 1984
+   },
+   {
+    "id": "WuoVbIOiT74",
+    "artist": "SPK",
+    "title": "Breathless",
+    "year": 1987
+   },
+   {
+    "id": "p9NhTaa7lGA",
+    "artist": "Godflesh",
+    "title": "Mothra",
+    "year": 1992
+   },
+   {
+    "id": "dO3schSBOw0",
+    "artist": "Author & Punisher",
+    "title": "Void, Null, Alive",
+    "year": 2015
+   },
+   {
+    "id": "pBGj6QKUi3k",
+    "artist": "Coil",
+    "title": "Love's Secret Domain (2006 edit)",
+    "year": 1991,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "qENlUoCwNH8",
+    "artist": "Coil",
+    "title": "The Snow (Answers Come in Dreams II)",
+    "year": 1991,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "SnkDpUbsqLE",
+    "artist": "Ethel Cain",
+    "title": "Onanist",
+    "year": 2025,
+    "director": "Hayden Anhedonia",
+    "type": "Visualizer"
+   },
+   {
+    "id": "kulXopdL4yg",
+    "artist": "Ethel Cain",
+    "title": "Etienne",
+    "year": 2025,
+    "director": "Hayden Anhedonia",
+    "type": "Visualizer"
+   },
+   {
+    "id": "QrrEo3hZABU",
+    "artist": "Nine Inch Nails",
+    "title": "Down in It",
+    "year": 1989,
+    "director": "Eric Zimmerman"
+   },
+   {
+    "id": "ao-Sahfy7Hg",
+    "artist": "Nine Inch Nails",
+    "title": "Head Like a Hole",
+    "year": 1990,
+    "director": "Eric Zimmerman"
+   },
+   {
+    "id": "kuoFiIFkdAA",
+    "artist": "Nine Inch Nails",
+    "title": "Wish",
+    "year": 1992,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "GHPkJkBS1vE",
+    "artist": "Nine Inch Nails",
+    "title": "March of the Pigs",
+    "year": 1994,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "PTFwQP86BRs",
+    "artist": "Nine Inch Nails",
+    "title": "Closer (Director's Cut)",
+    "year": 1994,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "P6eYUoA9Di8",
+    "artist": "Nine Inch Nails",
+    "title": "Hurt",
+    "year": 1995,
+    "director": "Simon Maxwell"
+   },
+   {
+    "id": "dn3j6-yQKWQ",
+    "artist": "Nine Inch Nails",
+    "title": "The Perfect Drug",
+    "year": 1997,
+    "director": "Mark Romanek"
+   },
+   {
+    "id": "P9BfvPjsXXw",
+    "artist": "Nine Inch Nails",
+    "title": "We're in This Together",
+    "year": 1999,
+    "director": "Mark Pellington"
+   },
+   {
+    "id": "G4lTMOmH8Dw",
+    "artist": "Nine Inch Nails",
+    "title": "Into the Void",
+    "year": 2000,
+    "director": "Walter Stern"
+   },
+   {
+    "id": "omWQzYycyJk",
+    "artist": "Nine Inch Nails",
+    "title": "Starsuckers, Inc.",
+    "year": 2000,
+    "director": "Robert Hales"
+   },
+   {
+    "id": "GBFwXoyjU2E",
+    "artist": "Nine Inch Nails",
+    "title": "Deep",
+    "year": 2001,
+    "director": "Enda McCallion"
+   },
+   {
+    "id": "xwhBRJStz7w",
+    "artist": "Nine Inch Nails",
+    "title": "The Hand That Feeds",
+    "year": 2005,
+    "director": "Rob Sheridan"
+   },
+   {
+    "id": "wwvLlEtxX3o",
+    "artist": "Nine Inch Nails",
+    "title": "Only",
+    "year": 2005,
+    "director": "David Fincher"
+   },
+   {
+    "id": "qSsRt_1l740",
+    "artist": "Nine Inch Nails",
+    "title": "Survivalism",
+    "year": 2007,
+    "director": "Rob Sheridan, Alex Lieu & Trent Reznor"
+   },
+   {
+    "id": "1RN6pT3zL44",
+    "artist": "Nine Inch Nails",
+    "title": "Came Back Haunted",
+    "year": 2013,
+    "director": "David Lynch"
+   },
+   {
+    "id": "SnMyroAH0rg",
+    "artist": "Nine Inch Nails",
+    "title": "As Alive As You Need Me to Be",
+    "year": 2025
    }
   ]
  },
