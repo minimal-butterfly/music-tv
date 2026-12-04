@@ -1419,6 +1419,13 @@ window.CHANNELS = [
     "title": "BASS IN YA FACE",
     "year": 2025,
     "director": "Strangeloop"
+   },
+   {
+    "id": "xouLR3XcFWQ",
+    "artist": "Bicep & Clark",
+    "title": "Viper (feat. Saskia)",
+    "year": 2026,
+    "dur": 272
    }
   ]
  },
