@@ -453,12 +453,6 @@ window.CHANNELS = [
     "year": 1990
    },
    {
-    "id": "BxwAPBxc0lU",
-    "artist": "Slowdive",
-    "title": "Sugar for the Pill",
-    "year": 2017
-   },
-   {
     "id": "lbq4G1TjKYg",
     "artist": "PJ Harvey",
     "title": "Down by the Water",
@@ -490,13 +484,6 @@ window.CHANNELS = [
     "year": 1990
    },
    {
-    "id": "n6P0SitRwy8",
-    "artist": "Nirvana",
-    "title": "Heart-Shaped Box",
-    "year": 1993,
-    "director": "Anton Corbijn"
-   },
-   {
     "id": "oIFLtNYI3Ls",
     "artist": "Radiohead",
     "title": "Just",
@@ -508,13 +495,6 @@ window.CHANNELS = [
     "artist": "The Breeders",
     "title": "Cannonball",
     "year": 1993
-   },
-   {
-    "id": "TOypSnKFHrE",
-    "artist": "The Strokes",
-    "title": "Last Nite",
-    "year": 2001,
-    "dur": 202
    },
    {
     "id": "MQSnDo5jPMM",
