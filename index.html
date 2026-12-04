@@ -246,7 +246,7 @@ loadLineup();
 const NAME = window.NETWORK_NAME || 'Untitled TV';
 const $ = id => document.getElementById(id);
 const bad = new Set();            // videos that failed here (blocked / removed)
-let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false;
+let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false, over = false;
 
 document.title = NAME;
 $('netbar').textContent = NAME + ' - ' + (window.NETWORK_MOTTO || 'No Algorithm');
@@ -354,6 +354,7 @@ function ident(line, hold) {
 
 /* ── playback ── */
 function play() {
+  over = false;
   slot = slotAt(cur); credits();
   if (!slot || !ready) return;
   player.loadVideoById({ videoId: slot.v.id, startSeconds: Math.floor(slot.off) });
@@ -365,15 +366,23 @@ function tune(i) {
   history.replaceState(null, '', '#' + CH[cur].id);
   theme(); if (on) ident(); play();
 }
+function holdNext() {                          // video is over but its slot isn't: hold on the ident
+  over = true;
+  const n = slot && slot.next;
+  ident(n ? 'Up next: ' + n.artist + ', ' + n.title : '', true);
+}
 function onState(e) {
   if (e.data === YT.PlayerState.PLAYING && slot) {
-    const exp = slotAt(cur);                     // drift check: keep everyone on the same second
-    if (exp && exp.v.id === slot.v.id && Math.abs(player.getCurrentTime() - exp.off) > 4) player.seekTo(exp.off, true);
+    if (over) { player.pauseVideo(); return; }    // never replay the tail of a finished video
+    const exp = slotAt(cur), d = player.getDuration();
+    if (exp && exp.v.id === slot.v.id) {
+      // the clock is past the real end (listed length longer than the video): don't seek into the tail
+      if (d && exp.off >= d - 1.5) { player.pauseVideo(); if (Date.now() < slot.end - 800) holdNext(); return; }
+      // drift check: keep everyone on the same second
+      if (Math.abs(player.getCurrentTime() - exp.off) > 4) player.seekTo(Math.min(exp.off, d ? d - 2 : exp.off), true);
+    }
   }
-  if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) {
-    const n = slot.next;                          // short gap → hold on the ident
-    ident(n ? 'Up next: ' + n.artist + ', ' + n.title : '', true);
-  }
+  if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) holdNext();
 }
 function onErr() { if (slot) { bad.add(slot.v.id); play(); } }
 
