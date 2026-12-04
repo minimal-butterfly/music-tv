@@ -1630,6 +1630,13 @@ window.CHANNELS = [
     "title": "War=Strong",
     "year": 1981,
     "type": "Visualizer"
+   },
+   {
+    "id": "dn3j6-yQKWQ",
+    "artist": "Nine Inch Nails",
+    "title": "The Perfect Drug",
+    "year": 1997,
+    "director": "Mark Romanek"
    }
   ]
  },
@@ -1885,13 +1892,6 @@ window.CHANNELS = [
     "title": "Hurt",
     "year": 1995,
     "director": "Simon Maxwell"
-   },
-   {
-    "id": "dn3j6-yQKWQ",
-    "artist": "Nine Inch Nails",
-    "title": "The Perfect Drug",
-    "year": 1997,
-    "director": "Mark Romanek"
    },
    {
     "id": "P9BfvPjsXXw",
@@ -2583,13 +2583,6 @@ window.CHANNELS = [
     "title": "Hurt",
     "year": 1995,
     "director": "Simon Maxwell"
-   },
-   {
-    "id": "dn3j6-yQKWQ",
-    "artist": "Nine Inch Nails",
-    "title": "The Perfect Drug",
-    "year": 1997,
-    "director": "Mark Romanek"
    },
    {
     "id": "P9BfvPjsXXw",
