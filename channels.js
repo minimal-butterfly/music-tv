@@ -323,6 +323,77 @@ window.CHANNELS = [
     "title": "UFO",
     "year": 2025,
     "dur": 163
+   },
+   {
+    "id": "-GY9DWIfpwc",
+    "artist": "Moloko",
+    "title": "The Time Is Now",
+    "year": 2000
+   },
+   {
+    "id": "3sB4Iv_tM7U",
+    "artist": "ADÉLA",
+    "title": "Nicole Kidman",
+    "year": 2026
+   },
+   {
+    "id": "CS_jXiUmHLk",
+    "artist": "Janet Jackson",
+    "title": "Velvet Rope",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "uznTHSEgx4U",
+    "artist": "Janet Jackson",
+    "title": "Got 'Til It's Gone (feat. Q-Tip & Joni Mitchell)",
+    "year": 1997
+   },
+   {
+    "id": "Q-gu1KETjVY",
+    "artist": "Janet Jackson",
+    "title": "The Pleasure Principle",
+    "year": 1987
+   },
+   {
+    "id": "ujnq2v6R02U",
+    "artist": "Janet Jackson",
+    "title": "Nasty",
+    "year": 1986
+   },
+   {
+    "id": "XS088Opj9o0",
+    "artist": "Madonna",
+    "title": "Frozen",
+    "year": 1998,
+    "director": "Chris Cunningham"
+   },
+   {
+    "id": "EDwb9jOVRtU",
+    "artist": "Madonna",
+    "title": "Hung Up",
+    "year": 2005,
+    "director": "Johan Renck"
+   },
+   {
+    "id": "D3zkX-Am4o4",
+    "artist": "Madonna",
+    "title": "Danceteria",
+    "year": 2026,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hKW5SWt9N0I",
+    "artist": "Slayyyter",
+    "title": "James Dean",
+    "year": 2023
+   },
+   {
+    "id": "pyr-sdFxd2M",
+    "artist": "Ayesha Erotica & Slayyyter",
+    "title": "BFF",
+    "year": 2018,
+    "dur": 215
    }
   ]
  },
@@ -729,6 +800,20 @@ window.CHANNELS = [
     "title": "Fascination Street",
     "year": 1989,
     "director": "Tim Pope"
+   },
+   {
+    "id": "cWOvVuZ6HuQ",
+    "artist": "SPK",
+    "title": "Metal Dance (original 7\")",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "JUx0PGVI_QA",
+    "artist": "SPK",
+    "title": "Flesh and Steel",
+    "year": 1984,
+    "type": "Visualizer"
    }
   ]
  },
@@ -922,6 +1007,35 @@ window.CHANNELS = [
     "artist": "The Body",
     "title": "The Myth Arc",
     "year": 2016
+   },
+   {
+    "id": "6YmFe0eBSJA",
+    "artist": "Godflesh",
+    "title": "Living/Ending",
+    "year": 2026,
+    "dur": 308,
+    "type": "Visualizer"
+   },
+   {
+    "id": "evbnln8Pfkw",
+    "artist": "Throbbing Gristle",
+    "title": "Dream Machine",
+    "year": 1979,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2xxTQ-xZRwQ",
+    "artist": "SPK",
+    "title": "Slogun",
+    "year": 1979,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hJ93UfpES2w",
+    "artist": "SPK",
+    "title": "Mekano (full 7\", 1979)",
+    "year": 1979,
+    "type": "Visualizer"
    }
   ]
  },
@@ -1426,6 +1540,69 @@ window.CHANNELS = [
     "title": "Viper (feat. Saskia)",
     "year": 2026,
     "dur": 272
+   },
+   {
+    "id": "gWNbcZ4ZHms",
+    "artist": "Andy Stott",
+    "title": "New Romantic",
+    "year": 2016,
+    "type": "Visualizer"
+   },
+   {
+    "id": "EkmvXOQtmXk",
+    "artist": "Andy Stott",
+    "title": "Numb",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Y42h12_o7Kk",
+    "artist": "Andy Stott",
+    "title": "Leaving",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "26J3HSWZXkQ",
+    "artist": "Andy Stott",
+    "title": "Hatch The Plan",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "5ZT3gTu4Sjw",
+    "artist": "Aphex Twin",
+    "title": "Windowlicker (Director's Version)",
+    "year": 1999,
+    "director": "Chris Cunningham"
+   },
+   {
+    "id": "V7qEG56zxdo",
+    "artist": "Aphex Twin",
+    "title": "Korg Funk 5",
+    "year": 2025,
+    "director": "Nadia Lee Cohen"
+   },
+   {
+    "id": "ibKOKHkd0jw",
+    "artist": "Skream",
+    "title": "Floral",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6ro1aHvhGec",
+    "artist": "Aphex Twin",
+    "title": "Vordhosbn",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "A-Pkx37kYf4",
+    "artist": "Aphex Twin",
+    "title": "Nannou",
+    "year": 1999,
+    "director": "Laurent Briet"
    }
   ]
  },
