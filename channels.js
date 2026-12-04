@@ -571,11 +571,6 @@ window.CHANNELS = [
     "title": "Behind The Wheel"
    },
    {
-    "id": "xik-y0xlpZ0",
-    "artist": "The Cure",
-    "title": "A Forest"
-   },
-   {
     "id": "ao-Sahfy7Hg",
     "artist": "Nine Inch Nails",
     "title": "Head Like A Hole"
@@ -732,6 +727,27 @@ window.CHANNELS = [
     "title": "Los Niños Del Parque",
     "year": 1981,
     "type": "Visualizer"
+   },
+   {
+    "id": "94L_nMh-co0",
+    "artist": "The Cure",
+    "title": "One Hundred Years (live, Live 8 Paris 2005)",
+    "year": 2005,
+    "type": "Live performance"
+   },
+   {
+    "id": "UmFFTkjs-O0",
+    "artist": "The Cure",
+    "title": "Pictures Of You",
+    "year": 1990,
+    "director": "Tim Pope"
+   },
+   {
+    "id": "7ZsQdLlvuk4",
+    "artist": "The Cure",
+    "title": "Fascination Street",
+    "year": 1989,
+    "director": "Tim Pope"
    }
   ]
  },
