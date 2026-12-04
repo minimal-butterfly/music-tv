@@ -484,12 +484,6 @@ window.CHANNELS = [
     "director": "Jonathan Dayton & Valerie Faris"
    },
    {
-    "id": "RBtlPT23PTM",
-    "artist": "Beach House",
-    "title": "Space Song",
-    "year": 2015
-   },
-   {
     "id": "6KnYw4EwYGc",
     "artist": "Cocteau Twins",
     "title": "Heaven or Las Vegas",
