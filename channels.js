@@ -2791,6 +2791,138 @@ window.CHANNELS = [
     "title": "Hoer x Griessmuehle - Tham / December 31 / 3pm-4pm",
     "year": 2020,
     "dur": 3614
+   },
+   {
+    "id": "w0qeZ1fpWwU",
+    "artist": "The Brvtalist (Mercury 200)",
+    "title": "HÖR Berlin, February 2020",
+    "year": 2020,
+    "type": "Live set"
+   },
+   {
+    "id": "cQzr_eteoa8",
+    "artist": "Private Persons (Locked Club)",
+    "title": "HÖR Berlin, October 2019",
+    "year": 2019,
+    "type": "Live set"
+   },
+   {
+    "id": "5lthiQoQiRA",
+    "artist": "SPFDJ",
+    "title": "HÖR Berlin: Herrensauna showcase, July 2020",
+    "year": 2020,
+    "type": "Live set"
+   },
+   {
+    "id": "A1omqHbZKqg",
+    "artist": "Elen Payne",
+    "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "cfFrWPL9Acg",
+    "artist": "Rebekah",
+    "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "2uxyN1WMvMU",
+    "artist": "BLANKA",
+    "title": "HÖR Berlin: Room Trax showcase, 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "AOzdoA35oY0",
+    "artist": "KUKO",
+    "title": "HÖR Berlin: Adrenaline showcase, October 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "zOyRFv7MdnY",
+    "artist": "Laure Croft",
+    "title": "HÖR Berlin, February 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "nEL1SWIX_9k",
+    "artist": "Mindmistake",
+    "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, April 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "e47mfhwFwuo",
+    "artist": "Héctor Oaks",
+    "title": "HÖR Berlin, May 2025",
+    "year": 2025,
+    "type": "Live set"
+   },
+   {
+    "id": "biC8Ril1sNE",
+    "artist": "Tigerhead",
+    "title": "HÖR Berlin, 2025",
+    "year": 2025,
+    "type": "Live set"
+   },
+   {
+    "id": "cfVwQQHEgwQ",
+    "artist": "Ancient Methods",
+    "title": "HÖR Berlin, November 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "-QHfM2cXjAo",
+    "artist": "Elen Payne",
+    "title": "HÖR Berlin: Kindcrime showcase, December 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "MaOSVCO3FWc",
+    "artist": "Kaufmann",
+    "title": "HÖR Berlin: Carbon showcase, 2025",
+    "year": 2025,
+    "type": "Live set"
+   },
+   {
+    "id": "MQ_DPeYrsJc",
+    "artist": "Jane",
+    "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "6nDp9Qw7HSo",
+    "artist": "Franky B",
+    "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "GKiRe-rPOEY",
+    "artist": "Angioma",
+    "title": "HÖR Berlin: Room Trax showcase, 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "OkIpjnWj1_0",
+    "artist": "Volpe",
+    "title": "HÖR Berlin: Room Trax showcase, 2024",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "WvyvwlowHWM",
+    "artist": "Yousuke Yukimatsu",
+    "title": "HÖR Berlin: Midnight Shift showcase",
+    "type": "Live set"
    }
   ]
  },
