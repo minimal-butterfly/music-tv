@@ -1084,27 +1084,6 @@ window.CHANNELS = [
     "type": "Live set"
    },
    {
-    "id": "DboCrhYpziY",
-    "artist": "Richie Hawtin",
-    "title": "Boiler Room Berlin",
-    "year": 2011,
-    "type": "Live set"
-   },
-   {
-    "id": "GJkuTx1DQzg",
-    "artist": "Amelie Lens",
-    "title": "Cercle at the Atomium, Brussels",
-    "year": 2019,
-    "type": "Live set"
-   },
-   {
-    "id": "sq2MsyiBfDQ",
-    "artist": "Charlotte de Witte",
-    "title": "Boiler Room x Eristoff",
-    "year": 2017,
-    "type": "Live set"
-   },
-   {
     "id": "jQRI3b2SX8c",
     "artist": "Len Faki",
     "title": "Boiler Room Berlin",
@@ -1152,6 +1131,12 @@ window.CHANNELS = [
     "title": "Boiler Room x Eristoff \"Into the Dark\"",
     "year": 2018,
     "type": "Live set"
+   },
+   {
+    "id": "FdOfhuYW_OI",
+    "artist": "Tham",
+    "title": "Hoer x Griessmuehle - Tham / December 31 / 3pm-4pm",
+    "year": 2020
    }
   ]
  },
@@ -1638,13 +1623,6 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "se3bXGie1Jw",
-    "artist": "Biosphere",
-    "title": "Live at Leigo Lake Music Festival",
-    "year": 2006,
-    "type": "Live set"
-   },
-   {
     "id": "ZXJWO2FQ16c",
     "artist": "Steve Reich",
     "title": "Music for 18 Musicians (eighth blackbird)",
@@ -1661,13 +1639,6 @@ window.CHANNELS = [
     "id": "DuOTVW7p1cU",
     "artist": "Midori Takada",
     "title": "Solo drum piece (live, Barbican 2017)",
-    "year": 2017,
-    "type": "Live performance"
-   },
-   {
-    "id": "-mnH9-SX2Tg",
-    "artist": "Cigarettes After Sex",
-    "title": "Apocalypse (Live on KEXP)",
     "year": 2017,
     "type": "Live performance"
    },
