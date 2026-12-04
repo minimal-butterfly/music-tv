@@ -60,7 +60,6 @@ Run it again whenever you add videos.
 Everything lives in `channels.js`:
 
 - `NETWORK_NAME`: the working title.
-- `DETOUR_EVERY`: after this many videos, a channel plays one video from another channel. Set it to 0 to turn detours off.
 - Each channel has `name`, `tagline`, `curator`, `theme` (bg / ink / accent + logo style: `stencil`, `bubble`, `wide`) and `videos`.
 
 Channels with no videos yet stay hidden. To add videos:

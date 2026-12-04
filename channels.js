@@ -7,7 +7,6 @@
 
 window.NETWORK_NAME = 'Untitled TV'; // working title
 window.NETWORK_MOTTO = 'No algorithm. Just taste.'; // the line in the middle of the top bar
-window.DETOUR_EVERY = 4;     // a detour from another channel after every N videos (per channel: detourEvery)
 window.MAX_PER_ARTIST = 1;   // videos per artist per pass through a channel
 window.ARTIST_GAP = 3;       // same artist never within this many videos
 window.DAY_START_UTC = 5;    // daily reshuffle, 5 = 6:00 Berlin (winter)
@@ -738,7 +737,6 @@ window.CHANNELS = [
    "accent": "#0a0a0a",
    "logo": "wide"
   },
-  "detourEvery": 2,
   "videos": [
    {
     "id": "N098hQN6fPE",
@@ -827,7 +825,6 @@ window.CHANNELS = [
    "accent": "#d8ff2e",
    "logo": "wide"
   },
-  "detourEvery": 2,
   "videos": [
    {
     "id": "OFoxh3dhp_Y",
