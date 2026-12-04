@@ -137,7 +137,7 @@ window.CHANNELS = [
     "title": "Jóga"
    },
    {
-    "id": "7DypKkvstgI",
+    "id": "wZ2njttY3BA",
     "artist": "FKA twigs",
     "title": "Striptease"
    },
@@ -249,12 +249,6 @@ window.CHANNELS = [
     "director": "Francis Lawrence"
    },
    {
-    "id": "9RBzsjga73s",
-    "artist": "Christine and the Queens",
-    "title": "Christine (Tilted)",
-    "year": 2014
-   },
-   {
     "id": "JtH68PJIQLE",
     "artist": "Grimes",
     "title": "Oblivion",
@@ -285,8 +279,78 @@ window.CHANNELS = [
    {
     "id": "i3Jv9fNPjgk",
     "artist": "Azealia Banks",
-    "title": "212",
+    "title": "'212",
     "year": 2011
+   },
+   {
+    "id": "WDZJPJV__bQ",
+    "artist": "Beyoncé",
+    "title": "Formation",
+    "year": 2016,
+    "director": "Melina Matsoukas",
+    "dur": 288
+   },
+   {
+    "id": "CvBfHwUxHIk",
+    "artist": "Rihanna",
+    "title": "Umbrella (feat. JAY-Z)",
+    "year": 2007,
+    "director": "Chris Applebaum",
+    "dur": 255
+   },
+   {
+    "id": "FPoKiGQzbSQ",
+    "artist": "Missy Elliott",
+    "title": "Get Ur Freak On",
+    "year": 2001,
+    "director": "Dave Meyers"
+   },
+   {
+    "id": "HG7I4oniOyA",
+    "artist": "Annie Lennox",
+    "title": "Why",
+    "year": 1992,
+    "director": "Sophie Muller",
+    "dur": 293
+   },
+   {
+    "id": "Rht7rBHuXW8",
+    "artist": "ROSALÍA",
+    "title": "Malamente",
+    "year": 2018
+   },
+   {
+    "id": "cE6wxDqdOV0",
+    "artist": "Lana Del Rey",
+    "title": "Video Games",
+    "year": 2011
+   },
+   {
+    "id": "ewRjZoRtu0Y",
+    "artist": "M.I.A.",
+    "title": "Paper Planes",
+    "year": 2008
+   },
+   {
+    "id": "4Rg3sAb8Id8",
+    "artist": "Christina Aguilera",
+    "title": "Dirrty (feat. Redman)",
+    "year": 2002,
+    "director": "David LaChapelle"
+   },
+   {
+    "id": "tGRzz0oqgUE",
+    "artist": "Janelle Monáe",
+    "title": "Make Me Feel",
+    "year": 2018,
+    "director": "Alan Ferguson"
+   },
+   {
+    "id": "uco-2V4ytYQ",
+    "artist": "Goldfrapp",
+    "title": "Ooh La La",
+    "year": 2005,
+    "director": "Dawn Shadforth"
    }
   ]
  },
@@ -450,7 +514,7 @@ window.CHANNELS = [
    {
     "id": "4aeETEoNfOg",
     "artist": "The Smashing Pumpkins",
-    "title": "1979",
+    "title": "'1979",
     "year": 1996,
     "director": "Jonathan Dayton & Valerie Faris"
    },
@@ -472,6 +536,73 @@ window.CHANNELS = [
     "title": "Maps",
     "year": 2003,
     "director": "Patrick Daughters"
+   },
+   {
+    "id": "n6P0SitRwy8",
+    "artist": "Nirvana",
+    "title": "Heart-Shaped Box",
+    "year": 1993,
+    "director": "Anton Corbijn"
+   },
+   {
+    "id": "oIFLtNYI3Ls",
+    "artist": "Radiohead",
+    "title": "Just",
+    "year": 1995,
+    "director": "Jamie Thraves"
+   },
+   {
+    "id": "fxvkI9MTQw4",
+    "artist": "The Breeders",
+    "title": "Cannonball",
+    "year": 1993
+   },
+   {
+    "id": "TOypSnKFHrE",
+    "artist": "The Strokes",
+    "title": "Last Nite",
+    "year": 2001,
+    "dur": 202
+   },
+   {
+    "id": "MQSnDo5jPMM",
+    "artist": "Bikini Kill",
+    "title": "Rebel Girl (live 1994)",
+    "year": 1994,
+    "dur": 325,
+    "type": "Live performance"
+   },
+   {
+    "id": "JXkN3nJyWEA",
+    "artist": "Dinosaur Jr",
+    "title": "Feel the Pain",
+    "year": 1994
+   },
+   {
+    "id": "s88r_q7oufE",
+    "artist": "Queens of the Stone Age",
+    "title": "No One Knows",
+    "year": 2002
+   },
+   {
+    "id": "cJaGsk3e5ME",
+    "artist": "Interpol",
+    "title": "Obstacle 1",
+    "year": 2002,
+    "director": "Floria Sigismondi"
+   },
+   {
+    "id": "xM-FpzLASA4",
+    "artist": "Fontaines D.C.",
+    "title": "Boys in the Better Land (Reading 2022)",
+    "year": 2022,
+    "type": "Live performance"
+   },
+   {
+    "id": "z71df68qLp0",
+    "artist": "Wolf Alice",
+    "title": "Moaning Lisa Smile",
+    "year": 2015
    }
   ]
  },
@@ -605,6 +736,69 @@ window.CHANNELS = [
     "title": "Monolith",
     "year": 2023,
     "director": "Sultan Mars"
+   },
+   {
+    "id": "TnpwuRlXbhk",
+    "artist": "Killing Joke",
+    "title": "Love Like Blood",
+    "year": 1985,
+    "dur": 272
+   },
+   {
+    "id": "LWz0JC7afNQ",
+    "artist": "Echo & the Bunnymen",
+    "title": "The Killing Moon",
+    "year": 1984
+   },
+   {
+    "id": "tkOr12AQpnU",
+    "artist": "New Order",
+    "title": "Bizarre Love Triangle",
+    "year": 1986
+   },
+   {
+    "id": "u_am1vSFMI0",
+    "artist": "DAF",
+    "title": "Als wär’s das letzte Mal (live, Berlin 2018)",
+    "year": 2018,
+    "type": "Live performance"
+   },
+   {
+    "id": "dTISF4ZwjMg",
+    "artist": "Ministry",
+    "title": "Every Day Is Halloween",
+    "year": 1984
+   },
+   {
+    "id": "9pKFp5cQwjM",
+    "artist": "She Past Away",
+    "title": "Ritüel (The Soft Moon Remix)",
+    "year": 2019
+   },
+   {
+    "id": "xPnWOem7jok",
+    "artist": "Covenant",
+    "title": "Dead Stars",
+    "year": 2000
+   },
+   {
+    "id": "SQhjT0B9ZBU",
+    "artist": "The Mission",
+    "title": "Wasteland",
+    "year": 1987
+   },
+   {
+    "id": "B8jXAwnP9m8",
+    "artist": "Xmal Deutschland",
+    "title": "Incubus Succubus",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ImyPz4tqPFU",
+    "artist": "Kælan Mikla",
+    "title": "Kalt",
+    "year": 2015
    }
   ]
  },
@@ -733,6 +927,71 @@ window.CHANNELS = [
     "title": "Troubled Air",
     "year": 2019,
     "type": "Visualizer"
+   },
+   {
+    "id": "fR_8gpJCT4I",
+    "artist": "Merzbow",
+    "title": "Boiler Room Tokyo",
+    "year": 2014,
+    "type": "Live set"
+   },
+   {
+    "id": "LfsFqGplG6w",
+    "artist": "Coil",
+    "title": "Tainted Love",
+    "year": 1985,
+    "director": "Peter Christopherson"
+   },
+   {
+    "id": "sXZDdQMKaDo",
+    "artist": "Emperor",
+    "title": "I Am the Black Wizards (live)",
+    "type": "Live performance"
+   },
+   {
+    "id": "HCysz_0Hicg",
+    "artist": "Behemoth",
+    "title": "Ov Fire and the Void",
+    "year": 2009
+   },
+   {
+    "id": "m-sf8tGXWss",
+    "artist": "Wolves in the Throne Room",
+    "title": "Primal Chasm (Gift of Fire)",
+    "year": 2021
+   },
+   {
+    "id": "nPNlvTBkgjI",
+    "artist": "Lustmord & Karin Park",
+    "title": "Live at Wrocław Industrial Festival",
+    "year": 2024,
+    "type": "Live set"
+   },
+   {
+    "id": "mseqFqoamVw",
+    "artist": "Prurient",
+    "title": "Live at Saint Vitus",
+    "year": 2015,
+    "type": "Live set"
+   },
+   {
+    "id": "iqQsI3ZKGrU",
+    "artist": "Uniform",
+    "title": "The Shadow of God’s Hand",
+    "year": 2020
+   },
+   {
+    "id": "M7JjLix4FYI",
+    "artist": "Earth",
+    "title": "Full Performance (Live on KEXP)",
+    "year": 2023,
+    "type": "Live set"
+   },
+   {
+    "id": "CKChJ0lIkkU",
+    "artist": "The Body",
+    "title": "The Myth Arc",
+    "year": 2016
    }
   ]
  },
@@ -823,6 +1082,76 @@ window.CHANNELS = [
     "title": "Boiler Room x Decibel Festival",
     "year": 2012,
     "type": "Live set"
+   },
+   {
+    "id": "DboCrhYpziY",
+    "artist": "Richie Hawtin",
+    "title": "Boiler Room Berlin",
+    "year": 2011,
+    "type": "Live set"
+   },
+   {
+    "id": "GJkuTx1DQzg",
+    "artist": "Amelie Lens",
+    "title": "Cercle at the Atomium, Brussels",
+    "year": 2019,
+    "type": "Live set"
+   },
+   {
+    "id": "sq2MsyiBfDQ",
+    "artist": "Charlotte de Witte",
+    "title": "Boiler Room x Eristoff",
+    "year": 2017,
+    "type": "Live set"
+   },
+   {
+    "id": "jQRI3b2SX8c",
+    "artist": "Len Faki",
+    "title": "Boiler Room Berlin",
+    "year": 2014,
+    "type": "Live set"
+   },
+   {
+    "id": "WiOG0Ov12wY",
+    "artist": "Rødhåd",
+    "title": "Boiler Room Berlin 5th Birthday",
+    "year": 2015,
+    "type": "Live set"
+   },
+   {
+    "id": "Ko0hAh1iriE",
+    "artist": "VTSS",
+    "title": "Boiler Room x Dekmantel",
+    "year": 2022,
+    "type": "Live set"
+   },
+   {
+    "id": "E4lxtEzoQ3c",
+    "artist": "Kobosil",
+    "title": "Boiler Room Berlin",
+    "year": 2013,
+    "type": "Live set"
+   },
+   {
+    "id": "Bj8425Ma6F8",
+    "artist": "Laurent Garnier",
+    "title": "Boiler Room x Dekmantel",
+    "year": 2013,
+    "type": "Live set"
+   },
+   {
+    "id": "bTcAdNWqR_s",
+    "artist": "Héctor Oaks",
+    "title": "Boiler Room x Instytut",
+    "year": 2021,
+    "type": "Live set"
+   },
+   {
+    "id": "RLkhnHkaSAE",
+    "artist": "Dax J",
+    "title": "Boiler Room x Eristoff \"Into the Dark\"",
+    "year": 2018,
+    "type": "Live set"
    }
   ]
  },
@@ -911,6 +1240,77 @@ window.CHANNELS = [
     "title": "Live at the British Library",
     "year": 2023,
     "type": "Live set"
+   },
+   {
+    "id": "GHhD4PD75zY",
+    "artist": "Herbie Hancock",
+    "title": "Rockit",
+    "year": 1983,
+    "director": "Godley & Creme",
+    "dur": 203
+   },
+   {
+    "id": "Yxep-gS-Btg",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Rydeen",
+    "year": 1980
+   },
+   {
+    "id": "3dS-9iHxpl4",
+    "artist": "Model 500",
+    "title": "Live, Boiler Room x Eristoff",
+    "year": 2019,
+    "type": "Live set"
+   },
+   {
+    "id": "WU9NnK6-CaI",
+    "artist": "Aux 88",
+    "title": "Live @ Kontaktor",
+    "year": 2019,
+    "type": "Live set"
+   },
+   {
+    "id": "D2IQakYHsnE",
+    "artist": "Anthony Rother",
+    "title": "Live 2019 (Electro)",
+    "year": 2019,
+    "dur": 3819,
+    "type": "Live set"
+   },
+   {
+    "id": "TvD90NRDM-o",
+    "artist": "Legowelt",
+    "title": "808 Live Set, Boiler Room Santiago",
+    "year": 2018,
+    "type": "Live set"
+   },
+   {
+    "id": "u3pNroSUBbA",
+    "artist": "Galaxian",
+    "title": "Boiler Room live set",
+    "type": "Live set"
+   },
+   {
+    "id": "ep4-fFfEahE",
+    "artist": "Ceephax Acid Crew",
+    "title": "Boiler Room Manchester Live Set",
+    "year": 2017,
+    "dur": 3632,
+    "type": "Live set"
+   },
+   {
+    "id": "srvOAe2WFmc",
+    "artist": "Underground Resistance presents Timeline",
+    "title": "Boiler Room live",
+    "year": 2015,
+    "type": "Live set"
+   },
+   {
+    "id": "5J7AOS_7_uk",
+    "artist": "Zapp & Roger",
+    "title": "More Bounce to the Ounce (live 1998)",
+    "year": 1998,
+    "type": "Live performance"
    },
    {
     "id": "tIAZTV_sYtk",
@@ -1075,6 +1475,76 @@ window.CHANNELS = [
     "title": "Carbon 7 (161)",
     "year": 2017,
     "director": "Joji Koyama"
+   },
+   {
+    "id": "z97qLNXeAMQ",
+    "artist": "100 gecs",
+    "title": "money machine",
+    "year": 2019,
+    "director": "Gabe Howell",
+    "dur": 151
+   },
+   {
+    "id": "4sk0uDbM5lc",
+    "artist": "Jon Hopkins",
+    "title": "Emerald Rush",
+    "year": 2018,
+    "dur": 203
+   },
+   {
+    "id": "hTGJfRPLe08",
+    "artist": "Jamie xx",
+    "title": "Gosh",
+    "year": 2016,
+    "director": "Romain Gavras"
+   },
+   {
+    "id": "u7K72X4eo_s",
+    "artist": "Massive Attack",
+    "title": "Teardrop",
+    "year": 1998,
+    "director": "Walter Stern",
+    "dur": 285
+   },
+   {
+    "id": "_3T8KznhThQ",
+    "artist": "Yaeji",
+    "title": "Raingurl",
+    "year": 2017
+   },
+   {
+    "id": "W25FTlO42VY",
+    "artist": "Caterina Barbieri",
+    "title": "Modular live set, Boiler Room x Genelec",
+    "year": 2018,
+    "type": "Live set"
+   },
+   {
+    "id": "R64GM-cj5I0",
+    "artist": "A. G. Cook",
+    "title": "Jumper",
+    "year": 2020,
+    "director": "A. G. Cook & Aaron Chan"
+   },
+   {
+    "id": "5ntcVE3AQsg",
+    "artist": "Floating Points",
+    "title": "Silhouettes",
+    "year": 2015
+   },
+   {
+    "id": "k3J4d4RbeWc",
+    "artist": "Ryoji Ikeda",
+    "title": "Data.Matrix (live, Sónar 2010)",
+    "year": 2010,
+    "type": "Live performance"
+   },
+   {
+    "id": "A7ZxRs45tTg",
+    "artist": "Bicep",
+    "title": "Glue",
+    "year": 2017,
+    "dur": 285
    }
   ]
  },
@@ -1094,21 +1564,6 @@ window.CHANNELS = [
   },
   "videos": [
    {
-    "id": "InyT9Gyoz_o",
-    "artist": "Max Richter",
-    "title": "On the Nature of Daylight",
-    "year": 2004,
-    "dur": 397
-   },
-   {
-    "id": "JAYb8ZyjzD0",
-    "artist": "Sigur Rós",
-    "title": "Hoppípolla",
-    "year": 2005,
-    "director": "Arni & Kinski",
-    "dur": 292
-   },
-   {
     "id": "A2zKARkpDW4",
     "artist": "Boards of Canada",
     "title": "Dayvan Cowboy",
@@ -1120,19 +1575,6 @@ window.CHANNELS = [
     "title": "Merry Christmas Mr. Lawrence (Playing the Piano 2022)",
     "year": 2022,
     "type": "Live performance"
-   },
-   {
-    "id": "jzcWhWrDnAY",
-    "artist": "Ólafur Arnalds",
-    "title": "saman",
-    "year": 2018
-   },
-   {
-    "id": "dIwwjy4slI8",
-    "artist": "Nils Frahm",
-    "title": "Says",
-    "year": 2013,
-    "director": "Romain Assénat & Ana Silva"
    },
    {
     "id": "NSzjzjT6WV4",
@@ -1149,17 +1591,91 @@ window.CHANNELS = [
     "year": 2019
    },
    {
-    "id": "kFRdoYfZYUY",
-    "artist": "Hania Rani",
-    "title": "Live from Studio S2",
-    "year": 2021,
-    "type": "Live set"
-   },
-   {
     "id": "ViHikTJ5niI",
     "artist": "Laraaji",
     "title": "Flow Goes The Universe (live, Sydney Opera House)",
     "year": 2025,
+    "type": "Live performance"
+   },
+   {
+    "id": "TdBq4ogAc5A",
+    "artist": "Rafael Anton Irrisari",
+    "title": "Peripeteia",
+    "year": 2020
+   },
+   {
+    "id": "mjnAE5go9dI",
+    "artist": "William Basinski",
+    "title": "The Disintegration Loops",
+    "year": 2002
+   },
+   {
+    "id": "Qe115KOzhnY",
+    "artist": "Stars of the Lid",
+    "title": "Tippy's Demise (live, Holy Trinity Church, Leeds)",
+    "year": 2008,
+    "type": "Live performance"
+   },
+   {
+    "id": "-_sMbeZFeU8",
+    "artist": "Grouper",
+    "title": "Live at FORM Arcosanti",
+    "year": 2018,
+    "type": "Live set"
+   },
+   {
+    "id": "8gkpp7dn2j8",
+    "artist": "Tim Hecker",
+    "title": "Virginal I / The Piano Drop (live, Pitchfork 2012)",
+    "year": 2012,
+    "type": "Live performance"
+   },
+   {
+    "id": "TO8kwMJuSvU",
+    "artist": "Hiroshi Yoshimura",
+    "title": "Green",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "se3bXGie1Jw",
+    "artist": "Biosphere",
+    "title": "Live at Leigo Lake Music Festival",
+    "year": 2006,
+    "type": "Live set"
+   },
+   {
+    "id": "ZXJWO2FQ16c",
+    "artist": "Steve Reich",
+    "title": "Music for 18 Musicians (eighth blackbird)",
+    "year": 2011,
+    "type": "Live set"
+   },
+   {
+    "id": "kLe42LkN-mo",
+    "artist": "Julianna Barwick",
+    "title": "Inspirit",
+    "year": 2020
+   },
+   {
+    "id": "DuOTVW7p1cU",
+    "artist": "Midori Takada",
+    "title": "Solo drum piece (live, Barbican 2017)",
+    "year": 2017,
+    "type": "Live performance"
+   },
+   {
+    "id": "-mnH9-SX2Tg",
+    "artist": "Cigarettes After Sex",
+    "title": "Apocalypse (Live on KEXP)",
+    "year": 2017,
+    "type": "Live performance"
+   },
+   {
+    "id": "Q5H9ouV4Uds",
+    "artist": "Harold Budd & Laraaji",
+    "title": "Live in a cave, Lanzarote 1989",
+    "year": 1989,
     "type": "Live performance"
    }
   ]
