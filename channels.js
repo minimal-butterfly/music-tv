@@ -764,6 +764,13 @@ window.CHANNELS = [
     "title": "Murderous",
     "year": 1987,
     "dur": 232
+   },
+   {
+    "id": "zRPP8JfdX5s",
+    "artist": "Liaisons Dangereuses",
+    "title": "Los Niños Del Parque",
+    "year": 1981,
+    "type": "Visualizer"
    }
   ]
  },
