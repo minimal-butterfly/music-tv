@@ -9,6 +9,8 @@ window.NETWORK_NAME = 'Untitled TV'; // working title
 window.NETWORK_MOTTO = 'No Algorithm'; // shown in the top bar after the network name
 window.COOLDOWN = 0.75;      // a video can't replay until this share of its channel's total runtime has passed
 window.ARTIST_BALANCE = 0.5; // 0 = every artist equal, 1 = every video equal, 0.5 = in between
+window.LONG_VIDEO = 45;     // minutes: anything this long (or typed "Live set") counts as a DJ set
+window.SHORT_BETWEEN = 3;   // at least this many shorter videos between two DJ sets
 window.ARTIST_GAP = 3;       // same artist never within this many videos
 window.DAY_START_UTC = 5;    // the schedule starts on the 1st of each month at this hour (5 = 6:00 Berlin, winter)
 window.DEFAULT_DUR = 240;    // used for videos whose length isn't measured yet
