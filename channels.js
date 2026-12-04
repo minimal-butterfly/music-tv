@@ -1608,6 +1608,11 @@ window.CHANNELS = [
     "id": "h614MVKd278",
     "artist": "Blackhaine",
     "title": "Saddleworth"
+   },
+   {
+    "id": "yXnwXxhIVT8",
+    "artist": "Iceboy Violet",
+    "title": "Even The Pigeons Look Like Opps"
    }
   ]
  },
