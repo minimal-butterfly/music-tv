@@ -1828,13 +1828,6 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "phnBNqLE2vA",
-    "artist": "Skee Mask",
-    "title": "Pool",
-    "dur": 5830,
-    "type": "Visualizer"
-   },
-   {
     "id": "GV6LjklKmuY",
     "artist": "Retrovex Ambient",
     "title": "Nostalgic Soundscapes S02E03 | Dimensions | PS2 Console inspired Retro Ambient",
