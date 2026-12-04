@@ -28,6 +28,7 @@ window.CHANNELS = [
    "bgTile": 192,
    "bgFade": 0.4
   },
+  "cooldown": 0.5,
   "videos": [
    {
     "id": "79fzeNUqQbQ",
