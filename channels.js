@@ -172,11 +172,6 @@ window.CHANNELS = [
     "title": "Dancing On My Own"
    },
    {
-    "id": "X9j_IreT5yI",
-    "artist": "Moloko",
-    "title": "Forever More"
-   },
-   {
     "id": "_KztNIg4cvE",
     "artist": "Crystal Waters",
     "title": "Gypsy Woman (She's Homeless)"
