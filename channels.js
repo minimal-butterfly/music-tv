@@ -1412,6 +1412,13 @@ window.CHANNELS = [
     "title": "Glue",
     "year": 2017,
     "dur": 285
+   },
+   {
+    "id": "IGhTIwRhcUk",
+    "artist": "Baseck",
+    "title": "BASS IN YA FACE",
+    "year": 2025,
+    "director": "Strangeloop"
    }
   ]
  },
