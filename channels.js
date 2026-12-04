@@ -250,7 +250,7 @@ window.CHANNELS = [
  {
   "id": "feedback",
   "name": "Feedback",
-  "tagline": "Gritty, noisy rock and indie.",
+  "tagline": "Gritty, noisy, heavy, dreamy",
   "curator": "",
   "theme": {
    "bg": "#120f0c",
