@@ -1613,6 +1613,13 @@ window.CHANNELS = [
     "id": "yXnwXxhIVT8",
     "artist": "Iceboy Violet",
     "title": "Even The Pigeons Look Like Opps"
+   },
+   {
+    "id": "9O4vG1hDx9c",
+    "artist": "Iceboy Violet",
+    "title": "Wounded Coogi",
+    "year": 2023,
+    "director": "Zane Crowther"
    }
   ]
  },
