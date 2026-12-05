@@ -150,7 +150,7 @@ body{isolation:isolate}
    (and with it the player) give up height. The stage keeps a gutter on both sides so the player never reaches it. */
 @media (min-width:900px){
   .stage{padding:0 64px}
-  .now{position:relative;padding-right:64px}
+  .now{position:relative;padding-right:64px;grid-template-columns:minmax(0,1fr)}
   .flip{position:absolute;right:0;bottom:0}
 }
 .flip button{border:2px solid currentColor;display:grid;place-items:center}
