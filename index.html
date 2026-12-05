@@ -90,8 +90,8 @@ body{isolation:isolate}
   </header>
 
 <style>
-.stage{display:grid;place-items:center;min-height:0}
-.tv{position:relative;width:min(100%,calc((100dvh - 300px) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
+.stage{display:grid;place-items:center;min-height:0;container-type:size}
+.tv{position:relative;width:min(100%,calc((100dvh - 300px) * 16 / 9));width:min(100cqw,100cqh * 16 / 9);aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
 .tv iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0}  /* clickable only where .hit leaves it uncovered (Skip ad corner) */
 .hit{position:absolute;inset:0;z-index:2;touch-action:none;cursor:pointer;
   /* leave YouTube's bottom-right corner uncovered, where its "Skip ad" button appears, so viewers can press it */
