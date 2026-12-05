@@ -3065,16 +3065,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "s4prQ11orEM",
-    "artist": "Joy Division",
-    "title": "She's Lost Control (Reimagined)",
-    "year": 2020,
-    "director": "Lorraine Nicholson",
-    "dur": 235,
-    "views": 1770819,
-    "pop": "Indie"
-   },
-   {
     "id": "s-5Xgw6d3h0",
     "artist": "Cocteau Twins",
     "title": "Pearly-Dewdrops' Drops",
@@ -4108,6 +4098,16 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 2627,
     "pop": "Dungeon"
+   },
+   {
+    "id": "s4prQ11orEM",
+    "artist": "Joy Division",
+    "title": "She's Lost Control (Reimagined)",
+    "year": 2020,
+    "director": "Lorraine Nicholson",
+    "dur": 235,
+    "views": 1770819,
+    "pop": "Indie"
    }
   ]
  },
