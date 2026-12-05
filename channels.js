@@ -922,14 +922,6 @@ window.CHANNELS = [
     "dur": 243
    },
    {
-    "id": "xAxNaLAR2to",
-    "artist": "Madonna",
-    "title": "Medellín (with Maluma)",
-    "year": 2019,
-    "director": "Diana Kunst & Mau Morgó",
-    "dur": 401
-   },
-   {
     "id": "KpBEtsrwng4",
     "artist": "Madonna",
     "title": "Crave (feat. Swae Lee)",
