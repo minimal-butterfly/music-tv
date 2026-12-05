@@ -534,14 +534,14 @@ window.onYouTubeIframeAPIReady = () => {
 const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.body.append(s);
 
 /* ── tool: measure a playlist (exact durations + embeddability) ── */
-let probe = null, waiter = null;
+let probe = null, waiter = null, probeErr = null;
 const wait = ms => new Promise(r => setTimeout(r, ms));
 function until(test, ms) { return new Promise(res => { const t = setTimeout(() => { waiter = null; res(null); }, ms); waiter = ev => { if (test(ev)) { clearTimeout(t); waiter = null; res(ev); } }; }); }
 function getProbe() {
   if (probe) return Promise.resolve(probe);
   return new Promise(res => {
     probe = new YT.Player('probeEl', { width: 320, height: 180, playerVars: { mute: 1, controls: 0, playsinline: 1 },
-      events: { onReady: () => res(probe), onStateChange: e => waiter && waiter(e), onError: e => waiter && waiter({ error: e.data }) } });
+      events: { onReady: () => res(probe), onStateChange: e => waiter && waiter(e), onError: e => { probeErr = { code: e.data, at: Date.now() }; waiter && waiter({ error: e.data }); } } });
   });
 }
 const ytId = s => (s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || s.match(/^([\w-]{11})$/) || [])[1];
@@ -578,21 +578,41 @@ $('mGo').onclick = async () => {
   $('mStatus').textContent = out.length + ' measured' + (skipped.length ? ', ' + skipped.length + ' left out' : '') + '. Check artist and title, then add year and director.';
 };
 $('mCopy').onclick = e => copy($('mOut').value, e.currentTarget);
+// Reads a video's length as soon as YouTube knows it, without waiting for playback to start
+// (so muted-autoplay rules and slow starts don't matter). YouTube's own ad/tracking requests may log
+// CORS errors in the console while this runs; they are harmless and don't affect the result.
+async function measureOne(p, id) {
+  const t0 = Date.now();
+  p.loadVideoById(id);
+  while (Date.now() - t0 < 12000) {
+    await wait(250);
+    if (probeErr && probeErr.at >= t0) return { error: probeErr.code };
+    const d = p.getDuration ? p.getDuration() : 0, vd = p.getVideoData ? p.getVideoData() : null;
+    if (d > 0 && vd && vd.video_id === id) { p.pauseVideo(); return { dur: Math.round(d) }; }
+  }
+  return null;
+}
 $('aGo').onclick = async () => {
   if (!ready) { $('mStatus').textContent = 'YouTube is still loading. Try again in a moment.'; return; }
-  const p = await getProbe(), ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
+  const p = await getProbe(), known = Object.assign({}, window.DURATIONS || {});
+  const ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
   const out = {}, failed = [];
+  const write = done => {
+    $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + (done ? '' : ' (partial: still measuring)') +
+      '. Save as durations.js next to index.html.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
+      (failed.length ? '// Would not play here (blocked, removed or age-restricted): ' + failed.join(', ') + '\n' : '');
+  };
+  try { player.pauseVideo(); } catch (e) {}
   for (let i = 0; i < ids.length; i++) {
-    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + '…';
-    p.loadVideoById(ids[i]);
-    const ev = await until(e => e.error || e.data === 1, 15000);
-    if (!ev || ev.error) { failed.push(ids[i] + (ev && ev.error ? ' (error ' + ev.error + ')' : ' (timed out)')); continue; }
-    await wait(300); out[ids[i]] = Math.round(p.getDuration()); p.pauseVideo();
+    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + '… Keep this tab in front. You can copy the result box at any time.';
+    const r = await measureOne(p, ids[i]);
+    if (r && r.dur) out[ids[i]] = r.dur;
+    else failed.push(ids[i] + (r && r.error ? ' (error ' + r.error + ')' : ' (timed out)'));
+    if (i % 20 === 19) write(false);
   }
-  p.stopVideo();
-  $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + '. Save as durations.js next to index.html.\n' +
-    'window.DURATIONS = ' + JSON.stringify(out, null, 1) + ';\n' + (failed.length ? '// Would not play here (blocked, removed or age-restricted): ' + failed.join(', ') + '\n' : '');
-  $('mStatus').textContent = Object.keys(out).length + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result into durations.js.';
+  p.stopVideo(); write(true);
+  $('mStatus').textContent = Object.keys(out).length + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result and paste it to Claude, or save it as durations.js.';
+  try { play(); } catch (e) {}
 };
 }
 </script>
