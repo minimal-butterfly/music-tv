@@ -221,11 +221,25 @@ html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
 .ident .logo--stencil{transform:skewX(-8deg)}
 .ident p{margin:0;max-width:32ch;font-size:17px}
 .ident small{font-weight:800;font-size:13px;opacity:.75}
+/* tiny TBA mark: top left of the screen while a video plays, and on every ident */
+.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
+.ident .imark{position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
+/* intermission: the gap between two videos. Pixel lettering in the logo's style, drawn by JS */
+.ident .imw{display:none;width:min(86vw,760px);height:auto;color:var(--ink);overflow:visible}
+.ident.im .imw{display:block}
+.ident.im .logo{font-size:clamp(40px,11vw,110px)}
+.imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
+.imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
+@keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
+@keyframes imIn{from{opacity:0}}
+@keyframes imSweep{0%,12%,100%{fill:currentColor}4%{fill:var(--acc)}}
 </style>
 <div class="mflash" id="mflash" aria-hidden="true"><b id="mWord"></b></div>
 <div class="ident" id="ident" aria-hidden="true">
   <small id="iNo"></small>
   <div class="logo" id="iLogo"></div>
+  <svg class="imw" id="imWord" shape-rendering="crispEdges" role="img" aria-label="Intermission"></svg>
   <p id="iLine"></p>
 </div>
 
@@ -546,9 +560,12 @@ function renderList() {
 function showLower() { $('lower').classList.add('show'); clearTimeout(lowerT); lowerT = setTimeout(() => $('lower').classList.remove('show'), 7000); }
 
 /* ── ident: covers the second YouTube needs to load ── */
-function ident(line, hold) {
+function ident(line, hold, im) {
+  const el = $('ident');
+  if (im && !el.classList.contains('im')) { const w = $('imWord'); el.classList.add('im'); w.innerHTML = w.innerHTML; }  // restart the letters
+  if (!im) el.classList.remove('im');
   $('iLine').textContent = line || CH[cur].tagline || '';
-  $('ident').classList.add('show');
+  el.classList.add('show');
   clearTimeout(identT);
   if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1500);
 }
@@ -566,12 +583,44 @@ function tune(i) {
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
-  theme(); if (on) ident(); play();
+  endGap(); theme(); if (on) ident(); play();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
   over = true;
-  ident(holdLine(), true);
+  ident(holdLine(), true, true);
 }
+// Between two videos YouTube needs a moment to load the next one. If it isn't playing within
+// 0.6 s, cover the gap with the intermission card until it starts (at most 15 s).
+let gapT = 0, gapMax = 0, waiting = false;
+function gap(showing) {
+  endGap(); waiting = true;
+  const line = () => slot ? 'Coming up: ' + slot.v.artist + ', ' + slot.v.title : '';
+  if (showing) ident(line(), true, true);
+  else gapT = setTimeout(() => { if (waiting) ident(line(), true, true); }, 600);
+  gapMax = setTimeout(endGap, 15000);
+}
+function endGap() {
+  clearTimeout(gapT); clearTimeout(gapMax);
+  if (waiting && $('ident').classList.contains('im') && !over && !retryT) $('ident').classList.remove('show');
+  waiting = false;
+}
+function pixelWord(svg, word) {                // 5x7 pixel letters, one <g> per letter
+  const F = { I:'#####..#....#....#....#....#..#####', N:'#...###..##.#.##.#.##..###...##...#', T:'#####..#....#....#....#....#....#..',
+    E:'######....#....####.#....#....#####', R:'####.#...##...#####.#.#..#..#.#...#', M:'#...###.###.#.##.#.##...##...##...#',
+    S:'.#####....#.....###.....#....#####.', O:'.###.#...##...##...##...##...#.###.' };
+  let out = '', x = 0;
+  [...word].forEach((ch, i) => {
+    out += '<g style="--i:' + i + '">';
+    [...F[ch]].forEach((p, k) => { if (p === '#') { const c = x + k % 5; out += '<rect x="' + c + '" y="' + Math.floor(k / 5) + '" width="1" height="1" style="--c:' + c + ';--r:' + (Math.random() * .5).toFixed(2) + 's"/>'; } });
+    out += '</g>'; x += 6;
+  });
+  svg.setAttribute('viewBox', '-1 -2 ' + (x + 1) + ' 10'); svg.innerHTML = out;
+}
+pixelWord($('imWord'), 'INTERMISSION');
+// the TBA mark from the top bar, reused on the screen and on the idents
+(() => { const m = document.querySelector('.nb-logo');
+  const a = m.cloneNode(true); a.setAttribute('class', 'tvmark'); $('tv').insertBefore(a, $('bug'));
+  const b = m.cloneNode(true); b.setAttribute('class', 'imark'); $('ident').prepend(b); })();
 // While holding, count down to the next video so the screen never looks frozen.
 function holdLine() {
   const n = slot && slot.next; if (!n) return '';
@@ -589,7 +638,7 @@ function learnLength() {
   } catch (e) {}
 }
 function onState(e) {
-  if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; learnLength(); }
+  if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; learnLength(); if (!over) endGap(); }
   if (e.data === YT.PlayerState.PLAYING && slot) {
     if (over) { player.pauseVideo(); return; }    // never replay the tail of a finished video
     const exp = slotAt(cur), d = player.getDuration();
@@ -624,7 +673,9 @@ setInterval(() => {
   if (!slot) return;
   if (Date.now() >= slot.end && !retryT) {
     if (pending) applyLineup();                // new songs land between videos, never mid-video
-    $('ident').classList.remove('show'); play();
+    const showing = over && $('ident').classList.contains('show');
+    if (!showing) $('ident').classList.remove('show');
+    play(); if (on) gap(showing);
   }
   if (over) $('iLine').textContent = holdLine();
   const p = 1 - (slot.end - Date.now()) / (slot.v.dur * 1000);
