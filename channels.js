@@ -1555,6 +1555,65 @@ window.CHANNELS = [
     "title": "Girl Like Me",
     "year": 2026,
     "dur": 157
+   },
+   {
+    "id": "c18441Eh_WE",
+    "artist": "Kylie Minogue",
+    "title": "Can't Get You Out of My Head",
+    "year": 2001,
+    "director": "Dawn Shadforth"
+   },
+   {
+    "id": "t1DWBKk5xHQ",
+    "artist": "Kylie Minogue",
+    "title": "Spinning Around",
+    "year": 2000,
+    "director": "Dawn Shadforth"
+   },
+   {
+    "id": "p6Cnazi_Fi0",
+    "artist": "Kylie Minogue",
+    "title": "Padam Padam",
+    "year": 2023
+   },
+   {
+    "id": "wf421JsG004",
+    "artist": "Kylie Minogue",
+    "title": "Love at First Sight",
+    "year": 2002,
+    "director": "Johan Renck"
+   },
+   {
+    "id": "frv6FOt1BNI",
+    "artist": "Kylie Minogue",
+    "title": "All the Lovers",
+    "year": 2010,
+    "director": "Joseph Kahn"
+   },
+   {
+    "id": "2Frd6BIE1_k",
+    "artist": "Kylie Minogue",
+    "title": "I Should Be So Lucky",
+    "year": 1987,
+    "director": "Chris Langman"
+   },
+   {
+    "id": "POWsFzSFLCE",
+    "artist": "Kylie Minogue",
+    "title": "The Loco-Motion",
+    "year": 1988
+   },
+   {
+    "id": "tto_nmsND_o",
+    "artist": "Kylie Minogue",
+    "title": "Better the Devil You Know",
+    "year": 1990
+   },
+   {
+    "id": "lDpnjE1LUvE",
+    "artist": "Nick Cave & The Bad Seeds feat. Kylie Minogue",
+    "title": "Where the Wild Roses Grow",
+    "year": 1995
    }
   ]
  },
