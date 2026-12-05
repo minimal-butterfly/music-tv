@@ -288,6 +288,10 @@ html.fs:not(.awake) .tv{cursor:none}
   </form>
   </div>
   <div id="tools" hidden>
+  <h2>Count views</h2>
+  <p>Gets view counts for every video from YouTube, with exact lengths and which videos won't embed. Needs a YouTube Data API key; it is kept in this browser only. Copy the result and paste it to Claude.</p>
+  <input id="vKey" placeholder="YouTube API key" autocomplete="off" spellcheck="false" aria-label="YouTube API key">
+  <div class="row" style="margin-top:10px"><button class="pill" id="vGo">Count views</button></div>
   <h2>Measure all channels</h2>
   <p>Reads the exact length of every video that doesn't have one yet. Videos already measured are skipped, and progress is saved, so you can stop and continue later. Copy the result and paste it to Claude.</p>
   <div class="row"><button class="pill" id="aGo">Measure all channels</button></div>
@@ -766,6 +770,38 @@ $('mGo').onclick = async () => {
   $('mStatus').textContent = out.length + ' measured' + (skipped.length ? ', ' + skipped.length + ' left out' : '') + '. Check artist and title, then add year and director.';
 };
 $('mCopy').onclick = e => copy($('mOut').value, e.currentTarget);
+/* ── tool: views, lengths and embed status from the YouTube Data API (50 videos per request, 1 quota unit each) ── */
+const KEYK = 'mtv-ytkey';
+try { $('vKey').value = localStorage.getItem(KEYK) || ''; } catch (e) {}
+const isoSec = s => { const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$/.exec(s || ''); return m ? (+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0) : 0; };
+$('vGo').onclick = async () => {
+  const key = $('vKey').value.trim();
+  if (!key) { $('mStatus').textContent = 'Paste your YouTube API key first.'; return; }
+  try { localStorage.setItem(KEYK, key); } catch (e) {}
+  const ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
+  const out = {}, gone = [], noEmbed = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const batch = ids.slice(i, i + 50);
+    $('mStatus').textContent = 'Counting views… ' + Math.min(i + 50, ids.length) + ' of ' + ids.length;
+    let j;
+    try {
+      const r = await fetch('https://www.googleapis.com/youtube/v3/videos?part=statistics,contentDetails,status&maxResults=50&id=' + batch.join(',') + '&key=' + encodeURIComponent(key));
+      j = await r.json();
+    } catch (e) { $('mStatus').textContent = "Couldn't reach YouTube. Check the connection and try again."; return; }
+    if (j.error) { $('mStatus').textContent = 'YouTube refused the request: ' + j.error.message; return; }
+    const got = new Set();
+    for (const it of j.items || []) {
+      got.add(it.id);
+      const st = it.statistics || {};
+      out[it.id] = [st.viewCount === undefined ? null : +st.viewCount, isoSec((it.contentDetails || {}).duration)];
+      if (it.status && it.status.embeddable === false) noEmbed.push(it.id);
+    }
+    for (const id of batch) if (!got.has(id)) gone.push(id);
+  }
+  $('mOut').value = '// [views, length in seconds] from YouTube, ' + new Date().toLocaleDateString() + '. Paste to Claude.\nwindow.STATS = ' + JSON.stringify(out) + ';\n' +
+    (noEmbed.length ? "// Won't embed: " + noEmbed.join(', ') + '\n' : '') + (gone.length ? '// Not found (deleted or private): ' + gone.join(', ') + '\n' : '');
+  $('mStatus').textContent = Object.keys(out).length + ' videos counted' + (noEmbed.length ? ', ' + noEmbed.length + " won't embed" : '') + (gone.length ? ', ' + gone.length + ' not found' : '') + '. Copy the result below and paste it to Claude.';
+};
 // Reads a video's length as soon as YouTube knows it, without waiting for playback to start
 // (so muted-autoplay rules and slow starts don't matter). YouTube's own ad/tracking requests may log
 // CORS errors in the console while this runs; they are harmless and don't affect the result.
