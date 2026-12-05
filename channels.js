@@ -3118,6 +3118,16 @@ window.CHANNELS = [
     "dur": 232,
     "views": 1157832,
     "pop": "Indie"
+   },
+   {
+    "id": "wwvLlEtxX3o",
+    "artist": "Nine Inch Nails",
+    "title": "Only",
+    "year": 2005,
+    "director": "David Fincher",
+    "dur": 268,
+    "views": 19857879,
+    "pop": "Mainstream"
    }
   ]
  },
@@ -3525,16 +3535,6 @@ window.CHANNELS = [
     "director": "Rob Sheridan",
     "dur": 223,
     "views": 40514902,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "wwvLlEtxX3o",
-    "artist": "Nine Inch Nails",
-    "title": "Only",
-    "year": 2005,
-    "director": "David Fincher",
-    "dur": 268,
-    "views": 19857879,
     "pop": "Mainstream"
    },
    {
@@ -4760,16 +4760,6 @@ window.CHANNELS = [
     "director": "Rob Sheridan",
     "dur": 223,
     "views": 40514902,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "wwvLlEtxX3o",
-    "artist": "Nine Inch Nails",
-    "title": "Only",
-    "year": 2005,
-    "director": "David Fincher",
-    "dur": 268,
-    "views": 19857879,
     "pop": "Mainstream"
    },
    {
