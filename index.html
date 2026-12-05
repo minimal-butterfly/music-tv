@@ -219,7 +219,7 @@ body{isolation:isolate}
   </div>
   <div id="tools" hidden>
   <h2>Measure all channels</h2>
-  <p>Plays every video in the lineup for a moment to read its exact length, then gives you a durations.js file to save next to index.html. Takes a few minutes. Videos that won't play here are listed too.</p>
+  <p>Reads the exact length of every video that doesn't have one yet. Videos already measured are skipped, and progress is saved, so you can stop and continue later. Copy the result and paste it to Claude.</p>
   <div class="row"><button class="pill" id="aGo">Measure all channels</button></div>
   <h2>Measure a playlist</h2>
   <p>Paste a YouTube playlist link, or video links one per line. You get a list with exact durations to paste into channels.js. Videos that won't embed are left out.</p>
@@ -239,7 +239,11 @@ const DEF = window.DEFAULT_DUR || 240;
 const CH = [];
 function loadLineup() {                       // (re)build the playable lineup from window.CHANNELS
   const DUR = window.DURATIONS || {};
-  for (const c of window.CHANNELS || []) for (const v of c.videos) v.dur = DUR[v.id] || v.dur || DEF;
+  for (const c of window.CHANNELS || []) for (const v of c.videos) {
+    if (v.raw === undefined) v.raw = v.dur || 0;                        // length from the Sheet, before any fallback
+    v.measured = DUR[v.id] > 0 || v.raw > 0;
+    v.dur = DUR[v.id] || v.raw || DEF;
+  }
   CH.length = 0; CH.push(...(window.CHANNELS || []).filter(c => c.videos.length));   // empty channels stay hidden
 }
 loadLineup();
@@ -592,26 +596,52 @@ async function measureOne(p, id) {
   }
   return null;
 }
+const MKEY = 'mtv-measured';                                            // results survive a reload, so a stopped run resumes
+const mSaved = () => { try { return JSON.parse(localStorage.getItem(MKEY)) || {}; } catch (e) { return {}; } };
+function toMeasure() {
+  const have = Object.assign({}, mSaved()), ids = new Set(), seen = new Set();
+  for (const c of window.CHANNELS || []) for (const v of c.videos) {
+    if (seen.has(v.id)) continue; seen.add(v.id);
+    if (!v.measured && !(have[v.id] > 0)) ids.add(v.id);
+  }
+  return { ids: [...ids], total: seen.size };
+}
+function aLabel() { const t = toMeasure(); $('aGo').textContent = t.ids.length ? 'Measure ' + t.ids.length + ' new videos' : 'All videos measured'; }
+aLabel();
 $('aGo').onclick = async () => {
   if (!ready) { $('mStatus').textContent = 'YouTube is still loading. Try again in a moment.'; return; }
-  const p = await getProbe(), known = Object.assign({}, window.DURATIONS || {});
-  const ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
-  const out = {}, failed = [];
+  const { ids, total } = toMeasure();
+  if (!ids.length) { $('mStatus').textContent = 'Every video already has a length. Nothing to measure.'; return; }
+  const p = await getProbe(), known = Object.assign({}, window.DURATIONS || {}), out = mSaved(), failed = [];
   const write = done => {
-    $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + (done ? '' : ' (partial: still measuring)') +
-      '. Save as durations.js next to index.html.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
-      (failed.length ? '// Would not play here (blocked, removed or age-restricted): ' + failed.join(', ') + '\n' : '');
+    $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + (done ? '' : ' (partial)') +
+      '. Paste to Claude or save as durations.js next to index.html.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
+      (failed.length ? '// Not measured this time (will be tried again next run): ' + failed.join(', ') + '\n' : '');
   };
   try { player.pauseVideo(); } catch (e) {}
+  let streak = 0, stopped = false;
   for (let i = 0; i < ids.length; i++) {
-    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + '… Keep this tab in front. You can copy the result box at any time.';
-    const r = await measureOne(p, ids[i]);
-    if (r && r.dur) out[ids[i]] = r.dur;
-    else failed.push(ids[i] + (r && r.error ? ' (error ' + r.error + ')' : ' (timed out)'));
+    $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + ' new (' + (total - ids.length) + ' already done)… Keep this tab in front. Progress is saved as you go.';
+    let r = await measureOne(p, ids[i]);
+    if (!(r && r.dur > 0) && streak >= 2) {                            // several misses in a row: YouTube is probably throttling, so back off and retry once
+      $('mStatus').textContent = 'YouTube is slowing us down. Pausing 30 seconds…';
+      await wait(30000); r = await measureOne(p, ids[i]);
+    }
+    if (r && r.dur > 0) {
+      out[ids[i]] = r.dur; streak = 0;
+      try { localStorage.setItem(MKEY, JSON.stringify(out)); } catch (e) {}
+    } else {
+      failed.push(ids[i] + (r && r.error ? ' (error ' + r.error + ')' : ' (timed out)'));
+      if (++streak >= 8) { stopped = true; break; }
+    }
     if (i % 20 === 19) write(false);
+    await wait(1200);                                                   // pace requests so YouTube doesn't start refusing them
   }
-  p.stopVideo(); write(true);
-  $('mStatus').textContent = Object.keys(out).length + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result and paste it to Claude, or save it as durations.js.';
+  p.stopVideo(); write(!stopped); aLabel();
+  const n = Object.keys(out).length;
+  $('mStatus').textContent = stopped
+    ? 'YouTube stopped answering after ' + n + ' measured. Progress is saved: wait about 15 minutes, then press the button again to continue.'
+    : n + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result and paste it to Claude.';
   try { play(); } catch (e) {}
 };
 }

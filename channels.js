@@ -53,7 +53,8 @@ window.CHANNELS = [
     "artist": "RuPaul",
     "title": "Supermodel (You Better Work)",
     "year": 1993,
-    "director": "Randy Barbato"
+    "director": "Randy Barbato",
+    "dur": 249
    },
    {
     "id": "mhHrrVlshQ8",
@@ -128,27 +129,32 @@ window.CHANNELS = [
    {
     "id": "Mzybwwf2HoQ",
     "artist": "Britney Spears",
-    "title": "I'm A Slave 4 U"
+    "title": "I'm A Slave 4 U",
+    "dur": 203
    },
    {
     "id": "hsm4poTWjMs",
     "artist": "Cardi B",
-    "title": "WAP (feat. Megan Thee Stallion)"
+    "title": "WAP (feat. Megan Thee Stallion)",
+    "dur": 252
    },
    {
     "id": "loB0kmz_0MM",
     "artist": "Björk",
-    "title": "Jóga"
+    "title": "Jóga",
+    "dur": 194
    },
    {
     "id": "wZ2njttY3BA",
     "artist": "FKA twigs",
-    "title": "Striptease"
+    "title": "Striptease",
+    "dur": 327
    },
    {
     "id": "UmPgMc3R8zg",
     "artist": "Stevie Nicks",
-    "title": "Edge of Seventeen"
+    "title": "Edge of Seventeen",
+    "dur": 513
    },
    {
     "id": "Zh4t2TaeA38",
@@ -158,32 +164,38 @@ window.CHANNELS = [
    {
     "id": "pHCdS7O248g",
     "artist": "Blondie",
-    "title": "Rapture"
+    "title": "Rapture",
+    "dur": 297
    },
    {
     "id": "PVGVoT339-c",
     "artist": "Kelela",
-    "title": "the bridge (feat. PinkPantheress)"
+    "title": "the bridge (feat. PinkPantheress)",
+    "dur": 273
    },
    {
     "id": "9yEjT_pIkhU",
     "artist": "Bat For Lashes",
-    "title": "Daniel"
+    "title": "Daniel",
+    "dur": 226
    },
    {
     "id": "CcNo07Xp8aQ",
     "artist": "Robyn",
-    "title": "Dancing On My Own"
+    "title": "Dancing On My Own",
+    "dur": 247
    },
    {
     "id": "_KztNIg4cvE",
     "artist": "Crystal Waters",
-    "title": "Gypsy Woman (She's Homeless)"
+    "title": "Gypsy Woman (She's Homeless)",
+    "dur": 225
    },
    {
     "id": "hxgcz_6GKX0",
     "artist": "Caroline Polachek",
-    "title": "Welcome To My Island"
+    "title": "Welcome To My Island",
+    "dur": 236
    },
    {
     "id": "w_HA5Czhtx4",
@@ -198,7 +210,8 @@ window.CHANNELS = [
    {
     "id": "63vqob-MljQ",
     "artist": "Kylie Minogue",
-    "title": "Come Into My World"
+    "title": "Come Into My World",
+    "dur": 255
    },
    {
     "id": "GEPVHz-VC54",
@@ -265,14 +278,16 @@ window.CHANNELS = [
     "id": "i3Jv9fNPjgk",
     "artist": "Azealia Banks",
     "title": "'212",
-    "year": 2011
+    "year": 2011,
+    "dur": 206
    },
    {
     "id": "FPoKiGQzbSQ",
     "artist": "Missy Elliott",
     "title": "Get Ur Freak On",
     "year": 2001,
-    "director": "Dave Meyers"
+    "director": "Dave Meyers",
+    "dur": 245
    },
    {
     "id": "HG7I4oniOyA",
@@ -286,7 +301,8 @@ window.CHANNELS = [
     "id": "Rht7rBHuXW8",
     "artist": "ROSALÍA",
     "title": "Malamente",
-    "year": 2018
+    "year": 2018,
+    "dur": 168
    },
    {
     "id": "4Rg3sAb8Id8",
@@ -338,20 +354,23 @@ window.CHANNELS = [
     "id": "3sB4Iv_tM7U",
     "artist": "ADÉLA",
     "title": "Nicole Kidman",
-    "year": 2026
+    "year": 2026,
+    "dur": 221
    },
    {
     "id": "CS_jXiUmHLk",
     "artist": "Janet Jackson",
     "title": "Velvet Rope",
     "year": 1997,
+    "dur": 296,
     "type": "Visualizer"
    },
    {
     "id": "uznTHSEgx4U",
     "artist": "Janet Jackson",
     "title": "Got 'Til It's Gone (feat. Q-Tip & Joni Mitchell)",
-    "year": 1997
+    "year": 1997,
+    "dur": 251
    },
    {
     "id": "Q-gu1KETjVY",
@@ -370,41 +389,46 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Frozen",
     "year": 1998,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 329
    },
    {
     "id": "EDwb9jOVRtU",
     "artist": "Madonna",
     "title": "Hung Up",
     "year": 2005,
-    "director": "Johan Renck"
+    "director": "Johan Renck",
+    "dur": 334
    },
    {
     "id": "D3zkX-Am4o4",
     "artist": "Madonna",
     "title": "Danceteria",
     "year": 2026,
+    "dur": 237,
     "type": "Visualizer"
    },
    {
     "id": "hKW5SWt9N0I",
     "artist": "Slayyyter",
     "title": "James Dean",
-    "year": 2023
+    "year": 2023,
+    "dur": 148
    },
    {
     "id": "pyr-sdFxd2M",
     "artist": "Ayesha Erotica & Slayyyter",
     "title": "BFF",
     "year": 2018,
-    "dur": 215
+    "dur": 191
    },
    {
     "id": "cOqr_x_9fMc",
     "artist": "Madonna",
     "title": "Everybody",
     "year": 1982,
-    "director": "Ed Steinberg"
+    "director": "Ed Steinberg",
+    "dur": 359
    },
    {
     "id": "pufec0Hps00",
@@ -425,21 +449,24 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Borderline",
     "year": 1984,
-    "director": "Mary Lambert"
+    "director": "Mary Lambert",
+    "dur": 241
    },
    {
     "id": "s__rX_WL100",
     "artist": "Madonna",
     "title": "Like a Virgin",
     "year": 1984,
-    "director": "Mary Lambert"
+    "director": "Mary Lambert",
+    "dur": 230
    },
    {
     "id": "6p-lDYPR2P8",
     "artist": "Madonna",
     "title": "Material Girl",
     "year": 1985,
-    "director": "Mary Lambert"
+    "director": "Mary Lambert",
+    "dur": 285
    },
    {
     "id": "DHutZXREZ0E",
@@ -474,7 +501,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Papa Don't Preach",
     "year": 1986,
-    "director": "James Foley"
+    "director": "James Foley",
+    "dur": 318
    },
    {
     "id": "snsTmi9N9Gs",
@@ -508,7 +536,8 @@ window.CHANNELS = [
     "id": "KaOftMiyDp0",
     "artist": "Madonna",
     "title": "Holiday",
-    "year": 1983
+    "year": 1983,
+    "dur": 224
    },
    {
     "id": "ypokLDY_j6M",
@@ -536,7 +565,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Who's That Girl",
     "year": 1987,
-    "director": "Peter Rosenthal"
+    "director": "Peter Rosenthal",
+    "dur": 225
    },
    {
     "id": "8q2WS6ahCnY",
@@ -564,14 +594,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Erotica",
     "year": 1992,
-    "director": "Fabien Baron"
+    "director": "Fabien Baron",
+    "dur": 320
    },
    {
     "id": "sJV29ZQIUhs",
     "artist": "Madonna",
     "title": "Deeper and Deeper",
     "year": 1992,
-    "director": "Bobby Woods"
+    "director": "Bobby Woods",
+    "dur": 350
    },
    {
     "id": "OsHnROYjdgo",
@@ -585,21 +617,24 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Fever",
     "year": 1993,
-    "director": "Stéphane Sednaoui"
+    "director": "Stéphane Sednaoui",
+    "dur": 249
    },
    {
     "id": "15kWlTrpt5k",
     "artist": "Madonna",
     "title": "Rain",
     "year": 1993,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 275
    },
    {
     "id": "R0cfZczo4yk",
     "artist": "Madonna",
     "title": "I'll Remember",
     "year": 1994,
-    "director": "Alek Keshishian"
+    "director": "Alek Keshishian",
+    "dur": 248
    },
    {
     "id": "EPHUZenprKc",
@@ -613,14 +648,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Take a Bow",
     "year": 1994,
-    "director": "Michael Haussman"
+    "director": "Michael Haussman",
+    "dur": 275
    },
    {
     "id": "CSaFgAwnRSc",
     "artist": "Madonna",
     "title": "Bedtime Story",
     "year": 1995,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 266
    },
    {
     "id": "XPL_qGqSJxA",
@@ -634,7 +671,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "You'll See",
     "year": 1995,
-    "director": "Michael Haussman"
+    "director": "Michael Haussman",
+    "dur": 259
    },
    {
     "id": "x3ov9USxVxY",
@@ -648,14 +686,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Drowned World/Substitute for Love",
     "year": 1998,
-    "director": "Walter Stern"
+    "director": "Walter Stern",
+    "dur": 298
    },
    {
     "id": "NHydngA5C4E",
     "artist": "Madonna",
     "title": "The Power of Good-Bye",
     "year": 1998,
-    "director": "Matthew Rolston"
+    "director": "Matthew Rolston",
+    "dur": 252
    },
    {
     "id": "cAVx9RKaLPU",
@@ -704,7 +744,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Die Another Day",
     "year": 2002,
-    "director": "Traktor"
+    "director": "Traktor",
+    "dur": 268
    },
    {
     "id": "LYduJw5LyFM",
@@ -718,7 +759,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Hollywood",
     "year": 2003,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 240
    },
    {
     "id": "YUtvUFsPA6Y",
@@ -739,7 +781,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Get Together",
     "year": 2006,
-    "director": "Eugene Riecansky"
+    "director": "Eugene Riecansky",
+    "dur": 238
    },
    {
     "id": "Rx0mYN32Kps",
@@ -774,28 +817,32 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Celebration",
     "year": 2009,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 229
    },
    {
     "id": "cItHOl5LRWg",
     "artist": "Madonna",
     "title": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.)",
     "year": 2012,
-    "director": "Megaforce"
+    "director": "Megaforce",
+    "dur": 225
    },
    {
     "id": "tYkwziTrv5o",
     "artist": "Madonna",
     "title": "Girl Gone Wild",
     "year": 2012,
-    "director": "Mert and Marcus"
+    "director": "Mert and Marcus",
+    "dur": 231
    },
    {
     "id": "KVhgGWzJzfM",
     "artist": "Madonna",
     "title": "Turn Up the Radio",
     "year": 2012,
-    "director": "Tom Munro"
+    "director": "Tom Munro",
+    "dur": 313
    },
    {
     "id": "u9h7Teiyvc8",
@@ -850,28 +897,32 @@ window.CHANNELS = [
     "id": "8g-tXgvJlBQ",
     "artist": "Madonna",
     "title": "Angel",
-    "year": 1985
+    "year": 1985,
+    "dur": 146
    },
    {
     "id": "MksQE6RveJw",
     "artist": "Madonna",
     "title": "The Look of Love",
     "year": 1987,
-    "director": "James Foley"
+    "director": "James Foley",
+    "dur": 228
    },
    {
     "id": "RhXDO2a3-sE",
     "artist": "Madonna",
     "title": "This Used to Be My Playground",
     "year": 1992,
-    "director": "Alek Keshishian"
+    "director": "Alek Keshishian",
+    "dur": 296
    },
    {
     "id": "5Mln4XgMPmM",
     "artist": "Madonna",
     "title": "I Want You (feat. Massive Attack)",
     "year": 1995,
-    "director": "Earle Sebastian"
+    "director": "Earle Sebastian",
+    "dur": 384
    },
    {
     "id": "TY1UdLLw7TQ",
@@ -892,7 +943,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Don't Cry for Me Argentina",
     "year": 1996,
-    "director": "Alan Parker"
+    "director": "Alan Parker",
+    "dur": 330
    },
    {
     "id": "3I_PTstznZk",
@@ -920,7 +972,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Hung Up on Tokischa",
     "year": 2022,
-    "director": "Sasha Kasiuha"
+    "director": "Sasha Kasiuha",
+    "dur": 210
    },
    {
     "id": "EHrt-gFgvXo",
@@ -962,7 +1015,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Miss You Much",
     "year": 1989,
-    "director": "Dominic Sena"
+    "director": "Dominic Sena",
+    "dur": 261
    },
    {
     "id": "UFX3gQHIroU",
@@ -1004,7 +1058,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Control",
     "year": 1986,
-    "director": "Mary Lambert"
+    "director": "Mary Lambert",
+    "dur": 545
    },
    {
     "id": "asm1cdhoTeM",
@@ -1032,7 +1087,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Again",
     "year": 1993,
-    "director": "René Elizondo Jr."
+    "director": "René Elizondo Jr.",
+    "dur": 225
    },
    {
     "id": "2KqPDeMCrIQ",
@@ -1046,20 +1102,23 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Any Time, Any Place",
     "year": 1994,
-    "director": "Keir McFarlane"
+    "director": "Keir McFarlane",
+    "dur": 287
    },
    {
     "id": "utxsSg1n_SQ",
     "artist": "Janet Jackson",
     "title": "You Want This",
-    "year": 1994
+    "year": 1994,
+    "dur": 315
    },
    {
     "id": "eADpxPUq_0w",
     "artist": "Janet Jackson",
     "title": "Whoops Now",
     "year": 1995,
-    "director": "Yuri Elizondo"
+    "director": "Yuri Elizondo",
+    "dur": 203
    },
    {
     "id": "0P4A1K4lXDo",
@@ -1087,7 +1146,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Together Again",
     "year": 1997,
-    "director": "Seb Janiak"
+    "director": "Seb Janiak",
+    "dur": 256
    },
    {
     "id": "euWjl-dBG9w",
@@ -1101,7 +1161,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Go Deep",
     "year": 1998,
-    "director": "Jonathan Dayton & Valerie Faris"
+    "director": "Jonathan Dayton & Valerie Faris",
+    "dur": 274
    },
    {
     "id": "p7AAGXetiXs",
@@ -1129,21 +1190,24 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "All for You",
     "year": 2001,
-    "director": "Dave Meyers"
+    "director": "Dave Meyers",
+    "dur": 275
    },
    {
     "id": "jWd9IgPktA4",
     "artist": "Janet Jackson",
     "title": "Someone to Call My Lover",
     "year": 2001,
-    "director": "Francis Lawrence"
+    "director": "Francis Lawrence",
+    "dur": 274
    },
    {
     "id": "iYxxAARt2Gc",
     "artist": "Janet Jackson",
     "title": "Just a Little While",
     "year": 2004,
-    "director": "Dave Meyers"
+    "director": "Dave Meyers",
+    "dur": 251
    },
    {
     "id": "txzzpvGjMgM",
@@ -1184,7 +1248,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Make Me",
     "year": 2009,
-    "director": "Robert Hales"
+    "director": "Robert Hales",
+    "dur": 220
    },
    {
     "id": "u1zkbt89ecI",
@@ -1210,7 +1275,8 @@ window.CHANNELS = [
     "id": "seh_fZJqB94",
     "artist": "Janet Jackson",
     "title": "Made for Now (with Daddy Yankee)",
-    "year": 2018
+    "year": 2018,
+    "dur": 213
    },
    {
     "id": "Hce2pQvJ6eA",
@@ -1386,7 +1452,8 @@ window.CHANNELS = [
     "id": "6dBt3mJtgJc",
     "artist": "Joy Division",
     "title": "Transmission",
-    "year": 1979
+    "year": 1979,
+    "dur": 192
    },
    {
     "id": "WPpDyIJdasg",
@@ -1416,7 +1483,8 @@ window.CHANNELS = [
    {
     "id": "1gxZIL4zpIQ",
     "artist": "Deftones",
-    "title": "Back To School (Mini Maggit)"
+    "title": "Back To School (Mini Maggit)",
+    "dur": 258
    },
    {
     "id": "jgjBNhhbOjU",
@@ -1426,7 +1494,8 @@ window.CHANNELS = [
    {
     "id": "IZ3i80B0qKg",
     "artist": "Kim Gordon",
-    "title": "BYE BYE"
+    "title": "BYE BYE",
+    "dur": 276
    },
    {
     "id": "O_IIAYZL1R4",
@@ -1558,6 +1627,7 @@ window.CHANNELS = [
     "artist": "Fontaines D.C.",
     "title": "Boys in the Better Land (Reading 2022)",
     "year": 2022,
+    "dur": 359,
     "type": "Live performance"
    },
    {
@@ -1571,31 +1641,36 @@ window.CHANNELS = [
     "artist": "A Perfect Circle",
     "title": "Judith",
     "year": 2000,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 246
    },
    {
     "id": "u9MAg9E5K3w",
     "artist": "A Perfect Circle",
     "title": "3 Libras",
-    "year": 2000
+    "year": 2000,
+    "dur": 219
    },
    {
     "id": "KUiFBp6cCV8",
     "artist": "A Perfect Circle",
     "title": "Thinking of You",
-    "year": 2001
+    "year": 2001,
+    "dur": 278
    },
    {
     "id": "s-GsLh6dazI",
     "artist": "A Perfect Circle",
     "title": "Weak and Powerless",
-    "year": 2003
+    "year": 2003,
+    "dur": 197
    },
    {
     "id": "KO3l733WRN0",
     "artist": "A Perfect Circle",
     "title": "The Outsider (Director's Cut)",
-    "year": 2004
+    "year": 2004,
+    "dur": 248
    },
    {
     "id": "dunKAwRN3P8",
@@ -1607,25 +1682,29 @@ window.CHANNELS = [
     "id": "vFw9fHN6Bhc",
     "artist": "A Perfect Circle",
     "title": "Passive",
-    "year": 2004
+    "year": 2004,
+    "dur": 255
    },
    {
     "id": "SDvfbvuJtS8",
     "artist": "A Perfect Circle",
     "title": "The Doomed",
-    "year": 2017
+    "year": 2017,
+    "dur": 282
    },
    {
     "id": "BIsH686xWl0",
     "artist": "A Perfect Circle",
     "title": "Disillusioned",
-    "year": 2018
+    "year": 2018,
+    "dur": 367
    },
    {
     "id": "-aOyAvbj2Fg",
     "artist": "A Perfect Circle",
     "title": "TalkTalk",
-    "year": 2018
+    "year": 2018,
+    "dur": 256
    },
    {
     "id": "UkHSmDxX1t4",
@@ -1639,14 +1718,16 @@ window.CHANNELS = [
     "artist": "Sonic Youth",
     "title": "Teen Age Riot",
     "year": 1988,
-    "director": "Sonic Youth"
+    "director": "Sonic Youth",
+    "dur": 256
    },
    {
     "id": "7XdYnh729IQ",
     "artist": "Sonic Youth",
     "title": "Dirty Boots",
     "year": 1990,
-    "director": "Tamra Davis"
+    "director": "Tamra Davis",
+    "dur": 306
    },
    {
     "id": "3-jp4hk7VIU",
@@ -1707,7 +1788,8 @@ window.CHANNELS = [
     "artist": "Sonic Youth",
     "title": "Tunic (Song for Karen)",
     "year": 1990,
-    "director": "Tony Oursler"
+    "director": "Tony Oursler",
+    "dur": 384
    },
    {
     "id": "eWzIlCJAw-o",
@@ -1841,32 +1923,37 @@ window.CHANNELS = [
    {
     "id": "Qxqq5vahHKk",
     "artist": "Bauhaus",
-    "title": "She's In Parties"
+    "title": "She's In Parties",
+    "dur": 229
    },
    {
     "id": "ENISCG2a15g",
     "artist": "Clock DVA",
     "title": "The Hacker",
-    "year": 1989
+    "year": 1989,
+    "dur": 230
    },
    {
     "id": "aArkIaPqV3c",
     "artist": "The Sisters of Mercy",
     "title": "This Corrosion",
-    "year": 1987
+    "year": 1987,
+    "dur": 257
    },
    {
     "id": "8YomqbrjUPs",
     "artist": "Clan of Xymox",
     "title": "A Day",
-    "year": 1985
+    "year": 1985,
+    "dur": 247
    },
    {
     "id": "hbbbark8k7w",
     "artist": "Boy Harsher",
     "title": "Fate",
     "year": 2018,
-    "director": "Bryan M. Ferguson"
+    "director": "Bryan M. Ferguson",
+    "dur": 258
    },
    {
     "id": "m1cRGVaJF7Y",
@@ -1879,13 +1966,15 @@ window.CHANNELS = [
     "id": "91GTuZWCQmY",
     "artist": "Molchat Doma",
     "title": "Sudno",
-    "year": 2019
+    "year": 2019,
+    "dur": 149
    },
    {
     "id": "Yqn9fXzYWoo",
     "artist": "Drab Majesty",
     "title": "39 By Design",
-    "year": 2016
+    "year": 2016,
+    "dur": 342
    },
    {
     "id": "TnpwuRlXbhk",
@@ -1904,7 +1993,8 @@ window.CHANNELS = [
     "id": "tkOr12AQpnU",
     "artist": "New Order",
     "title": "Bizarre Love Triangle",
-    "year": 1986
+    "year": 1986,
+    "dur": 231
    },
    {
     "id": "u_am1vSFMI0",
@@ -1935,7 +2025,8 @@ window.CHANNELS = [
     "id": "SQhjT0B9ZBU",
     "artist": "The Mission",
     "title": "Wasteland",
-    "year": 1987
+    "year": 1987,
+    "dur": 242
    },
    {
     "id": "B8jXAwnP9m8",
@@ -1955,7 +2046,8 @@ window.CHANNELS = [
     "artist": "Boy Harsher",
     "title": "Westerners",
     "year": 2017,
-    "director": "Una Blue"
+    "director": "Una Blue",
+    "dur": 242
    },
    {
     "id": "3_2GlKk08xQ",
