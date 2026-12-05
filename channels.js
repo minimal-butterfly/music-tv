@@ -6314,6 +6314,39 @@ window.CHANNELS = [
     "title": "Heliosphan",
     "year": 1992,
     "type": "Visualizer"
+   },
+   {
+    "id": "FwaxQho_65g",
+    "artist": "Alessandro Cortini",
+    "title": "Verde",
+    "year": 2021
+   },
+   {
+    "id": "H74JhRzCPC4",
+    "artist": "Alessandro Cortini",
+    "title": "Lo Specchio",
+    "year": 2021
+   },
+   {
+    "id": "wK_o5MMkK7k",
+    "artist": "Alessandro Cortini",
+    "title": "Batticuore",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "U4QCSjUJiYE",
+    "artist": "Alessandro Cortini",
+    "title": "Chiaroscuro",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "bU3hss6UDME",
+    "artist": "Alessandro Cortini",
+    "title": "Corri",
+    "year": 2021,
+    "type": "Visualizer"
    }
   ]
  },
@@ -6698,6 +6731,132 @@ window.CHANNELS = [
     "artist": "Retrovex Ambient",
     "title": "Nostalgic Soundscapes S02E03 | Dimensions | PS2 Console inspired Retro Ambient",
     "dur": 3616,
+    "type": "Visualizer"
+   },
+   {
+    "id": "SM4tQcUt_mQ",
+    "artist": "Boards of Canada",
+    "title": "Roygbiv",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2SvTeJrAlV0",
+    "artist": "Boards of Canada",
+    "title": "Turquoise Hexagon Sun",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6_lzNFjqGiw",
+    "artist": "Boards of Canada",
+    "title": "Olson",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "YSi78g2CXCM",
+    "artist": "Boards of Canada",
+    "title": "Music Is Math",
+    "year": 2002,
+    "type": "Visualizer"
+   },
+   {
+    "id": "f2ToXTd14dg",
+    "artist": "Boards of Canada",
+    "title": "Reach for the Dead",
+    "year": 2013,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ShW8YyueC1s",
+    "artist": "Tim Hecker",
+    "title": "In the Fog I",
+    "year": 2011,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wMDO-bCVkJg",
+    "artist": "Tim Hecker",
+    "title": "In the Fog II",
+    "year": 2011,
+    "type": "Visualizer"
+   },
+   {
+    "id": "RETmsiIMTWg",
+    "artist": "Tim Hecker",
+    "title": "Hatred of Music I",
+    "year": 2011,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dh9aJabs-E4",
+    "artist": "Tim Hecker",
+    "title": "This Life",
+    "year": 2018,
+    "type": "Visualizer"
+   },
+   {
+    "id": "JAmjpJ0C6RU",
+    "artist": "Tim Hecker",
+    "title": "In Death Valley",
+    "year": 2018,
+    "type": "Visualizer"
+   },
+   {
+    "id": "xgfw18oEksY",
+    "artist": "Ulrich Schnauss",
+    "title": "On My Own",
+    "year": 2003,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UCKDvzyUq_M",
+    "artist": "Ulrich Schnauss",
+    "title": "A Strangely Isolated Place",
+    "year": 2003,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ShkxpZzciU8",
+    "artist": "Ulrich Schnauss",
+    "title": "Monday - Paracetamol",
+    "year": 2003,
+    "type": "Visualizer"
+   },
+   {
+    "id": "vfH9DiWrxNo",
+    "artist": "Ulrich Schnauss",
+    "title": "Gone Forever",
+    "year": 2003,
+    "type": "Visualizer"
+   },
+   {
+    "id": "SaP60O1UQJA",
+    "artist": "Ulrich Schnauss",
+    "title": "Knuddelmaus",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "3Jb2hxXJq4g",
+    "artist": "Thomas Köner",
+    "title": "Permafrost",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wmdxogx91gg",
+    "artist": "Thomas Köner",
+    "title": "Nuuk (Air)",
+    "year": 2010,
+    "type": "Visualizer"
+   },
+   {
+    "id": "L9Whe0uZGCw",
+    "artist": "Thomas Köner",
+    "title": "Nuuk (Night)",
+    "year": 2010,
     "type": "Visualizer"
    }
   ]
