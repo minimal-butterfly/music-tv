@@ -2035,6 +2035,13 @@ window.CHANNELS = [
     "year": 1997,
     "director": "Mark Romanek",
     "dur": 251
+   },
+   {
+    "id": "SnMyroAH0rg",
+    "artist": "Nine Inch Nails",
+    "title": "As Alive As You Need Me to Be",
+    "year": 2025,
+    "dur": 228
    }
   ]
  },
@@ -2389,13 +2396,6 @@ window.CHANNELS = [
     "year": 2013,
     "director": "David Lynch",
     "dur": 256
-   },
-   {
-    "id": "SnMyroAH0rg",
-    "artist": "Nine Inch Nails",
-    "title": "As Alive As You Need Me to Be",
-    "year": 2025,
-    "dur": 228
    },
    {
     "id": "ZeSN4PntOos",
@@ -3179,13 +3179,6 @@ window.CHANNELS = [
     "year": 2013,
     "director": "David Lynch",
     "dur": 256
-   },
-   {
-    "id": "SnMyroAH0rg",
-    "artist": "Nine Inch Nails",
-    "title": "As Alive As You Need Me to Be",
-    "year": 2025,
-    "dur": 228
    }
   ]
  },
