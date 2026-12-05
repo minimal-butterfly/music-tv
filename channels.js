@@ -1614,6 +1614,12 @@ window.CHANNELS = [
     "artist": "Nick Cave & The Bad Seeds feat. Kylie Minogue",
     "title": "Where the Wild Roses Grow",
     "year": 1995
+   },
+   {
+    "id": "G6yC4KXGixE",
+    "artist": "Lil' Kim feat. Lil' Cease",
+    "title": "Crush On You",
+    "year": 1997
    }
   ]
  },
