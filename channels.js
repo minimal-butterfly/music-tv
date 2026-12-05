@@ -7,7 +7,8 @@
 
 window.NETWORK_NAME = 'Untitled TV'; // working title
 window.NETWORK_MOTTO = 'No Algorithm'; // shown in the top bar after the network name
-window.COOLDOWN = 0.75;      // a video can't replay until this share of its channel's total runtime has passed
+window.COOLDOWN = 'auto';    // a video can't replay until this share of its channel's runtime has passed.
+                             // 'auto' = worked out per channel so every artist can get its fair share; or a number like 0.75
 window.ARTIST_BALANCE = 0.5; // 0 = every artist equal, 1 = every video equal, 0.5 = in between
 window.LONG_VIDEO = 45;     // minutes: anything this long (or typed "Live set") counts as a DJ set
 window.SHORT_BETWEEN = 3;   // at least this many shorter videos between two DJ sets
@@ -30,7 +31,6 @@ window.CHANNELS = [
    "bgTile": 192,
    "bgFade": 0.4
   },
-  "cooldown": 0.5,
   "videos": [
    {
     "id": "79fzeNUqQbQ",

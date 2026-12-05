@@ -261,8 +261,9 @@ if (location.protocol === 'file:') $('warn').style.display = 'block';
    Every viewer computes the same schedule from the same seed, so everyone sees the same video.
    The schedule runs continuously from the start of each month (DAY_START_UTC on the 1st), so nothing resets overnight.
    For each slot:
-   - COOLDOWN: a video can't come back until this share of the channel's total runtime has passed
-     (0.75 on a 12-hour channel = at least 9 hours between plays of the same video)
+   - COOLDOWN: a video can't come back until this share of the channel's total runtime has passed.
+     "auto" (default) works it out per channel: as long as possible while the artist with the fewest videos
+     can still get its fair share (see makeState). A number (e.g. 0.75) fixes it by hand.
    - ARTIST_GAP: the same artist never within this many videos
    - ARTIST_BALANCE: how airtime is shared between artists, among the videos that are allowed.
      0 = every artist equal, 1 = every video equal, 0.5 = in between (an artist with 80 videos gets ~9x the airtime of one with 1)
@@ -271,7 +272,7 @@ if (location.protocol === 'file:') $('warn').style.display = 'block';
    - within an artist, the video that has waited longest is most likely */
 const LONG = (window.LONG_VIDEO ?? 45) * 60, SHORTS = window.SHORT_BETWEEN ?? 3;
 const isLong = v => v.type === 'Live set' || v.dur >= LONG;
-const GAP = window.ARTIST_GAP ?? 3, COOL = window.COOLDOWN ?? 0.75, BAL = window.ARTIST_BALANCE ?? 0.5, DAY_START = (window.DAY_START_UTC ?? 5) * 36e5;
+const GAP = window.ARTIST_GAP ?? 3, COOL = window.COOLDOWN ?? 'auto', COOL_SAFETY = window.COOLDOWN_SAFETY ?? 0.9, BAL = window.ARTIST_BALANCE ?? 0.5, DAY_START = (window.DAY_START_UTC ?? 5) * 36e5;
 const hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const who = v => (v.artist || '').trim().toLowerCase();
@@ -283,7 +284,6 @@ function makeState(c, epoch) {
   const ch = CH[c], vids = ch.videos.filter(v => !bad.has(v.id));
   if (!vids.length) return null;
   const total = vids.reduce((s, v) => s + v.dur, 0) * 1000;
-  const cool = Math.min(ch.cooldown ?? COOL, 0.95) * total;
   const gap = Math.min(ch.artistGap ?? GAP, new Set(vids.map(who)).size - 1);
   const bal = ch.artistBalance ?? BAL;
   const arts = {};
@@ -291,6 +291,14 @@ function makeState(c, epoch) {
   const A = Object.entries(arts); let sw = 0;
   for (const [, a] of A) { a.w = Math.pow(a.vids.length, bal); sw += a.w; }
   for (const [, a] of A) a.share = a.w / sw;
+  // Automatic cooldown. An artist with n videos can play at most n times per cooldown window, and its fair share
+  // is n^bal / sum(n^bal) of all plays. The longest window every artist can still fill is
+  //   cooldown share = min over artists of n^(1-bal) * sum(n^bal) / N      (N = videos on the channel)
+  // which is set by the artist with the fewest videos. Take 90% of it for slack, kept between 20% and 90%.
+  const set = ch.cooldown ?? COOL;
+  const nMin = Math.min(...A.map(([, a]) => a.vids.length));
+  const coolShare = typeof set === 'number' ? set : COOL_SAFETY * Math.pow(nMin, 1 - bal) * sw / vids.length;
+  const cool = Math.max(0.2, Math.min(coolShare, 0.9)) * total;
   const warm = Math.max(2 * cool, 864e5);          // start early so the first hours of the month already have a history
   return { arts: A, cool, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
 }
