@@ -434,6 +434,23 @@ function monthStart(now) {
   const d = new Date(now - DAY_START);
   return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) + DAY_START;
 }
+/* ── programming blocks: the day rotates through named blocks, each leaning towards some popularity tiers ──
+   A block doesn't replace the rotation: it adds `tilt` to an artist's chances when its best ready video is in that tier
+   (artist credit runs 0–3, so +2 is a strong lean, -1 a gentle push away). Repeat limits and cooldowns still apply,
+   so a block can only lean on what's ready; artists who sat a block out catch up afterwards. Each channel starts
+   one block further along, so changing channels lands in a different block. Set window.BLOCKS = [] to switch off. */
+const BLOCKS = window.BLOCKS ?? [
+  { name: 'Heavy Rotation', note: 'the big ones', tilt: { Mainstream: 2, Indie: 1, Dungeon: -0.5 } },
+  { name: 'The Mix', note: 'a bit of everything', tilt: {} },
+  { name: 'Crate Digging', note: 'deeper cuts', tilt: { Mainstream: -1, Indie: 1.5, Underground: 1.5 } },
+  { name: 'The Deep End', note: 'the rarely seen', tilt: { Mainstream: -1, Indie: -0.5, Underground: 1, Dungeon: 2 } },
+];
+const BLOCK_MS = (window.BLOCK_MIN ?? 60) * 6e4;
+function blockAt(c, t) {
+  if (!BLOCKS.length) return null;
+  const e = monthStart(t), i = Math.floor((t - e) / BLOCK_MS), n = BLOCKS.length;
+  return { ...BLOCKS[((i + c) % n + n) % n], start: e + i * BLOCK_MS, end: e + (i + 1) * BLOCK_MS };
+}
 function makeState(c, epoch) {
   const ch = CH[c], vids = ch.videos.filter(v => !bad.has(v.id));
   if (!vids.length) return null;
@@ -479,10 +496,11 @@ function makeState(c, epoch) {
     soft.set(v.id, cool * w);
   }
   const warm = Math.max(2 * cool, ...wait.values(), 864e5);   // start early so the first hours of the month already have a history
-  return { arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
+  return { c, arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
 }
 function pick(s) {
   const t = s.end, recent = s.recent.slice(-s.gap), r = s.r;
+  const blk = blockAt(s.c, t), tilt = blk ? blk.tilt : {}, tb = v => tilt[v.pop] || 0;
   for (const [, a] of s.arts) a.credit = Math.min(a.credit + a.share, 3);
   const setLately = s.items.slice(-SHORTS).some(x => isLong(x.v));   // a DJ set within the last SHORT_BETWEEN videos
   const scores = {};
@@ -495,7 +513,7 @@ function pick(s) {
     let best = null, bs = -Infinity, fb = null, fs = -Infinity, any = null;
     for (const [name, a] of s.arts) {
       const ok = a.vids.filter(free); if (!ok.length) continue;
-      const score = scores[name] ?? (scores[name] = a.credit + r() * 0.5);
+      const score = (scores[name] ?? (scores[name] = a.credit + r() * 0.5)) + Math.max(...ok.map(tb));
       if (!recent.includes(name) && score > bs) { bs = score; best = [name, a, ok]; }
       if (name !== justPlayed && score > fs) { fs = score; fb = [name, a, ok]; }
       if (!any) any = [name, a, ok];
@@ -521,9 +539,9 @@ function pick(s) {
     ok = [v0];
   }
   let v = ok[0], vs = Infinity;
-  for (const x of ok) { const sc = (s.last.get(x.id) ?? (t - 4 * s.cool)) - r() * s.cool; if (sc < vs) { vs = sc; v = x; } }
+  for (const x of ok) { const sc = (s.last.get(x.id) ?? (t - 4 * s.cool)) - r() * s.cool - tb(x) * 0.2 * s.cool; if (sc < vs) { vs = sc; v = x; } }
   a.credit -= 1; s.last.set(v.id, t); s.recent.push(name); if (s.recent.length > 20) s.recent.shift();
-  s.items.push({ v, start: t }); s.end += v.dur * 1000;
+  s.items.push({ v, start: t, blk: blk && blk.name }); s.end += v.dur * 1000;
 }
 const sched = {};
 function schedule(c, now) {
@@ -557,14 +575,20 @@ function theme() {
   r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
   r.setProperty('--bgfade', t.bgFade ?? .45);
   document.querySelector('meta[name=theme-color]').content = c.theme.bg;
-  $('chno').textContent = 'CH ' + (cur + 1) + (c.curator ? ' · picked by ' + c.curator : '');
+  chLabel();
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
   fit($('logo'), document.querySelector('.top').clientWidth - 8); fit($('iLogo'), innerWidth - 48);
-  $('iNo').textContent = 'CH ' + (cur + 1);
+  $('iNo').textContent = 'CH ' + (cur + 1) + (blockAt(cur, Date.now()) ? ' · ' + blockAt(cur, Date.now()).name : '');
   $('tag').textContent = c.tagline || '';
   renderList();
 }
+function chLabel() {                          // "CH 1 · Heavy Rotation" (+ curator)
+  const c = CH[cur], b = blockAt(cur, Date.now());
+  $('chno').textContent = 'CH ' + (cur + 1) + (b ? ' · ' + b.name : '') + (c.curator ? ' · picked by ' + c.curator : '');
+  $('chno').title = b ? b.name + ', ' + b.note + ', until ' + new Date(b.end).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }) : '';
+}
 function credits() {
+  chLabel();
   if (!slot) { $('artist').textContent = 'Off air'; $('title').textContent = 'No playable videos on this channel'; return; }
   const v = slot.v;
   $('artist').textContent = v.artist; $('title').textContent = v.title;
@@ -584,7 +608,8 @@ function renderList() {
     b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span>';
     b.querySelector('.n').textContent = String(i + 1).padStart(2, '0');
     b.querySelector('.nm').textContent = c.name;
-    b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
+    const bk = blockAt(i, Date.now());
+    b.querySelector('.np').textContent = s ? (bk ? bk.name + ' · ' : '') + s.v.artist + ', ' + s.v.title : 'Off air';
     b.onclick = () => { closeMenu(); tune(i); };
     li.append(b); $('chlist').append(li);
   });
@@ -596,6 +621,8 @@ function ident(line, hold, im) {
   const el = $('ident');
   if (im && !el.classList.contains('im')) { const w = $('imWord'); el.classList.add('im'); w.innerHTML = w.innerHTML; }  // restart the letters
   if (!im) el.classList.remove('im');
+  const b = blockAt(cur, Date.now());
+  $('iNo').textContent = 'CH ' + (cur + 1) + (b ? ' · ' + b.name : '');
   $('iLine').textContent = line || CH[cur].tagline || '';
   el.classList.add('show');
   clearTimeout(identT);
@@ -603,9 +630,14 @@ function ident(line, hold, im) {
 }
 
 /* ── playback ── */
+let lastBlk = null, blkNew = '';
 function play() {
   over = false;
   slot = slotAt(cur); credits();
+  const b = blockAt(cur, Date.now());
+  blkNew = b && lastBlk !== null && b.name !== lastBlk ? 'Now: ' + b.name + ', ' + b.note : '';
+  lastBlk = b ? b.name : null;
+  if (blkNew && on) ident(blkNew);             // a new block just started: say so, like a station ident
   if (!slot || !ready) return;
   player.loadVideoById({ videoId: slot.v.id, startSeconds: Math.floor(slot.off) });
   showLower();
@@ -615,7 +647,7 @@ function tune(i) {
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
-  endGap(); theme(); if (on) ident(); play();
+  lastBlk = null; endGap(); theme(); if (on) ident(); play();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
   over = true;
@@ -626,7 +658,7 @@ function holdNext() {                          // video is over but its slot isn
 let gapT = 0, gapMax = 0, waiting = false;
 function gap(showing) {
   endGap(); waiting = true;
-  const line = () => slot ? 'Coming up: ' + slot.v.artist + ', ' + slot.v.title : '';
+  const line = () => blkNew || (slot ? 'Coming up: ' + slot.v.artist + ', ' + slot.v.title : '');
   if (showing) ident(line(), true, true);
   else gapT = setTimeout(() => { if (waiting) ident(line(), true, true); }, 600);
   gapMax = setTimeout(endGap, 15000);
