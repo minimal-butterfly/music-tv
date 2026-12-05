@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c0c0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>TBATV</title>
-<meta name="description" content="TBATV: music television, programmed by people. Taste beats algorithms.">
+<title>TBA - Taste Before Algorithm</title>
+<meta name="description" content="TBA - Taste Before Algorithm. Music television, programmed by people.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -38,8 +38,9 @@ body{isolation:isolate}
 .netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s;gap:18px}
 .nb-name{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .nb-name span{overflow:hidden;text-overflow:ellipsis}
-.nb-logo{width:22px;height:10px;flex:none}
-@media (max-width:520px){.nb-motto{display:none}}   /* small phones: logo and name only, so "Live from Berlin" fits */
+.nb-logo{width:33px;height:15px;flex:none}   /* 3 screen pixels per logo pixel */
+.menu-logo{width:33px;height:15px;display:block}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
 .live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
 .rec{width:9px;height:9px;border-radius:50%;background:#ff2a2a;box-shadow:0 0 0 2px color-mix(in srgb,#ff2a2a 30%,transparent);animation:rec 1.2s steps(1,end) infinite}
 @keyframes rec{50%{opacity:.15}}
@@ -75,7 +76,7 @@ body{isolation:isolate}
 .menu-btn:focus-visible{border-color:currentColor;background:var(--bg);gap:10px;padding-left:12px}
 .menu-btn:focus-visible .ml{max-width:6em;opacity:1}
 </style>
-<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar">TBATV<span class="nb-motto"> · Taste Beats Algorithms</span></span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
+<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -224,7 +225,7 @@ html.fs:not(.awake) .tv{cursor:none}
 <style>
 .splash{position:fixed;inset:0;z-index:30;background:#0c0c0c;color:#f3efe6;display:grid;place-items:center;align-content:center;gap:22px;padding:24px;text-align:center}
 .splash h1{margin:0;display:flex;align-items:center;justify-content:center;gap:.22em;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
-.splash h1 svg{width:1.27em;height:.69em;flex:none;margin-bottom:.03em}
+.splash h1 svg{width:clamp(176px,34vw,264px);height:auto;flex:none}   /* the logo is the title */
 .splash p{margin:0;max-width:34ch;opacity:.8}
 .power{width:112px;height:112px;border-radius:50%;border:3px solid #f3efe6;display:grid;place-items:center;transition:transform .15s,background .15s}
 .power:hover{background:#ff3b1f;border-color:#ff3b1f}
@@ -234,8 +235,8 @@ html.fs:not(.awake) .tv{cursor:none}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
-  <h1><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName">TBATV</span></h1>
-  <p>Taste beats algorithms. Music television, programmed by people.</p>
+  <h1><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
+  <p>Taste before algorithm. Music television, programmed by people.</p>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
   </button>
@@ -268,7 +269,7 @@ html.fs:not(.awake) .tv{cursor:none}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
   <header>
-    <strong id="sheetName">TBATV</strong>
+    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span></strong>
     <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
   <h2>Channels</h2>
@@ -331,13 +332,13 @@ function loadLineup() {                       // (re)build the playable lineup f
   CH.length = 0; CH.push(...(window.CHANNELS || []).filter(c => c.videos.length));   // empty channels stay hidden
 }
 loadLineup();
-const NAME = window.NETWORK_NAME || 'TBATV';
+const NAME = window.NETWORK_NAME || 'TBA';
 const $ = id => document.getElementById(id);
 const bad = new Set();            // videos that failed here (blocked / removed)
 let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false, over = false;
 
-document.title = NAME;
-{ const m = document.createElement('span'); m.className = 'nb-motto'; m.textContent = ' · ' + (window.NETWORK_MOTTO || 'Taste Beats Algorithms'); $('netbar').replaceChildren(NAME, m); }
+document.title = NAME + ' - ' + (window.NETWORK_MOTTO || 'Taste Before Algorithm');
+$('netbar').textContent = document.title;   // hidden: the top bar shows only the logo
 // "Live from Berlin": Berlin's time, written the way the viewer's own language and region write times
 // (14:05 in Germany, 2:05 PM in the US), with CET in winter and CEST in summer.
 function liveClock() {

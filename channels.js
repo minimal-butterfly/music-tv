@@ -5,8 +5,8 @@
 // dur = length in seconds. Unknown lengths fall back to DEFAULT_DUR until you run
 // menu -> "Measure all channels" once and save the result as durations.js.
 
-window.NETWORK_NAME = 'TBATV';
-window.NETWORK_MOTTO = 'Taste Beats Algorithms'; // shown in the top bar after the network name
+window.NETWORK_NAME = 'TBA';
+window.NETWORK_MOTTO = 'Taste Before Algorithm'; // the page title reads NAME - MOTTO
 window.COOLDOWN = 'auto';    // a video can't replay until this share of its channel's runtime has passed.
                              // 'auto' = worked out per channel so every artist can get its fair share; or a number like 0.75
 window.ARTIST_BALANCE = 0.5; // 0 = every artist equal, 1 = every video equal, 0.5 = in between

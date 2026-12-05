@@ -1,6 +1,6 @@
-# TBATV (prototype)
+# TBA (prototype)
 
-Taste beats algorithms.
+Taste before algorithm.
 
 Music television on a shared clock. Every channel runs on a fixed schedule, so everyone tuned in sees the same video at the same moment.
 
