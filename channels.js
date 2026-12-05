@@ -9410,6 +9410,69 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 2549,
     "pop": "Dungeon"
+   },
+   {
+    "id": "FrXCRcFSkpk",
+    "artist": "Machine Girl",
+    "title": "Ass2Mars",
+    "year": 2024,
+    "director": "Sandy Loaf"
+   },
+   {
+    "id": "4HolYenvF6w",
+    "artist": "Machine Girl",
+    "title": "Until I Die",
+    "year": 2024,
+    "director": "Bryan M. Ferguson"
+   },
+   {
+    "id": "NAytqCrMHv0",
+    "artist": "Machine Girl",
+    "title": "Motherfather",
+    "year": 2024,
+    "director": "John Lee"
+   },
+   {
+    "id": "ESZ_O0_anJU",
+    "artist": "Machine Girl",
+    "title": "Come On Baby, Scrape My Data",
+    "year": 2025
+   },
+   {
+    "id": "nh5TjC3ZIDg",
+    "artist": "Machine Girl",
+    "title": "Rabbit Season",
+    "year": 2025
+   },
+   {
+    "id": "R5tW_pjzRY8",
+    "artist": "Machine Girl",
+    "title": "Dread Architect (feat. Drumcorps)",
+    "year": 2025
+   },
+   {
+    "id": "dVsdh98eapI",
+    "artist": "Machine Girl",
+    "title": "Krystle (URL Cyber Palace Mix)",
+    "year": 2014
+   },
+   {
+    "id": "baYqvk5Db80",
+    "artist": "Machine Girl",
+    "title": "Ghost",
+    "year": 2014
+   },
+   {
+    "id": "Il_51tSLadg",
+    "artist": "Machine Girl",
+    "title": "Mchngrl vs Wlfgrl",
+    "year": 2017
+   },
+   {
+    "id": "NbkAdwgPCwo",
+    "artist": "Machine Girl",
+    "title": "Devil Speak",
+    "year": 2020
    }
   ]
  },
