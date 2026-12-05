@@ -70,7 +70,7 @@ body{isolation:isolate}
 <style>
 .stage{display:grid;place-items:center;min-height:0}
 .tv{position:relative;width:min(100%,calc((100dvh - 300px) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 2px var(--ink)}
-.tv iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.tv iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0}  /* clickable only where .hit leaves it uncovered (Skip ad corner) */
 .hit{position:absolute;inset:0;z-index:2;touch-action:none;cursor:pointer;
   /* leave YouTube's bottom-right corner uncovered, where its "Skip ad" button appears, so viewers can press it */
   clip-path:polygon(0 0,100% 0,100% 60%,66% 60%,66% 100%,0 100%)}
@@ -484,11 +484,13 @@ function onState(e) {
     }
   }
   if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) holdNext();
+  // a click in the uncovered corner can pause the video: it's TV, so carry on playing
+  if (e.data === YT.PlayerState.PAUSED && on && !over && !measuring) setTimeout(() => { try { if (!over && !measuring && player.getPlayerState() === YT.PlayerState.PAUSED) player.playVideo(); } catch (x) {} }, 800);
 }
 // A video that fails is skipped. But when several fail in a row, YouTube is almost always refusing this
 // browser for a while (too many requests), not the videos being broken: then don't write them off,
 // wait, and try again, instead of racing through the whole channel and making the block worse.
-let errRun = [], retryT = 0, backoff = 60;
+let errRun = [], retryT = 0, backoff = 60, measuring = false;
 function onErr(e) {
   if (!slot || retryT) return;
   const code = e && e.data;
@@ -733,7 +735,7 @@ $('aGo').onclick = async () => {
       '. Paste to Claude or save as durations.js next to index.html.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
       (failed.length ? '// Not measured this time (will be tried again next run): ' + failed.join(', ') + '\n' : '');
   };
-  try { player.pauseVideo(); } catch (e) {}
+  measuring = true; try { player.pauseVideo(); } catch (e) {}
   let streak = 0, stopped = false;
   for (let i = 0; i < ids.length; i++) {
     $('mStatus').textContent = 'Measuring ' + (i + 1) + ' of ' + ids.length + ' new (' + (total - ids.length) + ' already done)… Keep this tab in front. Progress is saved as you go.';
@@ -757,7 +759,7 @@ $('aGo').onclick = async () => {
   $('mStatus').textContent = stopped
     ? 'YouTube stopped answering after ' + n + ' measured. Progress is saved: wait about 15 minutes, then press the button again to continue.'
     : n + ' measured' + (failed.length ? ', ' + failed.length + ' would not play' : '') + '. Copy the result and paste it to Claude.';
-  try { play(); } catch (e) {}
+  measuring = false; try { play(); } catch (e) {}
 };
 }
 </script>
