@@ -309,6 +309,12 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
 .sheet p{margin:6px 0;font-size:15px;opacity:.85}
+#blkInfo{border:2px solid currentColor;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.45}
+#blkInfo b{font-size:18px}
+.blklist{list-style:none;margin:6px 0 0;padding:0;font-size:14px}
+.blklist li{display:grid;grid-template-columns:2em 1fr auto;gap:8px;padding:6px 0;border-bottom:1px solid currentColor;border-color:color-mix(in srgb,currentColor 25%,transparent)}
+.blklist li[aria-current="true"]{font-weight:700}
+.blklist .t{opacity:.7;white-space:nowrap}
 .sheet input,.sheet textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:10px;background:transparent;color:inherit;border:2px solid currentColor;border-radius:0}
 .sheet textarea{font-size:13px;font-family:ui-monospace,monospace;height:180px;margin-top:10px}
 #mStatus{font-size:14px;min-height:1.4em}
@@ -365,6 +371,10 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <div class="row" style="margin-top:10px"><button class="pill" id="mGo">Measure</button><button class="pill" id="mCopy">Copy result</button></div>
   <div id="mStatus"></div>
   <textarea id="mOut" readonly aria-label="Measured videos"></textarea>
+  <h2>Programming blocks</h2>
+  <p>Every hour each channel moves to the next block. A block leans towards part of the channel's own view ranking, split into quarters from most to least watched. Only you see this.</p>
+  <div id="blkInfo" aria-live="polite"></div>
+  <ol class="blklist" id="blkList"></ol>
   </div>
 </aside>
 <div id="probe"><div id="probeEl"></div></div>
@@ -443,10 +453,10 @@ function monthStart(now) {
    count as middle of the pack. Each channel starts one block further along, so changing channels lands in a different
    block. Set window.BLOCKS = [] to switch off. */
 const BLOCKS = window.BLOCKS ?? [
-  { name: 'Heavy Rotation', note: 'the most watched', tilt: [2, 1, 0, -0.5] },
-  { name: 'The Mix', note: 'a bit of everything', tilt: [0, 0, 0, 0] },
-  { name: 'Crate Digging', note: 'deeper cuts', tilt: [-1, 1.5, 1.5, 0] },
-  { name: 'The Deep End', note: 'the least watched', tilt: [-1, -0.5, 1, 2] },
+  { name: 'Heavy Rotation', note: 'the most watched', leans: 'towards the most-watched quarter', tilt: [2, 1, 0, -0.5] },
+  { name: 'The Mix', note: 'a bit of everything', leans: 'nowhere: every quarter evenly', tilt: [0, 0, 0, 0] },
+  { name: 'Crate Digging', note: 'deeper cuts', leans: 'towards the two middle quarters', tilt: [-1, 1.5, 1.5, 0] },
+  { name: 'The Deep End', note: 'the least watched', leans: 'towards the least-watched quarter', tilt: [-1, -0.5, 1, 2] },
 ];
 const BLOCK_MS = (window.BLOCK_MIN ?? 60) * 6e4;
 function blockAt(c, t) {
@@ -584,14 +594,13 @@ function theme() {
   chLabel();
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
   fit($('logo'), document.querySelector('.top').clientWidth - 8); fit($('iLogo'), innerWidth - 48);
-  $('iNo').textContent = 'CH ' + (cur + 1) + (blockAt(cur, Date.now()) ? ' · ' + blockAt(cur, Date.now()).name : '');
+  $('iNo').textContent = 'CH ' + (cur + 1);
   $('tag').textContent = c.tagline || '';
   renderList();
 }
-function chLabel() {                          // "CH 1 · Heavy Rotation" (+ curator)
-  const c = CH[cur], b = blockAt(cur, Date.now());
-  $('chno').textContent = 'CH ' + (cur + 1) + (b ? ' · ' + b.name : '') + (c.curator ? ' · picked by ' + c.curator : '');
-  $('chno').title = b ? b.name + ', ' + b.note + ', until ' + new Date(b.end).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }) : '';
+function chLabel() {                          // "CH 1" (+ curator). The programming block is shown in the admin tools only.
+  const c = CH[cur];
+  $('chno').textContent = 'CH ' + (cur + 1) + (c.curator ? ' · picked by ' + c.curator : '');
 }
 function credits() {
   chLabel();
@@ -614,8 +623,7 @@ function renderList() {
     b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span>';
     b.querySelector('.n').textContent = String(i + 1).padStart(2, '0');
     b.querySelector('.nm').textContent = c.name;
-    const bk = blockAt(i, Date.now());
-    b.querySelector('.np').textContent = s ? (bk ? bk.name + ' · ' : '') + s.v.artist + ', ' + s.v.title : 'Off air';
+    b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
     b.onclick = () => { closeMenu(); tune(i); };
     li.append(b); $('chlist').append(li);
   });
@@ -627,8 +635,7 @@ function ident(line, hold, im) {
   const el = $('ident');
   if (im && !el.classList.contains('im')) { const w = $('imWord'); el.classList.add('im'); w.innerHTML = w.innerHTML; }  // restart the letters
   if (!im) el.classList.remove('im');
-  const b = blockAt(cur, Date.now());
-  $('iNo').textContent = 'CH ' + (cur + 1) + (b ? ' · ' + b.name : '');
+  $('iNo').textContent = 'CH ' + (cur + 1);
   $('iLine').textContent = line || CH[cur].tagline || '';
   el.classList.add('show');
   clearTimeout(identT);
@@ -636,14 +643,9 @@ function ident(line, hold, im) {
 }
 
 /* ── playback ── */
-let lastBlk = null, blkNew = '';
 function play() {
   over = false;
-  slot = slotAt(cur); credits();
-  const b = blockAt(cur, Date.now());
-  blkNew = b && lastBlk !== null && b.name !== lastBlk ? 'Now: ' + b.name + ', ' + b.note : '';
-  lastBlk = b ? b.name : null;
-  if (blkNew && on) ident(blkNew);             // a new block just started: say so, like a station ident
+  slot = slotAt(cur); credits(); renderBlocks();
   if (!slot || !ready) return;
   player.loadVideoById({ videoId: slot.v.id, startSeconds: Math.floor(slot.off) });
   showLower();
@@ -653,7 +655,7 @@ function tune(i) {
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
-  lastBlk = null; endGap(); theme(); if (on) ident(); play();
+  endGap(); theme(); if (on) ident(); play();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
   over = true;
@@ -664,7 +666,7 @@ function holdNext() {                          // video is over but its slot isn
 let gapT = 0, gapMax = 0, waiting = false;
 function gap(showing) {
   endGap(); waiting = true;
-  const line = () => blkNew || (slot ? 'Coming up: ' + slot.v.artist + ', ' + slot.v.title : '');
+  const line = () => slot ? 'Coming up: ' + slot.v.artist + ', ' + slot.v.title : '';
   if (showing) ident(line(), true, true);
   else gapT = setTimeout(() => { if (waiting) ident(line(), true, true); }, 600);
   gapMax = setTimeout(endGap, 15000);
@@ -869,7 +871,29 @@ $('sug').addEventListener('submit', async e => {
     $('sStatus').textContent = 'Thank you. It will be checked before it goes on air.';
   } catch (err) { $('sStatus').textContent = "Couldn't send it right now. Try again later."; }
 });
-function openMenu() { renderList(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
+function renderBlocks() {                      // admin tools: what block each channel is in, and where the current video ranks
+  if ($('tools').hidden || !BLOCKS.length || !CH.length) return;
+  const now = Date.now(), hm = t => new Date(t).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' });
+  const b = blockAt(cur, now), nx = blockAt(cur, b.end), s = schedule(cur, now);
+  const QN = ['most-watched quarter (Q1)', 'second quarter (Q2)', 'third quarter (Q3)', 'least-watched quarter (Q4)'];
+  const info = $('blkInfo'); info.textContent = '';
+  const add = (tag, text) => { const e = document.createElement(tag); e.textContent = text; info.append(e); return e; };
+  add('b', CH[cur].name + ': ' + b.name); info.append(document.createElement('br'));
+  add('span', 'Leans ' + b.leans + ' of this channel, until ' + hm(b.end) + '. Next: ' + nx.name + '.');
+  if (slot && s) {
+    const q = s.quarter.get(slot.v.id); info.append(document.createElement('br'));
+    add('span', 'Playing now: ' + (q === undefined ? 'no view count yet' : QN[q] + ', ' + slot.v.views.toLocaleString('en') + ' views') + '.');
+  }
+  const ol = $('blkList'); ol.textContent = '';
+  CH.forEach((c, i) => {
+    const bi = blockAt(i, now), li = document.createElement('li');
+    li.setAttribute('aria-current', i === cur);
+    for (const [cl, tx] of [['', String(i + 1).padStart(2, '0')], ['', c.name + ': ' + bi.name], ['t', 'until ' + hm(bi.end)]]) { const sp = document.createElement('span'); if (cl) sp.className = cl; sp.textContent = tx; li.append(sp); }
+    ol.append(li);
+  });
+}
+setInterval(() => { if ($('sheet').classList.contains('open')) renderBlocks(); }, 30000);
+function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
 function toggleMute(quiet) {
