@@ -3825,6 +3825,255 @@ window.CHANNELS = [
     "dur": 379,
     "views": 21472088,
     "pop": "Mainstream"
+   },
+   {
+    "id": "9rxE0Mr_U8U",
+    "artist": "My Bloody Valentine",
+    "title": "Feed Me With Your Kiss",
+    "year": 1988,
+    "director": "Douglas Hart"
+   },
+   {
+    "id": "L3hYEwCmMhY",
+    "artist": "My Bloody Valentine",
+    "title": "You Made Me Realise",
+    "year": 1988,
+    "director": "Douglas Hart"
+   },
+   {
+    "id": "is-3lC00DeY",
+    "artist": "My Bloody Valentine",
+    "title": "All I Need",
+    "year": 1988,
+    "type": "Visualizer"
+   },
+   {
+    "id": "PpXZAmeQDqY",
+    "artist": "My Bloody Valentine",
+    "title": "To Here Knows When",
+    "year": 1990,
+    "director": "Angus Cameron"
+   },
+   {
+    "id": "Byf4fkE8x_Q",
+    "artist": "My Bloody Valentine",
+    "title": "Swallow",
+    "year": 1991,
+    "director": "Angus Cameron"
+   },
+   {
+    "id": "nwfCoKNI5hs",
+    "artist": "My Bloody Valentine",
+    "title": "Only Shallow",
+    "year": 1991,
+    "director": "Angus Cameron"
+   },
+   {
+    "id": "y2FQ3ih0MoE",
+    "artist": "My Bloody Valentine",
+    "title": "Only Tomorrow",
+    "year": 2013
+   },
+   {
+    "id": "UUc5y1NljXI",
+    "artist": "My Bloody Valentine",
+    "title": "Who Sees You",
+    "year": 2013
+   },
+   {
+    "id": "VJ0axgeNbWU",
+    "artist": "My Bloody Valentine",
+    "title": "If I Am",
+    "year": 2013
+   },
+   {
+    "id": "VpoOjoiYcWY",
+    "artist": "My Bloody Valentine",
+    "title": "New You",
+    "year": 2013
+   },
+   {
+    "id": "mbgWjujwvwo",
+    "artist": "Slowdive",
+    "title": "Shine",
+    "year": 1991
+   },
+   {
+    "id": "vBo1sN0Ovyo",
+    "artist": "Slowdive",
+    "title": "Catch The Breeze",
+    "year": 1991
+   },
+   {
+    "id": "jkM3M3zGcGE",
+    "artist": "Slowdive",
+    "title": "Alison",
+    "year": 1993
+   },
+   {
+    "id": "MKYY0IlTMw4",
+    "artist": "Slowdive",
+    "title": "When the Sun Hits",
+    "year": 1993
+   },
+   {
+    "id": "Ogn-mqe-nsU",
+    "artist": "Slowdive",
+    "title": "Machine Gun",
+    "year": 1993
+   },
+   {
+    "id": "NYsX51qP40o",
+    "artist": "Slowdive",
+    "title": "Dagger",
+    "year": 1993
+   },
+   {
+    "id": "ogCih4OavoY",
+    "artist": "Slowdive",
+    "title": "Star Roving",
+    "year": 2017,
+    "director": "Nathan David Smith",
+    "type": "Visualizer"
+   },
+   {
+    "id": "BxwAPBxc0lU",
+    "artist": "Slowdive",
+    "title": "Sugar for the Pill",
+    "year": 2017
+   },
+   {
+    "id": "_kB2ot1PWy8",
+    "artist": "Slowdive",
+    "title": "Don't Know Why",
+    "year": 2017,
+    "director": "Grant Singer"
+   },
+   {
+    "id": "G9RpHfPyEx8",
+    "artist": "Slowdive",
+    "title": "kisses",
+    "year": 2023
+   },
+   {
+    "id": "0qanF-91aJo",
+    "artist": "Black Sabbath",
+    "title": "Paranoid",
+    "year": 1970
+   },
+   {
+    "id": "bc5Nk1DXyEY",
+    "artist": "Black Sabbath",
+    "title": "War Pigs",
+    "year": 1970
+   },
+   {
+    "id": "F01UTYg79KY",
+    "artist": "Black Sabbath",
+    "title": "Iron Man",
+    "year": 1970
+   },
+   {
+    "id": "bm2N2nHqITY",
+    "artist": "Black Sabbath",
+    "title": "Planet Caravan",
+    "year": 1970
+   },
+   {
+    "id": "rR1nZLeQl1A",
+    "artist": "Black Sabbath",
+    "title": "Children of the Grave",
+    "year": 1971
+   },
+   {
+    "id": "8eleGPkE9Gk",
+    "artist": "Black Sabbath",
+    "title": "Sweet Leaf",
+    "year": 1971
+   },
+   {
+    "id": "ESE0ohvyOmA",
+    "artist": "Black Sabbath",
+    "title": "Changes",
+    "year": 1972
+   },
+   {
+    "id": "mfTpjrzas5E",
+    "artist": "Black Sabbath",
+    "title": "Sabbath Bloody Sabbath",
+    "year": 1973
+   },
+   {
+    "id": "8pXLQF7Tdkc",
+    "artist": "Black Sabbath",
+    "title": "Neon Knights",
+    "year": 1980
+   },
+   {
+    "id": "R8VFpGhP0JU",
+    "artist": "Black Sabbath",
+    "title": "Die Young",
+    "year": 1980
+   },
+   {
+    "id": "hnLwHOVXkWE",
+    "artist": "Queens of the Stone Age",
+    "title": "Monsters In The Parasol",
+    "year": 2000
+   },
+   {
+    "id": "s88r_q7oufE",
+    "artist": "Queens of the Stone Age",
+    "title": "No One Knows",
+    "year": 2002
+   },
+   {
+    "id": "DcHKOC64KnE",
+    "artist": "Queens of the Stone Age",
+    "title": "Go With The Flow",
+    "year": 2003
+   },
+   {
+    "id": "g5GrSPUAj4E",
+    "artist": "Queens of the Stone Age",
+    "title": "First It Giveth",
+    "year": 2003
+   },
+   {
+    "id": "hGRqnNEOpe0",
+    "artist": "Queens of the Stone Age",
+    "title": "Little Sister",
+    "year": 2005
+   },
+   {
+    "id": "69e8oa85F3g",
+    "artist": "Queens of the Stone Age",
+    "title": "In My Head",
+    "year": 2005
+   },
+   {
+    "id": "0wTxqHbJOzg",
+    "artist": "Queens of the Stone Age",
+    "title": "Make It Wit Chu",
+    "year": 2007
+   },
+   {
+    "id": "BgVfjXA_QY0",
+    "artist": "Queens of the Stone Age",
+    "title": "3's & 7's",
+    "year": 2007
+   },
+   {
+    "id": "3lw6MZBmY-U",
+    "artist": "Queens of the Stone Age",
+    "title": "The Way You Used To Do",
+    "year": 2017
+   },
+   {
+    "id": "oHDaKtx6bGY",
+    "artist": "Queens of the Stone Age",
+    "title": "Sick, Sick, Sick",
+    "year": 2007
    }
   ]
  },
