@@ -1422,16 +1422,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "asm1cdhoTeM",
-    "artist": "Janet Jackson",
-    "title": "The Best Things in Life Are Free (with Luther Vandross)",
-    "year": 1992,
-    "director": "Paris Barclay",
-    "dur": 169,
-    "views": 206997,
-    "pop": "Underground"
-   },
-   {
     "id": "2b_KfAGiglc",
     "artist": "Janet Jackson",
     "title": "That's the Way Love Goes",
@@ -2872,6 +2862,71 @@ window.CHANNELS = [
     "artist": "Tori Amos",
     "title": "Caught a Lite Sneeze",
     "year": 1996
+   },
+   {
+    "id": "pwnefUaKCbc",
+    "artist": "Janelle Monáe",
+    "title": "Tightrope (feat. Big Boi)",
+    "year": 2010
+   },
+   {
+    "id": "lqmORiHNtN4",
+    "artist": "Janelle Monáe",
+    "title": "Cold War",
+    "year": 2010
+   },
+   {
+    "id": "tEddixS-UoU",
+    "artist": "Janelle Monáe",
+    "title": "Q.U.E.E.N. (feat. Erykah Badu)",
+    "year": 2013,
+    "director": "Alan Ferguson"
+   },
+   {
+    "id": "LPFgBCUBMYk",
+    "artist": "Janelle Monáe",
+    "title": "Electric Lady",
+    "year": 2013,
+    "director": "Alan Ferguson"
+   },
+   {
+    "id": "tGRzz0oqgUE",
+    "artist": "Janelle Monáe",
+    "title": "Make Me Feel",
+    "year": 2018,
+    "director": "Alan Ferguson"
+   },
+   {
+    "id": "mTjQq5rMlEY",
+    "artist": "Janelle Monáe",
+    "title": "Django Jane",
+    "year": 2018
+   },
+   {
+    "id": "PaYvlVR_BEc",
+    "artist": "Janelle Monáe",
+    "title": "PYNK",
+    "year": 2018
+   },
+   {
+    "id": "uovntV3ZMDc",
+    "artist": "Janelle Monáe",
+    "title": "I Like That",
+    "year": 2018
+   },
+   {
+    "id": "Y7S6wLP_vsY",
+    "artist": "Janelle Monáe",
+    "title": "Lipstick Lover",
+    "year": 2023,
+    "director": "Janelle Monáe"
+   },
+   {
+    "id": "hfwRjf675Ak",
+    "artist": "Janelle Monáe",
+    "title": "Water Slide",
+    "year": 2023,
+    "director": "Janelle Monáe"
    }
   ]
  },
