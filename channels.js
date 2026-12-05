@@ -1271,6 +1271,14 @@ window.CHANNELS = [
     "pop": "Underground"
    },
    {
+    "id": "bF3F0jRm4wg",
+    "artist": "Madonna",
+    "title": "I Rise",
+    "year": 2019,
+    "director": "Peter Matkiwsky",
+    "type": "Visualizer"
+   },
+   {
     "id": "nU2eApGw_TU",
     "artist": "Madonna",
     "title": "Batuka",
@@ -1451,6 +1459,14 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
+    "id": "P79WpmeqZfc",
+    "artist": "Janet Jackson",
+    "title": "Because of Love",
+    "year": 1994,
+    "director": "Beth McCarthy-Miller",
+    "type": "Visualizer"
+   },
+   {
     "id": "rrQrxtT3WfQ",
     "artist": "Janet Jackson",
     "title": "Any Time, Any Place",
@@ -1558,6 +1574,13 @@ window.CHANNELS = [
     "dur": 261,
     "views": 4309,
     "pop": "Dungeon"
+   },
+   {
+    "id": "ZGo4WebNIjM",
+    "artist": "Janet Jackson",
+    "title": "Doesn't Really Matter",
+    "year": 2000,
+    "director": "Joseph Kahn"
    },
    {
     "id": "J551f-TyqjY",
@@ -2230,6 +2253,11 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
+    "id": "tZ7_ufLazwM",
+    "artist": "Curve",
+    "title": "Horror Head"
+   },
+   {
     "id": "IZ3i80B0qKg",
     "artist": "Kim Gordon",
     "title": "BYE BYE",
@@ -2491,6 +2519,13 @@ window.CHANNELS = [
     "dur": 249,
     "views": 11897247,
     "pop": "Mainstream"
+   },
+   {
+    "id": "_7IZxXMc_cc",
+    "artist": "A Perfect Circle",
+    "title": "Imagine",
+    "year": 2004,
+    "type": "Visualizer"
    },
    {
     "id": "vFw9fHN6Bhc",
@@ -5057,6 +5092,13 @@ window.CHANNELS = [
   },
   "videos": [
    {
+    "id": "VEaVhHxDIzY",
+    "artist": "Jeff Mills",
+    "title": "The Bells",
+    "year": 2017,
+    "type": "Visualizer"
+   },
+   {
     "id": "BxswjGQvqX8",
     "artist": "Paula Temple",
     "title": "Hybrid live set, Dour 2016",
@@ -5417,6 +5459,13 @@ window.CHANNELS = [
     "dur": 219,
     "views": 345772,
     "pop": "Underground"
+   },
+   {
+    "id": "68d8GRgiec4",
+    "artist": "Kraftwerk",
+    "title": "The Robots",
+    "year": 1978,
+    "type": "Visualizer"
    },
    {
     "id": "Bh9I5k8NeeE",
@@ -5860,6 +5909,13 @@ window.CHANNELS = [
     "pop": "Dungeon"
    },
    {
+    "id": "bIieWn42beY",
+    "artist": "Yellow Magic Orchestra",
+    "title": "Behind the Mask (Live at the Greek Theatre, 1979)",
+    "year": 1979,
+    "type": "Live performance"
+   },
+   {
     "id": "YkTyQ0kgmzs",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Renegades of Funk",
@@ -5877,6 +5933,13 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 4586,
     "pop": "Dungeon"
+   },
+   {
+    "id": "bPgbINQMKOM",
+    "artist": "Egyptian Lover",
+    "title": "Freak-A-Holic",
+    "year": 1986,
+    "type": "Visualizer"
    },
    {
     "id": "yfeVYNEFzOY",
@@ -6102,6 +6165,12 @@ window.CHANNELS = [
     "type": "Live set",
     "views": 204198,
     "pop": "Underground"
+   },
+   {
+    "id": "VikpaKuk4hI",
+    "artist": "I-F",
+    "title": "Secret Desire (Vox)",
+    "type": "Visualizer"
    },
    {
     "id": "3lQ1I0eceBo",
@@ -6975,6 +7044,13 @@ window.CHANNELS = [
     "dur": 256,
     "views": 1285160,
     "pop": "Indie"
+   },
+   {
+    "id": "vMdIxPnM5hA",
+    "artist": "Björk",
+    "title": "Play Dead",
+    "year": 1993,
+    "director": "Danny Cannon"
    },
    {
     "id": "EpLL4AiojFI",
