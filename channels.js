@@ -38,7 +38,9 @@ window.CHANNELS = [
     "title": "Like a Prayer",
     "year": 1989,
     "director": "Mary Lambert",
-    "dur": 339
+    "dur": 338,
+    "views": 437567503,
+    "pop": "Mainstream"
    },
    {
     "id": "wp43OdtAAkM",
@@ -46,7 +48,9 @@ window.CHANNELS = [
     "title": "Running Up That Hill",
     "year": 1985,
     "director": "David Garfath",
-    "dur": 300
+    "dur": 296,
+    "views": 445356260,
+    "pop": "Mainstream"
    },
    {
     "id": "4nTl4Rmf6AI",
@@ -54,14 +58,18 @@ window.CHANNELS = [
     "title": "Supermodel (You Better Work)",
     "year": 1993,
     "director": "Randy Barbato",
-    "dur": 249
+    "dur": 249,
+    "views": 9194201,
+    "pop": "Indie"
    },
    {
     "id": "mhHrrVlshQ8",
     "artist": "MARINA",
     "title": "Electra Heart",
     "year": 2012,
-    "dur": 204
+    "dur": 205,
+    "views": 9312453,
+    "pop": "Indie"
    },
    {
     "id": "0W-N1DqpmiM",
@@ -69,186 +77,246 @@ window.CHANNELS = [
     "title": "DANCE...",
     "year": 2026,
     "director": "Slayyyter",
-    "dur": 288
+    "dur": 288,
+    "views": 18402868,
+    "pop": "Mainstream"
    },
    {
     "id": "zxs0N9_94Zs",
     "artist": "ADÉLA",
     "title": "KGB",
     "year": 2026,
-    "dur": 215
+    "dur": 216,
+    "views": 13359448,
+    "pop": "Mainstream"
    },
    {
     "id": "3cV6pnvCVM4",
     "artist": "Peaches",
     "title": "Fuck the Pain Away",
     "year": 2000,
-    "dur": 249,
-    "type": "Live performance"
+    "dur": 250,
+    "type": "Live performance",
+    "views": 5000224,
+    "pop": "Indie"
    },
    {
     "id": "dGR65RWwzg8",
     "artist": "Avril Lavigne",
     "title": "I'm With You",
     "year": 2002,
-    "dur": 225
+    "dur": 225,
+    "views": 339837597,
+    "pop": "Mainstream"
    },
    {
     "id": "KKSz4NE6PwY",
     "artist": "Aaliyah",
     "title": "One in a Million",
     "year": 1996,
-    "dur": 305
+    "dur": 305,
+    "views": 41400534,
+    "pop": "Mainstream"
    },
    {
     "id": "WJW-VvmRKsE",
     "artist": "Charli xcx",
     "title": "360",
-    "dur": 264
+    "dur": 265,
+    "views": 43600654,
+    "pop": "Mainstream"
    },
    {
     "id": "l227G1KSWks",
     "artist": "Kelela",
     "title": "Frontline",
-    "dur": 341
+    "dur": 342,
+    "views": 2366571,
+    "pop": "Indie"
    },
    {
     "id": "4zEQJrggKgk",
     "artist": "Caroline Polachek",
     "title": "Billions",
-    "dur": 295
+    "dur": 296,
+    "views": 2682462,
+    "pop": "Indie"
    },
    {
     "id": "VIKQBN6mckQ",
     "artist": "Rochelle Jordan",
     "title": "Doing It Too",
-    "dur": 203
+    "dur": 203,
+    "views": 609649,
+    "pop": "Underground"
    },
    {
     "id": "OAwaNWGLM0c",
     "artist": "Janet Jackson",
     "title": "Rhythm Nation",
-    "dur": 266
+    "dur": 267,
+    "views": 39805091,
+    "pop": "Mainstream"
    },
    {
     "id": "f5qICl3Fr3w",
     "artist": "Gwen Stefani",
     "title": "What You Waiting For?",
-    "dur": 319
+    "dur": 319,
+    "views": 88742998,
+    "pop": "Mainstream"
    },
    {
     "id": "Mzybwwf2HoQ",
     "artist": "Britney Spears",
     "title": "I'm A Slave 4 U",
-    "dur": 203
+    "dur": 204,
+    "views": 234972292,
+    "pop": "Mainstream"
    },
    {
     "id": "hsm4poTWjMs",
     "artist": "Cardi B",
     "title": "WAP (feat. Megan Thee Stallion)",
-    "dur": 252
+    "dur": 253,
+    "views": 595588579,
+    "pop": "Mainstream"
    },
    {
     "id": "loB0kmz_0MM",
     "artist": "Björk",
     "title": "Jóga",
-    "dur": 194
+    "dur": 194,
+    "views": 6129739,
+    "pop": "Indie"
    },
    {
     "id": "wZ2njttY3BA",
     "artist": "FKA twigs",
     "title": "Striptease",
-    "dur": 327
+    "dur": 328,
+    "views": 5759347,
+    "pop": "Indie"
    },
    {
     "id": "UmPgMc3R8zg",
     "artist": "Stevie Nicks",
     "title": "Edge of Seventeen",
-    "dur": 513
+    "dur": 514,
+    "views": 83185864,
+    "pop": "Mainstream"
    },
    {
     "id": "Zh4t2TaeA38",
     "artist": "Tinashe",
     "title": "Melatonin",
-    "dur": 229
+    "dur": 230,
+    "views": 3792031,
+    "pop": "Indie"
    },
    {
     "id": "pHCdS7O248g",
     "artist": "Blondie",
     "title": "Rapture",
-    "dur": 297
+    "dur": 298,
+    "views": 39710921,
+    "pop": "Mainstream"
    },
    {
     "id": "PVGVoT339-c",
     "artist": "Kelela",
     "title": "the bridge (feat. PinkPantheress)",
-    "dur": 273
+    "dur": 274,
+    "views": 1443022,
+    "pop": "Indie"
    },
    {
     "id": "9yEjT_pIkhU",
     "artist": "Bat For Lashes",
     "title": "Daniel",
-    "dur": 226
+    "dur": 226,
+    "views": 2726956,
+    "pop": "Indie"
    },
    {
     "id": "CcNo07Xp8aQ",
     "artist": "Robyn",
     "title": "Dancing On My Own",
-    "dur": 247
+    "dur": 247,
+    "views": 106569905,
+    "pop": "Mainstream"
    },
    {
     "id": "_KztNIg4cvE",
     "artist": "Crystal Waters",
     "title": "Gypsy Woman (She's Homeless)",
-    "dur": 225
+    "dur": 225,
+    "views": 187244714,
+    "pop": "Mainstream"
    },
    {
     "id": "hxgcz_6GKX0",
     "artist": "Caroline Polachek",
     "title": "Welcome To My Island",
-    "dur": 236
+    "dur": 237,
+    "views": 4823639,
+    "pop": "Indie"
    },
    {
     "id": "w_HA5Czhtx4",
     "artist": "Tori Amos",
     "title": "Cornflake Girl",
-    "dur": 235
+    "dur": 236,
+    "views": 10702993,
+    "pop": "Mainstream"
    },
    {
     "id": "Omrp4QR_Rpo",
     "artist": "Kylie Minogue",
     "title": "Slow",
-    "dur": 241
+    "dur": 242,
+    "views": 22647164,
+    "pop": "Mainstream"
    },
    {
     "id": "63vqob-MljQ",
     "artist": "Kylie Minogue",
     "title": "Come Into My World",
-    "dur": 255
+    "dur": 255,
+    "views": 46810489,
+    "pop": "Mainstream"
    },
    {
     "id": "GEPVHz-VC54",
     "artist": "Marion",
     "title": "I Go To Sleep",
-    "dur": 155
+    "dur": 155,
+    "views": 284876,
+    "pop": "Underground"
    },
    {
     "id": "NbxqtbqyoRk",
     "artist": "Fiona Apple",
     "title": "Fast As You Can",
-    "dur": 236
+    "dur": 236,
+    "views": 10770460,
+    "pop": "Mainstream"
    },
    {
     "id": "8mGBaXPlri8",
     "artist": "t.A.T.u.",
     "title": "All The Things She Said",
-    "dur": 227
+    "dur": 227,
+    "views": 566909288,
+    "pop": "Mainstream"
    },
    {
     "id": "TGwZ7MNtBFU",
     "artist": "Gwen Stefani",
     "title": "Cool",
-    "dur": 247
+    "dur": 248,
+    "views": 216646846,
+    "pop": "Mainstream"
    },
    {
     "id": "nAerTAjLpF0",
@@ -256,21 +324,27 @@ window.CHANNELS = [
     "title": "Slave to the Rhythm",
     "year": 1985,
     "director": "Jean-Paul Goude",
-    "dur": 289
+    "dur": 290,
+    "views": 277047,
+    "pop": "Underground"
    },
    {
     "id": "ysIl0qMK1ps",
     "artist": "Róisín Murphy",
     "title": "Overpowered",
     "year": 2007,
-    "dur": 236
+    "dur": 237,
+    "views": 4466180,
+    "pop": "Indie"
    },
    {
     "id": "qeMFqkcPYcg",
     "artist": "Eurythmics",
     "title": "Sweet Dreams (Are Made of This)",
     "year": 1983,
-    "dur": 215
+    "dur": 215,
+    "views": 1248734440,
+    "pop": "Mainstream"
    },
    {
     "id": "JtH68PJIQLE",
@@ -278,14 +352,18 @@ window.CHANNELS = [
     "title": "Oblivion",
     "year": 2012,
     "director": "Emily Kai Bock & Claire Boucher",
-    "dur": 252
+    "dur": 252,
+    "views": 117303735,
+    "pop": "Mainstream"
    },
    {
     "id": "kEmWsCJzIs4",
     "artist": "Shygirl",
     "title": "Firefly",
     "year": 2022,
-    "dur": 206
+    "dur": 164,
+    "views": 878695,
+    "pop": "Underground"
    },
    {
     "id": "4TYv2PhG89A",
@@ -293,14 +371,18 @@ window.CHANNELS = [
     "title": "Smooth Operator",
     "year": 1984,
     "director": "Julien Temple",
-    "dur": 258
+    "dur": 258,
+    "views": 250606245,
+    "pop": "Mainstream"
    },
    {
     "id": "i3Jv9fNPjgk",
     "artist": "Azealia Banks",
     "title": "'212",
     "year": 2011,
-    "dur": 206
+    "dur": 206,
+    "views": 262887686,
+    "pop": "Mainstream"
    },
    {
     "id": "FPoKiGQzbSQ",
@@ -308,7 +390,9 @@ window.CHANNELS = [
     "title": "Get Ur Freak On",
     "year": 2001,
     "director": "Dave Meyers",
-    "dur": 245
+    "dur": 245,
+    "views": 100441689,
+    "pop": "Mainstream"
    },
    {
     "id": "HG7I4oniOyA",
@@ -316,14 +400,18 @@ window.CHANNELS = [
     "title": "Why",
     "year": 1992,
     "director": "Sophie Muller",
-    "dur": 293
+    "dur": 293,
+    "views": 118228899,
+    "pop": "Mainstream"
    },
    {
     "id": "Rht7rBHuXW8",
     "artist": "ROSALÍA",
     "title": "Malamente",
     "year": 2018,
-    "dur": 168
+    "dur": 169,
+    "views": 171565159,
+    "pop": "Mainstream"
    },
    {
     "id": "4Rg3sAb8Id8",
@@ -331,57 +419,73 @@ window.CHANNELS = [
     "title": "Dirrty (feat. Redman)",
     "year": 2002,
     "director": "David LaChapelle",
-    "dur": 283
+    "dur": 283,
+    "views": 230724849,
+    "pop": "Mainstream"
    },
    {
     "id": "CsJi7OQBJYA",
     "artist": "Shygirl",
     "title": "Coochie (a bedtime story)",
     "year": 2022,
-    "dur": 203
+    "dur": 203,
+    "views": 1362246,
+    "pop": "Indie"
    },
    {
     "id": "w24EE2ns2UM",
     "artist": "Tinashe",
     "title": "Crash Out",
     "year": 2026,
-    "dur": 199
+    "dur": 200,
+    "views": 2486665,
+    "pop": "Indie"
    },
    {
     "id": "ICGSngMW_18",
     "artist": "Tinashe",
     "title": "Nobody Wanna Dance Anymore",
     "year": 2026,
-    "dur": 189,
-    "type": "Visualizer"
+    "dur": 141,
+    "type": "Visualizer",
+    "views": 589209,
+    "pop": "Underground"
    },
    {
     "id": "2D-UTGXnTdc",
     "artist": "Ayesha Erotica & Mo Beats",
     "title": "Yummy (Righteous Remix)",
-    "dur": 193,
-    "type": "Visualizer"
+    "dur": 194,
+    "type": "Visualizer",
+    "views": 27739111,
+    "pop": "Mainstream"
    },
    {
     "id": "6E-_ArdP4uM",
     "artist": "CupcakKe",
     "title": "UFO",
     "year": 2025,
-    "dur": 163
+    "dur": 163,
+    "views": 1422427,
+    "pop": "Indie"
    },
    {
     "id": "-GY9DWIfpwc",
     "artist": "Moloko",
     "title": "The Time Is Now",
     "year": 2000,
-    "dur": 269
+    "dur": 269,
+    "views": 39325848,
+    "pop": "Mainstream"
    },
    {
     "id": "3sB4Iv_tM7U",
     "artist": "ADÉLA",
     "title": "Nicole Kidman",
     "year": 2026,
-    "dur": 221
+    "dur": 222,
+    "views": 70892292,
+    "pop": "Mainstream"
    },
    {
     "id": "CS_jXiUmHLk",
@@ -389,28 +493,36 @@ window.CHANNELS = [
     "title": "Velvet Rope",
     "year": 1997,
     "dur": 296,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 17273,
+    "pop": "Dungeon"
    },
    {
     "id": "uznTHSEgx4U",
     "artist": "Janet Jackson",
     "title": "Got 'Til It's Gone (feat. Q-Tip & Joni Mitchell)",
     "year": 1997,
-    "dur": 251
+    "dur": 251,
+    "views": 16813093,
+    "pop": "Mainstream"
    },
    {
     "id": "Q-gu1KETjVY",
     "artist": "Janet Jackson",
     "title": "The Pleasure Principle",
     "year": 1987,
-    "dur": 312
+    "dur": 313,
+    "views": 31789740,
+    "pop": "Mainstream"
    },
    {
     "id": "ujnq2v6R02U",
     "artist": "Janet Jackson",
     "title": "Nasty",
     "year": 1986,
-    "dur": 270
+    "dur": 270,
+    "views": 6215490,
+    "pop": "Indie"
    },
    {
     "id": "XS088Opj9o0",
@@ -418,7 +530,9 @@ window.CHANNELS = [
     "title": "Frozen",
     "year": 1998,
     "director": "Chris Cunningham",
-    "dur": 329
+    "dur": 329,
+    "views": 318694283,
+    "pop": "Mainstream"
    },
    {
     "id": "EDwb9jOVRtU",
@@ -426,7 +540,9 @@ window.CHANNELS = [
     "title": "Hung Up",
     "year": 2005,
     "director": "Johan Renck",
-    "dur": 334
+    "dur": 334,
+    "views": 611150943,
+    "pop": "Mainstream"
    },
    {
     "id": "D3zkX-Am4o4",
@@ -434,21 +550,27 @@ window.CHANNELS = [
     "title": "Danceteria",
     "year": 2026,
     "dur": 237,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 6883054,
+    "pop": "Indie"
    },
    {
     "id": "hKW5SWt9N0I",
     "artist": "Slayyyter",
     "title": "James Dean",
     "year": 2023,
-    "dur": 148
+    "dur": 149,
+    "views": 13384,
+    "pop": "Dungeon"
    },
    {
     "id": "pyr-sdFxd2M",
     "artist": "Ayesha Erotica & Slayyyter",
     "title": "BFF",
     "year": 2018,
-    "dur": 191
+    "dur": 191,
+    "views": 5296,
+    "pop": "Dungeon"
    },
    {
     "id": "cOqr_x_9fMc",
@@ -456,7 +578,9 @@ window.CHANNELS = [
     "title": "Everybody",
     "year": 1982,
     "director": "Ed Steinberg",
-    "dur": 359
+    "dur": 360,
+    "views": 10951872,
+    "pop": "Mainstream"
    },
    {
     "id": "pufec0Hps00",
@@ -464,7 +588,9 @@ window.CHANNELS = [
     "title": "Burning Up",
     "year": 1983,
     "director": "Steve Barron",
-    "dur": 220
+    "dur": 221,
+    "views": 10596880,
+    "pop": "Mainstream"
    },
    {
     "id": "ThHz9wlBeLU",
@@ -472,7 +598,9 @@ window.CHANNELS = [
     "title": "Lucky Star",
     "year": 1984,
     "director": "Arthur Pierson",
-    "dur": 242
+    "dur": 243,
+    "views": 37499030,
+    "pop": "Mainstream"
    },
    {
     "id": "rSaC-YbSDpo",
@@ -480,7 +608,9 @@ window.CHANNELS = [
     "title": "Borderline",
     "year": 1984,
     "director": "Mary Lambert",
-    "dur": 241
+    "dur": 242,
+    "views": 77683614,
+    "pop": "Mainstream"
    },
    {
     "id": "s__rX_WL100",
@@ -488,7 +618,9 @@ window.CHANNELS = [
     "title": "Like a Virgin",
     "year": 1984,
     "director": "Mary Lambert",
-    "dur": 230
+    "dur": 230,
+    "views": 141516116,
+    "pop": "Mainstream"
    },
    {
     "id": "6p-lDYPR2P8",
@@ -496,7 +628,9 @@ window.CHANNELS = [
     "title": "Material Girl",
     "year": 1985,
     "director": "Mary Lambert",
-    "dur": 285
+    "dur": 286,
+    "views": 237129094,
+    "pop": "Mainstream"
    },
    {
     "id": "DHutZXREZ0E",
@@ -504,7 +638,9 @@ window.CHANNELS = [
     "title": "Crazy for You",
     "year": 1985,
     "director": "Harold Becker",
-    "dur": 238
+    "dur": 239,
+    "views": 105400886,
+    "pop": "Mainstream"
    },
    {
     "id": "52iW3lcpK5M",
@@ -512,7 +648,9 @@ window.CHANNELS = [
     "title": "Into the Groove",
     "year": 1985,
     "director": "Susan Seidelman",
-    "dur": 231
+    "dur": 232,
+    "views": 112833913,
+    "pop": "Mainstream"
    },
    {
     "id": "mWtpd8mS5jw",
@@ -520,7 +658,9 @@ window.CHANNELS = [
     "title": "Dress You Up",
     "year": 1985,
     "director": "Daniel Kleinman",
-    "dur": 282
+    "dur": 283,
+    "views": 63469722,
+    "pop": "Mainstream"
    },
    {
     "id": "IzAO9A9GjgI",
@@ -528,7 +668,9 @@ window.CHANNELS = [
     "title": "Live to Tell",
     "year": 1986,
     "director": "James Foley",
-    "dur": 275
+    "dur": 275,
+    "views": 157018708,
+    "pop": "Mainstream"
    },
    {
     "id": "G333Is7VPOg",
@@ -536,7 +678,9 @@ window.CHANNELS = [
     "title": "Papa Don't Preach",
     "year": 1986,
     "director": "James Foley",
-    "dur": 318
+    "dur": 318,
+    "views": 274268313,
+    "pop": "Mainstream"
    },
    {
     "id": "snsTmi9N9Gs",
@@ -544,7 +688,9 @@ window.CHANNELS = [
     "title": "Open Your Heart",
     "year": 1986,
     "director": "Jean-Baptiste Mondino",
-    "dur": 272
+    "dur": 272,
+    "views": 62513648,
+    "pop": "Mainstream"
    },
    {
     "id": "hprvTQTLdrc",
@@ -552,7 +698,9 @@ window.CHANNELS = [
     "title": "Express Yourself",
     "year": 1989,
     "director": "David Fincher",
-    "dur": 300
+    "dur": 300,
+    "views": 7679,
+    "pop": "Dungeon"
    },
    {
     "id": "vSycbDch2Es",
@@ -560,7 +708,9 @@ window.CHANNELS = [
     "title": "Dear Jessie",
     "year": 1989,
     "director": "Derek Hayes",
-    "dur": 266
+    "dur": 267,
+    "views": 1355,
+    "pop": "Dungeon"
    },
    {
     "id": "GuJQSAiODqI",
@@ -568,14 +718,18 @@ window.CHANNELS = [
     "title": "Vogue",
     "year": 1990,
     "director": "David Fincher",
-    "dur": 293
+    "dur": 294,
+    "views": 181750647,
+    "pop": "Mainstream"
    },
    {
     "id": "KaOftMiyDp0",
     "artist": "Madonna",
     "title": "Holiday",
     "year": 1983,
-    "dur": 224
+    "dur": 224,
+    "views": 17901,
+    "pop": "Dungeon"
    },
    {
     "id": "ypokLDY_j6M",
@@ -583,7 +737,9 @@ window.CHANNELS = [
     "title": "Gambler",
     "year": 1985,
     "director": "Harold Becker",
-    "dur": 225
+    "dur": 225,
+    "views": 3204648,
+    "pop": "Indie"
    },
    {
     "id": "P51LunEV3Sk",
@@ -591,7 +747,9 @@ window.CHANNELS = [
     "title": "True Blue",
     "year": 1986,
     "director": "James Foley",
-    "dur": 242
+    "dur": 243,
+    "views": 79491581,
+    "pop": "Mainstream"
    },
    {
     "id": "zpzdgmqIHOQ",
@@ -599,7 +757,9 @@ window.CHANNELS = [
     "title": "La Isla Bonita",
     "year": 1987,
     "director": "Mary Lambert",
-    "dur": 241
+    "dur": 242,
+    "views": 1229629927,
+    "pop": "Mainstream"
    },
    {
     "id": "r0qDBYiOBrc",
@@ -607,7 +767,9 @@ window.CHANNELS = [
     "title": "Who's That Girl",
     "year": 1987,
     "director": "Peter Rosenthal",
-    "dur": 225
+    "dur": 225,
+    "views": 32979890,
+    "pop": "Mainstream"
    },
    {
     "id": "8q2WS6ahCnY",
@@ -615,7 +777,9 @@ window.CHANNELS = [
     "title": "Cherish",
     "year": 1989,
     "director": "Herb Ritts",
-    "dur": 278
+    "dur": 279,
+    "views": 33532079,
+    "pop": "Mainstream"
    },
    {
     "id": "qvVvN0QvzTk",
@@ -623,7 +787,9 @@ window.CHANNELS = [
     "title": "Oh Father",
     "year": 1989,
     "director": "David Fincher",
-    "dur": 293
+    "dur": 294,
+    "views": 12463294,
+    "pop": "Mainstream"
    },
    {
     "id": "Np_Y740aReI",
@@ -631,7 +797,9 @@ window.CHANNELS = [
     "title": "Justify My Love",
     "year": 1990,
     "director": "Jean-Baptiste Mondino",
-    "dur": 299
+    "dur": 299,
+    "views": 40255549,
+    "pop": "Mainstream"
    },
    {
     "id": "WyhdvRWEWRw",
@@ -639,7 +807,9 @@ window.CHANNELS = [
     "title": "Erotica",
     "year": 1992,
     "director": "Fabien Baron",
-    "dur": 320
+    "dur": 321,
+    "views": 16804374,
+    "pop": "Mainstream"
    },
    {
     "id": "sJV29ZQIUhs",
@@ -647,7 +817,9 @@ window.CHANNELS = [
     "title": "Deeper and Deeper",
     "year": 1992,
     "director": "Bobby Woods",
-    "dur": 350
+    "dur": 351,
+    "views": 17233103,
+    "pop": "Mainstream"
    },
    {
     "id": "OsHnROYjdgo",
@@ -655,7 +827,9 @@ window.CHANNELS = [
     "title": "Bad Girl",
     "year": 1993,
     "director": "David Fincher",
-    "dur": 364
+    "dur": 365,
+    "views": 14377724,
+    "pop": "Mainstream"
    },
    {
     "id": "P0kJ3r9j5MQ",
@@ -663,7 +837,9 @@ window.CHANNELS = [
     "title": "Fever",
     "year": 1993,
     "director": "Stéphane Sednaoui",
-    "dur": 249
+    "dur": 249,
+    "views": 4807215,
+    "pop": "Indie"
    },
    {
     "id": "15kWlTrpt5k",
@@ -671,7 +847,9 @@ window.CHANNELS = [
     "title": "Rain",
     "year": 1993,
     "director": "Mark Romanek",
-    "dur": 275
+    "dur": 276,
+    "views": 32008071,
+    "pop": "Mainstream"
    },
    {
     "id": "R0cfZczo4yk",
@@ -679,7 +857,9 @@ window.CHANNELS = [
     "title": "I'll Remember",
     "year": 1994,
     "director": "Alek Keshishian",
-    "dur": 248
+    "dur": 248,
+    "views": 14022572,
+    "pop": "Mainstream"
    },
    {
     "id": "EPHUZenprKc",
@@ -687,7 +867,9 @@ window.CHANNELS = [
     "title": "Secret",
     "year": 1994,
     "director": "Melodie McDaniel",
-    "dur": 271
+    "dur": 271,
+    "views": 34951213,
+    "pop": "Mainstream"
    },
    {
     "id": "XDeiovnCv1o",
@@ -695,7 +877,9 @@ window.CHANNELS = [
     "title": "Take a Bow",
     "year": 1994,
     "director": "Michael Haussman",
-    "dur": 275
+    "dur": 275,
+    "views": 69667464,
+    "pop": "Mainstream"
    },
    {
     "id": "CSaFgAwnRSc",
@@ -703,7 +887,9 @@ window.CHANNELS = [
     "title": "Bedtime Story",
     "year": 1995,
     "director": "Mark Romanek",
-    "dur": 266
+    "dur": 266,
+    "views": 11526903,
+    "pop": "Mainstream"
    },
    {
     "id": "XPL_qGqSJxA",
@@ -711,7 +897,9 @@ window.CHANNELS = [
     "title": "Human Nature",
     "year": 1995,
     "director": "Jean-Baptiste Mondino",
-    "dur": 274
+    "dur": 274,
+    "views": 14451122,
+    "pop": "Mainstream"
    },
    {
     "id": "zyFzpBAZICc",
@@ -719,7 +907,9 @@ window.CHANNELS = [
     "title": "You'll See",
     "year": 1995,
     "director": "Michael Haussman",
-    "dur": 259
+    "dur": 260,
+    "views": 47562400,
+    "pop": "Mainstream"
    },
    {
     "id": "x3ov9USxVxY",
@@ -727,7 +917,9 @@ window.CHANNELS = [
     "title": "Ray of Light",
     "year": 1998,
     "director": "Jonas Åkerlund",
-    "dur": 307
+    "dur": 308,
+    "views": 46108175,
+    "pop": "Mainstream"
    },
    {
     "id": "6rsdGjNWiIw",
@@ -735,7 +927,9 @@ window.CHANNELS = [
     "title": "Drowned World/Substitute for Love",
     "year": 1998,
     "director": "Walter Stern",
-    "dur": 298
+    "dur": 298,
+    "views": 7358712,
+    "pop": "Indie"
    },
    {
     "id": "NHydngA5C4E",
@@ -743,7 +937,9 @@ window.CHANNELS = [
     "title": "The Power of Good-Bye",
     "year": 1998,
     "director": "Matthew Rolston",
-    "dur": 252
+    "dur": 252,
+    "views": 110847909,
+    "pop": "Mainstream"
    },
    {
     "id": "cAVx9RKaLPU",
@@ -751,7 +947,9 @@ window.CHANNELS = [
     "title": "Nothing Really Matters",
     "year": 1999,
     "director": "Johan Renck",
-    "dur": 282
+    "dur": 283,
+    "views": 38338533,
+    "pop": "Mainstream"
    },
    {
     "id": "Sdz2oW0NMFk",
@@ -759,7 +957,9 @@ window.CHANNELS = [
     "title": "Music",
     "year": 2000,
     "director": "Jonas Åkerlund",
-    "dur": 287
+    "dur": 287,
+    "views": 45822464,
+    "pop": "Mainstream"
    },
    {
     "id": "gLFWRDsx5AI",
@@ -767,7 +967,9 @@ window.CHANNELS = [
     "title": "Don't Tell Me",
     "year": 2000,
     "director": "Jean-Baptiste Mondino",
-    "dur": 279
+    "dur": 280,
+    "views": 57978522,
+    "pop": "Mainstream"
    },
    {
     "id": "Dsh0TfIKhoE",
@@ -775,7 +977,9 @@ window.CHANNELS = [
     "title": "Beautiful Stranger",
     "year": 1999,
     "director": "Brett Ratner",
-    "dur": 275
+    "dur": 276,
+    "views": 30857622,
+    "pop": "Mainstream"
    },
    {
     "id": "X4RDB-mMDJg",
@@ -783,7 +987,9 @@ window.CHANNELS = [
     "title": "American Pie",
     "year": 2000,
     "director": "Philipp Stölzl",
-    "dur": 275
+    "dur": 276,
+    "views": 22872809,
+    "pop": "Mainstream"
    },
    {
     "id": "qYwgG2oyUbA",
@@ -791,7 +997,9 @@ window.CHANNELS = [
     "title": "What It Feels Like for a Girl",
     "year": 2001,
     "director": "Guy Ritchie",
-    "dur": 275
+    "dur": 275,
+    "views": 21620186,
+    "pop": "Mainstream"
    },
    {
     "id": "VlbaJA7aO9M",
@@ -799,7 +1007,9 @@ window.CHANNELS = [
     "title": "Die Another Day",
     "year": 2002,
     "director": "Traktor",
-    "dur": 268
+    "dur": 268,
+    "views": 27414797,
+    "pop": "Mainstream"
    },
    {
     "id": "LYduJw5LyFM",
@@ -807,7 +1017,9 @@ window.CHANNELS = [
     "title": "American Life",
     "year": 2003,
     "director": "Jonas Åkerlund",
-    "dur": 233
+    "dur": 234,
+    "views": 18664999,
+    "pop": "Mainstream"
    },
    {
     "id": "uaNLvjCkYDE",
@@ -815,7 +1027,9 @@ window.CHANNELS = [
     "title": "Hollywood",
     "year": 2003,
     "director": "Jean-Baptiste Mondino",
-    "dur": 240
+    "dur": 241,
+    "views": 16837961,
+    "pop": "Mainstream"
    },
    {
     "id": "YUtvUFsPA6Y",
@@ -823,7 +1037,9 @@ window.CHANNELS = [
     "title": "Love Profusion",
     "year": 2004,
     "director": "Luc Besson",
-    "dur": 229
+    "dur": 230,
+    "views": 13420830,
+    "pop": "Mainstream"
    },
    {
     "id": "rdccTOcX7o4",
@@ -831,7 +1047,9 @@ window.CHANNELS = [
     "title": "Sorry",
     "year": 2006,
     "director": "Jamie King",
-    "dur": 286
+    "dur": 287,
+    "views": 111463605,
+    "pop": "Mainstream"
    },
    {
     "id": "ObjtMmTRyrM",
@@ -839,7 +1057,9 @@ window.CHANNELS = [
     "title": "Get Together",
     "year": 2006,
     "director": "Eugene Riecansky",
-    "dur": 238
+    "dur": 239,
+    "views": 1719775,
+    "pop": "Indie"
    },
    {
     "id": "Rx0mYN32Kps",
@@ -847,7 +1067,9 @@ window.CHANNELS = [
     "title": "Jump",
     "year": 2006,
     "director": "Jonas Åkerlund & Brett Capseed",
-    "dur": 213
+    "dur": 214,
+    "views": 36252366,
+    "pop": "Mainstream"
    },
    {
     "id": "aAQZPBwz2CI",
@@ -855,7 +1077,9 @@ window.CHANNELS = [
     "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
     "year": 2008,
     "director": "Jonas & François",
-    "dur": 245
+    "dur": 246,
+    "views": 267743255,
+    "pop": "Mainstream"
    },
    {
     "id": "aQRLSBUNupg",
@@ -863,7 +1087,9 @@ window.CHANNELS = [
     "title": "Give It 2 Me (feat. Pharrell)",
     "year": 2008,
     "director": "Tom Munro & Nathan Rissman",
-    "dur": 254
+    "dur": 254,
+    "views": 105371494,
+    "pop": "Mainstream"
    },
    {
     "id": "Hf42_fRUOAs",
@@ -871,7 +1097,9 @@ window.CHANNELS = [
     "title": "Miles Away",
     "year": 2009,
     "director": "Nathan Rissman",
-    "dur": 231
+    "dur": 231,
+    "views": 6026473,
+    "pop": "Indie"
    },
    {
     "id": "lWTDR6ztcnQ",
@@ -879,7 +1107,9 @@ window.CHANNELS = [
     "title": "Celebration",
     "year": 2009,
     "director": "Jonas Åkerlund",
-    "dur": 229
+    "dur": 230,
+    "views": 64610091,
+    "pop": "Mainstream"
    },
    {
     "id": "tYkwziTrv5o",
@@ -887,7 +1117,9 @@ window.CHANNELS = [
     "title": "Girl Gone Wild",
     "year": 2012,
     "director": "Mert and Marcus",
-    "dur": 231
+    "dur": 231,
+    "views": 90201436,
+    "pop": "Mainstream"
    },
    {
     "id": "KVhgGWzJzfM",
@@ -895,7 +1127,9 @@ window.CHANNELS = [
     "title": "Turn Up the Radio",
     "year": 2012,
     "director": "Tom Munro",
-    "dur": 313
+    "dur": 314,
+    "views": 3284943,
+    "pop": "Indie"
    },
    {
     "id": "u9h7Teiyvc8",
@@ -903,7 +1137,9 @@ window.CHANNELS = [
     "title": "Living for Love",
     "year": 2015,
     "director": "J.A.C.K.",
-    "dur": 246
+    "dur": 246,
+    "views": 39736063,
+    "pop": "Mainstream"
    },
    {
     "id": "GgDxv0Qg_Rg",
@@ -911,7 +1147,9 @@ window.CHANNELS = [
     "title": "Ghosttown",
     "year": 2015,
     "director": "Jonas Åkerlund",
-    "dur": 328
+    "dur": 329,
+    "views": 50128147,
+    "pop": "Mainstream"
    },
    {
     "id": "7hPMmzKs62w",
@@ -919,7 +1157,9 @@ window.CHANNELS = [
     "title": "Bitch I'm Madonna (feat. Nicki Minaj)",
     "year": 2015,
     "director": "Jonas Åkerlund",
-    "dur": 243
+    "dur": 243,
+    "views": 375786019,
+    "pop": "Mainstream"
    },
    {
     "id": "KpBEtsrwng4",
@@ -927,7 +1167,9 @@ window.CHANNELS = [
     "title": "Crave (feat. Swae Lee)",
     "year": 2019,
     "director": "Nuno Xico",
-    "dur": 262
+    "dur": 263,
+    "views": 8240318,
+    "pop": "Indie"
    },
    {
     "id": "6Uagw4zser8",
@@ -935,7 +1177,9 @@ window.CHANNELS = [
     "title": "Dark Ballet",
     "year": 2019,
     "director": "Emmanuel Adjei",
-    "dur": 376
+    "dur": 376,
+    "views": 5638407,
+    "pop": "Indie"
    },
    {
     "id": "zv-sdTOw5cs",
@@ -943,14 +1187,18 @@ window.CHANNELS = [
     "title": "God Control",
     "year": 2019,
     "director": "Jonas Åkerlund",
-    "dur": 502
+    "dur": 502,
+    "views": 10823534,
+    "pop": "Mainstream"
    },
    {
     "id": "8g-tXgvJlBQ",
     "artist": "Madonna",
     "title": "Angel",
     "year": 1985,
-    "dur": 146
+    "dur": 147,
+    "views": 28789,
+    "pop": "Dungeon"
    },
    {
     "id": "MksQE6RveJw",
@@ -958,7 +1206,9 @@ window.CHANNELS = [
     "title": "The Look of Love",
     "year": 1987,
     "director": "James Foley",
-    "dur": 228
+    "dur": 229,
+    "views": 2053858,
+    "pop": "Indie"
    },
    {
     "id": "RhXDO2a3-sE",
@@ -966,7 +1216,9 @@ window.CHANNELS = [
     "title": "This Used to Be My Playground",
     "year": 1992,
     "director": "Alek Keshishian",
-    "dur": 296
+    "dur": 297,
+    "views": 7681110,
+    "pop": "Indie"
    },
    {
     "id": "5Mln4XgMPmM",
@@ -974,7 +1226,9 @@ window.CHANNELS = [
     "title": "I Want You (feat. Massive Attack)",
     "year": 1995,
     "director": "Earle Sebastian",
-    "dur": 384
+    "dur": 384,
+    "views": 6398379,
+    "pop": "Indie"
    },
    {
     "id": "TY1UdLLw7TQ",
@@ -982,7 +1236,9 @@ window.CHANNELS = [
     "title": "Love Don't Live Here Anymore",
     "year": 1996,
     "director": "Jean-Baptiste Mondino",
-    "dur": 280
+    "dur": 281,
+    "views": 2669596,
+    "pop": "Indie"
    },
    {
     "id": "lTLq2bIrndU",
@@ -990,7 +1246,9 @@ window.CHANNELS = [
     "title": "You Must Love Me",
     "year": 1996,
     "director": "Alan Parker",
-    "dur": 193
+    "dur": 194,
+    "views": 2312111,
+    "pop": "Indie"
    },
    {
     "id": "KD_1Z8iUDho",
@@ -998,7 +1256,9 @@ window.CHANNELS = [
     "title": "Don't Cry for Me Argentina",
     "year": 1996,
     "director": "Alan Parker",
-    "dur": 330
+    "dur": 331,
+    "views": 79517961,
+    "pop": "Mainstream"
    },
    {
     "id": "3I_PTstznZk",
@@ -1006,14 +1266,9 @@ window.CHANNELS = [
     "title": "Hey You",
     "year": 2007,
     "director": "Madonna & Johan Söderberg",
-    "dur": 274
-   },
-   {
-    "id": "qOJB-6fVMEQ",
-    "artist": "Madonna",
-    "title": "I Rise",
-    "year": 2019,
-    "director": "Peter Matkiwsky"
+    "dur": 274,
+    "views": 326086,
+    "pop": "Underground"
    },
    {
     "id": "nU2eApGw_TU",
@@ -1021,7 +1276,9 @@ window.CHANNELS = [
     "title": "Batuka",
     "year": 2019,
     "director": "Emmanuel Adjei",
-    "dur": 361
+    "dur": 362,
+    "views": 5920313,
+    "pop": "Indie"
    },
    {
     "id": "aYQW2VyTURk",
@@ -1029,7 +1286,9 @@ window.CHANNELS = [
     "title": "Hung Up on Tokischa",
     "year": 2022,
     "director": "Sasha Kasiuha",
-    "dur": 210
+    "dur": 211,
+    "views": 9164197,
+    "pop": "Indie"
    },
    {
     "id": "EHrt-gFgvXo",
@@ -1037,7 +1296,9 @@ window.CHANNELS = [
     "title": "Bring Your Love (with Sabrina Carpenter)",
     "year": 2026,
     "director": "TORSO",
-    "dur": 246
+    "dur": 247,
+    "views": 14747740,
+    "pop": "Mainstream"
    },
    {
     "id": "vmI3BB86RZs",
@@ -1045,7 +1306,9 @@ window.CHANNELS = [
     "title": "Dream Street",
     "year": 1984,
     "director": "Debbie Allen",
-    "dur": 239
+    "dur": 239,
+    "views": 32865,
+    "pop": "Dungeon"
    },
    {
     "id": "r9uizdKZAGE",
@@ -1053,7 +1316,9 @@ window.CHANNELS = [
     "title": "What Have You Done for Me Lately",
     "year": 1986,
     "director": "Brian Jones & Piers Ashworth",
-    "dur": 230
+    "dur": 231,
+    "views": 14440973,
+    "pop": "Mainstream"
    },
    {
     "id": "EaleKN9GQ54",
@@ -1061,7 +1326,9 @@ window.CHANNELS = [
     "title": "When I Think of You",
     "year": 1986,
     "director": "Julien Temple",
-    "dur": 286
+    "dur": 286,
+    "views": 19302343,
+    "pop": "Mainstream"
    },
    {
     "id": "GPTK7LOj24k",
@@ -1069,7 +1336,9 @@ window.CHANNELS = [
     "title": "Let's Wait Awhile",
     "year": 1987,
     "director": "Dominic Sena",
-    "dur": 310
+    "dur": 310,
+    "views": 13681087,
+    "pop": "Mainstream"
    },
    {
     "id": "IVF0zcqr9Dg",
@@ -1077,7 +1346,9 @@ window.CHANNELS = [
     "title": "Miss You Much",
     "year": 1989,
     "director": "Dominic Sena",
-    "dur": 261
+    "dur": 261,
+    "views": 20394088,
+    "pop": "Mainstream"
    },
    {
     "id": "UFX3gQHIroU",
@@ -1085,7 +1356,9 @@ window.CHANNELS = [
     "title": "Escapade",
     "year": 1990,
     "director": "Peter Smillie",
-    "dur": 288
+    "dur": 288,
+    "views": 31477387,
+    "pop": "Mainstream"
    },
    {
     "id": "JgeAUejUZhg",
@@ -1093,7 +1366,9 @@ window.CHANNELS = [
     "title": "Alright",
     "year": 1990,
     "director": "Julien Temple",
-    "dur": 448
+    "dur": 448,
+    "views": 5540876,
+    "pop": "Indie"
    },
    {
     "id": "-5ecZWwO_hQ",
@@ -1101,7 +1376,9 @@ window.CHANNELS = [
     "title": "Come Back to Me",
     "year": 1990,
     "director": "Dominic Sena",
-    "dur": 322
+    "dur": 323,
+    "views": 26596801,
+    "pop": "Mainstream"
    },
    {
     "id": "qH-rPt1ftSo",
@@ -1109,7 +1386,9 @@ window.CHANNELS = [
     "title": "Black Cat",
     "year": 1990,
     "director": "Wayne Isham",
-    "dur": 302
+    "dur": 302,
+    "views": 11778328,
+    "pop": "Mainstream"
    },
    {
     "id": "n0dqk6Vybeo",
@@ -1117,7 +1396,9 @@ window.CHANNELS = [
     "title": "Love Will Never Do (Without You)",
     "year": 1990,
     "director": "Herb Ritts",
-    "dur": 291
+    "dur": 291,
+    "views": 8239344,
+    "pop": "Indie"
    },
    {
     "id": "LH8xbDGv7oY",
@@ -1125,7 +1406,9 @@ window.CHANNELS = [
     "title": "Control",
     "year": 1986,
     "director": "Mary Lambert",
-    "dur": 545
+    "dur": 546,
+    "views": 16523128,
+    "pop": "Mainstream"
    },
    {
     "id": "asm1cdhoTeM",
@@ -1133,7 +1416,9 @@ window.CHANNELS = [
     "title": "The Best Things in Life Are Free (with Luther Vandross)",
     "year": 1992,
     "director": "Paris Barclay",
-    "dur": 168
+    "dur": 169,
+    "views": 206997,
+    "pop": "Underground"
    },
    {
     "id": "2b_KfAGiglc",
@@ -1141,7 +1426,9 @@ window.CHANNELS = [
     "title": "That's the Way Love Goes",
     "year": 1993,
     "director": "René Elizondo Jr.",
-    "dur": 322
+    "dur": 322,
+    "views": 36341650,
+    "pop": "Mainstream"
    },
    {
     "id": "DwSc-BLyLuw",
@@ -1149,7 +1436,9 @@ window.CHANNELS = [
     "title": "If (All Dance Version)",
     "year": 1993,
     "director": "Dominic Sena",
-    "dur": 316
+    "dur": 317,
+    "views": 3625,
+    "pop": "Dungeon"
    },
    {
     "id": "qUHtwV8wkOU",
@@ -1157,14 +1446,9 @@ window.CHANNELS = [
     "title": "Again",
     "year": 1993,
     "director": "René Elizondo Jr.",
-    "dur": 225
-   },
-   {
-    "id": "2KqPDeMCrIQ",
-    "artist": "Janet Jackson",
-    "title": "Because of Love",
-    "year": 1994,
-    "director": "Beth McCarthy-Miller"
+    "dur": 225,
+    "views": 10891197,
+    "pop": "Mainstream"
    },
    {
     "id": "rrQrxtT3WfQ",
@@ -1172,14 +1456,18 @@ window.CHANNELS = [
     "title": "Any Time, Any Place",
     "year": 1994,
     "director": "Keir McFarlane",
-    "dur": 287
+    "dur": 287,
+    "views": 28436,
+    "pop": "Dungeon"
    },
    {
     "id": "utxsSg1n_SQ",
     "artist": "Janet Jackson",
     "title": "You Want This",
     "year": 1994,
-    "dur": 315
+    "dur": 316,
+    "views": 5510897,
+    "pop": "Indie"
    },
    {
     "id": "eADpxPUq_0w",
@@ -1187,7 +1475,9 @@ window.CHANNELS = [
     "title": "Whoops Now",
     "year": 1995,
     "director": "Yuri Elizondo",
-    "dur": 203
+    "dur": 204,
+    "views": 1016,
+    "pop": "Dungeon"
    },
    {
     "id": "0P4A1K4lXDo",
@@ -1195,7 +1485,9 @@ window.CHANNELS = [
     "title": "Scream (with Michael Jackson)",
     "year": 1995,
     "director": "Mark Romanek",
-    "dur": 288
+    "dur": 288,
+    "views": 202726497,
+    "pop": "Mainstream"
    },
    {
     "id": "AtoyLKHmy1c",
@@ -1203,7 +1495,9 @@ window.CHANNELS = [
     "title": "Runaway",
     "year": 1995,
     "director": "Marcus Nispel",
-    "dur": 219
+    "dur": 220,
+    "views": 4930165,
+    "pop": "Indie"
    },
    {
     "id": "DLjtdiNLK10",
@@ -1211,7 +1505,9 @@ window.CHANNELS = [
     "title": "Twenty Foreplay",
     "year": 1996,
     "director": "Keir McFarlane",
-    "dur": 260
+    "dur": 261,
+    "views": 3763387,
+    "pop": "Indie"
    },
    {
     "id": "7SXKHiPQPhk",
@@ -1219,7 +1515,9 @@ window.CHANNELS = [
     "title": "Together Again",
     "year": 1997,
     "director": "Seb Janiak",
-    "dur": 256
+    "dur": 257,
+    "views": 34716706,
+    "pop": "Mainstream"
    },
    {
     "id": "euWjl-dBG9w",
@@ -1227,7 +1525,9 @@ window.CHANNELS = [
     "title": "I Get Lonely",
     "year": 1998,
     "director": "Paul Hunter",
-    "dur": 284
+    "dur": 285,
+    "views": 7769084,
+    "pop": "Indie"
    },
    {
     "id": "sO2-iFjjht4",
@@ -1235,7 +1535,9 @@ window.CHANNELS = [
     "title": "Go Deep",
     "year": 1998,
     "director": "Jonathan Dayton & Valerie Faris",
-    "dur": 274
+    "dur": 274,
+    "views": 6038226,
+    "pop": "Indie"
    },
    {
     "id": "p7AAGXetiXs",
@@ -1243,7 +1545,9 @@ window.CHANNELS = [
     "title": "You",
     "year": 1998,
     "director": "David Mallet",
-    "dur": 247
+    "dur": 248,
+    "views": 611433,
+    "pop": "Underground"
    },
    {
     "id": "VjuHhfVoGkg",
@@ -1251,14 +1555,9 @@ window.CHANNELS = [
     "title": "Every Time",
     "year": 1998,
     "director": "Matthew Rolston & Howard Schatz",
-    "dur": 260
-   },
-   {
-    "id": "pXaZXcvxDu0",
-    "artist": "Janet Jackson",
-    "title": "Doesn't Really Matter",
-    "year": 2000,
-    "director": "Joseph Kahn"
+    "dur": 261,
+    "views": 4309,
+    "pop": "Dungeon"
    },
    {
     "id": "J551f-TyqjY",
@@ -1266,7 +1565,9 @@ window.CHANNELS = [
     "title": "All for You",
     "year": 2001,
     "director": "Dave Meyers",
-    "dur": 275
+    "dur": 276,
+    "views": 31294718,
+    "pop": "Mainstream"
    },
    {
     "id": "jWd9IgPktA4",
@@ -1274,7 +1575,9 @@ window.CHANNELS = [
     "title": "Someone to Call My Lover",
     "year": 2001,
     "director": "Francis Lawrence",
-    "dur": 274
+    "dur": 274,
+    "views": 10791983,
+    "pop": "Mainstream"
    },
    {
     "id": "iYxxAARt2Gc",
@@ -1282,7 +1585,9 @@ window.CHANNELS = [
     "title": "Just a Little While",
     "year": 2004,
     "director": "Dave Meyers",
-    "dur": 251
+    "dur": 251,
+    "views": 508287,
+    "pop": "Underground"
    },
    {
     "id": "txzzpvGjMgM",
@@ -1290,7 +1595,9 @@ window.CHANNELS = [
     "title": "All Nite (Don't Stop)",
     "year": 2004,
     "director": "Francis Lawrence",
-    "dur": 269
+    "dur": 269,
+    "views": 377399,
+    "pop": "Underground"
    },
    {
     "id": "PYCAvP57MzA",
@@ -1298,7 +1605,9 @@ window.CHANNELS = [
     "title": "Call on Me (feat. Nelly)",
     "year": 2006,
     "director": "Hype Williams",
-    "dur": 234
+    "dur": 234,
+    "views": 32447203,
+    "pop": "Mainstream"
    },
    {
     "id": "bHaEgO1FMeA",
@@ -1306,7 +1615,9 @@ window.CHANNELS = [
     "title": "So Excited (feat. Khia)",
     "year": 2006,
     "director": "Joseph Kahn",
-    "dur": 208
+    "dur": 208,
+    "views": 3959910,
+    "pop": "Indie"
    },
    {
     "id": "wU0ucfoBcXM",
@@ -1314,14 +1625,18 @@ window.CHANNELS = [
     "title": "Feedback",
     "year": 2008,
     "director": "Saam Farahmand",
-    "dur": 243
+    "dur": 243,
+    "views": 19172181,
+    "pop": "Mainstream"
    },
    {
     "id": "XY7Qc_VMKmk",
     "artist": "Janet Jackson",
     "title": "Rock with U",
     "year": 2008,
-    "dur": 232
+    "dur": 232,
+    "views": 13117233,
+    "pop": "Mainstream"
    },
    {
     "id": "nbZAyU1hz4k",
@@ -1329,7 +1644,9 @@ window.CHANNELS = [
     "title": "Make Me",
     "year": 2009,
     "director": "Robert Hales",
-    "dur": 220
+    "dur": 220,
+    "views": 2142279,
+    "pop": "Indie"
    },
    {
     "id": "u1zkbt89ecI",
@@ -1337,7 +1654,9 @@ window.CHANNELS = [
     "title": "Nothing",
     "year": 2010,
     "director": "Tim Palen",
-    "dur": 248
+    "dur": 249,
+    "views": 771154,
+    "pop": "Underground"
    },
    {
     "id": "2_t0ffY3JvE",
@@ -1345,112 +1664,144 @@ window.CHANNELS = [
     "title": "No Sleeep (feat. J. Cole)",
     "year": 2015,
     "director": "Dave Meyers",
-    "dur": 271
+    "dur": 271,
+    "views": 31463824,
+    "pop": "Mainstream"
    },
    {
     "id": "apWCDxj0jtg",
     "artist": "Janet Jackson",
     "title": "Dammn Baby",
     "year": 2016,
-    "dur": 197
+    "dur": 197,
+    "views": 108722,
+    "pop": "Underground"
    },
    {
     "id": "seh_fZJqB94",
     "artist": "Janet Jackson",
     "title": "Made for Now (with Daddy Yankee)",
     "year": 2018,
-    "dur": 213
+    "dur": 213,
+    "views": 90037822,
+    "pop": "Mainstream"
    },
    {
     "id": "Hce2pQvJ6eA",
     "artist": "Janet Jackson",
     "title": "I Want You",
     "year": 2004,
-    "dur": 217
+    "dur": 217,
+    "views": 1936620,
+    "pop": "Indie"
    },
    {
     "id": "7InTkBxPtK4",
     "artist": "Tate McRae",
     "title": "Sports car",
     "year": 2025,
-    "dur": 187
+    "dur": 188,
+    "views": 50346173,
+    "pop": "Mainstream"
    },
    {
     "id": "VCLxJd1d84s",
     "artist": "The Pussycat Dolls",
     "title": "Buttons (feat. Snoop Dogg)",
     "year": 2006,
-    "dur": 236
+    "dur": 236,
+    "views": 1102596573,
+    "pop": "Mainstream"
    },
    {
     "id": "TGmM2l39LEs",
     "artist": "Charli xcx",
     "title": "Nuclear Seasons",
     "year": 2012,
-    "dur": 235
+    "dur": 235,
+    "views": 3826120,
+    "pop": "Indie"
    },
    {
     "id": "ABhDiXbUaBE",
     "artist": "Charli xcx",
     "title": "Break the Rules",
     "year": 2014,
-    "dur": 206
+    "dur": 206,
+    "views": 210103389,
+    "pop": "Mainstream"
    },
    {
     "id": "AOPMlIIg_38",
     "artist": "Charli xcx",
     "title": "Boom Clap",
     "year": 2014,
-    "dur": 177
+    "dur": 178,
+    "views": 477990470,
+    "pop": "Mainstream"
    },
    {
     "id": "3fkt91iye4c",
     "artist": "Charli xcx",
     "title": "Breaking Up",
     "year": 2014,
-    "dur": 209
+    "dur": 210,
+    "views": 6302850,
+    "pop": "Indie"
    },
    {
     "id": "qfAqtFuGjWM",
     "artist": "Charli xcx",
     "title": "Vroom Vroom",
     "year": 2016,
-    "dur": 202
+    "dur": 203,
+    "views": 21615337,
+    "pop": "Mainstream"
    },
    {
     "id": "mPRy1B4t5YA",
     "artist": "Charli xcx",
     "title": "Boys",
     "year": 2017,
-    "dur": 167
+    "dur": 168,
+    "views": 150543688,
+    "pop": "Mainstream"
    },
    {
     "id": "6-v1b9waHWY",
     "artist": "Charli xcx",
     "title": "1999 (with Troye Sivan)",
     "year": 2018,
-    "dur": 209
+    "dur": 209,
+    "views": 56454817,
+    "pop": "Mainstream"
    },
    {
     "id": "chSZCtLrgz8",
     "artist": "Charli xcx",
     "title": "Gone (with Christine and the Queens)",
     "year": 2019,
-    "dur": 249
+    "dur": 250,
+    "views": 12832531,
+    "pop": "Mainstream"
    },
    {
     "id": "kjAuUXdSFaM",
     "artist": "Charli xcx",
     "title": "Good Ones",
     "year": 2021,
-    "dur": 169
+    "dur": 170,
+    "views": 23897037,
+    "pop": "Mainstream"
    },
    {
     "id": "dhYM5zMvFQk",
     "artist": "Charli xcx",
     "title": "Used to Know Me",
     "year": 2022,
-    "dur": 175
+    "dur": 175,
+    "views": 10814466,
+    "pop": "Mainstream"
    },
    {
     "id": "cwZ1L_0QLjw",
@@ -1458,14 +1809,18 @@ window.CHANNELS = [
     "title": "Von dutch",
     "year": 2024,
     "director": "TORSO",
-    "dur": 214
+    "dur": 214,
+    "views": 23303115,
+    "pop": "Mainstream"
    },
    {
     "id": "huGd4efgdPA",
     "artist": "Charli xcx",
     "title": "Guess (feat. Billie Eilish)",
     "year": 2024,
-    "dur": 161
+    "dur": 161,
+    "views": 101881884,
+    "pop": "Mainstream"
    },
    {
     "id": "CPWxExGk7PM",
@@ -1473,14 +1828,18 @@ window.CHANNELS = [
     "title": "Apple",
     "year": 2024,
     "dur": 155,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 27286911,
+    "pop": "Mainstream"
    },
    {
     "id": "oftolPu9qp4",
     "artist": "PinkPantheress",
     "title": "Boy's a liar Pt. 2 (with Ice Spice)",
     "year": 2023,
-    "dur": 136
+    "dur": 136,
+    "views": 308090292,
+    "pop": "Mainstream"
    },
    {
     "id": "QrcrrIlKen0",
@@ -1488,7 +1847,9 @@ window.CHANNELS = [
     "title": "I must apologise",
     "year": 2021,
     "dur": 109,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 12343045,
+    "pop": "Mainstream"
    },
    {
     "id": "fd6tyv8GowY",
@@ -1496,215 +1857,307 @@ window.CHANNELS = [
     "title": "Capable of love",
     "year": 2023,
     "director": "Aidan Zamiri",
-    "dur": 248
+    "dur": 248,
+    "views": 3562620,
+    "pop": "Indie"
    },
    {
     "id": "6ztwSTu5B8A",
     "artist": "PinkPantheress",
     "title": "Mosquito",
     "year": 2023,
-    "dur": 159
+    "dur": 159,
+    "views": 5669794,
+    "pop": "Indie"
    },
    {
     "id": "eiPX0qqT_Nk",
     "artist": "PinkPantheress",
     "title": "Nice to meet you (feat. Central Cee)",
     "year": 2023,
-    "dur": 174
+    "dur": 174,
+    "views": 24101862,
+    "pop": "Mainstream"
    },
    {
     "id": "IrEFKJnl1H8",
     "artist": "PinkPantheress",
     "title": "Tonight",
     "year": 2025,
-    "dur": 177
+    "dur": 178,
+    "views": 14689509,
+    "pop": "Mainstream"
    },
    {
     "id": "TFWXqLSr4ZM",
     "artist": "PinkPantheress",
     "title": "Illegal",
     "year": 2025,
-    "dur": 153
+    "dur": 153,
+    "views": 44522110,
+    "pop": "Mainstream"
    },
    {
     "id": "X18av7mN7Rw",
     "artist": "PinkPantheress",
     "title": "Romeo",
     "year": 2025,
-    "dur": 185
+    "dur": 185,
+    "views": 3015257,
+    "pop": "Indie"
    },
    {
     "id": "qRAJowgHqxA",
     "artist": "PinkPantheress",
     "title": "Girl Like Me",
     "year": 2026,
-    "dur": 157
+    "dur": 157,
+    "views": 24917010,
+    "pop": "Mainstream"
    },
    {
     "id": "c18441Eh_WE",
     "artist": "Kylie Minogue",
     "title": "Can't Get You Out of My Head",
     "year": 2001,
-    "director": "Dawn Shadforth"
+    "director": "Dawn Shadforth",
+    "dur": 231,
+    "views": 817618183,
+    "pop": "Mainstream"
    },
    {
     "id": "t1DWBKk5xHQ",
     "artist": "Kylie Minogue",
     "title": "Spinning Around",
     "year": 2000,
-    "director": "Dawn Shadforth"
+    "director": "Dawn Shadforth",
+    "dur": 212,
+    "views": 35902698,
+    "pop": "Mainstream"
    },
    {
     "id": "p6Cnazi_Fi0",
     "artist": "Kylie Minogue",
     "title": "Padam Padam",
-    "year": 2023
+    "year": 2023,
+    "dur": 166,
+    "views": 46845633,
+    "pop": "Mainstream"
    },
    {
     "id": "wf421JsG004",
     "artist": "Kylie Minogue",
     "title": "Love at First Sight",
     "year": 2002,
-    "director": "Johan Renck"
+    "director": "Johan Renck",
+    "dur": 238,
+    "views": 63003269,
+    "pop": "Mainstream"
    },
    {
     "id": "frv6FOt1BNI",
     "artist": "Kylie Minogue",
     "title": "All the Lovers",
     "year": 2010,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 215,
+    "views": 36962627,
+    "pop": "Mainstream"
    },
    {
     "id": "2Frd6BIE1_k",
     "artist": "Kylie Minogue",
     "title": "I Should Be So Lucky",
     "year": 1987,
-    "director": "Chris Langman"
+    "director": "Chris Langman",
+    "dur": 205,
+    "views": 821148,
+    "pop": "Underground"
    },
    {
     "id": "POWsFzSFLCE",
     "artist": "Kylie Minogue",
     "title": "The Loco-Motion",
-    "year": 1988
+    "year": 1988,
+    "dur": 203,
+    "views": 37513638,
+    "pop": "Mainstream"
    },
    {
     "id": "tto_nmsND_o",
     "artist": "Kylie Minogue",
     "title": "Better the Devil You Know",
-    "year": 1990
+    "year": 1990,
+    "dur": 241,
+    "views": 10081414,
+    "pop": "Mainstream"
    },
    {
     "id": "lDpnjE1LUvE",
     "artist": "Nick Cave & The Bad Seeds feat. Kylie Minogue",
     "title": "Where the Wild Roses Grow",
-    "year": 1995
+    "year": 1995,
+    "dur": 273,
+    "views": 39749558,
+    "pop": "Mainstream"
    },
    {
     "id": "G6yC4KXGixE",
     "artist": "Lil' Kim feat. Lil' Cease",
     "title": "Crush On You",
-    "year": 1997
+    "year": 1997,
+    "dur": 231,
+    "views": 44525018,
+    "pop": "Mainstream"
    },
    {
     "id": "-1pMMIe4hb4",
     "artist": "Kate Bush",
     "title": "Wuthering Heights (Version 1)",
-    "year": 1978
+    "year": 1978,
+    "dur": 226,
+    "views": 77285144,
+    "pop": "Mainstream"
    },
    {
     "id": "6xckBwPdo1c",
     "artist": "Kate Bush",
     "title": "Babooshka",
-    "year": 1980
+    "year": 1980,
+    "dur": 211,
+    "views": 56846835,
+    "pop": "Mainstream"
    },
    {
     "id": "M2Wa0LdCsvM",
     "artist": "Kate Bush",
     "title": "The Dreaming",
-    "year": 1982
+    "year": 1982,
+    "dur": 247,
+    "views": 1812891,
+    "pop": "Indie"
    },
    {
     "id": "pllRW9wETzw",
     "artist": "Kate Bush",
     "title": "Cloudbusting",
-    "year": 1985
+    "year": 1985,
+    "dur": 417,
+    "views": 26851730,
+    "pop": "Mainstream"
    },
    {
     "id": "VerK4zwMRQw",
     "artist": "Kate Bush",
     "title": "Hounds of Love",
-    "year": 1986
+    "year": 1986,
+    "dur": 183,
+    "views": 7566474,
+    "pop": "Indie"
    },
    {
     "id": "NTUcoR8_pyE",
     "artist": "Kate Bush",
     "title": "Experiment IV",
-    "year": 1986
+    "year": 1986,
+    "dur": 284,
+    "views": 1461749,
+    "pop": "Indie"
    },
    {
     "id": "h1DDndY0FLI",
     "artist": "Kate Bush",
     "title": "The Sensual World",
-    "year": 1989
+    "year": 1989,
+    "dur": 233,
+    "views": 9370055,
+    "pop": "Indie"
    },
    {
     "id": "UXzx--YefD8",
     "artist": "Kate Bush",
     "title": "This Woman's Work",
-    "year": 1989
+    "year": 1989,
+    "dur": 217,
+    "views": 11852684,
+    "pop": "Mainstream"
    },
    {
     "id": "C-u5WLJ9Yk4",
     "artist": "Britney Spears",
     "title": "...Baby One More Time",
     "year": 1998,
-    "director": "Nigel Dick"
+    "director": "Nigel Dick",
+    "dur": 237,
+    "views": 1247159078,
+    "pop": "Mainstream"
    },
    {
     "id": "CduA0TULnow",
     "artist": "Britney Spears",
     "title": "Oops!...I Did It Again",
     "year": 2000,
-    "director": "Nigel Dick"
+    "director": "Nigel Dick",
+    "dur": 253,
+    "views": 550879142,
+    "pop": "Mainstream"
    },
    {
     "id": "LOZuxwVk7TU",
     "artist": "Britney Spears",
     "title": "Toxic",
     "year": 2004,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 212,
+    "views": 811726493,
+    "pop": "Mainstream"
    },
    {
     "id": "8YzabSdk7ZA",
     "artist": "Britney Spears",
     "title": "Everytime",
     "year": 2004,
-    "director": "David LaChapelle"
+    "director": "David LaChapelle",
+    "dur": 249,
+    "views": 195811286,
+    "pop": "Mainstream"
    },
    {
     "id": "dIOH8Trfas4",
     "artist": "Britney Spears",
     "title": "My Prerogative",
-    "year": 2004
+    "year": 2004,
+    "dur": 228,
+    "views": 56880752,
+    "pop": "Mainstream"
    },
    {
     "id": "elueA2rofoo",
     "artist": "Britney Spears",
     "title": "Gimme More",
-    "year": 2007
+    "year": 2007,
+    "dur": 241,
+    "views": 481274162,
+    "pop": "Mainstream"
    },
    {
     "id": "u4FF6MpcsRw",
     "artist": "Britney Spears",
     "title": "Piece of Me",
-    "year": 2007
+    "year": 2007,
+    "dur": 191,
+    "views": 174621686,
+    "pop": "Mainstream"
    },
    {
     "id": "rMqayQ-U74s",
     "artist": "Britney Spears",
     "title": "Womanizer (Director's Cut)",
     "year": 2008,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 227,
+    "views": 446956955,
+    "pop": "Mainstream"
    }
   ]
  },
@@ -1727,14 +2180,18 @@ window.CHANNELS = [
     "artist": "Joy Division",
     "title": "Transmission",
     "year": 1979,
-    "dur": 192
+    "dur": 192,
+    "views": 39478539,
+    "pop": "Mainstream"
    },
    {
     "id": "WPpDyIJdasg",
     "artist": "Deftones",
     "title": "Change (In the House of Flies)",
     "year": 2000,
-    "dur": 237
+    "dur": 238,
+    "views": 100420600,
+    "pop": "Mainstream"
    },
    {
     "id": "ImKY6TZEyrI",
@@ -1742,7 +2199,9 @@ window.CHANNELS = [
     "title": "Fade Into You",
     "year": 1993,
     "director": "Kevin Kerslake",
-    "dur": 261
+    "dur": 262,
+    "views": 129918440,
+    "pop": "Mainstream"
    },
    {
     "id": "GpBFOJ3R0M4",
@@ -1750,102 +2209,129 @@ window.CHANNELS = [
     "title": "Only Happy When It Rains",
     "year": 1995,
     "director": "Samuel Bayer",
-    "dur": 242
+    "dur": 242,
+    "views": 41752383,
+    "pop": "Mainstream"
    },
    {
     "id": "xD5No_JRrZw",
     "artist": "Type O Negative",
     "title": "Love You To Death",
-    "dur": 290
+    "dur": 291,
+    "views": 25289580,
+    "pop": "Mainstream"
    },
    {
     "id": "1gxZIL4zpIQ",
     "artist": "Deftones",
     "title": "Back To School (Mini Maggit)",
-    "dur": 258
-   },
-   {
-    "id": "jgjBNhhbOjU",
-    "artist": "Curve",
-    "title": "Horror Head"
+    "dur": 259,
+    "views": 7622770,
+    "pop": "Indie"
    },
    {
     "id": "IZ3i80B0qKg",
     "artist": "Kim Gordon",
     "title": "BYE BYE",
-    "dur": 276
+    "dur": 276,
+    "views": 860111,
+    "pop": "Underground"
    },
    {
     "id": "O_IIAYZL1R4",
     "artist": "Deftones",
     "title": "Digital Bath",
-    "dur": 253
+    "dur": 254,
+    "views": 21523261,
+    "pop": "Mainstream"
    },
    {
     "id": "2eBZqmL8ehg",
     "artist": "Sneaker Pimps",
     "title": "6 Underground",
-    "dur": 236
+    "dur": 236,
+    "views": 16151748,
+    "pop": "Mainstream"
    },
    {
     "id": "aW2PcOyAWwM",
     "artist": "Cat Power",
     "title": "Cross Bones Style",
-    "dur": 208
+    "dur": 209,
+    "views": 1735405,
+    "pop": "Indie"
    },
    {
     "id": "tSRYvYN1ayw",
     "artist": "Lamb",
     "title": "Gorecki",
-    "dur": 227
+    "dur": 228,
+    "views": 2073960,
+    "pop": "Indie"
    },
    {
     "id": "7EgB__YratE",
     "artist": "The Jesus and Mary Chain",
     "title": "Just Like Honey",
-    "dur": 182
+    "dur": 183,
+    "views": 13182594,
+    "pop": "Mainstream"
    },
    {
     "id": "9ygsixNsPSc",
     "artist": "Ministry",
     "title": "N.W.O.",
-    "dur": 330
+    "dur": 331,
+    "views": 6229123,
+    "pop": "Indie"
    },
    {
     "id": "1HasXw1gyqw",
     "artist": "Sepultura",
     "title": "Roots Bloody Roots",
-    "dur": 248
+    "dur": 249,
+    "views": 4333817,
+    "pop": "Indie"
    },
    {
     "id": "9r7X3f2gFz4",
     "artist": "Talking Heads",
     "title": "Girlfriend Is Better",
-    "dur": 312
+    "dur": 312,
+    "views": 5013387,
+    "pop": "Indie"
    },
    {
     "id": "2Chgc6vwmuo",
     "artist": "Ministry",
     "title": "Stigmata",
-    "dur": 543
+    "dur": 543,
+    "views": 117230,
+    "pop": "Underground"
    },
    {
     "id": "4D2qcbu26gs",
     "artist": "The Stone Roses",
     "title": "I Wanna Be Adored",
-    "dur": 274
+    "dur": 274,
+    "views": 72915327,
+    "pop": "Mainstream"
    },
    {
     "id": "iWIADZKU9dw",
     "artist": "Flyleaf",
     "title": "I'm So Sick",
-    "dur": 175
+    "dur": 176,
+    "views": 57285548,
+    "pop": "Mainstream"
    },
    {
     "id": "WZWFcjNCHAw",
     "artist": "Helena Baz",
     "title": "The Floor",
-    "dur": 240
+    "dur": 241,
+    "views": 201,
+    "pop": "Dungeon"
    },
    {
     "id": "gU7tX5YJghc",
@@ -1853,35 +2339,45 @@ window.CHANNELS = [
     "title": "Soon",
     "year": 1990,
     "director": "Angus Cameron",
-    "dur": 208
+    "dur": 208,
+    "views": 485670,
+    "pop": "Underground"
    },
    {
     "id": "SDTSUwIZdMk",
     "artist": "Sonic Youth",
     "title": "Kool Thing",
     "year": 1990,
-    "dur": 248
+    "dur": 248,
+    "views": 10598162,
+    "pop": "Mainstream"
    },
    {
     "id": "lbq4G1TjKYg",
     "artist": "PJ Harvey",
     "title": "Down by the Water",
     "year": 1995,
-    "dur": 190
+    "dur": 190,
+    "views": 14633330,
+    "pop": "Mainstream"
    },
    {
     "id": "tPgf_btTFlc",
     "artist": "Pixies",
     "title": "Here Comes Your Man",
     "year": 1989,
-    "dur": 199
+    "dur": 199,
+    "views": 39736026,
+    "pop": "Mainstream"
    },
    {
     "id": "O3dWBLoU--E",
     "artist": "Hole",
     "title": "Celebrity Skin",
     "year": 1998,
-    "dur": 164
+    "dur": 164,
+    "views": 45487690,
+    "pop": "Mainstream"
    },
    {
     "id": "4aeETEoNfOg",
@@ -1889,14 +2385,18 @@ window.CHANNELS = [
     "title": "'1979",
     "year": 1996,
     "director": "Jonathan Dayton & Valerie Faris",
-    "dur": 261
+    "dur": 262,
+    "views": 304261912,
+    "pop": "Mainstream"
    },
    {
     "id": "6KnYw4EwYGc",
     "artist": "Cocteau Twins",
     "title": "Heaven or Las Vegas",
     "year": 1990,
-    "dur": 231
+    "dur": 231,
+    "views": 9873560,
+    "pop": "Indie"
    },
    {
     "id": "oIFLtNYI3Ls",
@@ -1904,14 +2404,18 @@ window.CHANNELS = [
     "title": "Just",
     "year": 1995,
     "director": "Jamie Thraves",
-    "dur": 245
+    "dur": 245,
+    "views": 27438607,
+    "pop": "Mainstream"
    },
    {
     "id": "fxvkI9MTQw4",
     "artist": "The Breeders",
     "title": "Cannonball",
     "year": 1993,
-    "dur": 224
+    "dur": 224,
+    "views": 27544219,
+    "pop": "Mainstream"
    },
    {
     "id": "MQSnDo5jPMM",
@@ -1919,7 +2423,9 @@ window.CHANNELS = [
     "title": "Rebel Girl (live 1994)",
     "year": 1994,
     "dur": 325,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 45576,
+    "pop": "Dungeon"
    },
    {
     "id": "xM-FpzLASA4",
@@ -1927,14 +2433,18 @@ window.CHANNELS = [
     "title": "Boys in the Better Land (Reading 2022)",
     "year": 2022,
     "dur": 359,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 1064478,
+    "pop": "Indie"
    },
    {
     "id": "z71df68qLp0",
     "artist": "Wolf Alice",
     "title": "Moaning Lisa Smile",
     "year": 2015,
-    "dur": 169
+    "dur": 169,
+    "views": 7414988,
+    "pop": "Indie"
    },
    {
     "id": "xTgKRCXybSM",
@@ -1942,76 +2452,91 @@ window.CHANNELS = [
     "title": "Judith",
     "year": 2000,
     "director": "David Fincher",
-    "dur": 246
+    "dur": 246,
+    "views": 82110070,
+    "pop": "Mainstream"
    },
    {
     "id": "u9MAg9E5K3w",
     "artist": "A Perfect Circle",
     "title": "3 Libras",
     "year": 2000,
-    "dur": 219
+    "dur": 219,
+    "views": 28960632,
+    "pop": "Mainstream"
    },
    {
     "id": "KUiFBp6cCV8",
     "artist": "A Perfect Circle",
     "title": "Thinking of You",
     "year": 2001,
-    "dur": 278
+    "dur": 279,
+    "views": 2821828,
+    "pop": "Indie"
    },
    {
     "id": "s-GsLh6dazI",
     "artist": "A Perfect Circle",
     "title": "Weak and Powerless",
     "year": 2003,
-    "dur": 197
+    "dur": 198,
+    "views": 25702469,
+    "pop": "Mainstream"
    },
    {
     "id": "KO3l733WRN0",
     "artist": "A Perfect Circle",
     "title": "The Outsider (Director's Cut)",
     "year": 2004,
-    "dur": 248
-   },
-   {
-    "id": "dunKAwRN3P8",
-    "artist": "A Perfect Circle",
-    "title": "Imagine",
-    "year": 2004
+    "dur": 249,
+    "views": 11897247,
+    "pop": "Mainstream"
    },
    {
     "id": "vFw9fHN6Bhc",
     "artist": "A Perfect Circle",
     "title": "Passive",
     "year": 2004,
-    "dur": 255
+    "dur": 255,
+    "views": 11514750,
+    "pop": "Mainstream"
    },
    {
     "id": "SDvfbvuJtS8",
     "artist": "A Perfect Circle",
     "title": "The Doomed",
     "year": 2017,
-    "dur": 282
+    "dur": 282,
+    "views": 12064969,
+    "pop": "Mainstream"
    },
    {
     "id": "BIsH686xWl0",
     "artist": "A Perfect Circle",
     "title": "Disillusioned",
     "year": 2018,
-    "dur": 367
+    "dur": 367,
+    "views": 8663216,
+    "pop": "Indie"
    },
    {
     "id": "-aOyAvbj2Fg",
     "artist": "A Perfect Circle",
     "title": "TalkTalk",
     "year": 2018,
-    "dur": 256
+    "dur": 256,
+    "views": 10857863,
+    "pop": "Mainstream"
    },
    {
     "id": "UkHSmDxX1t4",
     "artist": "A Perfect Circle",
     "title": "So Long, and Thanks for All the Fish",
     "year": 2018,
-    "director": "Kyle Cogan"
+    "director": "Kyle Cogan",
+    "dur": 301,
+    "views": 4055933,
+    "pop": "Indie"
    },
    {
     "id": "Q8C7Ke-62ok",
@@ -2019,7 +2544,9 @@ window.CHANNELS = [
     "title": "Teen Age Riot",
     "year": 1988,
     "director": "Sonic Youth",
-    "dur": 256
+    "dur": 257,
+    "views": 296635,
+    "pop": "Underground"
    },
    {
     "id": "7XdYnh729IQ",
@@ -2027,7 +2554,9 @@ window.CHANNELS = [
     "title": "Dirty Boots",
     "year": 1990,
     "director": "Tamra Davis",
-    "dur": 306
+    "dur": 307,
+    "views": 7637881,
+    "pop": "Indie"
    },
    {
     "id": "3-jp4hk7VIU",
@@ -2035,7 +2564,9 @@ window.CHANNELS = [
     "title": "Mildred Pierce",
     "year": 1990,
     "director": "Dave Markey",
-    "dur": 128
+    "dur": 128,
+    "views": 3733781,
+    "pop": "Indie"
    },
    {
     "id": "N3gN9Up6hmc",
@@ -2043,14 +2574,18 @@ window.CHANNELS = [
     "title": "100%",
     "year": 1992,
     "director": "Spike Jonze & Tamra Davis",
-    "dur": 154
+    "dur": 154,
+    "views": 10191575,
+    "pop": "Mainstream"
    },
    {
     "id": "WS5-uNL9h_Q",
     "artist": "Sonic Youth",
     "title": "Drunken Butterfly",
     "year": 1992,
-    "dur": 182
+    "dur": 183,
+    "views": 364280,
+    "pop": "Underground"
    },
    {
     "id": "Y21VecIIdBI",
@@ -2058,7 +2593,9 @@ window.CHANNELS = [
     "title": "Superstar",
     "year": 1994,
     "director": "Dave Markey",
-    "dur": 248
+    "dur": 249,
+    "views": 14122292,
+    "pop": "Mainstream"
    },
    {
     "id": "2CXD8PK6Djc",
@@ -2066,14 +2603,18 @@ window.CHANNELS = [
     "title": "Sunday",
     "year": 1998,
     "director": "Harmony Korine",
-    "dur": 240
+    "dur": 241,
+    "views": 9928013,
+    "pop": "Indie"
    },
    {
     "id": "rP3ovD8ZSS4",
     "artist": "Sonic Youth",
     "title": "Incinerate",
     "year": 2006,
-    "dur": 293
+    "dur": 293,
+    "views": 13400122,
+    "pop": "Mainstream"
    },
    {
     "id": "y2Gf0MmRz9g",
@@ -2081,7 +2622,9 @@ window.CHANNELS = [
     "title": "Death Valley '69 (with Lydia Lunch)",
     "year": 1985,
     "director": "Richard Kern & Judith Barry",
-    "dur": 321
+    "dur": 321,
+    "views": 381701,
+    "pop": "Underground"
    },
    {
     "id": "Y8MFqJ22kSs",
@@ -2089,7 +2632,9 @@ window.CHANNELS = [
     "title": "Disappearer",
     "year": 1990,
     "director": "Tony Oursler",
-    "dur": 250
+    "dur": 250,
+    "views": 1018534,
+    "pop": "Indie"
    },
    {
     "id": "reSOp1domrU",
@@ -2097,7 +2642,9 @@ window.CHANNELS = [
     "title": "Tunic (Song for Karen)",
     "year": 1990,
     "director": "Tony Oursler",
-    "dur": 384
+    "dur": 384,
+    "views": 2277275,
+    "pop": "Indie"
    },
    {
     "id": "eWzIlCJAw-o",
@@ -2105,7 +2652,9 @@ window.CHANNELS = [
     "title": "Youth Against Fascism",
     "year": 1992,
     "director": "Nick Egan",
-    "dur": 219
+    "dur": 219,
+    "views": 1349716,
+    "pop": "Indie"
    },
    {
     "id": "RIIEbrMXs20",
@@ -2113,7 +2662,9 @@ window.CHANNELS = [
     "title": "Sugar Kane",
     "year": 1992,
     "director": "Nick Egan",
-    "dur": 301
+    "dur": 301,
+    "views": 3949811,
+    "pop": "Indie"
    },
    {
     "id": "8JGBNkLM9_8",
@@ -2121,7 +2672,9 @@ window.CHANNELS = [
     "title": "Bull in the Heather",
     "year": 1994,
     "director": "Tamra Davis",
-    "dur": 182
+    "dur": 183,
+    "views": 19810931,
+    "pop": "Mainstream"
    },
    {
     "id": "fJWJcSTPNpM",
@@ -2129,7 +2682,9 @@ window.CHANNELS = [
     "title": "Little Trouble Girl",
     "year": 1995,
     "director": "Mark Romanek",
-    "dur": 265
+    "dur": 266,
+    "views": 1698150,
+    "pop": "Indie"
    },
    {
     "id": "dPgkeQkjD8w",
@@ -2137,23 +2692,29 @@ window.CHANNELS = [
     "title": "Night After Night",
     "year": 1982,
     "dur": 210,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 8316,
+    "pop": "Dungeon"
    },
    {
     "id": "2CL5qx22bOg",
     "artist": "Ike Yard",
     "title": "M. Kurtz",
     "year": 1982,
-    "dur": 338,
-    "type": "Visualizer"
+    "dur": 339,
+    "type": "Visualizer",
+    "views": 9953,
+    "pop": "Dungeon"
    },
    {
     "id": "qxw3LY0QCA0",
     "artist": "Ike Yard",
     "title": "NCR",
     "year": 1982,
-    "dur": 313,
-    "type": "Visualizer"
+    "dur": 314,
+    "type": "Visualizer",
+    "views": 3086,
+    "pop": "Dungeon"
    },
    {
     "id": "NL-BHfLhnFg",
@@ -2161,22 +2722,29 @@ window.CHANNELS = [
     "title": "Loss",
     "year": 1982,
     "dur": 454,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 8953,
+    "pop": "Dungeon"
    },
    {
     "id": "TGqROBZhQuU",
     "artist": "Ike Yard",
     "title": "Kino",
     "year": 1982,
-    "dur": 428,
-    "type": "Visualizer"
+    "dur": 429,
+    "type": "Visualizer",
+    "views": 7077,
+    "pop": "Dungeon"
    },
    {
     "id": "WtLY5kWtr7E",
     "artist": "Ike Yard",
     "title": "War=Strong",
     "year": 1981,
-    "type": "Visualizer"
+    "dur": 110,
+    "type": "Visualizer",
+    "views": 14,
+    "pop": "Dungeon"
    },
    {
     "id": "dn3j6-yQKWQ",
@@ -2184,228 +2752,337 @@ window.CHANNELS = [
     "title": "The Perfect Drug",
     "year": 1997,
     "director": "Mark Romanek",
-    "dur": 251
+    "dur": 252,
+    "views": 10740399,
+    "pop": "Mainstream"
    },
    {
     "id": "SnMyroAH0rg",
     "artist": "Nine Inch Nails",
     "title": "As Alive As You Need Me to Be",
     "year": 2025,
-    "dur": 228
+    "dur": 229,
+    "views": 4213852,
+    "pop": "Indie"
    },
    {
     "id": "6ODNxy3YOPU",
     "artist": "Sepultura",
     "title": "Refuse/Resist",
-    "year": 1993
+    "year": 1993,
+    "dur": 200,
+    "views": 36867881,
+    "pop": "Mainstream"
    },
    {
     "id": "NiwqRSCWw2g",
     "artist": "Sepultura",
     "title": "Ratamahatta",
-    "year": 1996
+    "year": 1996,
+    "dur": 201,
+    "views": 25824082,
+    "pop": "Mainstream"
    },
    {
     "id": "c7Z8Ww1EmMk",
     "artist": "Sepultura",
     "title": "Dead Embryonic Cells",
-    "year": 1991
+    "year": 1991,
+    "dur": 281,
+    "views": 22300263,
+    "pop": "Mainstream"
    },
    {
     "id": "6BOHpjIZyx0",
     "artist": "Sepultura",
     "title": "Arise",
-    "year": 1991
+    "year": 1991,
+    "dur": 207,
+    "views": 23002156,
+    "pop": "Mainstream"
    },
    {
     "id": "0K4J90s1A2M",
     "artist": "Sepultura",
     "title": "Slave New World",
-    "year": 1994
+    "year": 1994,
+    "dur": 180,
+    "views": 15454529,
+    "pop": "Mainstream"
    },
    {
     "id": "3mbvWn1EY6g",
     "artist": "Motörhead",
     "title": "Ace of Spades",
-    "year": 1980
+    "year": 1980,
+    "dur": 165,
+    "views": 74534716,
+    "pop": "Mainstream"
    },
    {
     "id": "2m3s3ahr9NI",
     "artist": "Motörhead",
     "title": "Iron Fist",
-    "year": 1982
+    "year": 1982,
+    "dur": 173,
+    "views": 1505262,
+    "pop": "Indie"
    },
    {
     "id": "LZ5fIKmn1ok",
     "artist": "Motörhead",
     "title": "Killed by Death",
-    "year": 1984
+    "year": 1984,
+    "dur": 257,
+    "views": 10794420,
+    "pop": "Mainstream"
    },
    {
     "id": "Wh3t49NsWBA",
     "artist": "Motörhead",
     "title": "Eat the Rich",
-    "year": 1987
+    "year": 1987,
+    "dur": 293,
+    "views": 5689276,
+    "pop": "Indie"
    },
    {
     "id": "vFwYJYl5GUQ",
     "artist": "Type O Negative",
     "title": "Black No. 1 (Little Miss Scare-All)",
-    "year": 1993
+    "year": 1993,
+    "dur": 283,
+    "views": 43554041,
+    "pop": "Mainstream"
    },
    {
     "id": "3sMALbhJU6M",
     "artist": "Type O Negative",
     "title": "Christian Woman",
-    "year": 1993
+    "year": 1993,
+    "dur": 270,
+    "views": 24403207,
+    "pop": "Mainstream"
    },
    {
     "id": "KgkBWZXVLyk",
     "artist": "Type O Negative",
     "title": "My Girlfriend's Girlfriend",
-    "year": 1996
+    "year": 1996,
+    "dur": 229,
+    "views": 19816353,
+    "pop": "Mainstream"
    },
    {
     "id": "NJ3aiM8K6D0",
     "artist": "Type O Negative",
     "title": "Everything Dies",
-    "year": 1999
+    "year": 1999,
+    "dur": 276,
+    "views": 11925937,
+    "pop": "Mainstream"
    },
    {
     "id": "B1zCN0YhW1s",
     "artist": "Slipknot",
     "title": "Wait and Bleed",
-    "year": 1999
+    "year": 1999,
+    "dur": 168,
+    "views": 178330705,
+    "pop": "Mainstream"
    },
    {
     "id": "ZPUZwriSX4M",
     "artist": "Slipknot",
     "title": "Spit It Out",
-    "year": 1999
+    "year": 1999,
+    "dur": 181,
+    "views": 95271919,
+    "pop": "Mainstream"
    },
    {
     "id": "6fVE8kSM43I",
     "artist": "Slipknot",
     "title": "Duality",
-    "year": 2004
+    "year": 2004,
+    "dur": 215,
+    "views": 517610357,
+    "pop": "Mainstream"
    },
    {
     "id": "qw2LU1yS7aw",
     "artist": "Slipknot",
     "title": "Before I Forget",
-    "year": 2004
+    "year": 2004,
+    "dur": 244,
+    "views": 346853248,
+    "pop": "Mainstream"
    },
    {
     "id": "5abamRO41fE",
     "artist": "Slipknot",
     "title": "Psychosocial",
-    "year": 2008
+    "year": 2008,
+    "dur": 303,
+    "views": 684288835,
+    "pop": "Mainstream"
    },
    {
     "id": "LXEKuttVRIo",
     "artist": "Slipknot",
     "title": "Snuff",
-    "year": 2009
+    "year": 2009,
+    "dur": 373,
+    "views": 213407901,
+    "pop": "Mainstream"
    },
    {
     "id": "WNAAqvsJnwE",
     "artist": "Garbage",
     "title": "Stupid Girl",
     "year": 1996,
-    "director": "Samuel Bayer"
+    "director": "Samuel Bayer",
+    "dur": 267,
+    "views": 65143,
+    "pop": "Dungeon"
    },
    {
     "id": "ypr18UmxOas",
     "artist": "Garbage",
     "title": "I Think I'm Paranoid",
-    "year": 1998
+    "year": 1998,
+    "dur": 220,
+    "views": 47829713,
+    "pop": "Mainstream"
    },
    {
     "id": "BRsPpAWiFiw",
     "artist": "Garbage",
     "title": "Cherry Lips (Go Baby Go!)",
     "year": 2001,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 193,
+    "views": 694099,
+    "pop": "Underground"
    },
    {
     "id": "TOypSnKFHrE",
     "artist": "The Strokes",
     "title": "Last Nite",
-    "year": 2001
+    "year": 2001,
+    "dur": 202,
+    "views": 143410338,
+    "pop": "Mainstream"
    },
    {
     "id": "LPAVDHo1Elc",
     "artist": "The Strokes",
     "title": "12:51",
-    "year": 2003
+    "year": 2003,
+    "dur": 153,
+    "views": 25276172,
+    "pop": "Mainstream"
    },
    {
     "id": "b8-tXG8KrWs",
     "artist": "The Strokes",
     "title": "Reptilia",
-    "year": 2004
+    "year": 2004,
+    "dur": 216,
+    "views": 260179812,
+    "pop": "Mainstream"
    },
    {
     "id": "GoltwBHXCx8",
     "artist": "The Strokes",
     "title": "Juicebox",
-    "year": 2006
+    "year": 2006,
+    "dur": 254,
+    "views": 26778465,
+    "pop": "Mainstream"
    },
    {
     "id": "pT68FS3YbQ4",
     "artist": "The Strokes",
     "title": "You Only Live Once",
-    "year": 2006
+    "year": 2006,
+    "dur": 190,
+    "views": 233798216,
+    "pop": "Mainstream"
    },
    {
     "id": "zuuObGsB0No",
     "artist": "Joy Division",
     "title": "Love Will Tear Us Apart",
-    "year": 1980
+    "year": 1980,
+    "dur": 211,
+    "views": 95432019,
+    "pop": "Mainstream"
    },
    {
     "id": "1EdUjlawLJM",
     "artist": "Joy Division",
     "title": "Atmosphere",
     "year": 1988,
-    "director": "Anton Corbijn"
+    "director": "Anton Corbijn",
+    "dur": 273,
+    "views": 20652744,
+    "pop": "Mainstream"
    },
    {
     "id": "s4prQ11orEM",
     "artist": "Joy Division",
     "title": "She's Lost Control (Reimagined)",
     "year": 2020,
-    "director": "Lorraine Nicholson"
+    "director": "Lorraine Nicholson",
+    "dur": 235,
+    "views": 1770819,
+    "pop": "Indie"
    },
    {
     "id": "s-5Xgw6d3h0",
     "artist": "Cocteau Twins",
     "title": "Pearly-Dewdrops' Drops",
-    "year": 1984
+    "year": 1984,
+    "dur": 249,
+    "views": 3756205,
+    "pop": "Indie"
    },
    {
     "id": "NhGoZLudKyk",
     "artist": "Cocteau Twins",
     "title": "Carolyn's Fingers",
-    "year": 1988
+    "year": 1988,
+    "dur": 185,
+    "views": 4817871,
+    "pop": "Indie"
    },
    {
     "id": "L_Tj4bJ0VFw",
     "artist": "Cocteau Twins",
     "title": "Iceblink Luck",
-    "year": 1990
+    "year": 1990,
+    "dur": 196,
+    "views": 3668081,
+    "pop": "Indie"
    },
    {
     "id": "yWi89zyss2E",
     "artist": "Cocteau Twins",
     "title": "Evangeline",
-    "year": 1993
+    "year": 1993,
+    "dur": 267,
+    "views": 518662,
+    "pop": "Underground"
    },
    {
     "id": "sTQleXn0B1k",
     "artist": "Cocteau Twins",
     "title": "Bluebeard",
-    "year": 1993
+    "year": 1993,
+    "dur": 232,
+    "views": 1157832,
+    "pop": "Indie"
    }
   ]
  },
@@ -2428,70 +3105,92 @@ window.CHANNELS = [
     "id": "GTtzB17SKwQ",
     "artist": "Skinny Puppy",
     "title": "Assimilate",
-    "dur": 472
+    "dur": 473,
+    "views": 2139574,
+    "pop": "Indie"
    },
    {
     "id": "VEAuMiKqP-4",
     "artist": "Depeche Mode",
     "title": "Behind The Wheel",
-    "dur": 251
+    "dur": 251,
+    "views": 42320150,
+    "pop": "Mainstream"
    },
    {
     "id": "ao-Sahfy7Hg",
     "artist": "Nine Inch Nails",
     "title": "Head Like A Hole",
-    "dur": 272
+    "dur": 272,
+    "views": 27207507,
+    "pop": "Mainstream"
    },
    {
     "id": "5QML71sBu1E",
     "artist": "Placebo",
     "title": "Taste In Men",
-    "dur": 239
+    "dur": 240,
+    "views": 5492497,
+    "pop": "Indie"
    },
    {
     "id": "cGvZyrhObrg",
     "artist": "Depeche Mode",
     "title": "In Your Room",
-    "dur": 290
+    "dur": 290,
+    "views": 24440654,
+    "pop": "Mainstream"
    },
    {
     "id": "amR6-neQBPE",
     "artist": "Siouxsie and the Banshees",
     "title": "Happy House",
-    "dur": 231
+    "dur": 232,
+    "views": 17826671,
+    "pop": "Mainstream"
    },
    {
     "id": "XqQfB1TOE3E",
     "artist": "Nitzer Ebb",
     "title": "I Give To You",
-    "dur": 265
+    "dur": 265,
+    "views": 218612,
+    "pop": "Underground"
    },
    {
     "id": "Qxqq5vahHKk",
     "artist": "Bauhaus",
     "title": "She's In Parties",
-    "dur": 229
+    "dur": 229,
+    "views": 9605267,
+    "pop": "Indie"
    },
    {
     "id": "ENISCG2a15g",
     "artist": "Clock DVA",
     "title": "The Hacker",
     "year": 1989,
-    "dur": 230
+    "dur": 231,
+    "views": 172726,
+    "pop": "Underground"
    },
    {
     "id": "aArkIaPqV3c",
     "artist": "The Sisters of Mercy",
     "title": "This Corrosion",
     "year": 1987,
-    "dur": 257
+    "dur": 257,
+    "views": 1615377,
+    "pop": "Indie"
    },
    {
     "id": "8YomqbrjUPs",
     "artist": "Clan of Xymox",
     "title": "A Day",
     "year": 1985,
-    "dur": 247
+    "dur": 248,
+    "views": 8612,
+    "pop": "Dungeon"
    },
    {
     "id": "hbbbark8k7w",
@@ -2499,78 +3198,101 @@ window.CHANNELS = [
     "title": "Fate",
     "year": 2018,
     "director": "Bryan M. Ferguson",
-    "dur": 258
+    "dur": 258,
+    "views": 11087749,
+    "pop": "Mainstream"
    },
    {
     "id": "m1cRGVaJF7Y",
     "artist": "Front 242",
     "title": "Headhunter",
     "year": 1988,
-    "director": "Anton Corbijn"
+    "director": "Anton Corbijn",
+    "dur": 206,
+    "views": 10102417,
+    "pop": "Mainstream"
    },
    {
     "id": "91GTuZWCQmY",
     "artist": "Molchat Doma",
     "title": "Sudno",
     "year": 2019,
-    "dur": 149
+    "dur": 150,
+    "views": 53257994,
+    "pop": "Mainstream"
    },
    {
     "id": "Yqn9fXzYWoo",
     "artist": "Drab Majesty",
     "title": "39 By Design",
     "year": 2016,
-    "dur": 342
+    "dur": 342,
+    "views": 1565980,
+    "pop": "Indie"
    },
    {
     "id": "TnpwuRlXbhk",
     "artist": "Killing Joke",
     "title": "Love Like Blood",
     "year": 1985,
-    "dur": 272
+    "dur": 272,
+    "views": 23098879,
+    "pop": "Mainstream"
    },
    {
     "id": "LWz0JC7afNQ",
     "artist": "Echo & the Bunnymen",
     "title": "The Killing Moon",
     "year": 1984,
-    "dur": 294
+    "dur": 295,
+    "views": 58078611,
+    "pop": "Mainstream"
    },
    {
     "id": "tkOr12AQpnU",
     "artist": "New Order",
     "title": "Bizarre Love Triangle",
     "year": 1986,
-    "dur": 231
+    "dur": 232,
+    "views": 38670339,
+    "pop": "Mainstream"
    },
    {
     "id": "u_am1vSFMI0",
     "artist": "DAF",
     "title": "Als wär’s das letzte Mal (live, Berlin 2018)",
     "year": 2018,
-    "dur": 237,
-    "type": "Live performance"
+    "dur": 238,
+    "type": "Live performance",
+    "views": 9235,
+    "pop": "Dungeon"
    },
    {
     "id": "dTISF4ZwjMg",
     "artist": "Ministry",
     "title": "Every Day Is Halloween",
     "year": 1984,
-    "dur": 319
+    "dur": 319,
+    "views": 811680,
+    "pop": "Underground"
    },
    {
     "id": "xPnWOem7jok",
     "artist": "Covenant",
     "title": "Dead Stars",
     "year": 2000,
-    "dur": 294
+    "dur": 294,
+    "views": 5691874,
+    "pop": "Indie"
    },
    {
     "id": "SQhjT0B9ZBU",
     "artist": "The Mission",
     "title": "Wasteland",
     "year": 1987,
-    "dur": 242
+    "dur": 243,
+    "views": 14239,
+    "pop": "Dungeon"
    },
    {
     "id": "B8jXAwnP9m8",
@@ -2578,14 +3300,18 @@ window.CHANNELS = [
     "title": "Incubus Succubus",
     "year": 1983,
     "dur": 321,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 13613,
+    "pop": "Dungeon"
    },
    {
     "id": "ImyPz4tqPFU",
     "artist": "Kælan Mikla",
     "title": "Kalt",
     "year": 2015,
-    "dur": 241
+    "dur": 241,
+    "views": 2444792,
+    "pop": "Indie"
    },
    {
     "id": "4WzNvsREvX4",
@@ -2593,22 +3319,28 @@ window.CHANNELS = [
     "title": "Westerners",
     "year": 2017,
     "director": "Una Blue",
-    "dur": 242
+    "dur": 243,
+    "views": 502448,
+    "pop": "Underground"
    },
    {
     "id": "3_2GlKk08xQ",
     "artist": "Nitzer Ebb",
     "title": "Murderous",
     "year": 1987,
-    "dur": 232
+    "dur": 232,
+    "views": 2793936,
+    "pop": "Indie"
    },
    {
     "id": "zRPP8JfdX5s",
     "artist": "Liaisons Dangereuses",
     "title": "Los Niños Del Parque",
     "year": 1981,
-    "dur": 303,
-    "type": "Visualizer"
+    "dur": 304,
+    "type": "Visualizer",
+    "views": 211178,
+    "pop": "Underground"
    },
    {
     "id": "94L_nMh-co0",
@@ -2616,7 +3348,9 @@ window.CHANNELS = [
     "title": "One Hundred Years (live, Live 8 Paris 2005)",
     "year": 2005,
     "dur": 415,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 104645,
+    "pop": "Underground"
    },
    {
     "id": "UmFFTkjs-O0",
@@ -2624,7 +3358,9 @@ window.CHANNELS = [
     "title": "Pictures Of You",
     "year": 1990,
     "director": "Tim Pope",
-    "dur": 504
+    "dur": 504,
+    "views": 130697147,
+    "pop": "Mainstream"
    },
    {
     "id": "7ZsQdLlvuk4",
@@ -2632,23 +3368,29 @@ window.CHANNELS = [
     "title": "Fascination Street",
     "year": 1989,
     "director": "Tim Pope",
-    "dur": 270
+    "dur": 270,
+    "views": 23133024,
+    "pop": "Mainstream"
    },
    {
     "id": "cWOvVuZ6HuQ",
     "artist": "SPK",
     "title": "Metal Dance (original 7\")",
     "year": 1983,
-    "dur": 289,
-    "type": "Visualizer"
+    "dur": 290,
+    "type": "Visualizer",
+    "views": 145518,
+    "pop": "Underground"
    },
    {
     "id": "JUx0PGVI_QA",
     "artist": "SPK",
     "title": "Flesh and Steel",
     "year": 1984,
-    "dur": 322,
-    "type": "Visualizer"
+    "dur": 323,
+    "type": "Visualizer",
+    "views": 28654,
+    "pop": "Dungeon"
    },
    {
     "id": "QrrEo3hZABU",
@@ -2656,7 +3398,9 @@ window.CHANNELS = [
     "title": "Down in It",
     "year": 1989,
     "director": "Eric Zimmerman",
-    "dur": 235
+    "dur": 236,
+    "views": 5205669,
+    "pop": "Indie"
    },
    {
     "id": "kuoFiIFkdAA",
@@ -2664,7 +3408,9 @@ window.CHANNELS = [
     "title": "Wish",
     "year": 1992,
     "director": "Peter Christopherson",
-    "dur": 225
+    "dur": 225,
+    "views": 11572440,
+    "pop": "Mainstream"
    },
    {
     "id": "GHPkJkBS1vE",
@@ -2672,7 +3418,9 @@ window.CHANNELS = [
     "title": "March of the Pigs",
     "year": 1994,
     "director": "Peter Christopherson",
-    "dur": 184
+    "dur": 184,
+    "views": 5029686,
+    "pop": "Indie"
    },
    {
     "id": "PTFwQP86BRs",
@@ -2680,7 +3428,9 @@ window.CHANNELS = [
     "title": "Closer (Director's Cut)",
     "year": 1994,
     "director": "Mark Romanek",
-    "dur": 282
+    "dur": 282,
+    "views": 51734790,
+    "pop": "Mainstream"
    },
    {
     "id": "P6eYUoA9Di8",
@@ -2688,7 +3438,9 @@ window.CHANNELS = [
     "title": "Hurt",
     "year": 1995,
     "director": "Simon Maxwell",
-    "dur": 316
+    "dur": 316,
+    "views": 27766,
+    "pop": "Dungeon"
    },
    {
     "id": "P9BfvPjsXXw",
@@ -2696,7 +3448,9 @@ window.CHANNELS = [
     "title": "We're in This Together",
     "year": 1999,
     "director": "Mark Pellington",
-    "dur": 378
+    "dur": 379,
+    "views": 21472088,
+    "pop": "Mainstream"
    },
    {
     "id": "G4lTMOmH8Dw",
@@ -2704,7 +3458,9 @@ window.CHANNELS = [
     "title": "Into the Void",
     "year": 2000,
     "director": "Walter Stern",
-    "dur": 252
+    "dur": 252,
+    "views": 7131446,
+    "pop": "Indie"
    },
    {
     "id": "omWQzYycyJk",
@@ -2712,7 +3468,9 @@ window.CHANNELS = [
     "title": "Starsuckers, Inc.",
     "year": 2000,
     "director": "Robert Hales",
-    "dur": 253
+    "dur": 253,
+    "views": 2670506,
+    "pop": "Indie"
    },
    {
     "id": "GBFwXoyjU2E",
@@ -2720,7 +3478,9 @@ window.CHANNELS = [
     "title": "Deep",
     "year": 2001,
     "director": "Enda McCallion",
-    "dur": 240
+    "dur": 241,
+    "views": 5398049,
+    "pop": "Indie"
    },
    {
     "id": "xwhBRJStz7w",
@@ -2728,7 +3488,9 @@ window.CHANNELS = [
     "title": "The Hand That Feeds",
     "year": 2005,
     "director": "Rob Sheridan",
-    "dur": 222
+    "dur": 223,
+    "views": 40514902,
+    "pop": "Mainstream"
    },
    {
     "id": "wwvLlEtxX3o",
@@ -2736,7 +3498,9 @@ window.CHANNELS = [
     "title": "Only",
     "year": 2005,
     "director": "David Fincher",
-    "dur": 267
+    "dur": 268,
+    "views": 19857879,
+    "pop": "Mainstream"
    },
    {
     "id": "qSsRt_1l740",
@@ -2744,7 +3508,9 @@ window.CHANNELS = [
     "title": "Survivalism",
     "year": 2007,
     "director": "Rob Sheridan, Alex Lieu & Trent Reznor",
-    "dur": 227
+    "dur": 228,
+    "views": 4019386,
+    "pop": "Indie"
    },
    {
     "id": "1RN6pT3zL44",
@@ -2752,7 +3518,9 @@ window.CHANNELS = [
     "title": "Came Back Haunted",
     "year": 2013,
     "director": "David Lynch",
-    "dur": 256
+    "dur": 257,
+    "views": 7385562,
+    "pop": "Indie"
    },
    {
     "id": "ZeSN4PntOos",
@@ -2760,14 +3528,18 @@ window.CHANNELS = [
     "title": "Motion",
     "year": 2017,
     "director": "MJ Bernier",
-    "dur": 237
+    "dur": 238,
+    "views": 2958525,
+    "pop": "Indie"
    },
    {
     "id": "YdZwVbPMtvQ",
     "artist": "Boy Harsher",
     "title": "Send Me a Vision",
     "year": 2019,
-    "dur": 306
+    "dur": 307,
+    "views": 1702008,
+    "pop": "Indie"
    },
    {
     "id": "6Tu7ZjmdSYc",
@@ -2775,7 +3547,9 @@ window.CHANNELS = [
     "title": "Pain",
     "year": 2016,
     "dur": 440,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 2854307,
+    "pop": "Indie"
    },
    {
     "id": "13zBeWHNXDU",
@@ -2783,14 +3557,18 @@ window.CHANNELS = [
     "title": "Tower",
     "year": 2021,
     "dur": 209,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 559498,
+    "pop": "Underground"
    },
    {
     "id": "3vfzZg7hl7Y",
     "artist": "Boy Harsher",
     "title": "Machina (feat. Mariana Saldaña)",
     "year": 2022,
-    "dur": 272
+    "dur": 273,
+    "views": 3294120,
+    "pop": "Indie"
    },
    {
     "id": "oYz-8ElDHBQ",
@@ -2798,14 +3576,18 @@ window.CHANNELS = [
     "title": "Jeans",
     "year": 2026,
     "director": "Boy Harsher",
-    "dur": 216
+    "dur": 216,
+    "views": 360812,
+    "pop": "Underground"
    },
    {
     "id": "CxDwfZ_ftvg",
     "artist": "Boy Harsher",
     "title": "Hard Beat",
     "year": 2026,
-    "dur": 235
+    "dur": 236,
+    "views": 552613,
+    "pop": "Underground"
    },
    {
     "id": "3aXGJZmOxBM",
@@ -2813,14 +3595,18 @@ window.CHANNELS = [
     "title": "Welcome to Paradise",
     "year": 1988,
     "dur": 304,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 117145,
+    "pop": "Underground"
    },
    {
     "id": "hnaZ83UD6Z0",
     "artist": "Boy Harsher",
     "title": "Autonomy (feat. Lucy & Cooper B. Handy)",
     "year": 2022,
-    "dur": 290
+    "dur": 291,
+    "views": 2736119,
+    "pop": "Indie"
    },
    {
     "id": "n4oFcaVY8iQ",
@@ -2828,7 +3614,9 @@ window.CHANNELS = [
     "title": "Tragedy >For You<",
     "year": 1990,
     "director": "Anton Corbijn",
-    "dur": 274
+    "dur": 275,
+    "views": 3976384,
+    "pop": "Indie"
    },
    {
     "id": "SiubPx6tjSk",
@@ -2836,29 +3624,37 @@ window.CHANNELS = [
     "title": "Rhythm of Time",
     "year": 1991,
     "director": "Peter Christopherson",
-    "dur": 226
+    "dur": 226,
+    "views": 921,
+    "pop": "Dungeon"
    },
    {
     "id": "rhJZrRV5YKo",
     "artist": "Bauhaus",
     "title": "Ziggy Stardust",
     "year": 1982,
-    "dur": 193
+    "dur": 193,
+    "views": 5087113,
+    "pop": "Indie"
    },
    {
     "id": "OMOKpcY12jI",
     "artist": "Bauhaus",
     "title": "Bela Lugosi's Dead (Riverside)",
     "year": 1982,
-    "dur": 371,
-    "type": "Live performance"
+    "dur": 372,
+    "type": "Live performance",
+    "views": 840052,
+    "pop": "Underground"
    },
    {
     "id": "sCluiViSnNA",
     "artist": "Bauhaus",
     "title": "Telegram Sam",
     "year": 1980,
-    "dur": 133
+    "dur": 134,
+    "views": 371248,
+    "pop": "Underground"
    },
    {
     "id": "AXlFjRcV0FY",
@@ -2866,21 +3662,27 @@ window.CHANNELS = [
     "title": "Ziggy Stardust (Top of the Pops)",
     "year": 1982,
     "dur": 191,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 116392,
+    "pop": "Underground"
    },
    {
     "id": "duR7mRzx-M8",
     "artist": "Bauhaus",
     "title": "Lagartija Nick",
     "year": 1982,
-    "dur": 202
+    "dur": 203,
+    "views": 358211,
+    "pop": "Underground"
    },
    {
     "id": "YRNu8S-YoMM",
     "artist": "Bauhaus",
     "title": "Dark Entries",
     "year": 1980,
-    "dur": 198
+    "dur": 198,
+    "views": 423620,
+    "pop": "Underground"
    },
    {
     "id": "dRG40b2UI38",
@@ -2888,15 +3690,19 @@ window.CHANNELS = [
     "title": "Bite My Hip",
     "year": 2018,
     "dur": 172,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 7750044,
+    "pop": "Indie"
    },
    {
     "id": "2FReAJa_7L8",
     "artist": "Bauhaus",
     "title": "The Passion of Lovers",
     "year": 1981,
-    "dur": 231,
-    "type": "Visualizer"
+    "dur": 232,
+    "type": "Visualizer",
+    "views": 1014432,
+    "pop": "Indie"
    },
    {
     "id": "s4toCYyP5aw",
@@ -2904,7 +3710,9 @@ window.CHANNELS = [
     "title": "Kick in the Eye",
     "year": 1981,
     "dur": 218,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 70824,
+    "pop": "Dungeon"
    },
    {
     "id": "UEI2-fUAxkU",
@@ -2912,21 +3720,27 @@ window.CHANNELS = [
     "title": "Spirit",
     "year": 1982,
     "dur": 226,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1754,
+    "pop": "Dungeon"
    },
    {
     "id": "k8CJGFMa4pY",
     "artist": "Front 242",
     "title": "Religion",
     "year": 1993,
-    "dur": 214
+    "dur": 215,
+    "views": 7027,
+    "pop": "Dungeon"
    },
    {
     "id": "io46cpsWDew",
     "artist": "Front 242",
     "title": "Animal",
     "year": 1993,
-    "dur": 229
+    "dur": 230,
+    "views": 90140,
+    "pop": "Dungeon"
    },
    {
     "id": "XP7TxTAmKXU",
@@ -2934,7 +3748,9 @@ window.CHANNELS = [
     "title": "Up the Down Escalator (Generation 80, Belgian TV)",
     "year": 1983,
     "dur": 258,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 69727,
+    "pop": "Dungeon"
    },
    {
     "id": "snSULNyVHC4",
@@ -2942,7 +3758,9 @@ window.CHANNELS = [
     "title": "Swamp Thing",
     "year": 1986,
     "dur": 357,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 561266,
+    "pop": "Underground"
    },
    {
     "id": "_iLPE9303lg",
@@ -2950,7 +3768,9 @@ window.CHANNELS = [
     "title": "Tears",
     "year": 1986,
     "dur": 308,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 151189,
+    "pop": "Underground"
    },
    {
     "id": "__XFTCHte90",
@@ -2958,7 +3778,9 @@ window.CHANNELS = [
     "title": "Soul in Isolation",
     "year": 1986,
     "dur": 448,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 90276,
+    "pop": "Dungeon"
    },
    {
     "id": "AZBbrvetWCE",
@@ -2966,7 +3788,9 @@ window.CHANNELS = [
     "title": "Second Skin",
     "year": 1983,
     "dur": 411,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 448292,
+    "pop": "Underground"
    },
    {
     "id": "tLR3Q47-gMg",
@@ -2974,7 +3798,9 @@ window.CHANNELS = [
     "title": "Don't Fall",
     "year": 1983,
     "dur": 247,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 826815,
+    "pop": "Underground"
    },
    {
     "id": "p0lVAvwOW2Y",
@@ -2982,7 +3808,9 @@ window.CHANNELS = [
     "title": "Up the Down Escalator",
     "year": 1983,
     "dur": 238,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 36034,
+    "pop": "Dungeon"
    },
    {
     "id": "3nY_lIuAGIs",
@@ -2990,181 +3818,261 @@ window.CHANNELS = [
     "title": "Singing Rule Britannia",
     "year": 1985,
     "dur": 258,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 100928,
+    "pop": "Underground"
    },
    {
     "id": "XVk8hDyeIXc",
     "artist": "Chris & Cosey",
     "title": "October (Love Song)",
     "year": 1983,
-    "type": "Visualizer"
+    "dur": 235,
+    "type": "Visualizer",
+    "views": 30192,
+    "pop": "Dungeon"
    },
    {
     "id": "RYoQx82y91s",
     "artist": "Chris & Cosey",
     "title": "Walking Through Heaven",
     "year": 1984,
-    "type": "Visualizer"
+    "dur": 313,
+    "type": "Visualizer",
+    "views": 45075,
+    "pop": "Dungeon"
    },
    {
     "id": "s9sVxsypyEM",
     "artist": "Chris & Cosey",
     "title": "Driving Blind",
     "year": 1984,
-    "type": "Visualizer"
+    "dur": 391,
+    "type": "Visualizer",
+    "views": 33087,
+    "pop": "Dungeon"
    },
    {
     "id": "yuX_WTKFjFc",
     "artist": "Chris & Cosey",
     "title": "Talk to Me",
     "year": 1984,
-    "type": "Visualizer"
+    "dur": 342,
+    "type": "Visualizer",
+    "views": 24628,
+    "pop": "Dungeon"
    },
    {
     "id": "n75CSW8kylo",
     "artist": "Covenant",
     "title": "Call the Ships to Port",
     "year": 2002,
-    "type": "Visualizer"
+    "dur": 296,
+    "type": "Visualizer",
+    "views": 1653538,
+    "pop": "Indie"
    },
    {
     "id": "grMCijvIqOA",
     "artist": "Covenant",
     "title": "Like Tears in Rain",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 352,
+    "type": "Visualizer",
+    "views": 332052,
+    "pop": "Underground"
    },
    {
     "id": "1t2xXfXC4QM",
     "artist": "Qual",
     "title": "How Many Graves?",
-    "year": 2018
+    "year": 2018,
+    "dur": 278,
+    "views": 107472,
+    "pop": "Underground"
    },
    {
     "id": "JOCq8gseuZo",
     "artist": "Qual",
     "title": "Come With Me",
     "year": 2025,
-    "director": "William Maybelline"
+    "director": "William Maybelline",
+    "dur": 234,
+    "views": 25488,
+    "pop": "Dungeon"
    },
    {
     "id": "m8xm80WjHnw",
     "artist": "Qual",
     "title": "Inject Your Mind",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 340,
+    "type": "Visualizer",
+    "views": 28668,
+    "pop": "Dungeon"
    },
    {
     "id": "pD24NW4A3CI",
     "artist": "Qual",
     "title": "Equinox of Death",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 298,
+    "type": "Visualizer",
+    "views": 4565,
+    "pop": "Dungeon"
    },
    {
     "id": "BOgAxJO1WMc",
     "artist": "Years of Denial",
     "title": "Life Is a Theater",
     "year": 2020,
-    "director": "Unn"
+    "director": "Unn",
+    "dur": 230,
+    "views": 3990,
+    "pop": "Dungeon"
    },
    {
     "id": "41Ry43Ow8jg",
     "artist": "Years of Denial",
     "title": "Dancing with Demons",
-    "year": 2023
+    "year": 2023,
+    "dur": 353,
+    "views": 181432,
+    "pop": "Underground"
    },
    {
     "id": "it47TBjmXT8",
     "artist": "Years of Denial",
     "title": "Devil in a Skirt",
-    "year": 2025
+    "year": 2025,
+    "dur": 341,
+    "views": 1017462,
+    "pop": "Indie"
    },
    {
     "id": "J-rAH3S688Q",
     "artist": "Years of Denial",
     "title": "We Are the Party",
-    "year": 2025
+    "year": 2025,
+    "dur": 360,
+    "views": 77407,
+    "pop": "Dungeon"
    },
    {
     "id": "A6qmSBlhNik",
     "artist": "Molchat Doma",
     "title": "Discoteque",
     "year": 2020,
-    "director": "Alexey Terehoff"
+    "director": "Alexey Terehoff",
+    "dur": 236,
+    "views": 1956097,
+    "pop": "Indie"
    },
    {
     "id": "c69eHlQrKaY",
     "artist": "Molchat Doma",
     "title": "Kletka",
-    "year": 2018
+    "year": 2018,
+    "dur": 279,
+    "views": 37212015,
+    "pop": "Mainstream"
    },
    {
     "id": "Fg2CvKG39Rc",
     "artist": "Molchat Doma",
     "title": "Toska",
     "year": 2018,
-    "director": "blood.doves"
+    "director": "blood.doves",
+    "dur": 189,
+    "views": 10639014,
+    "pop": "Mainstream"
    },
    {
     "id": "x1U1Ue_5kq8",
     "artist": "Killing Joke",
     "title": "Eighties",
-    "year": 1984
+    "year": 1984,
+    "dur": 232,
+    "views": 15448130,
+    "pop": "Mainstream"
    },
    {
     "id": "skUUVejxDZc",
     "artist": "Killing Joke",
     "title": "Pandemonium",
-    "year": 1994
+    "year": 1994,
+    "dur": 216,
+    "views": 485796,
+    "pop": "Underground"
    },
    {
     "id": "y5ooHJtMsGY",
     "artist": "Christian Death",
     "title": "Romeo's Distress",
     "year": 1982,
-    "type": "Visualizer"
+    "dur": 197,
+    "type": "Visualizer",
+    "views": 4421873,
+    "pop": "Indie"
    },
    {
     "id": "n4AVrAruFhM",
     "artist": "Christian Death",
     "title": "Spiritual Cramp",
     "year": 1982,
-    "type": "Visualizer"
+    "dur": 202,
+    "type": "Visualizer",
+    "views": 123739,
+    "pop": "Underground"
    },
    {
     "id": "vzYLV2nWyQ8",
     "artist": "Christian Death",
     "title": "Cavity – First Communion",
     "year": 1982,
-    "type": "Visualizer"
+    "dur": 248,
+    "type": "Visualizer",
+    "views": 464788,
+    "pop": "Underground"
    },
    {
     "id": "iWDGtCj9A1M",
     "artist": "Silent Servant",
     "title": "Sampler 1 B1 (Regis Edit)",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 309,
+    "type": "Visualizer",
+    "views": 2536,
+    "pop": "Dungeon"
    },
    {
     "id": "9PVBwPkXCio",
     "artist": "Silent Servant",
     "title": "Invocation of Lust",
     "year": 2012,
-    "type": "Visualizer"
+    "dur": 325,
+    "type": "Visualizer",
+    "views": 18912,
+    "pop": "Dungeon"
    },
    {
     "id": "ffNBMegYS1c",
     "artist": "Silent Servant",
     "title": "A Path Eternal",
     "year": 2012,
-    "type": "Visualizer"
+    "dur": 230,
+    "type": "Visualizer",
+    "views": 4700,
+    "pop": "Dungeon"
    },
    {
     "id": "TdRUzT6Eci0",
     "artist": "Silent Servant",
     "title": "M-90",
-    "type": "Visualizer"
+    "dur": 276,
+    "type": "Visualizer",
+    "views": 2627,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -3188,7 +4096,9 @@ window.CHANNELS = [
     "title": "Država",
     "year": 1986,
     "director": "Daniel Landin",
-    "dur": 295
+    "dur": 296,
+    "views": 629565,
+    "pop": "Underground"
    },
    {
     "id": "nIvMmTsZVLo",
@@ -3196,7 +4106,9 @@ window.CHANNELS = [
     "title": "Punish",
     "year": 2024,
     "director": "Hayden Anhedonia & Silken Weinberg",
-    "dur": 400
+    "dur": 400,
+    "views": 1358716,
+    "pop": "Indie"
    },
    {
     "id": "j-5QuSd3TOQ",
@@ -3204,34 +4116,44 @@ window.CHANNELS = [
     "title": "Something I Can Never Have",
     "year": 2002,
     "director": "Rob Sheridan",
-    "dur": 394,
-    "type": "Live performance"
+    "dur": 395,
+    "type": "Live performance",
+    "views": 276699,
+    "pop": "Underground"
    },
    {
     "id": "46u_Ggsub1A",
     "artist": "Chelsea Wolfe",
     "title": "Carrion Flowers",
     "year": 2015,
-    "dur": 293
+    "dur": 293,
+    "views": 1783445,
+    "pop": "Indie"
    },
    {
     "id": "jNOMv1B9di4",
     "artist": "Haus Arafna",
     "title": "Colony Collapse",
     "year": 2010,
-    "dur": 224
+    "dur": 225,
+    "views": 205,
+    "pop": "Dungeon"
    },
    {
     "id": "-qxa91EwFco",
     "artist": "Death Grips",
     "title": "Beware",
-    "dur": 353
+    "dur": 353,
+    "views": 9365433,
+    "pop": "Indie"
    },
    {
     "id": "HRcgQ_e3w4g",
     "artist": "Throbbing Gristle",
     "title": "Discipline (live)",
-    "dur": 535
+    "dur": 535,
+    "views": 812892,
+    "pop": "Underground"
    },
    {
     "id": "Xs6m9HeWXck",
@@ -3239,7 +4161,9 @@ window.CHANNELS = [
     "title": "Oxygen (live at Pitchfork 2013)",
     "year": 2013,
     "dur": 580,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 764245,
+    "pop": "Underground"
    },
    {
     "id": "sESn4nuSDWE",
@@ -3247,29 +4171,37 @@ window.CHANNELS = [
     "title": "Do You Doubt Me Traitor (live)",
     "year": 2019,
     "dur": 556,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 166389,
+    "pop": "Underground"
    },
    {
     "id": "MaxmYOjNXzQ",
     "artist": "Pharmakon",
     "title": "Somatic",
     "year": 2017,
-    "dur": 166
+    "dur": 166,
+    "views": 35931,
+    "pop": "Dungeon"
    },
    {
     "id": "eZ2lBvcUMYs",
     "artist": "Godflesh",
     "title": "Christbait Rising",
     "year": 1989,
-    "dur": 326
+    "dur": 327,
+    "views": 39808,
+    "pop": "Dungeon"
    },
    {
     "id": "Ri8gHEURCmA",
     "artist": "Deafheaven",
     "title": "Dream House (live, Paris 2013)",
     "year": 2013,
-    "dur": 612,
-    "type": "Live performance"
+    "dur": 613,
+    "type": "Live performance",
+    "views": 107153,
+    "pop": "Underground"
    },
    {
     "id": "CweBj4pvcfg",
@@ -3277,14 +4209,18 @@ window.CHANNELS = [
     "title": "Halber Mensch",
     "year": 1985,
     "director": "Sogo Ishii",
-    "dur": 3376
+    "dur": 3376,
+    "views": 225657,
+    "pop": "Underground"
    },
    {
     "id": "zFwPBhKwZLc",
     "artist": "Portishead",
     "title": "Machine Gun",
     "year": 2008,
-    "dur": 273
+    "dur": 273,
+    "views": 340483,
+    "pop": "Underground"
    },
    {
     "id": "ED1qih0yXpE",
@@ -3292,7 +4228,9 @@ window.CHANNELS = [
     "title": "Thrush",
     "year": 2025,
     "director": "Lucile Lejoly",
-    "dur": 349
+    "dur": 350,
+    "views": 41361,
+    "pop": "Dungeon"
    },
    {
     "id": "npOmrRkrpIc",
@@ -3300,7 +4238,9 @@ window.CHANNELS = [
     "title": "Live at Ende Tymes X",
     "year": 2019,
     "dur": 1091,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1643,
+    "pop": "Dungeon"
    },
    {
     "id": "7ek3K0HhzCk",
@@ -3308,15 +4248,19 @@ window.CHANNELS = [
     "title": "Troubled Air",
     "year": 2019,
     "dur": 706,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 114105,
+    "pop": "Underground"
    },
    {
     "id": "fR_8gpJCT4I",
     "artist": "Merzbow",
     "title": "Boiler Room Tokyo",
     "year": 2014,
-    "dur": 1305,
-    "type": "Live set"
+    "dur": 1306,
+    "type": "Live set",
+    "views": 657280,
+    "pop": "Underground"
    },
    {
     "id": "LfsFqGplG6w",
@@ -3324,28 +4268,36 @@ window.CHANNELS = [
     "title": "Tainted Love",
     "year": 1985,
     "director": "Peter Christopherson",
-    "dur": 394
+    "dur": 395,
+    "views": 9100,
+    "pop": "Dungeon"
    },
    {
     "id": "sXZDdQMKaDo",
     "artist": "Emperor",
     "title": "I Am the Black Wizards (live)",
-    "dur": 329,
-    "type": "Live performance"
+    "dur": 330,
+    "type": "Live performance",
+    "views": 220984,
+    "pop": "Underground"
    },
    {
     "id": "HCysz_0Hicg",
     "artist": "Behemoth",
     "title": "Ov Fire and the Void",
     "year": 2009,
-    "dur": 309
+    "dur": 310,
+    "views": 1744287,
+    "pop": "Indie"
    },
    {
     "id": "m-sf8tGXWss",
     "artist": "Wolves in the Throne Room",
     "title": "Primal Chasm (Gift of Fire)",
     "year": 2021,
-    "dur": 264
+    "dur": 265,
+    "views": 192627,
+    "pop": "Underground"
    },
    {
     "id": "nPNlvTBkgjI",
@@ -3353,7 +4305,9 @@ window.CHANNELS = [
     "title": "Live at Wrocław Industrial Festival",
     "year": 2024,
     "dur": 600,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1287,
+    "pop": "Dungeon"
    },
    {
     "id": "mseqFqoamVw",
@@ -3361,45 +4315,57 @@ window.CHANNELS = [
     "title": "Live at Saint Vitus",
     "year": 2015,
     "dur": 2707,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 15778,
+    "pop": "Dungeon"
    },
    {
     "id": "iqQsI3ZKGrU",
     "artist": "Uniform",
     "title": "The Shadow of God’s Hand",
     "year": 2020,
-    "dur": 234
+    "dur": 235,
+    "views": 10488,
+    "pop": "Dungeon"
    },
    {
     "id": "M7JjLix4FYI",
     "artist": "Earth",
     "title": "Full Performance (Live on KEXP)",
     "year": 2023,
-    "dur": 1952,
-    "type": "Live set"
+    "dur": 1953,
+    "type": "Live set",
+    "views": 206504,
+    "pop": "Underground"
    },
    {
     "id": "CKChJ0lIkkU",
     "artist": "The Body",
     "title": "The Myth Arc",
     "year": 2016,
-    "dur": 286
+    "dur": 287,
+    "views": 49012,
+    "pop": "Dungeon"
    },
    {
     "id": "6YmFe0eBSJA",
     "artist": "Godflesh",
     "title": "Living/Ending",
     "year": 2026,
-    "dur": 308,
-    "type": "Visualizer"
+    "dur": 315,
+    "type": "Visualizer",
+    "views": 67237,
+    "pop": "Dungeon"
    },
    {
     "id": "evbnln8Pfkw",
     "artist": "Throbbing Gristle",
     "title": "Dream Machine",
     "year": 1979,
-    "dur": 465,
-    "type": "Visualizer"
+    "dur": 466,
+    "type": "Visualizer",
+    "views": 13340,
+    "pop": "Dungeon"
    },
    {
     "id": "2xxTQ-xZRwQ",
@@ -3407,50 +4373,64 @@ window.CHANNELS = [
     "title": "Slogun",
     "year": 1979,
     "dur": 375,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 17551,
+    "pop": "Dungeon"
    },
    {
     "id": "hJ93UfpES2w",
     "artist": "SPK",
     "title": "Mekano (full 7\", 1979)",
     "year": 1979,
-    "dur": 775,
-    "type": "Visualizer"
+    "dur": 776,
+    "type": "Visualizer",
+    "views": 32873,
+    "pop": "Dungeon"
    },
    {
     "id": "8oW-d71G78M",
     "artist": "Godflesh",
     "title": "Avalanche Master Song",
     "year": 1990,
-    "dur": 329
+    "dur": 329,
+    "views": 21196,
+    "pop": "Dungeon"
    },
    {
     "id": "ra9bprHxcqE",
     "artist": "Godflesh",
     "title": "Slavestate",
     "year": 1991,
-    "dur": 247
+    "dur": 247,
+    "views": 159350,
+    "pop": "Underground"
    },
    {
     "id": "xT0puCcvHZU",
     "artist": "Godflesh",
     "title": "Crush My Soul",
     "year": 1995,
-    "dur": 268
+    "dur": 268,
+    "views": 330567,
+    "pop": "Underground"
    },
    {
     "id": "jjlBOPLWZyw",
     "artist": "Author & Punisher",
     "title": "Terrorbird",
     "year": 2012,
-    "dur": 276
+    "dur": 277,
+    "views": 308649,
+    "pop": "Underground"
    },
    {
     "id": "wwnbz0IQGvc",
     "artist": "Author & Punisher",
     "title": "Shame",
     "year": 2015,
-    "dur": 331
+    "dur": 332,
+    "views": 68724,
+    "pop": "Dungeon"
    },
    {
     "id": "X5a7df6O5PE",
@@ -3458,28 +4438,36 @@ window.CHANNELS = [
     "title": "Windowpane",
     "year": 1990,
     "director": "Peter Christopherson",
-    "dur": 345
+    "dur": 345,
+    "views": 3045,
+    "pop": "Dungeon"
    },
    {
     "id": "49MYJkEazIg",
     "artist": "Chelsea Wolfe",
     "title": "Feral Love",
     "year": 2013,
-    "dur": 228
+    "dur": 229,
+    "views": 3461351,
+    "pop": "Indie"
    },
    {
     "id": "2sb5TszDqYE",
     "artist": "Chelsea Wolfe",
     "title": "16 Psyche",
     "year": 2017,
-    "dur": 259
+    "dur": 260,
+    "views": 2158949,
+    "pop": "Indie"
    },
    {
     "id": "sWehEZQzvPA",
     "artist": "Chelsea Wolfe",
     "title": "Spun",
     "year": 2017,
-    "dur": 328
+    "dur": 329,
+    "views": 733159,
+    "pop": "Underground"
    },
    {
     "id": "L0o2GraeMlo",
@@ -3487,7 +4475,9 @@ window.CHANNELS = [
     "title": "Whispers in the Echo Chamber",
     "year": 2023,
     "director": "George Gallardo Kattah",
-    "dur": 257
+    "dur": 257,
+    "views": 703871,
+    "pop": "Underground"
    },
    {
     "id": "JTm1aClf-fg",
@@ -3495,21 +4485,27 @@ window.CHANNELS = [
     "title": "Tunnel Lights",
     "year": 2023,
     "director": "George Gallardo Kattah",
-    "dur": 269
+    "dur": 269,
+    "views": 466521,
+    "pop": "Underground"
    },
    {
     "id": "a4KJRuADHQE",
     "artist": "Chelsea Wolfe",
     "title": "Everything Turns Blue",
     "year": 2024,
-    "dur": 272
+    "dur": 272,
+    "views": 310745,
+    "pop": "Underground"
    },
    {
     "id": "Sa37foVGI84",
     "artist": "Chelsea Wolfe",
     "title": "Place in the Sun (Unbound)",
     "year": 2024,
-    "dur": 273
+    "dur": 274,
+    "views": 237800,
+    "pop": "Underground"
    },
    {
     "id": "jOeJ9CTEZ-A",
@@ -3518,7 +4514,9 @@ window.CHANNELS = [
     "year": 2025,
     "director": "Hayden Anhedonia",
     "dur": 726,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 216383,
+    "pop": "Underground"
    },
    {
     "id": "HLABpljsrIk",
@@ -3526,7 +4524,9 @@ window.CHANNELS = [
     "title": "Vacillator",
     "year": 2025,
     "director": "Hayden Anhedonia & Silken Weinberg",
-    "dur": 465
+    "dur": 465,
+    "views": 783107,
+    "pop": "Underground"
    },
    {
     "id": "qvIURYg4qY4",
@@ -3535,35 +4535,45 @@ window.CHANNELS = [
     "year": 2025,
     "director": "Hayden Anhedonia",
     "dur": 465,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 128517,
+    "pop": "Underground"
    },
    {
     "id": "fjWvi4jWSfM",
     "artist": "SPK",
     "title": "Junk Funk",
     "year": 1984,
-    "dur": 360
+    "dur": 360,
+    "views": 21829,
+    "pop": "Dungeon"
    },
    {
     "id": "WuoVbIOiT74",
     "artist": "SPK",
     "title": "Breathless",
     "year": 1987,
-    "dur": 173
+    "dur": 174,
+    "views": 44275,
+    "pop": "Dungeon"
    },
    {
     "id": "p9NhTaa7lGA",
     "artist": "Godflesh",
     "title": "Mothra",
     "year": 1992,
-    "dur": 287
+    "dur": 287,
+    "views": 59825,
+    "pop": "Dungeon"
    },
    {
     "id": "dO3schSBOw0",
     "artist": "Author & Punisher",
     "title": "Void, Null, Alive",
     "year": 2015,
-    "dur": 300
+    "dur": 301,
+    "views": 113463,
+    "pop": "Underground"
    },
    {
     "id": "pBGj6QKUi3k",
@@ -3571,7 +4581,9 @@ window.CHANNELS = [
     "title": "Love's Secret Domain (2006 edit)",
     "year": 1991,
     "director": "Peter Christopherson",
-    "dur": 251
+    "dur": 252,
+    "views": 3358,
+    "pop": "Dungeon"
    },
    {
     "id": "qENlUoCwNH8",
@@ -3579,7 +4591,9 @@ window.CHANNELS = [
     "title": "The Snow (Answers Come in Dreams II)",
     "year": 1991,
     "director": "Peter Christopherson",
-    "dur": 247
+    "dur": 247,
+    "views": 32181,
+    "pop": "Dungeon"
    },
    {
     "id": "SnkDpUbsqLE",
@@ -3588,7 +4602,9 @@ window.CHANNELS = [
     "year": 2025,
     "director": "Hayden Anhedonia",
     "dur": 384,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 233156,
+    "pop": "Underground"
    },
    {
     "id": "kulXopdL4yg",
@@ -3596,8 +4612,10 @@ window.CHANNELS = [
     "title": "Etienne",
     "year": 2025,
     "director": "Hayden Anhedonia",
-    "dur": 523,
-    "type": "Visualizer"
+    "dur": 524,
+    "type": "Visualizer",
+    "views": 206061,
+    "pop": "Underground"
    },
    {
     "id": "QrrEo3hZABU",
@@ -3605,7 +4623,9 @@ window.CHANNELS = [
     "title": "Down in It",
     "year": 1989,
     "director": "Eric Zimmerman",
-    "dur": 235
+    "dur": 236,
+    "views": 5205669,
+    "pop": "Indie"
    },
    {
     "id": "ao-Sahfy7Hg",
@@ -3613,7 +4633,9 @@ window.CHANNELS = [
     "title": "Head Like a Hole",
     "year": 1990,
     "director": "Eric Zimmerman",
-    "dur": 272
+    "dur": 272,
+    "views": 27207507,
+    "pop": "Mainstream"
    },
    {
     "id": "kuoFiIFkdAA",
@@ -3621,7 +4643,9 @@ window.CHANNELS = [
     "title": "Wish",
     "year": 1992,
     "director": "Peter Christopherson",
-    "dur": 225
+    "dur": 225,
+    "views": 11572440,
+    "pop": "Mainstream"
    },
    {
     "id": "GHPkJkBS1vE",
@@ -3629,7 +4653,9 @@ window.CHANNELS = [
     "title": "March of the Pigs",
     "year": 1994,
     "director": "Peter Christopherson",
-    "dur": 184
+    "dur": 184,
+    "views": 5029686,
+    "pop": "Indie"
    },
    {
     "id": "PTFwQP86BRs",
@@ -3637,7 +4663,9 @@ window.CHANNELS = [
     "title": "Closer (Director's Cut)",
     "year": 1994,
     "director": "Mark Romanek",
-    "dur": 282
+    "dur": 282,
+    "views": 51734790,
+    "pop": "Mainstream"
    },
    {
     "id": "P6eYUoA9Di8",
@@ -3645,7 +4673,9 @@ window.CHANNELS = [
     "title": "Hurt",
     "year": 1995,
     "director": "Simon Maxwell",
-    "dur": 316
+    "dur": 316,
+    "views": 27766,
+    "pop": "Dungeon"
    },
    {
     "id": "P9BfvPjsXXw",
@@ -3653,7 +4683,9 @@ window.CHANNELS = [
     "title": "We're in This Together",
     "year": 1999,
     "director": "Mark Pellington",
-    "dur": 378
+    "dur": 379,
+    "views": 21472088,
+    "pop": "Mainstream"
    },
    {
     "id": "G4lTMOmH8Dw",
@@ -3661,7 +4693,9 @@ window.CHANNELS = [
     "title": "Into the Void",
     "year": 2000,
     "director": "Walter Stern",
-    "dur": 252
+    "dur": 252,
+    "views": 7131446,
+    "pop": "Indie"
    },
    {
     "id": "omWQzYycyJk",
@@ -3669,7 +4703,9 @@ window.CHANNELS = [
     "title": "Starsuckers, Inc.",
     "year": 2000,
     "director": "Robert Hales",
-    "dur": 253
+    "dur": 253,
+    "views": 2670506,
+    "pop": "Indie"
    },
    {
     "id": "GBFwXoyjU2E",
@@ -3677,7 +4713,9 @@ window.CHANNELS = [
     "title": "Deep",
     "year": 2001,
     "director": "Enda McCallion",
-    "dur": 240
+    "dur": 241,
+    "views": 5398049,
+    "pop": "Indie"
    },
    {
     "id": "xwhBRJStz7w",
@@ -3685,7 +4723,9 @@ window.CHANNELS = [
     "title": "The Hand That Feeds",
     "year": 2005,
     "director": "Rob Sheridan",
-    "dur": 222
+    "dur": 223,
+    "views": 40514902,
+    "pop": "Mainstream"
    },
    {
     "id": "wwvLlEtxX3o",
@@ -3693,7 +4733,9 @@ window.CHANNELS = [
     "title": "Only",
     "year": 2005,
     "director": "David Fincher",
-    "dur": 267
+    "dur": 268,
+    "views": 19857879,
+    "pop": "Mainstream"
    },
    {
     "id": "qSsRt_1l740",
@@ -3701,7 +4743,9 @@ window.CHANNELS = [
     "title": "Survivalism",
     "year": 2007,
     "director": "Rob Sheridan, Alex Lieu & Trent Reznor",
-    "dur": 227
+    "dur": 228,
+    "views": 4019386,
+    "pop": "Indie"
    },
    {
     "id": "1RN6pT3zL44",
@@ -3709,204 +4753,292 @@ window.CHANNELS = [
     "title": "Came Back Haunted",
     "year": 2013,
     "director": "David Lynch",
-    "dur": 256
+    "dur": 257,
+    "views": 7385562,
+    "pop": "Indie"
    },
    {
     "id": "9pKFp5cQwjM",
     "artist": "She Past Away",
     "title": "Ritüel (The Soft Moon Remix)",
     "year": 2019,
-    "dur": 260
+    "dur": 261,
+    "views": 158207,
+    "pop": "Underground"
    },
    {
     "id": "05hAQWiX4F4",
     "artist": "Behemoth",
     "title": "O Father O Satan O Sun!",
-    "year": 2014
+    "year": 2014,
+    "dur": 504,
+    "views": 3999417,
+    "pop": "Indie"
    },
    {
     "id": "Cx01fOYsc6E",
     "artist": "Behemoth",
     "title": "Ora Pro Nobis Lucifer",
-    "year": 2014
+    "year": 2014,
+    "dur": 393,
+    "views": 11545229,
+    "pop": "Mainstream"
    },
    {
     "id": "SnTL1L8a6YI",
     "artist": "Behemoth",
     "title": "Blow Your Trumpets Gabriel",
-    "year": 2013
+    "year": 2013,
+    "dur": 298,
+    "views": 7237521,
+    "pop": "Indie"
    },
    {
     "id": "OGGwv3Zjq88",
     "artist": "Behemoth",
     "title": "The Satanist",
     "year": 2014,
-    "director": "Andrzej Dragan"
+    "director": "Andrzej Dragan",
+    "dur": 281,
+    "views": 5343541,
+    "pop": "Indie"
    },
    {
     "id": "Dhfy9TPga-c",
     "artist": "Behemoth",
     "title": "Bartzabel",
-    "year": 2018
+    "year": 2018,
+    "dur": 321,
+    "views": 17414667,
+    "pop": "Mainstream"
    },
    {
     "id": "g7yxjTcM7Bs",
     "artist": "Behemoth",
     "title": "Wolves ov Siberia",
-    "year": 2018
+    "year": 2018,
+    "dur": 201,
+    "views": 1245232,
+    "pop": "Indie"
    },
    {
     "id": "HKWqzjQAv14",
     "artist": "Behemoth",
     "title": "Ecclesia Diabolica Catholica",
-    "year": 2018
+    "year": 2018,
+    "dur": 325,
+    "views": 5372805,
+    "pop": "Indie"
    },
    {
     "id": "GDhNyE6GC2U",
     "artist": "Coil",
     "title": "Ostia (The Death of Pasolini)",
     "year": 1986,
-    "type": "Visualizer"
+    "dur": 384,
+    "type": "Visualizer",
+    "views": 16506,
+    "pop": "Dungeon"
    },
    {
     "id": "FT0UW88DJ1U",
     "artist": "Coil",
     "title": "Further Back and Faster",
     "year": 1991,
-    "type": "Visualizer"
+    "dur": 478,
+    "type": "Visualizer",
+    "views": 39120,
+    "pop": "Dungeon"
    },
    {
     "id": "bM7NhrBV988",
     "artist": "Coil",
     "title": "Things Happen",
     "year": 1991,
-    "type": "Visualizer"
+    "dur": 262,
+    "type": "Visualizer",
+    "views": 39573,
+    "pop": "Dungeon"
    },
    {
     "id": "F4IVeVnSyjA",
     "artist": "Coil",
     "title": "Amber Rain",
     "year": 2005,
-    "type": "Visualizer"
+    "dur": 313,
+    "type": "Visualizer",
+    "views": 44908,
+    "pop": "Dungeon"
    },
    {
     "id": "yye87QfPsWA",
     "artist": "Nurse With Wound",
     "title": "Salt Marie Celeste",
     "year": 2003,
-    "type": "Visualizer"
+    "dur": 3718,
+    "type": "Visualizer",
+    "views": 9547,
+    "pop": "Dungeon"
    },
    {
     "id": "QfqxQZMvid8",
     "artist": "Nurse With Wound",
     "title": "Soliloquy for Lilith 1",
     "year": 1988,
-    "type": "Visualizer"
+    "dur": 1077,
+    "type": "Visualizer",
+    "views": 15098,
+    "pop": "Dungeon"
    },
    {
     "id": "a4_jJ_Zi9eE",
     "artist": "Nurse With Wound",
     "title": "Rock'n Roll Station",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 399,
+    "type": "Visualizer",
+    "views": 24906,
+    "pop": "Dungeon"
    },
    {
     "id": "XX1530GNc6U",
     "artist": "Electric Wizard",
     "title": "See You in Hell",
     "year": 2017,
-    "director": "Marek Steven"
+    "director": "Marek Steven",
+    "dur": 419,
+    "views": 1732903,
+    "pop": "Indie"
    },
    {
     "id": "FSySb9yGhdA",
     "artist": "Electric Wizard",
     "title": "Funeralopolis",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 524,
+    "type": "Visualizer",
+    "views": 1961428,
+    "pop": "Indie"
    },
    {
     "id": "4rWsvW14u9o",
     "artist": "Electric Wizard",
     "title": "Dopethrone",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 637,
+    "type": "Visualizer",
+    "views": 1581970,
+    "pop": "Indie"
    },
    {
     "id": "pV_6WYwYkr8",
     "artist": "Electric Wizard",
     "title": "We Hate You",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 309,
+    "type": "Visualizer",
+    "views": 483638,
+    "pop": "Underground"
    },
    {
     "id": "K71wJXO6Fls",
     "artist": "Electric Wizard",
     "title": "Return Trip",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 603,
+    "type": "Visualizer",
+    "views": 436314,
+    "pop": "Underground"
    },
    {
     "id": "hThAlY3Q2Kw",
     "artist": "Dead Can Dance",
     "title": "The Host of Seraphim",
     "year": 1988,
-    "type": "Visualizer"
+    "dur": 379,
+    "type": "Visualizer",
+    "views": 6789433,
+    "pop": "Indie"
    },
    {
     "id": "ariSCwZp_Lc",
     "artist": "Dead Can Dance",
     "title": "Yulunga (Spirit Dance)",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 416,
+    "type": "Visualizer",
+    "views": 705926,
+    "pop": "Underground"
    },
    {
     "id": "w5Oug2Iy3Mk",
     "artist": "Dead Can Dance",
     "title": "Cantara",
     "year": 1987,
-    "type": "Visualizer"
+    "dur": 353,
+    "type": "Visualizer",
+    "views": 204661,
+    "pop": "Underground"
    },
    {
     "id": "MOUcFkKgprA",
     "artist": "Dead Can Dance",
     "title": "The Carnival Is Over",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 329,
+    "type": "Visualizer",
+    "views": 462153,
+    "pop": "Underground"
    },
    {
     "id": "pgPLzgSvC-U",
     "artist": "Dead Can Dance",
     "title": "Sanvean",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 239,
+    "type": "Visualizer",
+    "views": 23641,
+    "pop": "Dungeon"
    },
    {
     "id": "nj6YamxIv4o",
     "artist": "Merzbow",
     "title": "Woodpecker No. 1",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 404,
+    "type": "Visualizer",
+    "views": 197115,
+    "pop": "Underground"
    },
    {
     "id": "02dYpw8Ac9o",
     "artist": "Merzbow",
     "title": "Spiral Blast",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 271,
+    "type": "Visualizer",
+    "views": 53300,
+    "pop": "Dungeon"
    },
    {
     "id": "vya3Q9I12yc",
     "artist": "Merzbow",
     "title": "My Station Rock",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 295,
+    "type": "Visualizer",
+    "views": 26866,
+    "pop": "Dungeon"
    },
    {
     "id": "-CpHe7xTpuY",
     "artist": "Merzbow",
     "title": "Worms Plastic Earthbound",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 1493,
+    "type": "Visualizer",
+    "views": 32014,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -3925,20 +5057,14 @@ window.CHANNELS = [
   },
   "videos": [
    {
-    "id": "N098hQN6fPE",
-    "artist": "Jeff Mills",
-    "title": "The Bells (live, Barbican 2017)",
-    "year": 2017,
-    "dur": 324,
-    "type": "Live performance"
-   },
-   {
     "id": "BxswjGQvqX8",
     "artist": "Paula Temple",
     "title": "Hybrid live set, Dour 2016",
     "year": 2016,
-    "dur": 126,
-    "type": "Live set"
+    "dur": 127,
+    "type": "Live set",
+    "views": 12168,
+    "pop": "Dungeon"
    },
    {
     "id": "Ww9VtKqprUY",
@@ -3946,7 +5072,9 @@ window.CHANNELS = [
     "title": "Boiler Room x Dekmantel (live)",
     "year": 2014,
     "dur": 3297,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 957572,
+    "pop": "Underground"
    },
    {
     "id": "NUOlLkVfjDE",
@@ -3954,7 +5082,9 @@ window.CHANNELS = [
     "title": "Boiler Room London",
     "year": 2012,
     "dur": 3931,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 579349,
+    "pop": "Underground"
    },
    {
     "id": "ZyOqiIKoMQw",
@@ -3962,7 +5092,9 @@ window.CHANNELS = [
     "title": "Boiler Room Berlin",
     "year": 2012,
     "dur": 4247,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 800476,
+    "pop": "Underground"
    },
    {
     "id": "ic7P_qWkdE8",
@@ -3970,23 +5102,29 @@ window.CHANNELS = [
     "title": "Boiler Room Berlin",
     "year": 2012,
     "dur": 3564,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 629726,
+    "pop": "Underground"
    },
    {
     "id": "1Ndpi6xph_U",
     "artist": "Robert Hood",
     "title": "Junction 2: Connections",
     "year": 2020,
-    "dur": 6364,
-    "type": "Live set"
+    "dur": 6365,
+    "type": "Live set",
+    "views": 20620,
+    "pop": "Dungeon"
    },
    {
     "id": "vQANrgpnztw",
     "artist": "SPFDJ",
     "title": "Boiler Room Berlin: Intrepid Skin",
     "year": 2022,
-    "dur": 4372,
-    "type": "Live set"
+    "dur": 3417,
+    "type": "Live set",
+    "views": 1808495,
+    "pop": "Indie"
    },
    {
     "id": "XyUmOeBUasA",
@@ -3994,23 +5132,29 @@ window.CHANNELS = [
     "title": "Boiler Room x Decibel Festival",
     "year": 2012,
     "dur": 2984,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 597660,
+    "pop": "Underground"
    },
    {
     "id": "jQRI3b2SX8c",
     "artist": "Len Faki",
     "title": "Boiler Room Berlin",
     "year": 2014,
-    "dur": 5573,
-    "type": "Live set"
+    "dur": 5574,
+    "type": "Live set",
+    "views": 9106638,
+    "pop": "Indie"
    },
    {
     "id": "WiOG0Ov12wY",
     "artist": "Rødhåd",
     "title": "Boiler Room Berlin 5th Birthday",
     "year": 2015,
-    "dur": 3535,
-    "type": "Live set"
+    "dur": 3536,
+    "type": "Live set",
+    "views": 639059,
+    "pop": "Underground"
    },
    {
     "id": "Ko0hAh1iriE",
@@ -4018,23 +5162,29 @@ window.CHANNELS = [
     "title": "Boiler Room x Dekmantel",
     "year": 2022,
     "dur": 3706,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1581923,
+    "pop": "Indie"
    },
    {
     "id": "E4lxtEzoQ3c",
     "artist": "Kobosil",
     "title": "Boiler Room Berlin",
     "year": 2013,
-    "dur": 3576,
-    "type": "Live set"
+    "dur": 3577,
+    "type": "Live set",
+    "views": 95795,
+    "pop": "Dungeon"
    },
    {
     "id": "bTcAdNWqR_s",
     "artist": "Héctor Oaks",
     "title": "Boiler Room x Instytut",
     "year": 2021,
-    "dur": 3582,
-    "type": "Live set"
+    "dur": 3583,
+    "type": "Live set",
+    "views": 641565,
+    "pop": "Underground"
    },
    {
     "id": "RLkhnHkaSAE",
@@ -4042,14 +5192,18 @@ window.CHANNELS = [
     "title": "Boiler Room x Eristoff \"Into the Dark\"",
     "year": 2018,
     "dur": 7279,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1074016,
+    "pop": "Indie"
    },
    {
     "id": "FdOfhuYW_OI",
     "artist": "Tham",
     "title": "Hoer x Griessmuehle - Tham / December 31 / 3pm-4pm",
     "year": 2020,
-    "dur": 3614
+    "dur": 3615,
+    "views": 4924566,
+    "pop": "Indie"
    },
    {
     "id": "w0qeZ1fpWwU",
@@ -4057,7 +5211,9 @@ window.CHANNELS = [
     "title": "HÖR Berlin, February 2020",
     "year": 2020,
     "dur": 3582,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1702996,
+    "pop": "Indie"
    },
    {
     "id": "cQzr_eteoa8",
@@ -4065,15 +5221,19 @@ window.CHANNELS = [
     "title": "HÖR Berlin, October 2019",
     "year": 2019,
     "dur": 3728,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1678995,
+    "pop": "Indie"
    },
    {
     "id": "5lthiQoQiRA",
     "artist": "SPFDJ",
     "title": "HÖR Berlin: Herrensauna showcase, July 2020",
     "year": 2020,
-    "dur": 3506,
-    "type": "Live set"
+    "dur": 3507,
+    "type": "Live set",
+    "views": 743753,
+    "pop": "Underground"
    },
    {
     "id": "A1omqHbZKqg",
@@ -4081,7 +5241,9 @@ window.CHANNELS = [
     "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
     "year": 2024,
     "dur": 3352,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 433785,
+    "pop": "Underground"
    },
    {
     "id": "cfFrWPL9Acg",
@@ -4089,23 +5251,29 @@ window.CHANNELS = [
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
     "year": 2024,
     "dur": 3345,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 266941,
+    "pop": "Underground"
    },
    {
     "id": "2uxyN1WMvMU",
     "artist": "BLANKA",
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
-    "dur": 3337,
-    "type": "Live set"
+    "dur": 3338,
+    "type": "Live set",
+    "views": 226145,
+    "pop": "Underground"
    },
    {
     "id": "AOzdoA35oY0",
     "artist": "KUKO",
     "title": "HÖR Berlin: Adrenaline showcase, October 2024",
     "year": 2024,
-    "dur": 3280,
-    "type": "Live set"
+    "dur": 3281,
+    "type": "Live set",
+    "views": 637707,
+    "pop": "Underground"
    },
    {
     "id": "zOyRFv7MdnY",
@@ -4113,23 +5281,29 @@ window.CHANNELS = [
     "title": "HÖR Berlin, February 2024",
     "year": 2024,
     "dur": 3308,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 127935,
+    "pop": "Underground"
    },
    {
     "id": "nEL1SWIX_9k",
     "artist": "Mindmistake",
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, April 2024",
     "year": 2024,
-    "dur": 3360,
-    "type": "Live set"
+    "dur": 3361,
+    "type": "Live set",
+    "views": 677603,
+    "pop": "Underground"
    },
    {
     "id": "e47mfhwFwuo",
     "artist": "Héctor Oaks",
     "title": "HÖR Berlin, May 2025",
     "year": 2025,
-    "dur": 3353,
-    "type": "Live set"
+    "dur": 3354,
+    "type": "Live set",
+    "views": 257048,
+    "pop": "Underground"
    },
    {
     "id": "biC8Ril1sNE",
@@ -4137,7 +5311,9 @@ window.CHANNELS = [
     "title": "HÖR Berlin, 2025",
     "year": 2025,
     "dur": 3339,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 61101,
+    "pop": "Dungeon"
    },
    {
     "id": "cfVwQQHEgwQ",
@@ -4145,39 +5321,49 @@ window.CHANNELS = [
     "title": "HÖR Berlin, November 2024",
     "year": 2024,
     "dur": 3250,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 49750,
+    "pop": "Dungeon"
    },
    {
     "id": "-QHfM2cXjAo",
     "artist": "Elen Payne",
     "title": "HÖR Berlin: Kindcrime showcase, December 2024",
     "year": 2024,
-    "dur": 3488,
-    "type": "Live set"
+    "dur": 3489,
+    "type": "Live set",
+    "views": 506193,
+    "pop": "Underground"
    },
    {
     "id": "MaOSVCO3FWc",
     "artist": "Kaufmann",
     "title": "HÖR Berlin: Carbon showcase, 2025",
     "year": 2025,
-    "dur": 3345,
-    "type": "Live set"
+    "dur": 3346,
+    "type": "Live set",
+    "views": 118084,
+    "pop": "Underground"
    },
    {
     "id": "MQ_DPeYrsJc",
     "artist": "Jane",
     "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
     "year": 2024,
-    "dur": 3354,
-    "type": "Live set"
+    "dur": 3355,
+    "type": "Live set",
+    "views": 55641,
+    "pop": "Dungeon"
    },
    {
     "id": "6nDp9Qw7HSo",
     "artist": "Franky B",
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
     "year": 2024,
-    "dur": 3252,
-    "type": "Live set"
+    "dur": 3253,
+    "type": "Live set",
+    "views": 55877,
+    "pop": "Dungeon"
    },
    {
     "id": "GKiRe-rPOEY",
@@ -4185,22 +5371,28 @@ window.CHANNELS = [
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
     "dur": 3325,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 7318,
+    "pop": "Dungeon"
    },
    {
     "id": "OkIpjnWj1_0",
     "artist": "Volpe",
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
-    "dur": 3235,
-    "type": "Live set"
+    "dur": 3236,
+    "type": "Live set",
+    "views": 16252,
+    "pop": "Dungeon"
    },
    {
     "id": "WvyvwlowHWM",
     "artist": "Yousuke Yukimatsu",
     "title": "HÖR Berlin: Midnight Shift showcase",
     "dur": 3258,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 5549444,
+    "pop": "Indie"
    }
   ]
  },
@@ -4222,43 +5414,47 @@ window.CHANNELS = [
     "id": "OFoxh3dhp_Y",
     "artist": "DJ Assault",
     "title": "Sex On The Beach",
-    "dur": 219
-   },
-   {
-    "id": "dU2ilEANNjA",
-    "artist": "Kraftwerk",
-    "title": "The Robots",
-    "year": 1978
+    "dur": 219,
+    "views": 345772,
+    "pop": "Underground"
    },
    {
     "id": "Bh9I5k8NeeE",
     "artist": "Cybotron",
     "title": "Clear",
     "year": 1983,
-    "dur": 292,
-    "type": "Visualizer"
+    "dur": 293,
+    "type": "Visualizer",
+    "views": 8009,
+    "pop": "Dungeon"
    },
    {
     "id": "9J3lwZjHenA",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Planet Rock",
     "year": 1982,
-    "dur": 239
+    "dur": 240,
+    "views": 21823127,
+    "pop": "Mainstream"
    },
    {
     "id": "6mGD2oIlzN4",
     "artist": "Egyptian Lover",
     "title": "Egypt, Egypt",
     "year": 1984,
-    "dur": 408
+    "dur": 409,
+    "views": 1076,
+    "pop": "Dungeon"
    },
    {
     "id": "OdJy_g1G7Ho",
     "artist": "Helena Hauff",
     "title": "Boiler Room x Dekmantel",
     "year": 2017,
-    "dur": 3462,
-    "type": "Live set"
+    "dur": 3463,
+    "type": "Live set",
+    "views": 1056607,
+    "pop": "Indie"
    },
    {
     "id": "4913D3PgkhM",
@@ -4266,13 +5462,18 @@ window.CHANNELS = [
     "title": "Boiler Room x Dekmantel",
     "year": 2016,
     "dur": 3424,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 144032,
+    "pop": "Underground"
    },
    {
     "id": "oRSijEW_cDM",
     "artist": "Gesaffelstein",
     "title": "Pursuit",
-    "year": 2013
+    "year": 2013,
+    "dur": 210,
+    "views": 10731266,
+    "pop": "Mainstream"
    },
    {
     "id": "qmsbP13xu6k",
@@ -4280,7 +5481,9 @@ window.CHANNELS = [
     "title": "Flat Beat",
     "year": 1999,
     "director": "Quentin Dupieux",
-    "dur": 187
+    "dur": 187,
+    "views": 74336552,
+    "pop": "Mainstream"
    },
    {
     "id": "0S43IwBF0uM",
@@ -4288,7 +5491,9 @@ window.CHANNELS = [
     "title": "Star Guitar",
     "year": 2002,
     "director": "Michel Gondry",
-    "dur": 239
+    "dur": 239,
+    "views": 16232719,
+    "pop": "Mainstream"
    },
    {
     "id": "grGqWwGAdq8",
@@ -4296,7 +5501,9 @@ window.CHANNELS = [
     "title": "Live at the British Library",
     "year": 2023,
     "dur": 277,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 1228,
+    "pop": "Dungeon"
    },
    {
     "id": "GHhD4PD75zY",
@@ -4304,22 +5511,28 @@ window.CHANNELS = [
     "title": "Rockit",
     "year": 1983,
     "director": "Godley & Creme",
-    "dur": 203
+    "dur": 203,
+    "views": 19773431,
+    "pop": "Mainstream"
    },
    {
     "id": "Yxep-gS-Btg",
     "artist": "Yellow Magic Orchestra",
     "title": "Rydeen",
     "year": 1980,
-    "dur": 258
+    "dur": 259,
+    "views": 7925827,
+    "pop": "Indie"
    },
    {
     "id": "3dS-9iHxpl4",
     "artist": "Model 500",
     "title": "Live, Boiler Room x Eristoff",
     "year": 2019,
-    "dur": 3388,
-    "type": "Live set"
+    "dur": 3389,
+    "type": "Live set",
+    "views": 37608,
+    "pop": "Dungeon"
    },
    {
     "id": "WU9NnK6-CaI",
@@ -4327,7 +5540,9 @@ window.CHANNELS = [
     "title": "Live @ Kontaktor",
     "year": 2019,
     "dur": 3363,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 38590,
+    "pop": "Dungeon"
    },
    {
     "id": "D2IQakYHsnE",
@@ -4335,22 +5550,28 @@ window.CHANNELS = [
     "title": "Live 2019 (Electro)",
     "year": 2019,
     "dur": 3819,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 56480,
+    "pop": "Dungeon"
    },
    {
     "id": "TvD90NRDM-o",
     "artist": "Legowelt",
     "title": "808 Live Set, Boiler Room Santiago",
     "year": 2018,
-    "dur": 3784,
-    "type": "Live set"
+    "dur": 3785,
+    "type": "Live set",
+    "views": 319718,
+    "pop": "Underground"
    },
    {
     "id": "u3pNroSUBbA",
     "artist": "Galaxian",
     "title": "Boiler Room live set",
     "dur": 3402,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 20178,
+    "pop": "Dungeon"
    },
    {
     "id": "ep4-fFfEahE",
@@ -4358,7 +5579,9 @@ window.CHANNELS = [
     "title": "Boiler Room Manchester Live Set",
     "year": 2017,
     "dur": 3632,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 269286,
+    "pop": "Underground"
    },
    {
     "id": "5J7AOS_7_uk",
@@ -4366,25 +5589,33 @@ window.CHANNELS = [
     "title": "More Bounce to the Ounce (live 1998)",
     "year": 1998,
     "dur": 205,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 73149,
+    "pop": "Dungeon"
    },
    {
     "id": "tIAZTV_sYtk",
     "artist": "I-F",
     "title": "Space Invaders Are Smoking Grass",
-    "dur": 367
+    "dur": 367,
+    "views": 1201963,
+    "pop": "Indie"
    },
    {
     "id": "zz3-ZUG4_18",
     "artist": "Daft Punk",
     "title": "Rollin' & Scratchin' (live, Los Angeles 1997)",
-    "dur": 518
+    "dur": 519,
+    "views": 131653,
+    "pop": "Underground"
    },
    {
     "id": "VubH7FuW6TQ",
     "artist": "Daft Punk",
     "title": "Indo Silver Club",
-    "dur": 275
+    "dur": 275,
+    "views": 1253958,
+    "pop": "Indie"
    },
    {
     "id": "mmi60Bd4jSs",
@@ -4392,7 +5623,9 @@ window.CHANNELS = [
     "title": "Da Funk",
     "year": 1997,
     "director": "Spike Jonze",
-    "dur": 334
+    "dur": 335,
+    "views": 41558548,
+    "pop": "Mainstream"
    },
    {
     "id": "K0HSD_i2DvA",
@@ -4400,7 +5633,9 @@ window.CHANNELS = [
     "title": "Around the World",
     "year": 1997,
     "director": "Michel Gondry",
-    "dur": 242
+    "dur": 242,
+    "views": 142990649,
+    "pop": "Mainstream"
    },
    {
     "id": "DBHipNYuAZk",
@@ -4408,7 +5643,9 @@ window.CHANNELS = [
     "title": "Burnin'",
     "year": 1997,
     "director": "Seb Janiak",
-    "dur": 225
+    "dur": 226,
+    "views": 7147308,
+    "pop": "Indie"
    },
    {
     "id": "uURB-vo9rZ4",
@@ -4416,14 +5653,18 @@ window.CHANNELS = [
     "title": "Revolution 909",
     "year": 1998,
     "director": "Roman Coppola",
-    "dur": 234
+    "dur": 235,
+    "views": 12512375,
+    "pop": "Mainstream"
    },
    {
     "id": "6TOXw9zQCAc",
     "artist": "Daft Punk",
     "title": "Fresh",
     "year": 1998,
-    "dur": 242
+    "dur": 243,
+    "views": 2636139,
+    "pop": "Indie"
    },
    {
     "id": "FGBhQbmPwH8",
@@ -4431,7 +5672,9 @@ window.CHANNELS = [
     "title": "One More Time",
     "year": 2000,
     "director": "Leiji Matsumoto",
-    "dur": 321
+    "dur": 322,
+    "views": 627365691,
+    "pop": "Mainstream"
    },
    {
     "id": "L93-7vRfxNs",
@@ -4439,7 +5682,9 @@ window.CHANNELS = [
     "title": "Aerodynamic",
     "year": 2001,
     "director": "Leiji Matsumoto",
-    "dur": 213
+    "dur": 213,
+    "views": 50767578,
+    "pop": "Mainstream"
    },
    {
     "id": "FxzBvqY5PP0",
@@ -4447,7 +5692,9 @@ window.CHANNELS = [
     "title": "Digital Love",
     "year": 2001,
     "director": "Leiji Matsumoto",
-    "dur": 265
+    "dur": 265,
+    "views": 36760093,
+    "pop": "Mainstream"
    },
    {
     "id": "gAjR4_CbPpQ",
@@ -4455,7 +5702,9 @@ window.CHANNELS = [
     "title": "Harder, Better, Faster, Stronger",
     "year": 2001,
     "director": "Leiji Matsumoto",
-    "dur": 223
+    "dur": 223,
+    "views": 164729521,
+    "pop": "Mainstream"
    },
    {
     "id": "sOS9aOIXPEk",
@@ -4463,7 +5712,9 @@ window.CHANNELS = [
     "title": "Something About Us",
     "year": 2003,
     "director": "Leiji Matsumoto",
-    "dur": 228
+    "dur": 229,
+    "views": 112139680,
+    "pop": "Mainstream"
    },
    {
     "id": "dKJfJMMsqX4",
@@ -4471,7 +5722,9 @@ window.CHANNELS = [
     "title": "Face to Face",
     "year": 2003,
     "director": "Leiji Matsumoto",
-    "dur": 238
+    "dur": 239,
+    "views": 27639865,
+    "pop": "Mainstream"
    },
    {
     "id": "sFZjqVnWBhc",
@@ -4479,7 +5732,9 @@ window.CHANNELS = [
     "title": "Robot Rock",
     "year": 2005,
     "director": "Daft Punk",
-    "dur": 197
+    "dur": 197,
+    "views": 63518084,
+    "pop": "Mainstream"
    },
    {
     "id": "D8K90hX4PrE",
@@ -4487,14 +5742,18 @@ window.CHANNELS = [
     "title": "Technologic",
     "year": 2005,
     "director": "Daft Punk",
-    "dur": 176
+    "dur": 176,
+    "views": 43196407,
+    "pop": "Mainstream"
    },
    {
     "id": "StACmxSQKY8",
     "artist": "Daft Punk",
     "title": "Television Rules the Nation",
     "year": 2005,
-    "dur": 193
+    "dur": 193,
+    "views": 1730959,
+    "pop": "Indie"
    },
    {
     "id": "QwRlt1XyOg0",
@@ -4502,7 +5761,9 @@ window.CHANNELS = [
     "title": "The Prime Time of Your Life",
     "year": 2006,
     "director": "Tony Gardner",
-    "dur": 245
+    "dur": 246,
+    "views": 4235782,
+    "pop": "Indie"
    },
    {
     "id": "a5uQMwRMHcs",
@@ -4510,14 +5771,18 @@ window.CHANNELS = [
     "title": "Instant Crush (feat. Julian Casablancas)",
     "year": 2013,
     "director": "Warren Fu",
-    "dur": 340
+    "dur": 340,
+    "views": 921699990,
+    "pop": "Mainstream"
    },
    {
     "id": "NF-kLy44Hls",
     "artist": "Daft Punk",
     "title": "Lose Yourself to Dance (feat. Pharrell Williams & Nile Rodgers)",
     "year": 2013,
-    "dur": 250
+    "dur": 251,
+    "views": 253796339,
+    "pop": "Mainstream"
    },
    {
     "id": "ZbbTmR6Xaag",
@@ -4525,35 +5790,45 @@ window.CHANNELS = [
     "title": "Contact",
     "year": 2025,
     "director": "Epic Games & Magnopus",
-    "dur": 288
+    "dur": 288,
+    "views": 4032662,
+    "pop": "Indie"
    },
    {
     "id": "GEnx9xS79Lc",
     "artist": "Kraftwerk",
     "title": "The Model",
     "year": 1978,
-    "dur": 219
+    "dur": 220,
+    "views": 5682239,
+    "pop": "Indie"
    },
    {
     "id": "QVKs1gIIjyk",
     "artist": "Kraftwerk",
     "title": "Computer Love",
     "year": 1981,
-    "dur": 251
+    "dur": 251,
+    "views": 6907,
+    "pop": "Dungeon"
    },
    {
     "id": "6ozWOe9WEU8",
     "artist": "Kraftwerk",
     "title": "Pocket Calculator",
     "year": 1981,
-    "dur": 232
+    "dur": 233,
+    "views": 68603,
+    "pop": "Dungeon"
    },
    {
     "id": "rTe7U92ecX8",
     "artist": "Kraftwerk",
     "title": "Tour de France",
     "year": 1983,
-    "dur": 193
+    "dur": 193,
+    "views": 662125,
+    "pop": "Underground"
    },
    {
     "id": "JNl6-Lt6ETY",
@@ -4561,42 +5836,37 @@ window.CHANNELS = [
     "title": "Musique Non Stop",
     "year": 1986,
     "director": "Rebecca Allen",
-    "dur": 253
+    "dur": 254,
+    "views": 111,
+    "pop": "Dungeon"
    },
    {
     "id": "28f6znYxFfM",
     "artist": "Yellow Magic Orchestra",
     "title": "Technopolis",
-    "year": 1979
-   },
-   {
-    "id": "QGRzouEKxWc",
-    "artist": "Yellow Magic Orchestra",
-    "title": "Technopolis / Rydeen (Yoru no Hit Studio, 1980)",
-    "year": 1980,
-    "type": "Live performance"
+    "year": 1979,
+    "dur": 134,
+    "views": 1635074,
+    "pop": "Indie"
    },
    {
     "id": "tYQfsdZrR28",
     "artist": "Yellow Magic Orchestra",
     "title": "Firecracker (live at NHK Hall, 1980)",
     "year": 1980,
-    "dur": 280,
-    "type": "Live performance"
-   },
-   {
-    "id": "NhefSjvWF8w",
-    "artist": "Yellow Magic Orchestra",
-    "title": "Behind the Mask",
-    "year": 1979,
-    "type": "Visualizer"
+    "dur": 281,
+    "type": "Live performance",
+    "views": 539,
+    "pop": "Dungeon"
    },
    {
     "id": "YkTyQ0kgmzs",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Renegades of Funk",
     "year": 1983,
-    "dur": 353
+    "dur": 354,
+    "views": 1440471,
+    "pop": "Indie"
    },
    {
     "id": "cqXLFt3Yfcg",
@@ -4604,13 +5874,9 @@ window.CHANNELS = [
     "title": "Unity Part 1 (with James Brown)",
     "year": 1984,
     "dur": 205,
-    "type": "Visualizer"
-   },
-   {
-    "id": "2Pjyu6BpJF0",
-    "artist": "Egyptian Lover",
-    "title": "Freak-A-Holic",
-    "year": 1986
+    "type": "Visualizer",
+    "views": 4586,
+    "pop": "Dungeon"
    },
    {
     "id": "yfeVYNEFzOY",
@@ -4618,15 +5884,19 @@ window.CHANNELS = [
     "title": "Girls",
     "year": 1984,
     "dur": 425,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 289552,
+    "pop": "Underground"
    },
    {
     "id": "ZoF8ZraJTS4",
     "artist": "Egyptian Lover",
     "title": "Computer Love (Sweet Dreams)",
     "year": 1984,
-    "dur": 194,
-    "type": "Visualizer"
+    "dur": 195,
+    "type": "Visualizer",
+    "views": 117206,
+    "pop": "Underground"
    },
    {
     "id": "VsBRhM0TCGg",
@@ -4634,7 +5904,9 @@ window.CHANNELS = [
     "title": "The Lover",
     "year": 1984,
     "dur": 331,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 77388,
+    "pop": "Dungeon"
    },
    {
     "id": "hBRW1Kbu5Q0",
@@ -4642,7 +5914,9 @@ window.CHANNELS = [
     "title": "Cyborg",
     "year": 1986,
     "dur": 333,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 116972,
+    "pop": "Underground"
    },
    {
     "id": "wdbf7-tlDV8",
@@ -4650,7 +5924,9 @@ window.CHANNELS = [
     "title": "Bubble Metropolis",
     "year": 1993,
     "dur": 355,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 53960,
+    "pop": "Dungeon"
    },
    {
     "id": "3QOjXdie30I",
@@ -4658,7 +5934,9 @@ window.CHANNELS = [
     "title": "Positron Island",
     "year": 1993,
     "dur": 246,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 8058,
+    "pop": "Dungeon"
    },
    {
     "id": "R9hFNUIiUKg",
@@ -4666,7 +5944,9 @@ window.CHANNELS = [
     "title": "Aquabahn",
     "year": 1995,
     "dur": 129,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 22712,
+    "pop": "Dungeon"
    },
    {
     "id": "tF9rKnOqWfk",
@@ -4674,23 +5954,29 @@ window.CHANNELS = [
     "title": "Andreaen Sand Dunes",
     "year": 1999,
     "dur": 377,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 289427,
+    "pop": "Underground"
    },
    {
     "id": "BeMs83vo8CE",
     "artist": "Drexciya",
     "title": "Digital Tsunami",
     "year": 2002,
-    "dur": 382,
-    "type": "Visualizer"
+    "dur": 383,
+    "type": "Visualizer",
+    "views": 40726,
+    "pop": "Dungeon"
    },
    {
     "id": "mwM7LrMdupc",
     "artist": "Drexciya",
     "title": "Welcome to Drexciya",
     "year": 1992,
-    "dur": 135,
-    "type": "Visualizer"
+    "dur": 136,
+    "type": "Visualizer",
+    "views": 21501,
+    "pop": "Dungeon"
    },
    {
     "id": "swKfiRjUuIY",
@@ -4698,14 +5984,18 @@ window.CHANNELS = [
     "title": "Take Your Mind",
     "year": 1992,
     "dur": 163,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 9516,
+    "pop": "Dungeon"
    },
    {
     "id": "h7CZM77cxow",
     "artist": "Drexciya",
     "title": "You Don't Know",
-    "dur": 354,
-    "type": "Visualizer"
+    "dur": 355,
+    "type": "Visualizer",
+    "views": 91435,
+    "pop": "Dungeon"
    },
    {
     "id": "Dv-uZoJO3Kw",
@@ -4713,13 +6003,17 @@ window.CHANNELS = [
     "title": "Black Sea (Aqualung Version)",
     "year": 2015,
     "dur": 398,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1403,
+    "pop": "Dungeon"
    },
    {
     "id": "9_hlcb727JI",
     "artist": "Japanese Telecom",
     "title": "Japanese Animation",
-    "dur": 211
+    "dur": 212,
+    "views": 68676,
+    "pop": "Dungeon"
    },
    {
     "id": "5tznHYcwEKU",
@@ -4727,15 +6021,19 @@ window.CHANNELS = [
     "title": "Remote Transmitter",
     "year": 2001,
     "dur": 360,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 468,
+    "pop": "Dungeon"
    },
    {
     "id": "HGVMx_ib2Pw",
     "artist": "Japanese Telecom",
     "title": "Cigarette Lighter",
     "year": 2001,
-    "dur": 246,
-    "type": "Visualizer"
+    "dur": 247,
+    "type": "Visualizer",
+    "views": 530,
+    "pop": "Dungeon"
    },
    {
     "id": "mIJcVBhtdDU",
@@ -4743,29 +6041,37 @@ window.CHANNELS = [
     "title": "Japanese Matrix",
     "year": 2001,
     "dur": 15,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1736,
+    "pop": "Dungeon"
    },
    {
     "id": "CSQDOiyACCM",
     "artist": "Japanese Telecom",
     "title": "Kubi",
     "dur": 191,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 2962,
+    "pop": "Dungeon"
    },
    {
     "id": "xFuSdO_-Esg",
     "artist": "DJ Stingray",
     "title": "Boiler Room Cologne",
     "dur": 3550,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 205207,
+    "pop": "Underground"
    },
    {
     "id": "g4-sacPhr_g",
     "artist": "DJ Stingray",
     "title": "SECTION. presents DJ Stingray 313",
     "year": 2026,
-    "dur": 3597,
-    "type": "Live set"
+    "dur": 3598,
+    "type": "Live set",
+    "views": 64588,
+    "pop": "Dungeon"
    },
    {
     "id": "5F6Mvl6pimk",
@@ -4773,7 +6079,9 @@ window.CHANNELS = [
     "title": "b2b DJ Mell G, RA Live @ Listen Festival",
     "year": 2025,
     "dur": 3815,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 32067,
+    "pop": "Dungeon"
    },
    {
     "id": "s25JnECb_3Y",
@@ -4781,7 +6089,9 @@ window.CHANNELS = [
     "title": "Boiler Room x Dekmantel DJ set",
     "year": 2017,
     "dur": 3431,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 80601,
+    "pop": "Dungeon"
    },
    {
     "id": "bxCFaKHNOp8",
@@ -4789,41 +6099,46 @@ window.CHANNELS = [
     "title": "Boiler Room x Expedition Festival Rotterdam",
     "year": 2014,
     "dur": 4168,
-    "type": "Live set"
-   },
-   {
-    "id": "xlXFHyOpfsQ",
-    "artist": "I-F",
-    "title": "Secret Desire",
-    "type": "Visualizer"
+    "type": "Live set",
+    "views": 204198,
+    "pop": "Underground"
    },
    {
     "id": "3lQ1I0eceBo",
     "artist": "I-F",
     "title": "Playstation No.1 (Instrumental)",
-    "type": "Visualizer"
+    "dur": 305,
+    "type": "Visualizer",
+    "views": 19773,
+    "pop": "Dungeon"
    },
    {
     "id": "2CXq1rsoojo",
     "artist": "Miss Kittin & The Hacker",
     "title": "1982",
     "year": 1997,
-    "dur": 188
+    "dur": 189,
+    "views": 7242,
+    "pop": "Dungeon"
    },
    {
     "id": "Q38CTU6BlRk",
     "artist": "Miss Kittin & The Hacker",
     "title": "Frank Sinatra",
     "year": 1997,
-    "dur": 234
+    "dur": 234,
+    "views": 611,
+    "pop": "Dungeon"
    },
    {
     "id": "qLVhctlfiWk",
     "artist": "Miss Kittin & The Hacker",
     "title": "Stock Exchange",
     "year": 2001,
-    "dur": 350,
-    "type": "Visualizer"
+    "dur": 351,
+    "type": "Visualizer",
+    "views": 185,
+    "pop": "Dungeon"
    },
    {
     "id": "OBvKtcZqk-8",
@@ -4831,15 +6146,19 @@ window.CHANNELS = [
     "title": "19",
     "year": 2022,
     "director": "Régis Brochier",
-    "dur": 237
+    "dur": 238,
+    "views": 337616,
+    "pop": "Underground"
    },
    {
     "id": "Q008_iKQHvg",
     "artist": "Miss Kittin & The Hacker",
     "title": "Ostbahnhof",
     "year": 2022,
-    "dur": 317,
-    "type": "Visualizer"
+    "dur": 318,
+    "type": "Visualizer",
+    "views": 303123,
+    "pop": "Underground"
    },
    {
     "id": "tx77D-hrIr4",
@@ -4847,30 +6166,38 @@ window.CHANNELS = [
     "title": "Maneki Neko",
     "year": 2013,
     "director": "San Charoenchai",
-    "dur": 177
+    "dur": 177,
+    "views": 594991,
+    "pop": "Underground"
    },
    {
     "id": "oko3X25GcFI",
     "artist": "Miss Kittin",
     "title": "Professional Distortion",
     "year": 2008,
-    "dur": 237
+    "dur": 237,
+    "views": 166498,
+    "pop": "Underground"
    },
    {
     "id": "HCRXf_D0y7U",
     "artist": "Miss Kittin",
     "title": "Requiem for a Hit",
     "year": 2004,
-    "dur": 312,
-    "type": "Visualizer"
+    "dur": 313,
+    "type": "Visualizer",
+    "views": 17746,
+    "pop": "Dungeon"
    },
    {
     "id": "wd5zVMBVCII",
     "artist": "The Hacker",
     "title": "Fadin' Away",
     "year": 2000,
-    "dur": 335,
-    "type": "Visualizer"
+    "dur": 336,
+    "type": "Visualizer",
+    "views": 661380,
+    "pop": "Underground"
    },
    {
     "id": "8Jo0p2m0A8A",
@@ -4878,7 +6205,9 @@ window.CHANNELS = [
     "title": "Fadin' Away (Dima aka Vitalic Remix)",
     "year": 2000,
     "dur": 336,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 366558,
+    "pop": "Underground"
    },
    {
     "id": "mMJ3NyyvgHE",
@@ -4886,57 +6215,79 @@ window.CHANNELS = [
     "title": "Nothing Lasts",
     "year": 2000,
     "dur": 393,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 11795,
+    "pop": "Dungeon"
    },
    {
     "id": "ICpr951WlJc",
     "artist": "The Hacker",
     "title": "We Come Alive (with Rein)",
     "year": 2026,
-    "dur": 201,
-    "type": "Visualizer"
+    "dur": 202,
+    "type": "Visualizer",
+    "views": 4089,
+    "pop": "Dungeon"
    },
    {
     "id": "xcdOBLH_AXs",
     "artist": "Model 500",
     "title": "No UFO's (Vocal)",
     "year": 1985,
-    "type": "Visualizer"
+    "dur": 259,
+    "type": "Visualizer",
+    "views": 42304,
+    "pop": "Dungeon"
    },
    {
     "id": "Hs5uqACOY1E",
     "artist": "Model 500",
     "title": "Night Drive (Thru-Babylon)",
     "year": 1985,
-    "type": "Visualizer"
+    "dur": 369,
+    "type": "Visualizer",
+    "views": 120540,
+    "pop": "Underground"
    },
    {
     "id": "KBz0sCLdJR4",
     "artist": "Model 500",
     "title": "Time Space Transmat",
     "year": 1985,
-    "type": "Visualizer"
+    "dur": 370,
+    "type": "Visualizer",
+    "views": 8110,
+    "pop": "Dungeon"
    },
    {
     "id": "sFJXda3KjbM",
     "artist": "Model 500",
     "title": "Sound of Stereo",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 412,
+    "type": "Visualizer",
+    "views": 5950,
+    "pop": "Dungeon"
    },
    {
     "id": "WHnrZz1DH9I",
     "artist": "Model 500",
     "title": "Techno Music (M500 Version)",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 337,
+    "type": "Visualizer",
+    "views": 8848,
+    "pop": "Dungeon"
    },
    {
     "id": "Y43yVCqhMKU",
     "artist": "Model 500",
     "title": "Neptune",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 745,
+    "type": "Visualizer",
+    "views": 16658,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -4960,7 +6311,9 @@ window.CHANNELS = [
     "title": "Come to Daddy",
     "year": 1997,
     "director": "Chris Cunningham",
-    "dur": 351
+    "dur": 351,
+    "views": 4072624,
+    "pop": "Indie"
    },
    {
     "id": "ev3vENli7wQ",
@@ -4968,7 +6321,9 @@ window.CHANNELS = [
     "title": "Gantz Graf",
     "year": 2002,
     "director": "Alex Rutterford",
-    "dur": 235
+    "dur": 236,
+    "views": 507142,
+    "pop": "Underground"
    },
    {
     "id": "9JE6rUwfckI",
@@ -4976,56 +6331,74 @@ window.CHANNELS = [
     "title": "All Is Full of Love",
     "year": 1999,
     "director": "Chris Cunningham",
-    "dur": 256
+    "dur": 257,
+    "views": 598582,
+    "pop": "Underground"
    },
    {
     "id": "pcHI5d5ZK7w",
     "artist": "Eartheater",
     "title": "Wasp In The Fig",
-    "dur": 224
+    "dur": 225,
+    "views": 138434,
+    "pop": "Underground"
    },
    {
     "id": "m_S0qCeA-pc",
     "artist": "SOPHIE",
     "title": "It's Okay to Cry",
     "year": 2017,
-    "dur": 232
+    "dur": 232,
+    "views": 5806931,
+    "pop": "Indie"
    },
    {
     "id": "KNmyFPPGoL4",
     "artist": "FITNESSS",
     "title": "F44/Doubt",
-    "dur": 183
+    "dur": 184,
+    "views": 15520,
+    "pop": "Dungeon"
    },
    {
     "id": "rtYrwiKISBw",
     "artist": "Ouri",
     "title": "Paris (ft. Oli XL)",
-    "dur": 202
+    "dur": 203,
+    "views": 89271,
+    "pop": "Dungeon"
    },
    {
     "id": "STP4cCpyScE",
     "artist": "Oklou",
     "title": "Obvious",
-    "dur": 166
+    "dur": 166,
+    "views": 1173735,
+    "pop": "Indie"
    },
    {
     "id": "bV-hSgL1R74",
     "artist": "Orbital",
     "title": "Halcyon",
-    "dur": 567
+    "dur": 568,
+    "views": 24481973,
+    "pop": "Mainstream"
    },
    {
     "id": "TbJE-KVZvTA",
     "artist": "Charli xcx",
     "title": "Forever",
-    "dur": 242
+    "dur": 243,
+    "views": 6575764,
+    "pop": "Indie"
    },
    {
     "id": "afhy9n3e-uQ",
     "artist": "Tiffany Day",
     "title": "Everything I've Ever Wanted",
-    "dur": 316
+    "dur": 317,
+    "views": 907145,
+    "pop": "Underground"
    },
    {
     "id": "gfGz4MTQ28I",
@@ -5033,7 +6406,9 @@ window.CHANNELS = [
     "title": "Nonbinary",
     "year": 2020,
     "director": "Frederik Heyman",
-    "dur": 140
+    "dur": 140,
+    "views": 1433505,
+    "pop": "Indie"
    },
    {
     "id": "td-e4i2BL_Q",
@@ -5041,7 +6416,9 @@ window.CHANNELS = [
     "title": "Sticky Drama",
     "year": 2015,
     "director": "Jon Rafman",
-    "dur": 347
+    "dur": 347,
+    "views": 653553,
+    "pop": "Underground"
    },
    {
     "id": "r4sROgbaeOs",
@@ -5049,7 +6426,9 @@ window.CHANNELS = [
     "title": "Eternal",
     "year": 2019,
     "director": "Mathew Dryhurst",
-    "dur": 304
+    "dur": 305,
+    "views": 519795,
+    "pop": "Underground"
    },
    {
     "id": "GlhV-OKHecI",
@@ -5057,7 +6436,9 @@ window.CHANNELS = [
     "title": "Terminal Slam",
     "year": 2020,
     "director": "Daito Manabe",
-    "dur": 278
+    "dur": 333,
+    "views": 1739566,
+    "pop": "Indie"
    },
    {
     "id": "EBAzlNJonO8",
@@ -5065,7 +6446,9 @@ window.CHANNELS = [
     "title": "If I Had a Heart",
     "year": 2009,
     "director": "Andreas Nilsson",
-    "dur": 245
+    "dur": 246,
+    "views": 42676124,
+    "pop": "Mainstream"
    },
    {
     "id": "mWzZnxPAQhs",
@@ -5073,7 +6456,9 @@ window.CHANNELS = [
     "title": "Silent Shout",
     "year": 2006,
     "director": "Andreas Nilsson",
-    "dur": 292
+    "dur": 292,
+    "views": 752661,
+    "pop": "Underground"
    },
    {
     "id": "nhbGVa0Y60w",
@@ -5081,14 +6466,18 @@ window.CHANNELS = [
     "title": "Psychic Attack",
     "year": 2024,
     "director": "Zev Deans",
-    "dur": 267
+    "dur": 267,
+    "views": 1264353,
+    "pop": "Indie"
    },
    {
     "id": "4sk0uDbM5lc",
     "artist": "Jon Hopkins",
     "title": "Emerald Rush",
     "year": 2018,
-    "dur": 203
+    "dur": 203,
+    "views": 4696737,
+    "pop": "Indie"
    },
    {
     "id": "hTGJfRPLe08",
@@ -5096,7 +6485,9 @@ window.CHANNELS = [
     "title": "Gosh",
     "year": 2016,
     "director": "Romain Gavras",
-    "dur": 323
+    "dur": 323,
+    "views": 34270105,
+    "pop": "Mainstream"
    },
    {
     "id": "u7K72X4eo_s",
@@ -5104,7 +6495,9 @@ window.CHANNELS = [
     "title": "Teardrop",
     "year": 1998,
     "director": "Walter Stern",
-    "dur": 285
+    "dur": 285,
+    "views": 120603085,
+    "pop": "Mainstream"
    },
    {
     "id": "W25FTlO42VY",
@@ -5112,14 +6505,18 @@ window.CHANNELS = [
     "title": "Modular live set, Boiler Room x Genelec",
     "year": 2018,
     "dur": 2656,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 383065,
+    "pop": "Underground"
    },
    {
     "id": "5ntcVE3AQsg",
     "artist": "Floating Points",
     "title": "Silhouettes",
     "year": 2015,
-    "dur": 232
+    "dur": 232,
+    "views": 732125,
+    "pop": "Underground"
    },
    {
     "id": "k3J4d4RbeWc",
@@ -5127,14 +6524,18 @@ window.CHANNELS = [
     "title": "Data.Matrix (live, Sónar 2010)",
     "year": 2010,
     "dur": 538,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 395745,
+    "pop": "Underground"
    },
    {
     "id": "A7ZxRs45tTg",
     "artist": "Bicep",
     "title": "Glue",
     "year": 2017,
-    "dur": 285
+    "dur": 285,
+    "views": 73254587,
+    "pop": "Mainstream"
    },
    {
     "id": "IGhTIwRhcUk",
@@ -5142,30 +6543,38 @@ window.CHANNELS = [
     "title": "BASS IN YA FACE",
     "year": 2025,
     "director": "Strangeloop",
-    "dur": 218
+    "dur": 219,
+    "views": 744,
+    "pop": "Dungeon"
    },
    {
     "id": "xouLR3XcFWQ",
     "artist": "Bicep & Clark",
     "title": "Viper (feat. Saskia)",
     "year": 2026,
-    "dur": 272
+    "dur": 286,
+    "views": 286581,
+    "pop": "Underground"
    },
    {
     "id": "gWNbcZ4ZHms",
     "artist": "Andy Stott",
     "title": "New Romantic",
     "year": 2016,
-    "dur": 339,
-    "type": "Visualizer"
+    "dur": 340,
+    "type": "Visualizer",
+    "views": 100429,
+    "pop": "Underground"
    },
    {
     "id": "EkmvXOQtmXk",
     "artist": "Andy Stott",
     "title": "Numb",
     "year": 2012,
-    "dur": 390,
-    "type": "Visualizer"
+    "dur": 391,
+    "type": "Visualizer",
+    "views": 116002,
+    "pop": "Underground"
    },
    {
     "id": "Y42h12_o7Kk",
@@ -5173,7 +6582,9 @@ window.CHANNELS = [
     "title": "Leaving",
     "year": 2012,
     "dur": 223,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 37522,
+    "pop": "Dungeon"
    },
    {
     "id": "26J3HSWZXkQ",
@@ -5181,14 +6592,19 @@ window.CHANNELS = [
     "title": "Hatch The Plan",
     "year": 2012,
     "dur": 520,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 7335,
+    "pop": "Dungeon"
    },
    {
     "id": "5ZT3gTu4Sjw",
     "artist": "Aphex Twin",
     "title": "Windowlicker (Director's Version)",
     "year": 1999,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 642,
+    "views": 2140042,
+    "pop": "Indie"
    },
    {
     "id": "V7qEG56zxdo",
@@ -5196,23 +6612,29 @@ window.CHANNELS = [
     "title": "Korg Funk 5",
     "year": 2025,
     "director": "Nadia Lee Cohen",
-    "dur": 230
+    "dur": 231,
+    "views": 1028937,
+    "pop": "Indie"
    },
    {
     "id": "ibKOKHkd0jw",
     "artist": "Skream",
     "title": "Floral",
     "year": 2022,
-    "dur": 297,
-    "type": "Visualizer"
+    "dur": 298,
+    "type": "Visualizer",
+    "views": 29615,
+    "pop": "Dungeon"
    },
    {
     "id": "6ro1aHvhGec",
     "artist": "Aphex Twin",
     "title": "Vordhosbn",
     "year": 2001,
-    "dur": 291,
-    "type": "Visualizer"
+    "dur": 292,
+    "type": "Visualizer",
+    "views": 1079031,
+    "pop": "Indie"
    },
    {
     "id": "A-Pkx37kYf4",
@@ -5220,19 +6642,25 @@ window.CHANNELS = [
     "title": "Nannou",
     "year": 1999,
     "director": "Laurent Briet",
-    "dur": 253
+    "dur": 254,
+    "views": 633856,
+    "pop": "Underground"
    },
    {
     "id": "h614MVKd278",
     "artist": "Blackhaine",
     "title": "Saddleworth",
-    "dur": 295
+    "dur": 296,
+    "views": 37661,
+    "pop": "Dungeon"
    },
    {
     "id": "yXnwXxhIVT8",
     "artist": "Iceboy Violet",
     "title": "Even The Pigeons Look Like Opps",
-    "dur": 155
+    "dur": 155,
+    "views": 235,
+    "pop": "Dungeon"
    },
    {
     "id": "9O4vG1hDx9c",
@@ -5240,1124 +6668,1605 @@ window.CHANNELS = [
     "title": "Wounded Coogi",
     "year": 2023,
     "director": "Zane Crowther",
-    "dur": 180
+    "dur": 181,
+    "views": 10994,
+    "pop": "Dungeon"
    },
    {
     "id": "d8T5dMi4qr8",
     "artist": "Eartheater",
     "title": "Crushing",
-    "year": 2023
+    "year": 2023,
+    "dur": 315,
+    "views": 883654,
+    "pop": "Underground"
    },
    {
     "id": "_IpR57fwW44",
     "artist": "Eartheater",
     "title": "Volcano",
     "year": 2020,
-    "director": "Rick Farin & Claire Cochran"
+    "director": "Rick Farin & Claire Cochran",
+    "dur": 278,
+    "views": 256477,
+    "pop": "Underground"
    },
    {
     "id": "Q3ONfnUoZl0",
     "artist": "Eartheater",
     "title": "Below the Clavicle",
-    "year": 2024
+    "year": 2024,
+    "dur": 238,
+    "views": 154604,
+    "pop": "Underground"
    },
    {
     "id": "wMGyY6ufADE",
     "artist": "Eartheater",
     "title": "Scripture",
-    "year": 2021
+    "year": 2021,
+    "dur": 254,
+    "views": 715224,
+    "pop": "Underground"
    },
    {
     "id": "16jqD-SZ-B0",
     "artist": "Eartheater",
     "title": "Faith Consuming Hope",
-    "year": 2020
+    "year": 2020,
+    "dur": 290,
+    "views": 612648,
+    "pop": "Underground"
    },
    {
     "id": "hP9imbh4SoE",
     "artist": "Eartheater",
     "title": "Curtains",
-    "year": 2018
+    "year": 2018,
+    "dur": 183,
+    "views": 19071,
+    "pop": "Dungeon"
    },
    {
     "id": "cAi9tHXGRak",
     "artist": "Eartheater",
     "title": "Mitosis",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 148,
+    "type": "Visualizer",
+    "views": 18612368,
+    "pop": "Mainstream"
    },
    {
     "id": "u4KxEma_NDQ",
     "artist": "Eartheater",
     "title": "Pure Smile Snake Venom",
-    "year": 2023
+    "year": 2023,
+    "dur": 218,
+    "views": 2417040,
+    "pop": "Indie"
    },
    {
     "id": "Z1qOadiBk-U",
     "artist": "Eartheater",
     "title": "Clean Break",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 189,
+    "type": "Visualizer",
+    "views": 51459,
+    "pop": "Dungeon"
    },
    {
     "id": "WM4HA-VysZ4",
     "artist": "Eartheater",
     "title": "Sugarcane Switch",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 251,
+    "type": "Visualizer",
+    "views": 79905,
+    "pop": "Dungeon"
    },
    {
     "id": "o84Mggq6RuM",
     "artist": "Eartheater",
     "title": "Peripheral",
     "year": 2018,
-    "director": "Eartheater"
+    "director": "Eartheater",
+    "dur": 192,
+    "views": 197587,
+    "pop": "Underground"
    },
    {
     "id": "JOY95uuX8HU",
     "artist": "Eartheater",
     "title": "Inhale Baby (feat. Odwalla1221)",
     "year": 2018,
-    "type": "Visualizer"
+    "dur": 182,
+    "type": "Visualizer",
+    "views": 21710,
+    "pop": "Dungeon"
    },
    {
     "id": "Gwv0liUD8c4",
     "artist": "Eartheater",
     "title": "Crown Jewel",
     "year": 2026,
-    "director": "Justin Conte"
+    "director": "Justin Conte",
+    "dur": 69,
+    "views": 947,
+    "pop": "Dungeon"
    },
    {
     "id": "L2oTh2bUc_k",
     "artist": "Eartheater",
     "title": "Face in the Moon",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 286,
+    "type": "Visualizer",
+    "views": 78709,
+    "pop": "Dungeon"
    },
    {
     "id": "NIlHsiGkAY4",
     "artist": "Eartheater",
     "title": "Supersoaker",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 185,
+    "type": "Visualizer",
+    "views": 782966,
+    "pop": "Underground"
    },
    {
     "id": "-icgM6KsDkA",
     "artist": "Eartheater",
     "title": "Solid Liquid Gas",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 245,
+    "type": "Visualizer",
+    "views": 560273,
+    "pop": "Underground"
    },
    {
     "id": "IuVeQv6Z2H0",
     "artist": "Eartheater",
     "title": "High Tide",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 180,
+    "type": "Visualizer",
+    "views": 280183,
+    "pop": "Underground"
    },
    {
     "id": "bp5xmAsuXnA",
     "artist": "Eartheater",
     "title": "Preservation",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 221,
+    "type": "Visualizer",
+    "views": 168358,
+    "pop": "Underground"
    },
    {
     "id": "bdNueA8TbzE",
     "artist": "Eartheater",
     "title": "Peripheral (album version)",
     "year": 2018,
-    "type": "Visualizer"
+    "dur": 185,
+    "type": "Visualizer",
+    "views": 45213,
+    "pop": "Dungeon"
    },
    {
     "id": "a9dbM2zx2wM",
     "artist": "Björk",
     "title": "Army of Me",
     "year": 1995,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 274,
+    "views": 32173,
+    "pop": "Dungeon"
    },
    {
     "id": "-TS6tWNG6bA",
     "artist": "Björk",
     "title": "Human Behaviour",
     "year": 1993,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 266,
+    "views": 39054,
+    "pop": "Dungeon"
    },
    {
     "id": "nL7hsvPPQzE",
     "artist": "Björk",
     "title": "Venus as a Boy",
     "year": 1993,
-    "director": "Sophie Muller"
+    "director": "Sophie Muller",
+    "dur": 287,
+    "views": 503634,
+    "pop": "Underground"
    },
    {
     "id": "mQnEpd5xc4o",
     "artist": "Björk",
     "title": "Pagan Poetry",
     "year": 2001,
-    "director": "Nick Knight"
+    "director": "Nick Knight",
+    "dur": 249,
+    "views": 6947,
+    "pop": "Dungeon"
    },
    {
     "id": "MjRNFaNUfr4",
     "artist": "Björk",
     "title": "Triumph of a Heart",
     "year": 2005,
-    "director": "Spike Jonze"
+    "director": "Spike Jonze",
+    "dur": 331,
+    "views": 8054,
+    "pop": "Dungeon"
    },
    {
     "id": "yHMlpQoOWX0",
     "artist": "Björk",
     "title": "Nature Is Ancient",
     "year": 2002,
-    "director": "Lynn Fox"
+    "director": "Lynn Fox",
+    "dur": 261,
+    "views": 6012,
+    "pop": "Dungeon"
    },
    {
     "id": "VtVxwro56Ow",
     "artist": "Björk",
     "title": "It's Oh So Quiet",
     "year": 1995,
-    "director": "Spike Jonze"
+    "director": "Spike Jonze",
+    "dur": 240,
+    "views": 408,
+    "pop": "Dungeon"
    },
    {
     "id": "JNJv-Ebi67I",
     "artist": "Björk",
     "title": "Bachelorette",
     "year": 1997,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 319,
+    "views": 4348575,
+    "pop": "Indie"
    },
    {
     "id": "IgmFmxnKTFc",
     "artist": "Björk",
     "title": "Big Time Sensuality (The Fluke Minimix)",
     "year": 1993,
-    "director": "Stéphane Sednaoui"
+    "director": "Stéphane Sednaoui",
+    "dur": 302,
+    "views": 82999,
+    "pop": "Dungeon"
    },
    {
     "id": "jdqe9XJrA5g",
     "artist": "Björk",
     "title": "Possibly Maybe",
     "year": 1996,
-    "director": "Stéphane Sednaoui"
+    "director": "Stéphane Sednaoui",
+    "dur": 320,
+    "views": 3932,
+    "pop": "Dungeon"
    },
    {
     "id": "qlv3ZzFd_xg",
     "artist": "Björk",
     "title": "Hunter",
     "year": 1998,
-    "director": "Paul White"
+    "director": "Paul White",
+    "dur": 226,
+    "views": 19202,
+    "pop": "Dungeon"
    },
    {
     "id": "AGjGh74n_9U",
     "artist": "Björk",
     "title": "Isobel",
     "year": 1995,
-    "director": "Michel Gondry"
-   },
-   {
-    "id": "9ep57VrDPOo",
-    "artist": "Björk",
-    "title": "Play Dead",
-    "year": 1993,
-    "director": "Danny Cannon"
+    "director": "Michel Gondry",
+    "dur": 256,
+    "views": 1285160,
+    "pop": "Indie"
    },
    {
     "id": "EpLL4AiojFI",
     "artist": "Björk",
     "title": "Hidden Place",
     "year": 2001,
-    "director": "Inez van Lamsweerde & Vinoodh Matadin"
+    "director": "Inez van Lamsweerde & Vinoodh Matadin",
+    "dur": 263,
+    "views": 276589,
+    "pop": "Underground"
    },
    {
     "id": "4P5xSntVWQE",
     "artist": "Björk",
     "title": "Declare Independence",
     "year": 2007,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 262,
+    "views": 1009162,
+    "pop": "Indie"
    },
    {
     "id": "MSV3ujF5uuc",
     "artist": "Björk",
     "title": "Crystalline",
     "year": 2011,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 246,
+    "views": 145818,
+    "pop": "Underground"
    },
    {
     "id": "5Onwb4-mEpQ",
     "artist": "Björk",
     "title": "Wanderlust",
     "year": 2008,
-    "director": "Encyclopedia Pictura"
+    "director": "Encyclopedia Pictura",
+    "dur": 459,
+    "views": 290043,
+    "pop": "Underground"
    },
    {
     "id": "w5tV-mNNUxY",
     "artist": "Björk",
     "title": "Stonemilker",
     "year": 2015,
-    "director": "Andrew Thomas Huang"
+    "director": "Andrew Thomas Huang",
+    "dur": 405,
+    "views": 353962,
+    "pop": "Underground"
    },
    {
     "id": "6VrqR_GfvzE",
     "artist": "Björk",
     "title": "Arisen My Senses",
     "year": 2017,
-    "director": "Jesse Kanda"
+    "director": "Jesse Kanda",
+    "dur": 305,
+    "views": 2489760,
+    "pop": "Indie"
    },
    {
     "id": "paT-4nW3h7s",
     "artist": "Caterina Barbieri",
     "title": "Broken Melody",
-    "year": 2022
+    "year": 2022,
+    "dur": 300,
+    "views": 110420,
+    "pop": "Underground"
    },
    {
     "id": "km6DIApaX-4",
     "artist": "Caterina Barbieri",
     "title": "At Your Gamut",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 427,
+    "type": "Visualizer",
+    "views": 86141,
+    "pop": "Dungeon"
    },
    {
     "id": "2_OC6hh6Tqs",
     "artist": "Caterina Barbieri",
     "title": "Swirls of You",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 335,
+    "type": "Visualizer",
+    "views": 16616,
+    "pop": "Dungeon"
    },
    {
     "id": "r3uxTe7K1rg",
     "artist": "Caterina Barbieri",
     "title": "Perennial Fantas",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 469,
+    "type": "Visualizer",
+    "views": 12589,
+    "pop": "Dungeon"
    },
    {
     "id": "dPLZ3y74pTg",
     "artist": "Caterina Barbieri",
     "title": "Alphabet of Light",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 411,
+    "type": "Visualizer",
+    "views": 17004,
+    "pop": "Dungeon"
    },
    {
     "id": "jy8Y_wE67zU",
     "artist": "Caterina Barbieri",
     "title": "Life at Altitude",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 470,
+    "type": "Visualizer",
+    "views": 22458,
+    "pop": "Dungeon"
    },
    {
     "id": "ek7xKCbehDk",
     "artist": "Caterina Barbieri",
     "title": "Memory Leak",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 79,
+    "type": "Visualizer",
+    "views": 17974,
+    "pop": "Dungeon"
    },
    {
     "id": "dGfYTu8ltXE",
     "artist": "Caterina Barbieri",
     "title": "Impatience, Magma (with Bendik Giske)",
     "year": 2026,
-    "type": "Visualizer"
+    "dur": 676,
+    "type": "Visualizer",
+    "views": 12382,
+    "pop": "Dungeon"
    },
    {
     "id": "9VkoC78lRns",
     "artist": "Caterina Barbieri",
     "title": "Alignment, Orbits (with Bendik Giske)",
     "year": 2026,
-    "type": "Visualizer"
+    "dur": 467,
+    "type": "Visualizer",
+    "views": 10394,
+    "pop": "Dungeon"
    },
    {
     "id": "TGHCk_tzPJw",
     "artist": "Caterina Barbieri",
     "title": "Math of You",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 340,
+    "type": "Visualizer",
+    "views": 22581,
+    "pop": "Dungeon"
    },
    {
     "id": "VCsl3PuCmG4",
     "artist": "Caterina Barbieri",
     "title": "Fantas",
-    "year": 2019
+    "year": 2019,
+    "dur": 632,
+    "views": 4549,
+    "pop": "Dungeon"
    },
    {
     "id": "I5w69tUeZYI",
     "artist": "Caterina Barbieri",
     "title": "Terminal Clock",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 302,
+    "type": "Visualizer",
+    "views": 8082,
+    "pop": "Dungeon"
    },
    {
     "id": "Zezlrfy2N1M",
     "artist": "Caterina Barbieri",
     "title": "Knot of Spirit (with Lyra Pramuk)",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 619,
+    "type": "Visualizer",
+    "views": 14317,
+    "pop": "Dungeon"
    },
    {
     "id": "BjqPrKeAMD0",
     "artist": "Caterina Barbieri",
     "title": "The Landscape Listens",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 498,
+    "type": "Visualizer",
+    "views": 18894,
+    "pop": "Dungeon"
    },
    {
     "id": "D6u5ysozMLo",
     "artist": "Caterina Barbieri",
     "title": "Fantas Variation for Voices",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 461,
+    "type": "Visualizer",
+    "views": 4038,
+    "pop": "Dungeon"
    },
    {
     "id": "Bb6pcFO_tvc",
     "artist": "Caterina Barbieri",
     "title": "Pinnacles of You",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 348,
+    "type": "Visualizer",
+    "views": 10000,
+    "pop": "Dungeon"
    },
    {
     "id": "I_3mCDJ_iWc",
     "artist": "Holly Herndon",
     "title": "Home",
-    "year": 2014
+    "year": 2014,
+    "dur": 375,
+    "views": 353936,
+    "pop": "Underground"
    },
    {
     "id": "nHujh3yA3BE",
     "artist": "Holly Herndon",
     "title": "Chorus",
     "year": 2014,
-    "director": "Akihiko Taniguchi"
+    "director": "Akihiko Taniguchi",
+    "dur": 407,
+    "views": 782200,
+    "pop": "Underground"
    },
    {
     "id": "sc9OjL6Mjqo",
     "artist": "Holly Herndon",
     "title": "Godmother (with Jlin, feat. Spawn)",
-    "year": 2018
+    "year": 2018,
+    "dur": 170,
+    "views": 265996,
+    "pop": "Underground"
    },
    {
     "id": "rvNqNgHAEys",
     "artist": "Holly Herndon",
     "title": "Frontier",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 271,
+    "type": "Visualizer",
+    "views": 258677,
+    "pop": "Underground"
    },
    {
     "id": "QM_nsa7kmjk",
     "artist": "Holly Herndon",
     "title": "Unequal",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 312,
+    "type": "Visualizer",
+    "views": 8815,
+    "pop": "Dungeon"
    },
    {
     "id": "TGfWlCmDw1A",
     "artist": "Holly Herndon",
     "title": "Interference",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 282,
+    "type": "Visualizer",
+    "views": 26160,
+    "pop": "Dungeon"
    },
    {
     "id": "dA4tU93PRKE",
     "artist": "Holly Herndon",
     "title": "New Ways To Love",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 278,
+    "type": "Visualizer",
+    "views": 6142,
+    "pop": "Dungeon"
    },
    {
     "id": "TD7isODYgpU",
     "artist": "Holly Herndon",
     "title": "Lonely At The Top",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 272,
+    "type": "Visualizer",
+    "views": 109873,
+    "pop": "Underground"
    },
    {
     "id": "dF7NapXb8yM",
     "artist": "Holly Herndon",
     "title": "An Exit",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 299,
+    "type": "Visualizer",
+    "views": 14224,
+    "pop": "Dungeon"
    },
    {
     "id": "etQ1Bheuv0k",
     "artist": "Holly Herndon",
     "title": "DAO",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 253,
+    "type": "Visualizer",
+    "views": 12099,
+    "pop": "Dungeon"
    },
    {
     "id": "jzvGbIJJ1sg",
     "artist": "Holly Herndon",
     "title": "Movement",
     "year": 2012,
-    "type": "Visualizer"
+    "dur": 294,
+    "type": "Visualizer",
+    "views": 2836,
+    "pop": "Dungeon"
    },
    {
     "id": "GpLtjjKjZWg",
     "artist": "Holly Herndon",
     "title": "Jolene (feat. Holly+)",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 186,
+    "type": "Visualizer",
+    "views": 3293,
+    "pop": "Dungeon"
    },
    {
     "id": "8cHddLEL3sY",
     "artist": "Holly Herndon",
     "title": "Fear, Uncertainty, Doubt",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 192,
+    "type": "Visualizer",
+    "views": 38407,
+    "pop": "Dungeon"
    },
    {
     "id": "kgxzbleRg2g",
     "artist": "Holly Herndon",
     "title": "Alienation",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 224,
+    "type": "Visualizer",
+    "views": 34799,
+    "pop": "Dungeon"
    },
    {
     "id": "M53ZKU6iPE8",
     "artist": "Holly Herndon",
     "title": "Extreme Love",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 155,
+    "type": "Visualizer",
+    "views": 23649,
+    "pop": "Dungeon"
    },
    {
     "id": "p5KJ3jQGOho",
     "artist": "Holly Herndon",
     "title": "SWIM",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 279,
+    "type": "Visualizer",
+    "views": 19788,
+    "pop": "Dungeon"
    },
    {
     "id": "Sjl94xTWo6A",
     "artist": "Holly Herndon",
     "title": "Crawler",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 358,
+    "type": "Visualizer",
+    "views": 14775,
+    "pop": "Dungeon"
    },
    {
     "id": "ZFe0Bcngp64",
     "artist": "Holly Herndon",
     "title": "Birth",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 75,
+    "type": "Visualizer",
+    "views": 47257,
+    "pop": "Dungeon"
    },
    {
     "id": "UBJ9mm7sYQI",
     "artist": "Holly Herndon",
     "title": "Fade",
     "year": 2012,
-    "type": "Visualizer"
+    "dur": 389,
+    "type": "Visualizer",
+    "views": 13775,
+    "pop": "Dungeon"
    },
    {
     "id": "6NLEp6awMQQ",
     "artist": "Jamie xx",
     "title": "KILL DEM",
-    "year": 2022
+    "year": 2022,
+    "dur": 223,
+    "views": 2985722,
+    "pop": "Indie"
    },
    {
     "id": "EmvUY_RgsG0",
     "artist": "Jamie xx",
     "title": "Waited All Night (feat. Romy & Oliver Sim)",
     "year": 2024,
-    "director": "Connor Campbell"
+    "director": "Connor Campbell",
+    "dur": 209,
+    "views": 741929,
+    "pop": "Underground"
    },
    {
     "id": "DtHpJLKpWrg",
     "artist": "Jamie xx",
     "title": "LET'S DO IT AGAIN",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 230,
+    "type": "Visualizer",
+    "views": 2154848,
+    "pop": "Indie"
    },
    {
     "id": "wk28cgCG3Ho",
     "artist": "Jamie xx",
     "title": "All Under One Roof Raving",
     "year": 2014,
-    "type": "Visualizer"
+    "dur": 360,
+    "type": "Visualizer",
+    "views": 5248771,
+    "pop": "Indie"
    },
    {
     "id": "rcaf9pBdhrw",
     "artist": "Jamie xx",
     "title": "Idontknow",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 322,
+    "type": "Visualizer",
+    "views": 4523839,
+    "pop": "Indie"
    },
    {
     "id": "xeKSdJqFM6o",
     "artist": "Jamie xx",
     "title": "Baddy On The Floor (feat. Honey Dijon)",
     "year": 2024,
-    "director": "CC Studios"
+    "director": "CC Studios",
+    "dur": 223,
+    "views": 1147155,
+    "pop": "Indie"
    },
    {
     "id": "rx2Eg3tDtGs",
     "artist": "Jamie xx",
     "title": "Hold Tight",
     "year": 2017,
-    "type": "Visualizer"
+    "dur": 245,
+    "type": "Visualizer",
+    "views": 26890,
+    "pop": "Dungeon"
    },
    {
     "id": "IkUKFdacHvo",
     "artist": "Jamie xx",
     "title": "I Know There's Gonna Be (Good Times) (feat. Young Thug & Popcaan)",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 214,
+    "type": "Visualizer",
+    "views": 12731035,
+    "pop": "Mainstream"
    },
    {
     "id": "yhXTwIH0e4U",
     "artist": "Jamie xx",
     "title": "Loud Places (feat. Romy)",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 284,
+    "type": "Visualizer",
+    "views": 4133568,
+    "pop": "Indie"
    },
    {
     "id": "9xO_sZsrf7s",
     "artist": "Jamie xx",
     "title": "Sleep Sound",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 233,
+    "type": "Visualizer",
+    "views": 586385,
+    "pop": "Underground"
    },
    {
     "id": "6rMTLK2xutM",
     "artist": "Jamie xx",
     "title": "Girl",
     "year": 2014,
-    "type": "Visualizer"
+    "dur": 242,
+    "type": "Visualizer",
+    "views": 78858,
+    "pop": "Dungeon"
    },
    {
     "id": "ayfGcnqGShg",
     "artist": "Jamie xx",
     "title": "Still Summer",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 206,
+    "type": "Visualizer",
+    "views": 526149,
+    "pop": "Underground"
    },
    {
     "id": "onUx_GApX-o",
     "artist": "Jamie xx",
     "title": "Treat Each Other Right",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 241,
+    "type": "Visualizer",
+    "views": 347365,
+    "pop": "Underground"
    },
    {
     "id": "27VkGzrtHio",
     "artist": "Jamie xx",
     "title": "Dafodil (feat. Kelsey Lu, John Glacier & Panda Bear)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 213,
+    "type": "Visualizer",
+    "views": 216212,
+    "pop": "Underground"
    },
    {
     "id": "tsL_4xLJ7so",
     "artist": "Jamie xx",
     "title": "Life (feat. Robyn)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 203,
+    "type": "Visualizer",
+    "views": 179307,
+    "pop": "Underground"
    },
    {
     "id": "hHbQwZ4NnaE",
     "artist": "Jamie xx",
     "title": "Breather",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 377,
+    "type": "Visualizer",
+    "views": 314316,
+    "pop": "Underground"
    },
    {
     "id": "vvQhVfBXmM0",
     "artist": "Jamie xx",
     "title": "F.U. (feat. Erykah Badu)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 218,
+    "type": "Visualizer",
+    "views": 94866,
+    "pop": "Dungeon"
    },
    {
     "id": "NpiZompj1Hk",
     "artist": "Jamie xx",
     "title": "Far Nearer",
     "year": 2011,
-    "type": "Visualizer"
+    "dur": 411,
+    "type": "Visualizer",
+    "views": 373668,
+    "pop": "Underground"
    },
    {
     "id": "Fc1ypKkPbmk",
     "artist": "Jamie xx",
     "title": "Stranger in a Room (feat. Oliver Sim)",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 178,
+    "type": "Visualizer",
+    "views": 227247,
+    "pop": "Underground"
    },
    {
     "id": "iCdJAYup7xg",
     "artist": "Iceboy Violet",
     "title": "VANITY (with Jennifer Walton)",
     "year": 2021,
-    "director": "Laila Majid"
+    "director": "Laila Majid",
+    "dur": 168,
+    "views": 13450,
+    "pop": "Dungeon"
    },
    {
     "id": "bdWZNgAywWI",
     "artist": "Iceboy Violet",
     "title": "Fragmentary (Eraser) (with Nueen)",
     "year": 2024,
-    "director": "Mimi Bow"
+    "director": "Mimi Bow",
+    "dur": 185,
+    "views": 8582,
+    "pop": "Dungeon"
    },
    {
     "id": "5hCJeKv99U0",
     "artist": "Iceboy Violet",
     "title": "Black Gold (with Florence Sinclair)",
     "year": 2023,
-    "director": "Rawtape"
+    "director": "Rawtape",
+    "dur": 95,
+    "views": 13006,
+    "pop": "Dungeon"
    },
    {
     "id": "VaoqKXBf54s",
     "artist": "Iceboy Violet",
     "title": "Pixel Petals (with Nueen)",
     "year": 2024,
-    "director": "Filipe Baptista"
+    "director": "Filipe Baptista",
+    "dur": 185,
+    "views": 5882,
+    "pop": "Dungeon"
    },
    {
     "id": "q26RE7TCZBY",
     "artist": "Iceboy Violet",
     "title": "Closer (with Nueen)",
-    "year": 2024
+    "year": 2024,
+    "dur": 189,
+    "views": 12273,
+    "pop": "Dungeon"
    },
    {
     "id": "_Z4w0Tr6EwM",
     "artist": "Iceboy Violet",
     "title": "Lillith (feat. Blackhaine & Daemon)",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 202,
+    "type": "Visualizer",
+    "views": 2235,
+    "pop": "Dungeon"
    },
    {
     "id": "3F3Xh7unX3I",
     "artist": "Iceboy Violet",
     "title": "Are U Connected",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 138,
+    "type": "Visualizer",
+    "views": 3742,
+    "pop": "Dungeon"
    },
    {
     "id": "R9PhFmHbaF4",
     "artist": "Iceboy Violet",
     "title": "Emley lights us moor (with aya)",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 180,
+    "type": "Visualizer",
+    "views": 1341,
+    "pop": "Dungeon"
    },
    {
     "id": "M28ytN6An9k",
     "artist": "Iceboy Violet",
     "title": "Sweet (I'm Free) (with Rainy Miller, Space Afrika & RenzNiro)",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 215,
+    "type": "Visualizer",
+    "views": 891,
+    "pop": "Dungeon"
    },
    {
     "id": "m1ce20_tHfU",
     "artist": "Iceboy Violet",
     "title": "AIOA (with Older Brother) (Metrist Retrace)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 249,
+    "type": "Visualizer",
+    "views": 934,
+    "pop": "Dungeon"
    },
    {
     "id": "b-YvuvTeIno",
     "artist": "Iceboy Violet",
     "title": "Heartbreak of a Broken Stitch (with Nueen & Harriet Morley)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 160,
+    "type": "Visualizer",
+    "views": 1473,
+    "pop": "Dungeon"
    },
    {
     "id": "6aYbioMSr6A",
     "artist": "Blackhaine",
     "title": "Consumer",
     "year": 2026,
-    "director": "Elena Isolini"
+    "director": "Elena Isolini",
+    "dur": 228,
+    "views": 39765,
+    "pop": "Dungeon"
    },
    {
     "id": "KFv_l4DPM_k",
     "artist": "Blackhaine",
     "title": "The Wind",
-    "year": 2026
+    "year": 2026,
+    "dur": 254,
+    "views": 15158,
+    "pop": "Dungeon"
    },
    {
     "id": "cqLYfwDKYZ0",
     "artist": "Blackhaine",
     "title": "B£E (with Space Afrika)",
-    "year": 2021
+    "year": 2021,
+    "dur": 180,
+    "views": 68295,
+    "pop": "Dungeon"
    },
    {
     "id": "PoCVMNdZQwQ",
     "artist": "Blackhaine",
     "title": "Womb",
     "year": 2020,
-    "type": "Live performance"
+    "dur": 165,
+    "type": "Live performance",
+    "views": 4058,
+    "pop": "Dungeon"
    },
    {
     "id": "MYzii4efE3M",
     "artist": "Blackhaine",
     "title": "I'm Only Here",
     "year": 2020,
-    "type": "Live performance"
+    "dur": 470,
+    "type": "Live performance",
+    "views": 6481,
+    "pop": "Dungeon"
    },
    {
     "id": "iqX1I8ql0XA",
     "artist": "Blackhaine",
     "title": "Be Right Now / We Walk Away",
-    "year": 2024
+    "year": 2024,
+    "dur": 308,
+    "views": 23431,
+    "pop": "Dungeon"
    },
    {
     "id": "t2Cr-IkaMrI",
     "artist": "Blackhaine",
     "title": "Stained Materials",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 264,
+    "type": "Visualizer",
+    "views": 4352,
+    "pop": "Dungeon"
    },
    {
     "id": "baCHLa7KRSA",
     "artist": "Blackhaine",
     "title": "Saints in the Wethouse",
     "year": 2026,
-    "type": "Visualizer"
+    "dur": 490,
+    "type": "Visualizer",
+    "views": 1528,
+    "pop": "Dungeon"
    },
    {
     "id": "It49zaNhinU",
     "artist": "Blackhaine",
     "title": "Black Lights on the M6",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 146,
+    "type": "Visualizer",
+    "views": 5435,
+    "pop": "Dungeon"
    },
    {
     "id": "qmh6f7mm2Gk",
     "artist": "Blackhaine",
     "title": "Pavements",
     "year": 2022,
-    "type": "Visualizer"
+    "dur": 345,
+    "type": "Visualizer",
+    "views": 4690,
+    "pop": "Dungeon"
    },
    {
     "id": "P8QKFkJGYt0",
     "artist": "Blackhaine",
     "title": "Death in June",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 175,
+    "type": "Visualizer",
+    "views": 2846,
+    "pop": "Dungeon"
    },
    {
     "id": "HAGwejZ8olY",
     "artist": "Blackhaine",
     "title": "The Fall (feat. Iceboy Violet)",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 197,
+    "type": "Visualizer",
+    "views": 2586,
+    "pop": "Dungeon"
    },
    {
     "id": "2vala-FjSLk",
     "artist": "Blackhaine",
     "title": "Throat",
-    "year": 2021
+    "year": 2021,
+    "dur": 156,
+    "views": 337,
+    "pop": "Dungeon"
    },
    {
     "id": "qmlJveN9IkI",
     "artist": "Oneohtrix Point Never",
     "title": "Boring Angel",
-    "year": 2013
+    "year": 2013,
+    "dur": 258,
+    "views": 760703,
+    "pop": "Underground"
    },
    {
     "id": "1UztCDH2xuQ",
     "artist": "Oneohtrix Point Never",
     "title": "Animals (Director's Cut)",
-    "year": 2016
+    "year": 2016,
+    "dur": 243,
+    "views": 892329,
+    "pop": "Underground"
    },
    {
     "id": "uvDzaQOSZ3E",
     "artist": "Oneohtrix Point Never",
     "title": "Problem Areas",
     "year": 2013,
-    "director": "Takeshi Murata"
+    "director": "Takeshi Murata",
+    "dur": 187,
+    "views": 603194,
+    "pop": "Underground"
    },
    {
     "id": "qMQJF-7Y2h0",
     "artist": "Oneohtrix Point Never",
     "title": "Black Snow",
     "year": 2018,
-    "director": "Daniel Lopatin"
+    "director": "Daniel Lopatin",
+    "dur": 254,
+    "views": 810710,
+    "pop": "Underground"
    },
    {
     "id": "iTjn1d-d2II",
     "artist": "Oneohtrix Point Never",
     "title": "MYRIAD",
-    "year": 2018
+    "year": 2018,
+    "dur": 124,
+    "views": 163920,
+    "pop": "Underground"
    },
    {
     "id": "LVO8fbXmPlc",
     "artist": "Oneohtrix Point Never",
     "title": "g.o.d. flame",
-    "year": 2015
+    "year": 2015,
+    "dur": 44,
+    "views": 53315,
+    "pop": "Dungeon"
    },
    {
     "id": "6iKPkxfljBY",
     "artist": "Oneohtrix Point Never",
     "title": "Lost But Never Alone",
-    "year": 2020
+    "year": 2020,
+    "dur": 265,
+    "views": 845032,
+    "pop": "Underground"
    },
    {
     "id": "ePd98MUEFJ0",
     "artist": "Oneohtrix Point Never",
     "title": "I Bite Through It",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 198,
+    "type": "Visualizer",
+    "views": 670,
+    "pop": "Dungeon"
    },
    {
     "id": "w5azY0dH67U",
     "artist": "Oneohtrix Point Never",
     "title": "Long Road Home",
-    "year": 2020
+    "year": 2020,
+    "dur": 229,
+    "views": 678776,
+    "pop": "Underground"
    },
    {
     "id": "gSg1Jir1leI",
     "artist": "Oneohtrix Point Never",
     "title": "Cherry Blue",
     "year": 2025,
-    "type": "Visualizer"
+    "dur": 260,
+    "type": "Visualizer",
+    "views": 37804,
+    "pop": "Dungeon"
    },
    {
     "id": "dQpLiqke4Is",
     "artist": "Oneohtrix Point Never",
     "title": "Nil Admirari",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 307,
+    "type": "Visualizer",
+    "views": 17630,
+    "pop": "Dungeon"
    },
    {
     "id": "Ctk3n1V4VP0",
     "artist": "Oneohtrix Point Never",
     "title": "Returnal",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 282,
+    "type": "Visualizer",
+    "views": 18705,
+    "pop": "Dungeon"
    },
    {
     "id": "w1X5r5hkSdk",
     "artist": "Oneohtrix Point Never",
     "title": "Andro",
     "year": 2011,
-    "type": "Visualizer"
+    "dur": 235,
+    "type": "Visualizer",
+    "views": 115812,
+    "pop": "Underground"
    },
    {
     "id": "c5u7IYJBdc0",
     "artist": "Oneohtrix Point Never",
     "title": "Chrome Country (KCRW Session)",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 309,
+    "type": "Visualizer",
+    "views": 1878,
+    "pop": "Dungeon"
    },
    {
     "id": "TzZ6-OqjoIg",
     "artist": "Oneohtrix Point Never",
     "title": "The Pure and the Damned (feat. Iggy Pop)",
     "year": 2017,
-    "director": "Safdie Brothers"
+    "director": "Safdie Brothers",
+    "dur": 282,
+    "views": 1158103,
+    "pop": "Indie"
    },
    {
     "id": "SLfWKghJTWs",
     "artist": "Oneohtrix Point Never",
     "title": "Measuring Ruins",
     "year": 2025,
-    "type": "Visualizer"
+    "dur": 185,
+    "type": "Visualizer",
+    "views": 111114,
+    "pop": "Underground"
    },
    {
     "id": "XVvxdy67pos",
     "artist": "Oneohtrix Point Never",
     "title": "D.I.S.",
     "year": 2025,
-    "type": "Visualizer"
+    "dur": 213,
+    "type": "Visualizer",
+    "views": 25738,
+    "pop": "Dungeon"
    },
    {
     "id": "QC9WT_BdJfo",
     "artist": "Oneohtrix Point Never",
     "title": "Still Life (Excerpt)",
     "year": 2013,
-    "director": "Nate Boyce"
+    "director": "Nate Boyce",
+    "dur": 168,
+    "views": 21955,
+    "pop": "Dungeon"
    },
    {
     "id": "zVX7lYDCbaQ",
     "artist": "Oneohtrix Point Never",
     "title": "Mutant Standard",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 487,
+    "type": "Visualizer",
+    "views": 15292,
+    "pop": "Dungeon"
    },
    {
     "id": "-dRHPGyF614",
     "artist": "Autechre",
     "title": "Montreal",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 436,
+    "type": "Visualizer",
+    "views": 102649,
+    "pop": "Underground"
    },
    {
     "id": "dmslZ4ZB13E",
     "artist": "Autechre",
     "title": "Eutow",
     "year": 1995,
-    "type": "Visualizer"
+    "dur": 256,
+    "type": "Visualizer",
+    "views": 561581,
+    "pop": "Underground"
    },
    {
     "id": "ViwZRYk9P7M",
     "artist": "Autechre",
     "title": "Dael",
     "year": 1995,
-    "type": "Visualizer"
+    "dur": 400,
+    "type": "Visualizer",
+    "views": 103509,
+    "pop": "Underground"
    },
    {
     "id": "G_jyeolji_8",
     "artist": "Autechre",
     "title": "Rae",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 440,
+    "type": "Visualizer",
+    "views": 55,
+    "pop": "Dungeon"
    },
    {
     "id": "NXhhDQ2hm9Y",
     "artist": "Autechre",
     "title": "AE_LIVE_ZAGREB_061116",
     "year": 2016,
-    "type": "Live set"
+    "dur": 3997,
+    "type": "Live set",
+    "views": 17125,
+    "pop": "Dungeon"
    },
    {
     "id": "c5PVSafTLXE",
     "artist": "Autechre",
     "title": "Second Bad Vilbel",
     "year": 1995,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 231,
+    "views": 1474,
+    "pop": "Dungeon"
    },
    {
     "id": "cLzwNmfYOaU",
     "artist": "Autechre",
     "title": "Basscadet",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 324,
+    "type": "Visualizer",
+    "views": 52231,
+    "pop": "Dungeon"
    },
    {
     "id": "FTVf5BC4LV8",
     "artist": "Autechre",
     "title": "Cichli",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 533,
+    "type": "Visualizer",
+    "views": 29800,
+    "pop": "Dungeon"
    },
    {
     "id": "dnZAedxwVlQ",
     "artist": "Autechre",
     "title": "Altibzz",
     "year": 2008,
-    "type": "Visualizer"
+    "dur": 173,
+    "type": "Visualizer",
+    "views": 107740,
+    "pop": "Underground"
    },
    {
     "id": "mdhtm6qjmhU",
     "artist": "Autechre",
     "title": "Flutter",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 600,
+    "type": "Visualizer",
+    "views": 42616,
+    "pop": "Dungeon"
    },
    {
     "id": "0zXKcOVB-1w",
     "artist": "Autechre",
     "title": "Acroyear2",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 520,
+    "type": "Visualizer",
+    "views": 3770,
+    "pop": "Dungeon"
    },
    {
     "id": "UJ76iblZcZ8",
     "artist": "Autechre",
     "title": "Teartear",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 406,
+    "type": "Visualizer",
+    "views": 48825,
+    "pop": "Dungeon"
    },
    {
     "id": "0nijTPtDfDs",
     "artist": "Autechre",
     "title": "Yulquen",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 397,
+    "type": "Visualizer",
+    "views": 65444,
+    "pop": "Dungeon"
    },
    {
     "id": "2JxhPX_xFhA",
     "artist": "Autechre",
     "title": "y7",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 309,
+    "type": "Visualizer",
+    "views": 11381,
+    "pop": "Dungeon"
    },
    {
     "id": "MWCSw_cNxKc",
     "artist": "Squarepusher",
     "title": "Come On My Selector",
     "year": 1997,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 445,
+    "views": 791349,
+    "pop": "Underground"
    },
    {
     "id": "Ou609cWSFHM",
     "artist": "Squarepusher",
     "title": "Iambic 9 Poetry",
     "year": 2004,
-    "type": "Visualizer"
+    "dur": 416,
+    "type": "Visualizer",
+    "views": 24566,
+    "pop": "Dungeon"
    },
    {
     "id": "s0AOTdzyiLg",
     "artist": "Squarepusher",
     "title": "Beep Street",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 398,
+    "type": "Visualizer",
+    "views": 638051,
+    "pop": "Underground"
    },
    {
     "id": "9XaB_LmlqL0",
     "artist": "Squarepusher",
     "title": "Tommib",
     "year": 2001,
-    "type": "Visualizer"
+    "dur": 80,
+    "type": "Visualizer",
+    "views": 119359,
+    "pop": "Underground"
    },
    {
     "id": "cAvdRtOdRcM",
     "artist": "Squarepusher",
     "title": "K2 Central",
-    "year": 2026
+    "year": 2026,
+    "dur": 275,
+    "views": 127851,
+    "pop": "Underground"
    },
    {
     "id": "Mp0JLqc8oTQ",
     "artist": "Squarepusher",
     "title": "Theme From Ernest Borgnine",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 477,
+    "type": "Visualizer",
+    "views": 309069,
+    "pop": "Underground"
    },
    {
     "id": "wiycAAoaK2k",
     "artist": "Squarepusher",
     "title": "Squarepusher Theme",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 382,
+    "type": "Visualizer",
+    "views": 332782,
+    "pop": "Underground"
    },
    {
     "id": "v8PvoUkcjE4",
     "artist": "Squarepusher",
     "title": "My Red Hot Car (Girl)",
     "year": 2001,
-    "type": "Visualizer"
+    "dur": 301,
+    "type": "Visualizer",
+    "views": 29984,
+    "pop": "Dungeon"
    },
    {
     "id": "I3t1QjTM8tk",
     "artist": "Squarepusher",
     "title": "Rustic Raver",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 309,
+    "type": "Visualizer",
+    "views": 58293,
+    "pop": "Dungeon"
    },
    {
     "id": "RPN9H1xsOhs",
     "artist": "Squarepusher",
     "title": "Nervelevers",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 330,
+    "type": "Visualizer",
+    "views": 34178,
+    "pop": "Dungeon"
    },
    {
     "id": "jRVkh7gpY1E",
     "artist": "Squarepusher",
     "title": "Vortrack",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 328,
+    "type": "Visualizer",
+    "views": 10201,
+    "pop": "Dungeon"
    },
    {
     "id": "Zqy_AtKKRC8",
     "artist": "Squarepusher",
     "title": "Stor Eiglass",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 273,
+    "type": "Visualizer",
+    "views": 22366,
+    "pop": "Dungeon"
    },
    {
     "id": "I3e1YCLV9bA",
     "artist": "Squarepusher",
     "title": "Hello Meow (live at KOKO, London)",
     "year": 2006,
-    "type": "Live performance"
+    "dur": 136,
+    "type": "Live performance",
+    "views": 232621,
+    "pop": "Underground"
    },
    {
     "id": "sjybzwxORz0",
     "artist": "Squarepusher",
     "title": "Dark Steering",
-    "year": 2012
+    "year": 2012,
+    "dur": 412,
+    "views": 145385,
+    "pop": "Underground"
    },
    {
     "id": "XyUSykPVlYc",
@@ -6365,250 +8274,359 @@ window.CHANNELS = [
     "title": "303 Scopem Hard (live at Hackney Empire, 2012)",
     "year": 2012,
     "director": "The Film Atelier",
-    "type": "Live performance"
+    "dur": 308,
+    "type": "Live performance",
+    "views": 31686,
+    "pop": "Dungeon"
    },
    {
     "id": "e_Ue_P7vcRE",
     "artist": "Aphex Twin",
     "title": "Blackbox Life Recorder 21f",
-    "year": 2023
+    "year": 2023,
+    "dur": 269,
+    "views": 2542803,
+    "pop": "Indie"
    },
    {
     "id": "38RMZ9H7Cg8",
     "artist": "Aphex Twin",
     "title": "On",
     "year": 1993,
-    "director": "Jarvis Cocker"
+    "director": "Jarvis Cocker",
+    "dur": 228,
+    "views": 1793152,
+    "pop": "Indie"
    },
    {
     "id": "SqayDnQ2wmw",
     "artist": "Aphex Twin",
     "title": "T69 Collapse",
     "year": 2018,
-    "director": "Weirdcore"
+    "director": "Weirdcore",
+    "dur": 319,
+    "views": 5831354,
+    "pop": "Indie"
    },
    {
     "id": "KFeUBOJgaLU",
     "artist": "Aphex Twin",
     "title": "Ventolin",
     "year": 1995,
-    "director": "Steven Doughton & Gavin Wilson"
+    "director": "Steven Doughton & Gavin Wilson",
+    "dur": 276,
+    "views": 753559,
+    "pop": "Underground"
    },
    {
     "id": "9_-99eBBhFc",
     "artist": "Aphex Twin",
     "title": "Donkey Rhubarb",
-    "year": 1995
+    "year": 1995,
+    "dur": 232,
+    "views": 486903,
+    "pop": "Underground"
    },
    {
     "id": "RUAJ8KLGqis",
     "artist": "Aphex Twin",
     "title": "minipops 67 [120.2][source field mix]",
     "year": 2014,
-    "type": "Visualizer"
+    "dur": 288,
+    "type": "Visualizer",
+    "views": 3812000,
+    "pop": "Indie"
    },
    {
     "id": "sWcLccMuCA8",
     "artist": "Aphex Twin",
     "title": "Xtal",
     "year": 1992,
-    "type": "Visualizer"
+    "dur": 294,
+    "type": "Visualizer",
+    "views": 16976973,
+    "pop": "Mainstream"
    },
    {
     "id": "OtAweb0IV14",
     "artist": "Aphex Twin",
     "title": "Pulsewidth",
     "year": 1992,
-    "type": "Visualizer"
+    "dur": 229,
+    "type": "Visualizer",
+    "views": 5706168,
+    "pop": "Indie"
    },
    {
     "id": "uxTdTaNIUxo",
     "artist": "Aphex Twin",
     "title": "Avril 14th",
     "year": 2001,
-    "type": "Visualizer"
+    "dur": 126,
+    "type": "Visualizer",
+    "views": 3741055,
+    "pop": "Indie"
    },
    {
     "id": "-yNHlKAzyVA",
     "artist": "Aphex Twin",
     "title": "Flim",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 178,
+    "type": "Visualizer",
+    "views": 4422713,
+    "pop": "Indie"
    },
    {
     "id": "6yy-Es6rp3U",
     "artist": "Aphex Twin",
     "title": "Girl/Boy Song",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 293,
+    "type": "Visualizer",
+    "views": 387665,
+    "pop": "Underground"
    },
    {
     "id": "UoNlG9g1E2E",
     "artist": "Aphex Twin",
     "title": "#3",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 465,
+    "type": "Visualizer",
+    "views": 282660,
+    "pop": "Underground"
    },
    {
     "id": "BoIr6gBMzw8",
     "artist": "Aphex Twin",
     "title": "Ageispolis",
-    "year": 1992
+    "year": 1992,
+    "dur": 338,
+    "views": 1663,
+    "pop": "Dungeon"
    },
    {
     "id": "ulj5UJ5GHvE",
     "artist": "Aphex Twin",
     "title": "Alberto Balsalm",
     "year": 1995,
-    "type": "Visualizer"
+    "dur": 311,
+    "type": "Visualizer",
+    "views": 8847874,
+    "pop": "Indie"
    },
    {
     "id": "Xxk-ryO6J2I",
     "artist": "Aphex Twin",
     "title": "Heliosphan",
     "year": 1992,
-    "type": "Visualizer"
+    "dur": 294,
+    "type": "Visualizer",
+    "views": 3521324,
+    "pop": "Indie"
    },
    {
     "id": "FwaxQho_65g",
     "artist": "Alessandro Cortini",
     "title": "Verde",
-    "year": 2021
+    "year": 2021,
+    "dur": 324,
+    "views": 40580,
+    "pop": "Dungeon"
    },
    {
     "id": "H74JhRzCPC4",
     "artist": "Alessandro Cortini",
     "title": "Lo Specchio",
-    "year": 2021
+    "year": 2021,
+    "dur": 336,
+    "views": 32694,
+    "pop": "Dungeon"
    },
    {
     "id": "wK_o5MMkK7k",
     "artist": "Alessandro Cortini",
     "title": "Batticuore",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 316,
+    "type": "Visualizer",
+    "views": 7115,
+    "pop": "Dungeon"
    },
    {
     "id": "U4QCSjUJiYE",
     "artist": "Alessandro Cortini",
     "title": "Chiaroscuro",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 477,
+    "type": "Visualizer",
+    "views": 2749,
+    "pop": "Dungeon"
    },
    {
     "id": "bU3hss6UDME",
     "artist": "Alessandro Cortini",
     "title": "Corri",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 258,
+    "type": "Visualizer",
+    "views": 3223,
+    "pop": "Dungeon"
    },
    {
-    "id": "bqoRBIKJc2g",
+    "id": "pu_GOPqgKe4",
     "artist": "Oklou",
     "title": "family and friends",
-    "year": 2024
+    "year": 2024,
+    "type": "Visualizer"
    },
    {
     "id": "haEH7C1lpNI",
     "artist": "Oklou",
     "title": "harvest sky (ft. underscores)",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 234,
+    "type": "Visualizer",
+    "views": 1087590,
+    "pop": "Indie"
    },
    {
     "id": "qs9b2qhsSvc",
     "artist": "Oklou",
     "title": "galore",
-    "year": 2020
+    "year": 2020,
+    "dur": 170,
+    "views": 316757,
+    "pop": "Underground"
    },
    {
     "id": "PwXOgzmTbVU",
     "artist": "Arca",
     "title": "Desafío",
     "year": 2017,
-    "director": "Jesse Kanda"
+    "director": "Jesse Kanda",
+    "dur": 257,
+    "views": 1480643,
+    "pop": "Indie"
    },
    {
     "id": "0WKWZ9y-dvU",
     "artist": "Arca",
     "title": "Reverie",
     "year": 2017,
-    "director": "Jesse Kanda"
+    "director": "Jesse Kanda",
+    "dur": 197,
+    "views": 3004396,
+    "pop": "Indie"
    },
    {
     "id": "AZKPd3k6O6A",
     "artist": "Arca",
     "title": "Mequetrefe",
     "year": 2020,
-    "director": "Carlos Sáez, Arca, Kynan Puru Watt"
+    "director": "Carlos Sáez, Arca, Kynan Puru Watt",
+    "dur": 142,
+    "views": 2783255,
+    "pop": "Indie"
    },
    {
     "id": "RDzyyTHLQfo",
     "artist": "Arca",
     "title": "KLK (feat. Rosalía)",
     "year": 2020,
-    "type": "Visualizer"
+    "dur": 228,
+    "type": "Visualizer",
+    "views": 6495207,
+    "pop": "Indie"
    },
    {
     "id": "7iedUG5Kpis",
     "artist": "Floating Points",
     "title": "Del Oro",
-    "year": 2024
+    "year": 2024,
+    "dur": 375,
+    "views": 234009,
+    "pop": "Underground"
    },
    {
     "id": "WezWspsKgpM",
     "artist": "Floating Points",
     "title": "Anasickmodular",
     "year": 2019,
-    "director": "Hamill Industries"
+    "director": "Hamill Industries",
+    "dur": 281,
+    "views": 294538,
+    "pop": "Underground"
    },
    {
     "id": "JFd7t7rFbCY",
     "artist": "Floating Points",
     "title": "Problems",
-    "year": 2022
+    "year": 2022,
+    "dur": 185,
+    "views": 148910,
+    "pop": "Underground"
    },
    {
     "id": "MWLpR6Fsc6Q",
     "artist": "Floating Points",
     "title": "Birth4000",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 287,
+    "type": "Visualizer",
+    "views": 420762,
+    "pop": "Underground"
    },
    {
     "id": "CSEKLX6OUFI",
     "artist": "Floating Points",
     "title": "Last Bloom",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 354,
+    "type": "Visualizer",
+    "views": 41178,
+    "pop": "Dungeon"
    },
    {
     "id": "c8TB_7tDMKQ",
     "artist": "Baseck",
     "title": "TIME TO PARTY",
     "year": 2022,
-    "director": "Derek Holguin (Lucid Interval)"
+    "director": "Derek Holguin (Lucid Interval)",
+    "dur": 269,
+    "views": 5239,
+    "pop": "Dungeon"
    },
    {
     "id": "i347xRkq62k",
     "artist": "Aura T-09 & Baseck",
     "title": "West Coast (Pt. 1)",
     "year": 2022,
-    "director": "Recsoverto & Julien Marmar"
+    "director": "Recsoverto & Julien Marmar",
+    "dur": 224,
+    "views": 10053,
+    "pop": "Dungeon"
    },
    {
     "id": "EDg52ePLVHE",
     "artist": "Baseck",
     "title": "145",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 257,
+    "type": "Visualizer",
+    "views": 2605,
+    "pop": "Dungeon"
    },
    {
     "id": "mVcosr0RSV8",
     "artist": "Baseck",
     "title": "L.I.F.E.",
     "year": 2019,
-    "type": "Visualizer"
+    "dur": 257,
+    "type": "Visualizer",
+    "views": 2549,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -6632,7 +8650,9 @@ window.CHANNELS = [
     "artist": "Boards of Canada",
     "title": "Dayvan Cowboy",
     "year": 2006,
-    "dur": 276
+    "dur": 277,
+    "views": 5441419,
+    "pop": "Indie"
    },
    {
     "id": "z9tECKZ60zk",
@@ -6640,7 +8660,9 @@ window.CHANNELS = [
     "title": "Merry Christmas Mr. Lawrence (Playing the Piano 2022)",
     "year": 2022,
     "dur": 353,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 28499953,
+    "pop": "Mainstream"
    },
    {
     "id": "NSzjzjT6WV4",
@@ -6648,15 +8670,19 @@ window.CHANNELS = [
     "title": "Spiegel im Spiegel (Max Ruisi & Siwan Rhys)",
     "year": 2026,
     "director": "Jessie Rodger",
-    "dur": 639,
-    "type": "Live performance"
+    "dur": 640,
+    "type": "Live performance",
+    "views": 765,
+    "pop": "Dungeon"
    },
    {
     "id": "OlaTeXX3uH8",
     "artist": "Brian Eno",
     "title": "An Ending (Ascent)",
     "year": 2019,
-    "dur": 261
+    "dur": 262,
+    "views": 3631624,
+    "pop": "Indie"
    },
    {
     "id": "ViHikTJ5niI",
@@ -6664,29 +8690,37 @@ window.CHANNELS = [
     "title": "Flow Goes The Universe (live, Sydney Opera House)",
     "year": 2025,
     "dur": 1325,
-    "type": "Live performance"
+    "type": "Live performance",
+    "views": 710,
+    "pop": "Dungeon"
    },
    {
     "id": "TdBq4ogAc5A",
     "artist": "Rafael Anton Irrisari",
     "title": "Peripeteia",
     "year": 2020,
-    "dur": 2550
+    "dur": 2551,
+    "views": 15503,
+    "pop": "Dungeon"
    },
    {
     "id": "mjnAE5go9dI",
     "artist": "William Basinski",
     "title": "The Disintegration Loops",
     "year": 2002,
-    "dur": 3816
+    "dur": 3816,
+    "views": 2481064,
+    "pop": "Indie"
    },
    {
     "id": "Qe115KOzhnY",
     "artist": "Stars of the Lid",
     "title": "Tippy's Demise (live, Holy Trinity Church, Leeds)",
     "year": 2008,
-    "dur": 600,
-    "type": "Live performance"
+    "dur": 601,
+    "type": "Live performance",
+    "views": 2002,
+    "pop": "Dungeon"
    },
    {
     "id": "-_sMbeZFeU8",
@@ -6694,23 +8728,29 @@ window.CHANNELS = [
     "title": "Live at FORM Arcosanti",
     "year": 2018,
     "dur": 2713,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 8493,
+    "pop": "Dungeon"
    },
    {
     "id": "8gkpp7dn2j8",
     "artist": "Tim Hecker",
     "title": "Virginal I / The Piano Drop (live, Pitchfork 2012)",
     "year": 2012,
-    "dur": 520,
-    "type": "Live performance"
+    "dur": 521,
+    "type": "Live performance",
+    "views": 37404,
+    "pop": "Dungeon"
    },
    {
     "id": "TO8kwMJuSvU",
     "artist": "Hiroshi Yoshimura",
     "title": "Green",
     "year": 1986,
-    "dur": 314,
-    "type": "Visualizer"
+    "dur": 315,
+    "type": "Visualizer",
+    "views": 222411,
+    "pop": "Underground"
    },
    {
     "id": "ZXJWO2FQ16c",
@@ -6718,408 +8758,542 @@ window.CHANNELS = [
     "title": "Music for 18 Musicians (eighth blackbird)",
     "year": 2011,
     "dur": 3956,
-    "type": "Live set"
+    "type": "Live set",
+    "views": 2736500,
+    "pop": "Indie"
    },
    {
     "id": "kLe42LkN-mo",
     "artist": "Julianna Barwick",
     "title": "Inspirit",
     "year": 2020,
-    "dur": 248
+    "dur": 248,
+    "views": 170179,
+    "pop": "Underground"
    },
    {
     "id": "DuOTVW7p1cU",
     "artist": "Midori Takada",
     "title": "Solo drum piece (live, Barbican 2017)",
     "year": 2017,
-    "dur": 197,
-    "type": "Live performance"
+    "dur": 198,
+    "type": "Live performance",
+    "views": 4380,
+    "pop": "Dungeon"
    },
    {
     "id": "Q5H9ouV4Uds",
     "artist": "Harold Budd & Laraaji",
     "title": "Live in a cave, Lanzarote 1989",
     "year": 1989,
-    "dur": 979,
-    "type": "Live performance"
+    "dur": 980,
+    "type": "Live performance",
+    "views": 39288,
+    "pop": "Dungeon"
    },
    {
     "id": "rJqoviiatHQ",
     "artist": "William Basinski",
     "title": "El Camino Real 1.8",
     "dur": 405,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1371,
+    "pop": "Dungeon"
    },
    {
     "id": "cbWH7oYFGJ8",
     "artist": "William Basinski",
     "title": "El Camino Real 1.1",
     "dur": 255,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 7186,
+    "pop": "Dungeon"
    },
    {
     "id": "pOIMQeFPfL8",
     "artist": "William Basinski",
     "title": "El Camino Real 1.2",
     "dur": 285,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 2345,
+    "pop": "Dungeon"
    },
    {
     "id": "S6OJmcu-Epg",
     "artist": "William Basinski",
     "title": "El Camino Real 1.3",
     "dur": 319,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 2192,
+    "pop": "Dungeon"
    },
    {
     "id": "hfBrnH3-aJQ",
     "artist": "William Basinski",
     "title": "El Camino Real 1.4",
     "dur": 320,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 3889,
+    "pop": "Dungeon"
    },
    {
     "id": "-RBGG9WoYw8",
     "artist": "William Basinski",
     "title": "El Camino Real 1.5",
     "dur": 299,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1931,
+    "pop": "Dungeon"
    },
    {
     "id": "ktMKgzHnERo",
     "artist": "William Basinski",
     "title": "El Camino Real 1.6",
     "dur": 177,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 4727,
+    "pop": "Dungeon"
    },
    {
     "id": "79yVk9_M91c",
     "artist": "William Basinski",
     "title": "El Camino Real 1.7",
     "dur": 320,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1377,
+    "pop": "Dungeon"
    },
    {
     "id": "kj5kTX00QbA",
     "artist": "William Basinski",
     "title": "El Camino Real 1.9",
     "dur": 620,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1355,
+    "pop": "Dungeon"
    },
    {
     "id": "iThhLjlzOxk",
     "artist": "William Basinski",
     "title": "El Camino Real",
     "dur": 3000,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 72685,
+    "pop": "Dungeon"
    },
    {
     "id": "o4R9w-AKHxI",
     "artist": "Autechre",
     "title": "Overand",
     "dur": 454,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 60361,
+    "pop": "Dungeon"
    },
    {
     "id": "l2QKkABbFPk",
     "artist": "Rafael Anton Irisarri",
     "title": "Displacement",
     "dur": 252,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 401126,
+    "pop": "Underground"
    },
    {
     "id": "F5SykQQzJ28",
     "artist": "Lawrence English",
     "title": "Even The Horizon Knows Its Bounds (excerpt II) (feat. Chris Abrahams & Jim O'Rourke)",
     "dur": 260,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 968,
+    "pop": "Dungeon"
    },
    {
     "id": "cI9aTVOOkyI",
     "artist": "Siavash Amini",
     "title": "What Wind Whispered To The Trees",
     "dur": 388,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 342,
+    "pop": "Dungeon"
    },
    {
     "id": "QiDbkQkb9mA",
     "artist": "Ryuichi Sakamoto",
     "title": "Life, Life (immersion 2023)",
     "dur": 262,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 7686,
+    "pop": "Dungeon"
    },
    {
     "id": "ZFXwlZx4MGY",
     "artist": "Dead Can Dance",
     "title": "Ascension",
     "dur": 185,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 270061,
+    "pop": "Underground"
    },
    {
     "id": "EP1P0EnEBn8",
     "artist": "Dalhous",
     "title": "Transference",
     "dur": 256,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 883,
+    "pop": "Dungeon"
    },
    {
     "id": "rRKx5fabdf4",
     "artist": "Bobby Krlic",
     "title": "Attestupan",
     "dur": 212,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 123803,
+    "pop": "Underground"
    },
    {
     "id": "uCaWHlhD-0A",
     "artist": "Oneohtrix Point Never",
     "title": "Months",
     "dur": 186,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 7067,
+    "pop": "Dungeon"
    },
    {
     "id": "fjTjln54Phc",
     "artist": "Tim Hecker",
     "title": "Whitecaps of White Noise I",
     "dur": 450,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 54828,
+    "pop": "Dungeon"
    },
    {
     "id": "b236Lg3PYAw",
     "artist": "Tim Hecker",
     "title": "Dungeoneering",
     "dur": 325,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 159668,
+    "pop": "Underground"
    },
    {
     "id": "6Sh2JrFZLiA",
     "artist": "Thomas Köner",
     "title": "Montenegro Hour Eleven",
     "dur": 299,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 1040,
+    "pop": "Dungeon"
    },
    {
     "id": "Zw73vBHNinA",
     "artist": "Thomas Köner",
     "title": "Century Park Shanghai",
     "dur": 307,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 545,
+    "pop": "Dungeon"
    },
    {
     "id": "rgWjxXlbj78",
     "artist": "Dali Muru & The Polyphonic Swarm",
     "title": "Un Cavretico",
     "dur": 267,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 147,
+    "pop": "Dungeon"
    },
    {
     "id": "qVttsRMbXv8",
     "artist": "Low Flung",
     "title": "Oil in the Mangroves, Pt. 2",
     "dur": 1224,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 155,
+    "pop": "Dungeon"
    },
    {
     "id": "8CD5EhwFkMM",
     "artist": "Enya",
     "title": "Dan y Dŵr (2009 Remaster)",
     "dur": 103,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 277952,
+    "pop": "Underground"
    },
    {
     "id": "_zy6QHuyCds",
     "artist": "Enya",
     "title": "Eclipse (2009 Remaster)",
     "dur": 93,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 363165,
+    "pop": "Underground"
    },
    {
     "id": "SSfiN0vVXqA",
     "artist": "Yann Novak",
     "title": "Snowfall",
     "dur": 3600,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 474,
+    "pop": "Dungeon"
    },
    {
     "id": "xNpuXF5rwXs",
     "artist": "Ian William Craig",
     "title": "Drifting to Void on All Sides",
     "dur": 255,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 872,
+    "pop": "Dungeon"
    },
    {
     "id": "1Wb95euPuSc",
     "artist": "Joe Hisaishi",
     "title": "HANA-BI",
     "dur": 223,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 872463,
+    "pop": "Underground"
    },
    {
     "id": "xbdwnEc3EcE",
     "artist": "Alva Noto",
     "title": "Xerrox Monophaser 2",
     "dur": 332,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 22950,
+    "pop": "Dungeon"
    },
    {
     "id": "i8FAq6OgWpI",
     "artist": "Coil",
     "title": "Queens Of The Circulating Library",
     "dur": 2965,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 10623,
+    "pop": "Dungeon"
    },
    {
     "id": "oQZ0fbEnOyU",
     "artist": "Robin Guthrie & Harold Budd",
     "title": "Bordeaux",
     "dur": 1287,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 364599,
+    "pop": "Underground"
    },
    {
     "id": "a1uxPMCxiZk",
     "artist": "Abul Mogard & Rafael Anton Irisarri",
     "title": "Over the Domes",
     "dur": 508,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 4156,
+    "pop": "Dungeon"
    },
    {
     "id": "WzwLZKCvA3o",
     "artist": "Brian Eno",
     "title": "New Space Music (Bonus Track)",
     "dur": 3686,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 272012,
+    "pop": "Underground"
    },
    {
     "id": "GV6LjklKmuY",
     "artist": "Retrovex Ambient",
     "title": "Nostalgic Soundscapes S02E03 | Dimensions | PS2 Console inspired Retro Ambient",
     "dur": 3616,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "views": 125436,
+    "pop": "Underground"
    },
    {
     "id": "SM4tQcUt_mQ",
     "artist": "Boards of Canada",
     "title": "Roygbiv",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 150,
+    "type": "Visualizer",
+    "views": 1737005,
+    "pop": "Indie"
    },
    {
     "id": "2SvTeJrAlV0",
     "artist": "Boards of Canada",
     "title": "Turquoise Hexagon Sun",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 308,
+    "type": "Visualizer",
+    "views": 1033307,
+    "pop": "Indie"
    },
    {
     "id": "6_lzNFjqGiw",
     "artist": "Boards of Canada",
     "title": "Olson",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 92,
+    "type": "Visualizer",
+    "views": 1272837,
+    "pop": "Indie"
    },
    {
     "id": "YSi78g2CXCM",
     "artist": "Boards of Canada",
     "title": "Music Is Math",
     "year": 2002,
-    "type": "Visualizer"
+    "dur": 322,
+    "type": "Visualizer",
+    "views": 1001390,
+    "pop": "Indie"
    },
    {
     "id": "f2ToXTd14dg",
     "artist": "Boards of Canada",
     "title": "Reach for the Dead",
     "year": 2013,
-    "type": "Visualizer"
+    "dur": 288,
+    "type": "Visualizer",
+    "views": 644157,
+    "pop": "Underground"
    },
    {
     "id": "ShW8YyueC1s",
     "artist": "Tim Hecker",
     "title": "In the Fog I",
     "year": 2011,
-    "type": "Visualizer"
+    "dur": 293,
+    "type": "Visualizer",
+    "views": 106961,
+    "pop": "Underground"
    },
    {
     "id": "wMDO-bCVkJg",
     "artist": "Tim Hecker",
     "title": "In the Fog II",
     "year": 2011,
-    "type": "Visualizer"
+    "dur": 362,
+    "type": "Visualizer",
+    "views": 137675,
+    "pop": "Underground"
    },
    {
     "id": "RETmsiIMTWg",
     "artist": "Tim Hecker",
     "title": "Hatred of Music I",
     "year": 2011,
-    "type": "Visualizer"
+    "dur": 372,
+    "type": "Visualizer",
+    "views": 94934,
+    "pop": "Dungeon"
    },
    {
     "id": "dh9aJabs-E4",
     "artist": "Tim Hecker",
     "title": "This Life",
     "year": 2018,
-    "type": "Visualizer"
+    "dur": 523,
+    "type": "Visualizer",
+    "views": 41720,
+    "pop": "Dungeon"
    },
    {
     "id": "JAmjpJ0C6RU",
     "artist": "Tim Hecker",
     "title": "In Death Valley",
     "year": 2018,
-    "type": "Visualizer"
+    "dur": 337,
+    "type": "Visualizer",
+    "views": 29861,
+    "pop": "Dungeon"
    },
    {
     "id": "xgfw18oEksY",
     "artist": "Ulrich Schnauss",
     "title": "On My Own",
     "year": 2003,
-    "type": "Visualizer"
+    "dur": 400,
+    "type": "Visualizer",
+    "views": 46676,
+    "pop": "Dungeon"
    },
    {
     "id": "UCKDvzyUq_M",
     "artist": "Ulrich Schnauss",
     "title": "A Strangely Isolated Place",
     "year": 2003,
-    "type": "Visualizer"
+    "dur": 644,
+    "type": "Visualizer",
+    "views": 24589,
+    "pop": "Dungeon"
    },
    {
     "id": "ShkxpZzciU8",
     "artist": "Ulrich Schnauss",
     "title": "Monday - Paracetamol",
     "year": 2003,
-    "type": "Visualizer"
+    "dur": 481,
+    "type": "Visualizer",
+    "views": 77008,
+    "pop": "Dungeon"
    },
    {
     "id": "vfH9DiWrxNo",
     "artist": "Ulrich Schnauss",
     "title": "Gone Forever",
     "year": 2003,
-    "type": "Visualizer"
+    "dur": 501,
+    "type": "Visualizer",
+    "views": 205239,
+    "pop": "Underground"
    },
    {
     "id": "SaP60O1UQJA",
     "artist": "Ulrich Schnauss",
     "title": "Knuddelmaus",
     "year": 2001,
-    "type": "Visualizer"
+    "dur": 424,
+    "type": "Visualizer",
+    "views": 108385,
+    "pop": "Underground"
    },
    {
     "id": "3Jb2hxXJq4g",
     "artist": "Thomas Köner",
     "title": "Permafrost",
     "year": 1993,
-    "type": "Visualizer"
+    "dur": 610,
+    "type": "Visualizer",
+    "views": 20015,
+    "pop": "Dungeon"
    },
    {
     "id": "wmdxogx91gg",
     "artist": "Thomas Köner",
     "title": "Nuuk (Air)",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 291,
+    "type": "Visualizer",
+    "views": 23093,
+    "pop": "Dungeon"
    },
    {
     "id": "L9Whe0uZGCw",
     "artist": "Thomas Köner",
     "title": "Nuuk (Night)",
     "year": 2010,
-    "type": "Visualizer"
+    "dur": 256,
+    "type": "Visualizer",
+    "views": 15557,
+    "pop": "Dungeon"
    }
   ]
  }
