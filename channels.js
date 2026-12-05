@@ -4233,14 +4233,6 @@ window.CHANNELS = [
     "type": "Live set"
    },
    {
-    "id": "srvOAe2WFmc",
-    "artist": "Underground Resistance presents Timeline",
-    "title": "Boiler Room live",
-    "year": 2015,
-    "dur": 3695,
-    "type": "Live set"
-   },
-   {
     "id": "5J7AOS_7_uk",
     "artist": "Zapp & Roger",
     "title": "More Bounce to the Ounce (live 1998)",
