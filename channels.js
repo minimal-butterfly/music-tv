@@ -882,14 +882,6 @@ window.CHANNELS = [
     "dur": 229
    },
    {
-    "id": "cItHOl5LRWg",
-    "artist": "Madonna",
-    "title": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.)",
-    "year": 2012,
-    "director": "Megaforce",
-    "dur": 225
-   },
-   {
     "id": "tYkwziTrv5o",
     "artist": "Madonna",
     "title": "Girl Gone Wild",
