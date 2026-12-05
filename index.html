@@ -187,6 +187,13 @@ html.fs body{background:#000}
 html.fs .fsx{display:grid}
 html.fs.awake .fsx{opacity:1}
 html.fs:not(.awake) .tv{cursor:none}
+/* Full screen is often a TV across the room: the artist/title card and the channel name grow with the picture
+   (cqw = 1% of the picture's width; the vw values are a fallback for older browsers) */
+.tv{container-type:inline-size}
+html.fs .lower{left:4%;bottom:8%;max-width:75%}
+html.fs .lower b{font-size:clamp(20px,3vw,72px);font-size:clamp(20px,3.4cqw,80px);padding:.15em .45em}
+html.fs .lower span{font-size:clamp(16px,2.1vw,52px);font-size:clamp(16px,2.4cqw,56px);padding:.15em .5em}
+html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
 .fsx svg,.flip svg{width:20px;height:20px}
 /* hover labels: the label rolls out of the left side of its button, like the menu button,
    so button and label read as one bordered button of the same height */
