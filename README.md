@@ -1,4 +1,4 @@
-# TBA TV (prototype)
+# TBATV (prototype)
 
 Taste beats algorithms.
 
