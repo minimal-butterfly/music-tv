@@ -2195,13 +2195,6 @@ window.CHANNELS = [
     "dur": 319
    },
    {
-    "id": "9pKFp5cQwjM",
-    "artist": "She Past Away",
-    "title": "Ritüel (The Soft Moon Remix)",
-    "year": 2019,
-    "dur": 260
-   },
-   {
     "id": "xPnWOem7jok",
     "artist": "Covenant",
     "title": "Dead Stars",
@@ -3179,6 +3172,13 @@ window.CHANNELS = [
     "year": 2013,
     "director": "David Lynch",
     "dur": 256
+   },
+   {
+    "id": "9pKFp5cQwjM",
+    "artist": "She Past Away",
+    "title": "Ritüel (The Soft Moon Remix)",
+    "year": 2019,
+    "dur": 260
    }
   ]
  },
