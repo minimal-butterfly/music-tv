@@ -2435,6 +2435,141 @@ window.CHANNELS = [
     "artist": "Six Sex",
     "title": "boyfree",
     "year": 2026
+   },
+   {
+    "id": "hhvW8qB-W3M",
+    "artist": "Slayyyter",
+    "title": "BEAT UP CHANEL$",
+    "year": 2025
+   },
+   {
+    "id": "t3jBDhnhS8U",
+    "artist": "Slayyyter",
+    "title": "GAS STATION",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "3sfk5MQ9XQk",
+    "artist": "Slayyyter",
+    "title": "$T. LOSER",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "UwzF9AZGhfY",
+    "artist": "Slayyyter",
+    "title": "CANNIBALISM!",
+    "year": 2026
+   },
+   {
+    "id": "oQfWa3WQXqg",
+    "artist": "Slayyyter",
+    "title": "brand new chanel$",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "L43gRv9Et2w",
+    "artist": "Slayyyter",
+    "title": "crank 2",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "CY_mohRjzqM",
+    "artist": "Slayyyter",
+    "title": "hey boyyy",
+    "year": 2026
+   },
+   {
+    "id": "HChwSYA4NKo",
+    "artist": "Slayyyter",
+    "title": "nekromantik!",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "vZ6W_-BFGBs",
+    "artist": "Slayyyter",
+    "title": "*hymn*",
+    "year": 2026,
+    "director": "Slayyyter"
+   },
+   {
+    "id": "NxnTxDWbGpg",
+    "artist": "Slayyyter",
+    "title": "Erotic Electronic",
+    "year": 2023
+   },
+   {
+    "id": "U8gtVljq4cg",
+    "artist": "Slayyyter",
+    "title": "I Love Hollywood!",
+    "year": 2023
+   },
+   {
+    "id": "I3FUcbnW12I",
+    "artist": "Slayyyter",
+    "title": "Out Of Time",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "KdH-Kj5iiTc",
+    "artist": "Slayyyter",
+    "title": "Clouds",
+    "year": 2021
+   },
+   {
+    "id": "1s_lpkO1T1k",
+    "artist": "Slayyyter",
+    "title": "Mine",
+    "year": 2019
+   },
+   {
+    "id": "y6VY9_KvGK0",
+    "artist": "Slayyyter",
+    "title": "Daddy AF",
+    "year": 2019
+   },
+   {
+    "id": "Pn6ey6HOkP4",
+    "artist": "ADÉLA",
+    "title": "SUPERSCAR",
+    "year": 2024,
+    "director": "likeromeo, Miguel Zárate, ADÉLA"
+   },
+   {
+    "id": "vDHs_jzvXGM",
+    "artist": "ADÉLA",
+    "title": "HOMEWRECKED",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UdS3gV0_MA8",
+    "artist": "ADÉLA",
+    "title": "MACHINE GIRL",
+    "year": 2025
+   },
+   {
+    "id": "oCvdBnRj67k",
+    "artist": "ADÉLA",
+    "title": "SexOnTheBeat",
+    "year": 2025
+   },
+   {
+    "id": "0ijm2Xui5N8",
+    "artist": "ADÉLA",
+    "title": "Ain't In LA",
+    "year": 2026
+   },
+   {
+    "id": "TT2OMsMe5aU",
+    "artist": "ADÉLA",
+    "title": "Red Bottoms",
+    "year": 2026
    }
   ]
  },
