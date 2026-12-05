@@ -1,4 +1,6 @@
-# Untitled TV (prototype)
+# TBA TV (prototype)
+
+Taste beats algorithms.
 
 Music television on a shared clock. Every channel runs on a fixed schedule, so everyone tuned in sees the same video at the same moment.
 
