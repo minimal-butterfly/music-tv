@@ -2181,6 +2181,176 @@ window.CHANNELS = [
     "dur": 227,
     "views": 446956955,
     "pop": "Mainstream"
+   },
+   {
+    "id": "zNfqj5nM9UA",
+    "artist": "Shygirl",
+    "title": "Cleo",
+    "year": 2021,
+    "director": "Trinity Ellis"
+   },
+   {
+    "id": "Ltpxk7L-bVg",
+    "artist": "Shygirl",
+    "title": "Shlut",
+    "year": 2022
+   },
+   {
+    "id": "GDiYXYgYraY",
+    "artist": "Shygirl",
+    "title": "Alyse",
+    "year": 2026
+   },
+   {
+    "id": "oyLe3EyJutk",
+    "artist": "Shygirl",
+    "title": "Lucky[Hymn]",
+    "year": 2026
+   },
+   {
+    "id": "59Fom3Fic4s",
+    "artist": "Shygirl",
+    "title": "Mantra",
+    "year": 2026,
+    "director": "Austen Taylor Pease"
+   },
+   {
+    "id": "hu_XwnAiMXg",
+    "artist": "CupcakKe",
+    "title": "LGBT",
+    "year": 2016
+   },
+   {
+    "id": "8Xiam-_n8G4",
+    "artist": "CupcakKe",
+    "title": "Ballerina Coupe",
+    "year": 2025
+   },
+   {
+    "id": "AAtRwomhsZQ",
+    "artist": "CupcakKe",
+    "title": "Alcoholic",
+    "year": 2026
+   },
+   {
+    "id": "Tc1IphRx1pk",
+    "artist": "Grace Jones",
+    "title": "Pull Up to the Bumper",
+    "year": 1981
+   },
+   {
+    "id": "nIN3IE3DHqc",
+    "artist": "Grace Jones",
+    "title": "I've Seen That Face Before (Libertango)",
+    "year": 1981
+   },
+   {
+    "id": "FgMn2OJmx3w",
+    "artist": "Grace Jones",
+    "title": "Corporate Cannibal",
+    "year": 2008,
+    "director": "Nick Hooker"
+   },
+   {
+    "id": "sfIRPpIvv2M",
+    "artist": "Grace Jones",
+    "title": "Private Life",
+    "year": 1980,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Vkfpi2H8tOE",
+    "artist": "Laurie Anderson",
+    "title": "O Superman",
+    "year": 1981
+   },
+   {
+    "id": "Xtuj3BC1lBo",
+    "artist": "Laurie Anderson",
+    "title": "Sharkey's Day",
+    "year": 1984
+   },
+   {
+    "id": "1eTSL2kopP4",
+    "artist": "Laurie Anderson",
+    "title": "Language Is a Virus",
+    "year": 1986,
+    "director": "Laurie Anderson"
+   },
+   {
+    "id": "kcPc18SG6uA",
+    "artist": "Sade",
+    "title": "The Sweetest Taboo",
+    "year": 1985
+   },
+   {
+    "id": "_WcWHZc8s2I",
+    "artist": "Sade",
+    "title": "No Ordinary Love",
+    "year": 1992,
+    "director": "Sophie Muller"
+   },
+   {
+    "id": "MmOau-PMWJk",
+    "artist": "Sade",
+    "title": "Kiss of Life",
+    "year": 1993,
+    "director": "Albert Watson"
+   },
+   {
+    "id": "pKhfoKOTwZY",
+    "artist": "Sade",
+    "title": "Cherish the Day",
+    "year": 1993
+   },
+   {
+    "id": "C8QJmI_V3j4",
+    "artist": "Sade",
+    "title": "By Your Side",
+    "year": 2000,
+    "director": "Sophie Muller"
+   },
+   {
+    "id": "p0mRIhK9seg",
+    "artist": "Björk",
+    "title": "Human Behaviour",
+    "year": 1993,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "jPeheoBa2_Y",
+    "artist": "Björk",
+    "title": "Army of Me",
+    "year": 1995,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "htobTBlCvUU",
+    "artist": "Björk",
+    "title": "It's Oh So Quiet",
+    "year": 1995,
+    "director": "Spike Jonze"
+   },
+   {
+    "id": "6CSiU0j_lFA",
+    "artist": "Björk",
+    "title": "Hyperballad",
+    "year": 1996,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "JNJv-Ebi67I",
+    "artist": "Björk",
+    "title": "Bachelorette",
+    "year": 1997,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "u0cS1FaKPWY",
+    "artist": "Björk",
+    "title": "All Is Full of Love",
+    "year": 1999,
+    "director": "Chris Cunningham"
    }
   ]
  },
