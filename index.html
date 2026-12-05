@@ -173,13 +173,19 @@ html.fs .fsx{display:grid}
 html.fs.awake .fsx{opacity:1}
 html.fs:not(.awake) .tv{cursor:none}
 .fsx svg,.flip svg{width:20px;height:20px}
-/* hover labels to the left of the switch buttons: same height and border as the button */
+/* hover labels: the label rolls out of the left side of its button, like the menu button,
+   so button and label read as one bordered button of the same height */
 .flip button{position:relative}
-.flip button::before{content:attr(data-label);position:absolute;right:calc(100% + 6px);top:-2px;bottom:-2px;display:flex;align-items:center;
-  padding:0 12px;white-space:nowrap;font-size:14px;font-weight:600;line-height:1;color:var(--ink);background:var(--bg);border:2px solid currentColor;
-  opacity:0;transform:translateX(4px);pointer-events:none;transition:opacity .15s,transform .15s}
-@media (hover:hover){ .flip button:hover::before{opacity:1;transform:none} }
-.flip button:focus-visible::before{opacity:1;transform:none}
+.flip button::before{content:attr(data-label);position:absolute;right:100%;top:-2px;bottom:-2px;display:flex;align-items:center;justify-content:flex-end;
+  box-sizing:border-box;max-width:0;padding:0;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:600;line-height:1;
+  color:var(--ink);background:var(--bg);border:2px solid currentColor;border-right:0;opacity:0;pointer-events:none;
+  transition:max-width .2s,padding .2s,opacity .15s}
+@media (hover:hover){
+  .flip button:hover::before{max-width:16em;padding:0 4px 0 12px;opacity:1;pointer-events:auto}
+  .flip button:hover:not([aria-pressed="true"]){background:var(--bg);border-left-color:transparent}
+}
+.flip button:focus-visible:not([aria-pressed="true"]){background:var(--bg);border-left-color:transparent}
+.flip button:focus-visible::before{max-width:16em;padding:0 4px 0 12px;opacity:1}
 </style>
 
 <style>
