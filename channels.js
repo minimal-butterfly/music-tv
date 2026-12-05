@@ -3128,6 +3128,16 @@ window.CHANNELS = [
     "dur": 268,
     "views": 19857879,
     "pop": "Mainstream"
+   },
+   {
+    "id": "P9BfvPjsXXw",
+    "artist": "Nine Inch Nails",
+    "title": "We're in This Together",
+    "year": 1999,
+    "director": "Mark Pellington",
+    "dur": 379,
+    "views": 21472088,
+    "pop": "Mainstream"
    }
   ]
  },
@@ -3486,16 +3496,6 @@ window.CHANNELS = [
     "dur": 316,
     "views": 27766,
     "pop": "Dungeon"
-   },
-   {
-    "id": "P9BfvPjsXXw",
-    "artist": "Nine Inch Nails",
-    "title": "We're in This Together",
-    "year": 1999,
-    "director": "Mark Pellington",
-    "dur": 379,
-    "views": 21472088,
-    "pop": "Mainstream"
    },
    {
     "id": "G4lTMOmH8Dw",
@@ -4711,16 +4711,6 @@ window.CHANNELS = [
     "dur": 316,
     "views": 27766,
     "pop": "Dungeon"
-   },
-   {
-    "id": "P9BfvPjsXXw",
-    "artist": "Nine Inch Nails",
-    "title": "We're in This Together",
-    "year": 1999,
-    "director": "Mark Pellington",
-    "dur": 379,
-    "views": 21472088,
-    "pop": "Mainstream"
    },
    {
     "id": "G4lTMOmH8Dw",
