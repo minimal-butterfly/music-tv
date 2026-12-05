@@ -31,7 +31,12 @@ body{isolation:isolate}
 <body>
 
 <style>
-.netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s}
+.netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s;gap:18px}
+.nb-name{overflow:hidden;text-overflow:ellipsis}
+.live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
+.rec{width:9px;height:9px;border-radius:50%;background:#ff2a2a;box-shadow:0 0 0 2px color-mix(in srgb,#ff2a2a 30%,transparent);animation:rec 1.2s steps(1,end) infinite}
+@keyframes rec{50%{opacity:.15}}
+@media (max-width:420px){.netbar{gap:10px;font-size:12px}}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
   padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .top{display:block}
@@ -63,7 +68,7 @@ body{isolation:isolate}
 .menu-btn:focus-visible{border-color:currentColor;background:var(--bg);gap:10px;padding-left:12px}
 .menu-btn:focus-visible .ml{max-width:6em;opacity:1}
 </style>
-<p class="netbar" id="netbar">Untitled TV - No Algorithm</p>
+<p class="netbar"><span class="nb-name" id="netbar">Untitled TV - No Algorithm</span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -319,6 +324,19 @@ let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, 
 
 document.title = NAME;
 $('netbar').textContent = NAME + ' - ' + (window.NETWORK_MOTTO || 'No Algorithm');
+// "Live from Berlin": Berlin's time, written the way the viewer's own language and region write times
+// (14:05 in Germany, 2:05 PM in the US), with CET in winter and CEST in summer.
+function liveClock() {
+  const now = new Date(), tz = 'Europe/Berlin';
+  const loc = navigator.languages && navigator.languages[0] || undefined;
+  const h24 = /h2[34]/.test(new Intl.DateTimeFormat(loc, { hour: 'numeric' }).resolvedOptions().hourCycle || '');
+  const t = new Intl.DateTimeFormat(loc, { hour: h24 ? '2-digit' : 'numeric', minute: '2-digit', timeZone: tz }).format(now);
+  const local = new Date(now.toLocaleString('en-US', { timeZone: tz })), utc = new Date(now.toLocaleString('en-US', { timeZone: 'UTC' }));
+  const off = Math.round((local - utc) / 36e5);
+  $('liveTime').textContent = t + ' ' + (off === 2 ? 'CEST' : 'CET');
+  $('liveTime').dateTime = now.toISOString();
+}
+liveClock(); setInterval(liveClock, 10000);
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
 if (location.protocol === 'file:') $('warn').style.display = 'block';
 
