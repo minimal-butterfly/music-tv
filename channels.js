@@ -5770,6 +5770,300 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 32014,
     "pop": "Dungeon"
+   },
+   {
+    "id": "QDI5rg4ggyc",
+    "artist": "Pharmakon",
+    "title": "Crawling on Bruised Knees",
+    "year": 2013
+   },
+   {
+    "id": "OMQK8yYuGKs",
+    "artist": "Pharmakon",
+    "title": "Ache",
+    "year": 2013
+   },
+   {
+    "id": "Q3ixwADEPBM",
+    "artist": "Pharmakon",
+    "title": "Pitted",
+    "year": 2013
+   },
+   {
+    "id": "ufAaT-1ys34",
+    "artist": "Pharmakon",
+    "title": "Milkweed / It Hangs Heavy",
+    "year": 2013
+   },
+   {
+    "id": "UUeFkP9jTpM",
+    "artist": "Pharmakon",
+    "title": "Primitive Struggle",
+    "year": 2014
+   },
+   {
+    "id": "FF2k0w8qEfY",
+    "artist": "Pharmakon",
+    "title": "Body Betrays Itself",
+    "year": 2014
+   },
+   {
+    "id": "ivsyrwVSvCg",
+    "artist": "Pharmakon",
+    "title": "Vacuum",
+    "year": 2014
+   },
+   {
+    "id": "DFgZqSDRHFI",
+    "artist": "Pharmakon",
+    "title": "Bestial Burden (short film)",
+    "year": 2014,
+    "director": "Nina Hartmann & Margaret Chardiet"
+   },
+   {
+    "id": "unew_Dxz_3c",
+    "artist": "Pharmakon",
+    "title": "WITHER AND WARP",
+    "year": 2024
+   },
+   {
+    "id": "uJy3oyjV2io",
+    "artist": "Pharmakon",
+    "title": "METHANAL DOLL",
+    "year": 2024
+   },
+   {
+    "id": "LkiQF6hZEmQ",
+    "artist": "Lana Del Rabies",
+    "title": "He Won't Speak My Name",
+    "year": 2016
+   },
+   {
+    "id": "4Nug0_QEQkQ",
+    "artist": "Lana Del Rabies",
+    "title": "Denial",
+    "year": 2016
+   },
+   {
+    "id": "bbwiZcMAjCQ",
+    "artist": "Lana Del Rabies",
+    "title": "Ghost",
+    "year": 2018
+   },
+   {
+    "id": "WeMQQDzmKno",
+    "artist": "Lana Del Rabies",
+    "title": "Vicious End",
+    "year": 2018
+   },
+   {
+    "id": "dnfJsCJG7B4",
+    "artist": "Lana Del Rabies",
+    "title": "Unwilling",
+    "year": 2018
+   },
+   {
+    "id": "5dyFFLtzYq4",
+    "artist": "Lana Del Rabies",
+    "title": "Hallowed is The Earth",
+    "year": 2023
+   },
+   {
+    "id": "nW5Jl96S8vc",
+    "artist": "Lana Del Rabies",
+    "title": "Prayers of Consequence",
+    "year": 2023
+   },
+   {
+    "id": "6akYGYyu33Y",
+    "artist": "Lana Del Rabies",
+    "title": "Master",
+    "year": 2023
+   },
+   {
+    "id": "xoguQNbdPH0",
+    "artist": "Lana Del Rabies",
+    "title": "Mourning",
+    "year": 2023
+   },
+   {
+    "id": "RvT9c9Je5tA",
+    "artist": "Lana Del Rabies",
+    "title": "Annihilate",
+    "year": 2026,
+    "director": "Lana Del Rabies / Sam An"
+   },
+   {
+    "id": "emL_ANlGvEw",
+    "artist": "Throbbing Gristle",
+    "title": "Zyklon B Zombie",
+    "year": 1977
+   },
+   {
+    "id": "WiWGzn39v54",
+    "artist": "Throbbing Gristle",
+    "title": "Hamburger Lady",
+    "year": 1978
+   },
+   {
+    "id": "XMHVfDT5CWg",
+    "artist": "Throbbing Gristle",
+    "title": "Subhuman",
+    "year": 1978
+   },
+   {
+    "id": "XvVjQNIpstQ",
+    "artist": "Throbbing Gristle",
+    "title": "United",
+    "year": 1978
+   },
+   {
+    "id": "T4e7zUZuvHs",
+    "artist": "Throbbing Gristle",
+    "title": "Hot on the Heels of Love",
+    "year": 1979
+   },
+   {
+    "id": "ipGtdaY7gxE",
+    "artist": "Throbbing Gristle",
+    "title": "Persuasion",
+    "year": 1979
+   },
+   {
+    "id": "P6rwX9pwpoI",
+    "artist": "Throbbing Gristle",
+    "title": "Convincing People",
+    "year": 1979
+   },
+   {
+    "id": "9MY4AUnZdpo",
+    "artist": "Throbbing Gristle",
+    "title": "What a Day",
+    "year": 1979
+   },
+   {
+    "id": "rRqRb-LIU6s",
+    "artist": "Throbbing Gristle",
+    "title": "Six Six Sixties",
+    "year": 1979
+   },
+   {
+    "id": "EeOOI5M9gtg",
+    "artist": "Throbbing Gristle",
+    "title": "Still Walking",
+    "year": 1979
+   },
+   {
+    "id": "vqnbC8WAACA",
+    "artist": "Chris Carter",
+    "title": "Solidit",
+    "year": 1980
+   },
+   {
+    "id": "BPez_Uu-iVk",
+    "artist": "Chris Carter",
+    "title": "Beat"
+   },
+   {
+    "id": "-biwRNJZWWo",
+    "artist": "Chris Carter",
+    "title": "Convicting People"
+   },
+   {
+    "id": "PMV5vkA6TEM",
+    "artist": "Chris Carter",
+    "title": "Durlin",
+    "year": 2018
+   },
+   {
+    "id": "ZSueu7SWrFc",
+    "artist": "Chris Carter",
+    "title": "Modularity",
+    "year": 2018
+   },
+   {
+    "id": "_hhQRC0piPo",
+    "artist": "Chris Carter",
+    "title": "Arts Vetus",
+    "year": 2018
+   },
+   {
+    "id": "hVacWMJurbM",
+    "artist": "Chris Carter",
+    "title": "Lab Test",
+    "year": 2018
+   },
+   {
+    "id": "29WBZTecFEw",
+    "artist": "Chris Carter",
+    "title": "Uysring (Daniel Avery Remix)",
+    "year": 2018
+   },
+   {
+    "id": "4GVrjeOyOHU",
+    "artist": "Chris Carter",
+    "title": "Blissters (Radiophonic Workshop Remix)",
+    "year": 2018
+   },
+   {
+    "id": "9RpWRQ1V_BA",
+    "artist": "Coil",
+    "title": "Red Queen",
+    "year": 1999
+   },
+   {
+    "id": "bGuQbRFxZ74",
+    "artist": "Coil",
+    "title": "Are You Shivering?",
+    "year": 1999
+   },
+   {
+    "id": "NJwXooDlpNk",
+    "artist": "Coil",
+    "title": "The Dreamer Is Still Asleep",
+    "year": 1999
+   },
+   {
+    "id": "kI8Jf4rQdY0",
+    "artist": "Coil",
+    "title": "Fire of the Mind",
+    "year": 2005
+   },
+   {
+    "id": "W5zlA1xmuno",
+    "artist": "Coil",
+    "title": "The Last Amethyst Deceiver",
+    "year": 2005
+   },
+   {
+    "id": "6wEtG9sEpQI",
+    "artist": "Coil",
+    "title": "Tattooed Man",
+    "year": 2005
+   },
+   {
+    "id": "oQzbEfHqoSg",
+    "artist": "Coil",
+    "title": "Triple Sun",
+    "year": 2005
+   },
+   {
+    "id": "fnDQWVu2G6s",
+    "artist": "Coil",
+    "title": "It's in My Blood",
+    "year": 2005
+   },
+   {
+    "id": "5u7e5_ACHuc",
+    "artist": "Coil",
+    "title": "Heaven's Blade",
+    "year": 2005
+   },
+   {
+    "id": "6lDCNHJqZ84",
+    "artist": "Coil",
+    "title": "Going Up",
+    "year": 2005
    }
   ]
  },
