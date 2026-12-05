@@ -2042,6 +2042,220 @@ window.CHANNELS = [
     "title": "As Alive As You Need Me to Be",
     "year": 2025,
     "dur": 228
+   },
+   {
+    "id": "6ODNxy3YOPU",
+    "artist": "Sepultura",
+    "title": "Refuse/Resist",
+    "year": 1993
+   },
+   {
+    "id": "NiwqRSCWw2g",
+    "artist": "Sepultura",
+    "title": "Ratamahatta",
+    "year": 1996
+   },
+   {
+    "id": "c7Z8Ww1EmMk",
+    "artist": "Sepultura",
+    "title": "Dead Embryonic Cells",
+    "year": 1991
+   },
+   {
+    "id": "6BOHpjIZyx0",
+    "artist": "Sepultura",
+    "title": "Arise",
+    "year": 1991
+   },
+   {
+    "id": "0K4J90s1A2M",
+    "artist": "Sepultura",
+    "title": "Slave New World",
+    "year": 1994
+   },
+   {
+    "id": "3mbvWn1EY6g",
+    "artist": "Motörhead",
+    "title": "Ace of Spades",
+    "year": 1980
+   },
+   {
+    "id": "2m3s3ahr9NI",
+    "artist": "Motörhead",
+    "title": "Iron Fist",
+    "year": 1982
+   },
+   {
+    "id": "LZ5fIKmn1ok",
+    "artist": "Motörhead",
+    "title": "Killed by Death",
+    "year": 1984
+   },
+   {
+    "id": "Wh3t49NsWBA",
+    "artist": "Motörhead",
+    "title": "Eat the Rich",
+    "year": 1987
+   },
+   {
+    "id": "vFwYJYl5GUQ",
+    "artist": "Type O Negative",
+    "title": "Black No. 1 (Little Miss Scare-All)",
+    "year": 1993
+   },
+   {
+    "id": "3sMALbhJU6M",
+    "artist": "Type O Negative",
+    "title": "Christian Woman",
+    "year": 1993
+   },
+   {
+    "id": "KgkBWZXVLyk",
+    "artist": "Type O Negative",
+    "title": "My Girlfriend's Girlfriend",
+    "year": 1996
+   },
+   {
+    "id": "NJ3aiM8K6D0",
+    "artist": "Type O Negative",
+    "title": "Everything Dies",
+    "year": 1999
+   },
+   {
+    "id": "B1zCN0YhW1s",
+    "artist": "Slipknot",
+    "title": "Wait and Bleed",
+    "year": 1999
+   },
+   {
+    "id": "ZPUZwriSX4M",
+    "artist": "Slipknot",
+    "title": "Spit It Out",
+    "year": 1999
+   },
+   {
+    "id": "6fVE8kSM43I",
+    "artist": "Slipknot",
+    "title": "Duality",
+    "year": 2004
+   },
+   {
+    "id": "qw2LU1yS7aw",
+    "artist": "Slipknot",
+    "title": "Before I Forget",
+    "year": 2004
+   },
+   {
+    "id": "5abamRO41fE",
+    "artist": "Slipknot",
+    "title": "Psychosocial",
+    "year": 2008
+   },
+   {
+    "id": "LXEKuttVRIo",
+    "artist": "Slipknot",
+    "title": "Snuff",
+    "year": 2009
+   },
+   {
+    "id": "WNAAqvsJnwE",
+    "artist": "Garbage",
+    "title": "Stupid Girl",
+    "year": 1996,
+    "director": "Samuel Bayer"
+   },
+   {
+    "id": "ypr18UmxOas",
+    "artist": "Garbage",
+    "title": "I Think I'm Paranoid",
+    "year": 1998
+   },
+   {
+    "id": "BRsPpAWiFiw",
+    "artist": "Garbage",
+    "title": "Cherry Lips (Go Baby Go!)",
+    "year": 2001,
+    "director": "Joseph Kahn"
+   },
+   {
+    "id": "TOypSnKFHrE",
+    "artist": "The Strokes",
+    "title": "Last Nite",
+    "year": 2001
+   },
+   {
+    "id": "LPAVDHo1Elc",
+    "artist": "The Strokes",
+    "title": "12:51",
+    "year": 2003
+   },
+   {
+    "id": "b8-tXG8KrWs",
+    "artist": "The Strokes",
+    "title": "Reptilia",
+    "year": 2004
+   },
+   {
+    "id": "GoltwBHXCx8",
+    "artist": "The Strokes",
+    "title": "Juicebox",
+    "year": 2006
+   },
+   {
+    "id": "pT68FS3YbQ4",
+    "artist": "The Strokes",
+    "title": "You Only Live Once",
+    "year": 2006
+   },
+   {
+    "id": "zuuObGsB0No",
+    "artist": "Joy Division",
+    "title": "Love Will Tear Us Apart",
+    "year": 1980
+   },
+   {
+    "id": "1EdUjlawLJM",
+    "artist": "Joy Division",
+    "title": "Atmosphere",
+    "year": 1988,
+    "director": "Anton Corbijn"
+   },
+   {
+    "id": "s4prQ11orEM",
+    "artist": "Joy Division",
+    "title": "She's Lost Control (Reimagined)",
+    "year": 2020,
+    "director": "Lorraine Nicholson"
+   },
+   {
+    "id": "s-5Xgw6d3h0",
+    "artist": "Cocteau Twins",
+    "title": "Pearly-Dewdrops' Drops",
+    "year": 1984
+   },
+   {
+    "id": "NhGoZLudKyk",
+    "artist": "Cocteau Twins",
+    "title": "Carolyn's Fingers",
+    "year": 1988
+   },
+   {
+    "id": "L_Tj4bJ0VFw",
+    "artist": "Cocteau Twins",
+    "title": "Iceblink Luck",
+    "year": 1990
+   },
+   {
+    "id": "yWi89zyss2E",
+    "artist": "Cocteau Twins",
+    "title": "Evangeline",
+    "year": 1993
+   },
+   {
+    "id": "sTQleXn0B1k",
+    "artist": "Cocteau Twins",
+    "title": "Bluebeard",
+    "year": 1993
    }
   ]
  },
