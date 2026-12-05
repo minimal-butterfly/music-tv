@@ -434,16 +434,19 @@ function monthStart(now) {
   const d = new Date(now - DAY_START);
   return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) + DAY_START;
 }
-/* ── programming blocks: the day rotates through named blocks, each leaning towards some popularity tiers ──
-   A block doesn't replace the rotation: it adds `tilt` to an artist's chances when its best ready video is in that tier
+/* ── programming blocks: the day rotates through named blocks, each leaning towards part of the channel's view ranking ──
+   Every channel's videos are ranked by YouTube views and split into quarters: Q1 = that channel's most watched quarter,
+   Q4 = its least watched. Because the ranking is per channel, a niche channel has its own "hits" and its own deep end.
+   A block adds `tilt` (one number per quarter, Q1..Q4) to an artist's chances when its best ready video is in that quarter
    (artist credit runs 0–3, so +2 is a strong lean, -1 a gentle push away). Repeat limits and cooldowns still apply,
-   so a block can only lean on what's ready; artists who sat a block out catch up afterwards. Each channel starts
-   one block further along, so changing channels lands in a different block. Set window.BLOCKS = [] to switch off. */
+   so a block can only lean on what's ready; artists who sat a block out catch up afterwards. Videos without a view count
+   count as middle of the pack. Each channel starts one block further along, so changing channels lands in a different
+   block. Set window.BLOCKS = [] to switch off. */
 const BLOCKS = window.BLOCKS ?? [
-  { name: 'Heavy Rotation', note: 'the big ones', tilt: { Mainstream: 2, Indie: 1, Dungeon: -0.5 } },
-  { name: 'The Mix', note: 'a bit of everything', tilt: {} },
-  { name: 'Crate Digging', note: 'deeper cuts', tilt: { Mainstream: -1, Indie: 1.5, Underground: 1.5 } },
-  { name: 'The Deep End', note: 'the rarely seen', tilt: { Mainstream: -1, Indie: -0.5, Underground: 1, Dungeon: 2 } },
+  { name: 'Heavy Rotation', note: 'the most watched', tilt: [2, 1, 0, -0.5] },
+  { name: 'The Mix', note: 'a bit of everything', tilt: [0, 0, 0, 0] },
+  { name: 'Crate Digging', note: 'deeper cuts', tilt: [-1, 1.5, 1.5, 0] },
+  { name: 'The Deep End', note: 'the least watched', tilt: [-1, -0.5, 1, 2] },
 ];
 const BLOCK_MS = (window.BLOCK_MIN ?? 60) * 6e4;
 function blockAt(c, t) {
@@ -495,12 +498,15 @@ function makeState(c, epoch) {
     wait.set(v.id, Math.max((a.capped ? longRest : cool) * w, w > 1 ? w * round : 0));
     soft.set(v.id, cool * w);
   }
+  const ranked = vids.filter(v => v.views != null).sort((x, y) => y.views - x.views), quarter = new Map();
+  ranked.forEach((v, k) => quarter.set(v.id, Math.min(3, Math.floor(4 * k / ranked.length))));
   const warm = Math.max(2 * cool, ...wait.values(), 864e5);   // start early so the first hours of the month already have a history
-  return { c, arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
+  return { c, quarter, arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
 }
 function pick(s) {
   const t = s.end, recent = s.recent.slice(-s.gap), r = s.r;
-  const blk = blockAt(s.c, t), tilt = blk ? blk.tilt : {}, tb = v => tilt[v.pop] || 0;
+  const blk = blockAt(s.c, t), tilt = blk ? blk.tilt : null;
+  const tb = v => { if (!tilt) return 0; const q = s.quarter.get(v.id); return q === undefined ? (tilt[1] + tilt[2]) / 2 : tilt[q]; };
   for (const [, a] of s.arts) a.credit = Math.min(a.credit + a.share, 3);
   const setLately = s.items.slice(-SHORTS).some(x => isLong(x.v));   // a DJ set within the last SHORT_BETWEEN videos
   const scores = {};
