@@ -451,11 +451,26 @@ function tune(i) {
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
   over = true;
-  const n = slot && slot.next;
-  ident(n ? 'Up next: ' + n.artist + ', ' + n.title : '', true);
+  ident(holdLine(), true);
+}
+// While holding, count down to the next video so the screen never looks frozen.
+function holdLine() {
+  const n = slot && slot.next; if (!n) return '';
+  const left = Math.max(0, Math.ceil((slot.end - Date.now()) / 1000));
+  return 'Up next in ' + Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ': ' + n.artist + ', ' + n.title;
+}
+// Videos with no measured length get a 4-minute placeholder slot. When one plays, its real length is
+// saved with the measuring tool's results, so the next "Measure" run already has it.
+function learnLength() {
+  try {
+    const v = slot && slot.v, d = player.getDuration();
+    if (!v || v.measured || !(d > 0)) return;
+    const m = JSON.parse(localStorage.getItem('mtv-measured')) || {};
+    if (!m[v.id]) { m[v.id] = Math.round(d); localStorage.setItem('mtv-measured', JSON.stringify(m)); }
+  } catch (e) {}
 }
 function onState(e) {
-  if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; }
+  if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; learnLength(); }
   if (e.data === YT.PlayerState.PLAYING && slot) {
     if (over) { player.pauseVideo(); return; }    // never replay the tail of a finished video
     const exp = slotAt(cur), d = player.getDuration();
@@ -490,6 +505,7 @@ setInterval(() => {
     if (pending) applyLineup();                // new songs land between videos, never mid-video
     $('ident').classList.remove('show'); play();
   }
+  if (over) $('iLine').textContent = holdLine();
   const p = 1 - (slot.end - Date.now()) / (slot.v.dur * 1000);
   $('prog').style.width = Math.max(0, Math.min(1, p)) * 100 + '%';
 }, 500);
@@ -703,7 +719,12 @@ aLabel();
 $('aGo').onclick = async () => {
   if (!ready) { $('mStatus').textContent = 'YouTube is still loading. Try again in a moment.'; return; }
   const { ids, total } = toMeasure();
-  if (!ids.length) { $('mStatus').textContent = 'Every video already has a length. Nothing to measure.'; return; }
+  if (!ids.length) {                               // lengths picked up while watching still need to reach Claude
+    const got = mSaved();
+    $('mOut').value = '// Exact lengths in seconds. Paste to Claude.\nwindow.DURATIONS = ' + JSON.stringify(got, null, 1) + ';\n';
+    $('mStatus').textContent = 'Every video already has a length. ' + Object.keys(got).length + ' new lengths are in the box below: copy them and paste them to Claude.';
+    return;
+  }
   const p = await getProbe(), known = Object.assign({}, window.DURATIONS || {}), out = mSaved(), failed = [];
   const write = done => {
     $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + (done ? '' : ' (partial)') +
