@@ -361,6 +361,9 @@ if (location.protocol === 'file:') $('warn').style.display = 'block';
    - within an artist, the video that has waited longest is most likely */
 const LONG = (window.LONG_VIDEO ?? 45) * 60, SHORTS = window.SHORT_BETWEEN ?? 3;
 const isLong = v => v.type === 'Live set' || v.dur >= LONG;
+// A single video never airs more often than REPEAT times the channel's average video (which airs about once per full run
+// of the channel). Long videos count by airtime: anything longer than the channel's typical length counts as that many plays.
+const REPEAT = window.MAX_REPEAT ?? 1.5, LONG_REF = (window.LONG_REF_MIN ?? 15) * 60;
 const GAP = window.ARTIST_GAP ?? 3, COOL = window.COOLDOWN ?? 'auto', COOL_SAFETY = window.COOLDOWN_SAFETY ?? 0.9, BAL = window.ARTIST_BALANCE ?? 0.5, DAY_START = (window.DAY_START_UTC ?? 5) * 36e5;
 const hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -388,32 +391,71 @@ function makeState(c, epoch) {
   const nMin = Math.min(...A.map(([, a]) => a.vids.length));
   const coolShare = typeof set === 'number' ? set : COOL_SAFETY * Math.pow(nMin, 1 - bal) * sw / vids.length;
   const cool = Math.max(0.2, Math.min(coolShare, 0.9)) * total;
-  const warm = Math.max(2 * cool, 864e5);          // start early so the first hours of the month already have a history
-  return { arts: A, cool, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
+  // Per-video limit: an artist with few videos would otherwise air each of them far more often than average (one video = its
+  // whole artist share). Only those videos get the longer rest, so the rest of the channel stays available and varied.
+  const cap = REPEAT / vids.length, longRest = Math.max(cool, total / REPEAT);
+  // An artist can't take more than `cap` per video. Cap those artists and share what they give up among the others in
+  // proportion to their own shares (repeat until nobody else goes over), so it doesn't all go to whoever is free.
+  for (const [, a] of A) a.capped = false;
+  for (let more = true; more;) {
+    more = false; let left = 1, wLeft = 0;
+    for (const [, a] of A) if (a.capped) left -= a.vids.length * cap; else wLeft += a.w;
+    for (const [, a] of A) if (!a.capped) {
+      a.share = left * a.w / wLeft;
+      if (a.share > a.vids.length * cap) { a.capped = true; a.share = a.vids.length * cap; more = true; }
+    }
+  }
+  // "Long" is measured against the channel's average length (at least LONG_REF), so channels built on long pieces aren't penalised.
+  const ref = Math.max(LONG_REF, total / 1000 / vids.length);
+  const weight = new Map(vids.map(v => [v.id, Math.max(1, v.dur / ref)]));      // a 44-min set on a 4-min channel ≈ 3 plays
+  // How long each video rests after airing. A long video (weight w) waits w times as long as its artist's videos normally
+  // take to come round, so it airs w times less often. `soft` is the floor the rest may give way to, to keep artists varied.
+  const perMs = vids.length / total, wait = new Map(), soft = new Map();
+  for (const [, a] of A) for (const v of a.vids) {
+    const w = weight.get(v.id), round = a.vids.length / (a.share * perMs);
+    wait.set(v.id, Math.max((a.capped ? longRest : cool) * w, w > 1 ? w * round : 0));
+    soft.set(v.id, cool * w);
+  }
+  const warm = Math.max(2 * cool, ...wait.values(), 864e5);   // start early so the first hours of the month already have a history
+  return { arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
 }
 function pick(s) {
   const t = s.end, recent = s.recent.slice(-s.gap), r = s.r;
   for (const [, a] of s.arts) a.credit = Math.min(a.credit + a.share, 3);
   const setLately = s.items.slice(-SHORTS).some(x => isLong(x.v));   // a DJ set within the last SHORT_BETWEEN videos
   const scores = {};
-  const find = noSets => {
-    const free = v => (!s.last.has(v.id) || t - s.last.get(v.id) >= s.cool) && !(noSets && isLong(v));
-    let best = null, bs = -Infinity, fb = null, fs = -Infinity;
+  // relax 0: every rest applies; 1: the per-video limit gives way; 2: long videos may also come back at the normal cooldown.
+  // Each gives way before the artist gap does: a varied channel matters more than an exact rotation.
+  const justPlayed = s.recent[s.recent.length - 1];
+  const find = (noSets, relax) => {
+    const rest = v => relax === 2 ? s.cool : (relax ? s.soft : s.wait).get(v.id);
+    const free = v => (!s.last.has(v.id) || t - s.last.get(v.id) >= rest(v)) && !(noSets && isLong(v));
+    let best = null, bs = -Infinity, fb = null, fs = -Infinity, any = null;
     for (const [name, a] of s.arts) {
       const ok = a.vids.filter(free); if (!ok.length) continue;
       const score = scores[name] ?? (scores[name] = a.credit + r() * 0.5);
       if (!recent.includes(name) && score > bs) { bs = score; best = [name, a, ok]; }
-      if (score > fs) { fs = score; fb = [name, a, ok]; }
+      if (name !== justPlayed && score > fs) { fs = score; fb = [name, a, ok]; }
+      if (!any) any = [name, a, ok];
     }
-    return best || fb;                              // every allowed video is by a recent artist: relax the artist gap
+    return [best, fb, any];
   };
-  let best = setLately ? find(true) : null;
-  if (!best) best = find(false);                    // nothing short left to play: a set may follow a set
+  // In order: a new artist, then (artist gap relaxed) anyone but the artist just played. Never the same artist twice in a
+  // row unless nothing else can play.
+  const choose = noSets => {
+    const r = [];                                   // stop at the first level that finds a new artist (usually the first)
+    for (const k of [0, 1, 2]) { r.push(find(noSets, k)); if (r[k][0]) return r[k][0]; }
+    for (const x of r) if (x[1]) return x[1];
+    return null;
+  };
+  let best = setLately ? choose(true) : null;
+  if (!best) best = choose(false);                  // nothing short left to play: a set may follow a set
+  if (!best) best = find(false, 2)[2];              // only the artist just played has anything ready
   let name, a, ok;
   if (best) [name, a, ok] = best;
   else {                                            // nothing is off cooldown (tiny channel): take the longest-waiting video
     let v0 = null, lt = Infinity;
-    for (const [n, aa] of s.arts) for (const v of aa.vids) { const l = s.last.get(v.id) ?? -Infinity; if (l < lt) { lt = l; v0 = v; name = n; a = aa; } }
+    for (const [n, aa] of s.arts) if (n !== justPlayed || s.arts.length < 2) for (const v of aa.vids) { const l = s.last.get(v.id) ?? -Infinity; if (l < lt) { lt = l; v0 = v; name = n; a = aa; } }
     ok = [v0];
   }
   let v = ok[0], vs = Infinity;
