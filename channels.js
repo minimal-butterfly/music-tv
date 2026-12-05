@@ -2570,6 +2570,318 @@ window.CHANNELS = [
     "artist": "ADÉLA",
     "title": "Red Bottoms",
     "year": 2026
+   },
+   {
+    "id": "uTMuqL0qx08",
+    "artist": "Aaliyah",
+    "title": "Are You That Somebody",
+    "year": 1998
+   },
+   {
+    "id": "3HSJU5fDg0A",
+    "artist": "Aaliyah",
+    "title": "Rock the Boat",
+    "year": 2001
+   },
+   {
+    "id": "y25stK5ymlA",
+    "artist": "Annie Lennox",
+    "title": "Walking on Broken Glass",
+    "year": 1992
+   },
+   {
+    "id": "HQCHd__Zd1w",
+    "artist": "Annie Lennox",
+    "title": "Precious",
+    "year": 1992
+   },
+   {
+    "id": "pjbNLVQ_Iwk",
+    "artist": "Annie Lennox",
+    "title": "Little Bird",
+    "year": 1993
+   },
+   {
+    "id": "NSkboTTTmpg",
+    "artist": "Annie Lennox",
+    "title": "No More \"I Love You's\"",
+    "year": 1995
+   },
+   {
+    "id": "5NPBIwQyPWE",
+    "artist": "Avril Lavigne",
+    "title": "Complicated",
+    "year": 2002
+   },
+   {
+    "id": "TIy3n2b7V9k",
+    "artist": "Avril Lavigne",
+    "title": "Sk8er Boi",
+    "year": 2002
+   },
+   {
+    "id": "LOcKckBLouM",
+    "artist": "Avril Lavigne",
+    "title": "Losing Grip",
+    "year": 2003
+   },
+   {
+    "id": "Bg59q4puhmg",
+    "artist": "Avril Lavigne",
+    "title": "Girlfriend",
+    "year": 2007
+   },
+   {
+    "id": "WGU_4-5RaxU",
+    "artist": "Blondie",
+    "title": "Heart Of Glass",
+    "year": 1979
+   },
+   {
+    "id": "O_WLw_0DFQQ",
+    "artist": "Blondie",
+    "title": "Atomic",
+    "year": 1980
+   },
+   {
+    "id": "6ZAWNgEbdqA",
+    "artist": "Blondie",
+    "title": "Maria",
+    "year": 1999
+   },
+   {
+    "id": "kIDWgqDBNXA",
+    "artist": "Christina Aguilera",
+    "title": "Genie In A Bottle",
+    "year": 1999
+   },
+   {
+    "id": "eAfyFTzZDMM",
+    "artist": "Christina Aguilera",
+    "title": "Beautiful",
+    "year": 2002
+   },
+   {
+    "id": "PstrAfoMKlc",
+    "artist": "Christina Aguilera",
+    "title": "Fighter",
+    "year": 2003
+   },
+   {
+    "id": "8x7Ta89QLo4",
+    "artist": "Christina Aguilera",
+    "title": "Ain't No Other Man",
+    "year": 2006
+   },
+   {
+    "id": "wt-tHcQR67Y",
+    "artist": "Christina Aguilera",
+    "title": "Not Myself Tonight",
+    "year": 2010
+   },
+   {
+    "id": "OydK91JjFOw",
+    "artist": "FKA twigs",
+    "title": "Papi Pacify",
+    "year": 2013,
+    "director": "FKA twigs & Tom Beard"
+   },
+   {
+    "id": "3yDP9MKVhZc",
+    "artist": "FKA twigs",
+    "title": "Two Weeks",
+    "year": 2014
+   },
+   {
+    "id": "YkLjqFpBh84",
+    "artist": "FKA twigs",
+    "title": "cellophane",
+    "year": 2019
+   },
+   {
+    "id": "KnGSVIZGkQo",
+    "artist": "FKA twigs",
+    "title": "Eusexua",
+    "year": 2024,
+    "director": "Jordan Hemingway"
+   },
+   {
+    "id": "QnXjISlKLuE",
+    "artist": "Fiona Apple",
+    "title": "Shadowboxer",
+    "year": 1996
+   },
+   {
+    "id": "FFOzayDpWoI",
+    "artist": "Fiona Apple",
+    "title": "Criminal",
+    "year": 1997
+   },
+   {
+    "id": "CmlnO1EwCT4",
+    "artist": "Fiona Apple",
+    "title": "Across the Universe",
+    "year": 1998
+   },
+   {
+    "id": "BK30r_SIZ-g",
+    "artist": "Fiona Apple",
+    "title": "Paper Bag",
+    "year": 2000
+   },
+   {
+    "id": "Tv9YoYCKNoE",
+    "artist": "Grimes",
+    "title": "Flesh without Blood / Life in the Vivid Dream",
+    "year": 2015,
+    "director": "Grimes"
+   },
+   {
+    "id": "c2EJMd7ZN7w",
+    "artist": "Grimes",
+    "title": "Kill V. Maim",
+    "year": 2016
+   },
+   {
+    "id": "eTLTXDHrgtw",
+    "artist": "Grimes",
+    "title": "Venus Fly (feat. Janelle Monáe)",
+    "year": 2017,
+    "director": "Grimes"
+   },
+   {
+    "id": "Gj5L9SYhoSE",
+    "artist": "MARINA",
+    "title": "Primadonna",
+    "year": 2012
+   },
+   {
+    "id": "vKNcuTWzTVw",
+    "artist": "MARINA",
+    "title": "How to Be a Heartbreaker",
+    "year": 2012
+   },
+   {
+    "id": "F1JTlnHGa90",
+    "artist": "MARINA",
+    "title": "Venus Fly Trap",
+    "year": 2021
+   },
+   {
+    "id": "QzdefT9nNOM",
+    "artist": "Peaches",
+    "title": "Boys Wanna Be Her",
+    "year": 2006
+   },
+   {
+    "id": "X2hvkiuxRAE",
+    "artist": "Peaches",
+    "title": "Talk to Me",
+    "year": 2009
+   },
+   {
+    "id": "smKf_cQCdeo",
+    "artist": "Robyn",
+    "title": "With Every Heartbeat (with Kleerup)",
+    "year": 2007
+   },
+   {
+    "id": "-3a2qoyONVA",
+    "artist": "Robyn",
+    "title": "Hang With Me",
+    "year": 2010
+   },
+   {
+    "id": "_OfzbVDXC-Q",
+    "artist": "Robyn",
+    "title": "Call Your Girlfriend",
+    "year": 2011
+   },
+   {
+    "id": "j0iZaiu_7jA",
+    "artist": "Rochelle Jordan",
+    "title": "LOVE U GOOD",
+    "year": 2021
+   },
+   {
+    "id": "Z3mBlxQfGjs",
+    "artist": "Rochelle Jordan",
+    "title": "TTW (Dance With Me)",
+    "year": 2025,
+    "director": "KLSH"
+   },
+   {
+    "id": "p_4coiRG_BI",
+    "artist": "ROSALÍA",
+    "title": "Pienso en tu mirá",
+    "year": 2018,
+    "director": "CANADA"
+   },
+   {
+    "id": "mUBMPaj0L3o",
+    "artist": "ROSALÍA",
+    "title": "Di mi nombre",
+    "year": 2018
+   },
+   {
+    "id": "6o7bCAZSxsg",
+    "artist": "ROSALÍA",
+    "title": "SAOKO",
+    "year": 2022
+   },
+   {
+    "id": "htQBS2Ikz6c",
+    "artist": "ROSALÍA",
+    "title": "Berghain (feat. Björk & Yves Tumor)",
+    "year": 2025
+   },
+   {
+    "id": "qj1BNgz5Muk",
+    "artist": "Róisín Murphy",
+    "title": "Let Me Know",
+    "year": 2007
+   },
+   {
+    "id": "_Khh8NB-qBo",
+    "artist": "Róisín Murphy",
+    "title": "Murphy's Law",
+    "year": 2020
+   },
+   {
+    "id": "gwS9BIqbffU",
+    "artist": "Stevie Nicks",
+    "title": "Stand Back",
+    "year": 1983
+   },
+   {
+    "id": "UQl62w71Ets",
+    "artist": "Stevie Nicks",
+    "title": "Talk To Me",
+    "year": 1985
+   },
+   {
+    "id": "HSYr0etDzRM",
+    "artist": "Tori Amos",
+    "title": "Silent All These Years",
+    "year": 1992
+   },
+   {
+    "id": "9ipCKIxdHTs",
+    "artist": "Tori Amos",
+    "title": "Crucify",
+    "year": 1992
+   },
+   {
+    "id": "_PDlGUdDF8Y",
+    "artist": "Tori Amos",
+    "title": "Winter",
+    "year": 1992
+   },
+   {
+    "id": "weWtRqoSUOI",
+    "artist": "Tori Amos",
+    "title": "Caught a Lite Sneeze",
+    "year": 1996
    }
   ]
  },
