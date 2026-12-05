@@ -88,6 +88,8 @@ body{isolation:isolate}
 .hit{position:absolute;inset:0;z-index:2;touch-action:none;cursor:pointer;
   /* leave YouTube's bottom-right corner uncovered, where its "Skip ad" button appears, so viewers can press it */
   clip-path:polygon(0 0,100% 0,100% 60%,66% 60%,66% 100%,0 100%)}
+/* touch screens: for a few seconds after a tap the whole video reaches YouTube, so a second tap can press "Skip ad" wherever it is */
+.hit.thru{pointer-events:none}
 /* while muted: a label on the video that unmutes when clicked */
 .mtag{position:absolute;left:50%;top:50%;z-index:4;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:4px;padding:12px 20px 14px;background:var(--bg);color:var(--ink);border:2px solid var(--ink);text-align:center;max-width:90%}
 .mtag[hidden]{display:none}
@@ -645,8 +647,12 @@ $('hit').addEventListener('touchstart', e => { y0 = e.touches[0].clientY; }, { p
 $('hit').addEventListener('touchend', e => {
   if (y0 === null) return;
   const dy = e.changedTouches[0].clientY - y0; y0 = null;
-  if (Math.abs(dy) > 45) tune(cur + (dy < 0 ? 1 : -1)); else tapInfo();
+  if (Math.abs(dy) > 45) tune(cur + (dy < 0 ? 1 : -1)); else { tapInfo(); passThru(); }
 });
+// On phones YouTube's ad buttons don't always sit in the uncovered corner, and corner taps can miss.
+// After a tap, the next 4 seconds of taps go straight to YouTube: tap once, then tap "Skip ad".
+let thruT = 0;
+function passThru() { $('hit').classList.add('thru'); clearTimeout(thruT); thruT = setTimeout(() => $('hit').classList.remove('thru'), 4000); }
 $('hit').addEventListener('click', e => { if (e.pointerType !== 'touch') tapInfo(); });
 function tapInfo() { $('now').classList.toggle('open'); showLower(); }
 // Space must not also "click" a focused button (that happens on keyup), so swallow it there too.
