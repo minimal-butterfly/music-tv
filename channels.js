@@ -2369,6 +2369,66 @@ window.CHANNELS = [
     "artist": "Chase Icon",
     "title": "Bands On Me",
     "year": 2025
+   },
+   {
+    "id": "0w23z-COfXI",
+    "artist": "Chase Icon",
+    "title": "I'm Perfect",
+    "year": 2021
+   },
+   {
+    "id": "vcj1Pz2Aoq8",
+    "artist": "Chase Icon",
+    "title": "Like Me",
+    "year": 2022
+   },
+   {
+    "id": "BMj6pFrL7Cg",
+    "artist": "Chase Icon",
+    "title": "You Can't Come To My Party",
+    "year": 2022
+   },
+   {
+    "id": "RVrR309aA6w",
+    "artist": "Chase Icon",
+    "title": "Bang (My Body)",
+    "year": 2022
+   },
+   {
+    "id": "GNWpNyRUOlY",
+    "artist": "Chase Icon",
+    "title": "Girl Like Chase",
+    "year": 2024
+   },
+   {
+    "id": "-HbfI8Th8aM",
+    "artist": "Chase Icon",
+    "title": "Job Application",
+    "year": 2024
+   },
+   {
+    "id": "gzbCYYFMQME",
+    "artist": "Chase Icon",
+    "title": "Missed Connections",
+    "year": 2025
+   },
+   {
+    "id": "F5VX5auVIg8",
+    "artist": "Chase Icon",
+    "title": "Bang 2",
+    "year": 2025
+   },
+   {
+    "id": "8CXTBPOKnGs",
+    "artist": "Chase Icon",
+    "title": "Bubblegum",
+    "year": 2025
+   },
+   {
+    "id": "E7MVcyxQYPw",
+    "artist": "Chase Icon",
+    "title": "Detour",
+    "year": 2025
    }
   ]
  },
