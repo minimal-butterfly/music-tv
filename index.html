@@ -380,7 +380,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <div id="mStatus"></div>
   <textarea id="mOut" readonly aria-label="Measured videos"></textarea>
   <h2>Programming blocks</h2>
-  <p>Every hour each channel moves to the next block. A block leans towards part of the channel's own view ranking, split into quarters from most to least watched. Only you see this.</p>
+  <p>Every hour each channel moves to the next block. A block leans towards part of the channel's own view ranking, split into quarters from most to least watched, and towards one decade the channel has enough videos from. Only you see this.</p>
   <div id="blkInfo" aria-live="polite"></div>
   <ol class="blklist" id="blkList"></ol>
   <h2>Playback fixes</h2>
@@ -470,10 +470,37 @@ const BLOCKS = window.BLOCKS ?? [
   { name: 'The Deep End', note: 'the least watched', leans: 'towards the least-watched quarter', tilt: [-1, -0.5, 1, 2] },
 ];
 const BLOCK_MS = (window.BLOCK_MIN ?? 60) * 6e4;
+/* ── decades: each block also leans towards one decade, on top of its popularity lean ──
+   A video in the block's decade adds ERA_LEAN to its artist's chances (and is the likelier pick within that artist).
+   It is a lean, not a filter: repeat limits and cooldowns still apply, so a decade with only a few videos on a channel
+   gets a few more of them sprinkled in, and the rest of the hour carries on as usual. A channel only rotates through
+   decades it has at least ERA_MIN videos in; with fewer than two such decades it has no decade lean at all.
+   Videos without a year never get the lean. The decade changes with the block, shifted so that every popularity block
+   meets every decade over the day. Set window.ERAS = [] to switch off. */
+const ERAS = window.ERAS ?? [
+  { name: '80s–90s', from: 0, to: 1999 },        // includes the odd late-70s video
+  { name: '2000s', from: 2000, to: 2009 },
+  { name: '2010s–20s', from: 2010, to: 9999 },
+];
+const ERA_LEAN = window.ERA_LEAN ?? 1.5, ERA_MIN = window.ERA_MIN ?? 3;
+const inEra = (v, e) => v.year != null && v.year >= e.from && v.year <= e.to;
+const eraCache = new Map();
+function erasOf(c) {                             // the decades this channel has enough videos in, with how many
+  const key = c + ':' + bad.size;
+  if (!eraCache.has(key)) {
+    const vids = CH[c].videos.filter(v => !bad.has(v.id));
+    const list = ERAS.map(e => ({ ...e, count: vids.filter(v => inEra(v, e)).length })).filter(e => e.count >= ERA_MIN);
+    eraCache.set(key, list.length >= 2 ? list : []);
+  }
+  return eraCache.get(key);
+}
 function blockAt(c, t) {
   if (!BLOCKS.length) return null;
   const e = monthStart(t), i = Math.floor((t - e) / BLOCK_MS), n = BLOCKS.length;
-  return { ...BLOCKS[((i + c) % n + n) % n], start: e + i * BLOCK_MS, end: e + (i + 1) * BLOCK_MS };
+  const b = { ...BLOCKS[((i + c) % n + n) % n], start: e + i * BLOCK_MS, end: e + (i + 1) * BLOCK_MS, era: null };
+  const er = erasOf(c), m = er.length;
+  if (m) { b.era = er[((i + Math.floor(i / n) + c) % m + m) % m]; b.label = b.name + ' · ' + b.era.name; } else b.label = b.name;
+  return b;
 }
 function makeState(c, epoch) {
   const ch = CH[c], vids = ch.videos.filter(v => !bad.has(v.id));
@@ -528,6 +555,8 @@ function pick(s) {
   const t = s.end, recent = s.recent.slice(-s.gap), r = s.r;
   const blk = blockAt(s.c, t), tilt = blk ? blk.tilt : null;
   const tb = v => { if (!tilt) return 0; const q = s.quarter.get(v.id); return q === undefined ? (tilt[1] + tilt[2]) / 2 : tilt[q]; };
+  const era = blk && blk.era, eb = v => era && inEra(v, era) ? ERA_LEAN : 0;
+  const lean = v => tb(v) + eb(v);
   for (const [, a] of s.arts) a.credit = Math.min(a.credit + a.share, 3);
   const setLately = s.items.slice(-SHORTS).some(x => isLong(x.v));   // a DJ set within the last SHORT_BETWEEN videos
   const scores = {};
@@ -540,7 +569,7 @@ function pick(s) {
     let best = null, bs = -Infinity, fb = null, fs = -Infinity, any = null;
     for (const [name, a] of s.arts) {
       const ok = a.vids.filter(free); if (!ok.length) continue;
-      const score = (scores[name] ?? (scores[name] = a.credit + r() * 0.5)) + Math.max(...ok.map(tb));
+      const score = (scores[name] ?? (scores[name] = a.credit + r() * 0.5)) + Math.max(...ok.map(lean));
       if (!recent.includes(name) && score > bs) { bs = score; best = [name, a, ok]; }
       if (name !== justPlayed && score > fs) { fs = score; fb = [name, a, ok]; }
       if (!any) any = [name, a, ok];
@@ -566,9 +595,9 @@ function pick(s) {
     ok = [v0];
   }
   let v = ok[0], vs = Infinity;
-  for (const x of ok) { const sc = (s.last.get(x.id) ?? (t - 4 * s.cool)) - r() * s.cool - tb(x) * 0.2 * s.cool; if (sc < vs) { vs = sc; v = x; } }
+  for (const x of ok) { const sc = (s.last.get(x.id) ?? (t - 4 * s.cool)) - r() * s.cool - (tb(x) * 0.2 + eb(x) * 0.5) * s.cool; if (sc < vs) { vs = sc; v = x; } }
   a.credit -= 1; s.last.set(v.id, t); s.recent.push(name); if (s.recent.length > 20) s.recent.shift();
-  s.items.push({ v, start: t, blk: blk && blk.name }); s.end += v.dur * 1000;
+  s.items.push({ v, start: t, blk: blk && blk.name, era: era && era.name }); s.end += v.dur * 1000;
 }
 const sched = {};
 function schedule(c, now) {
@@ -932,17 +961,17 @@ function renderBlocks() {                      // admin tools: what block each c
   const QN = ['most-watched quarter (Q1)', 'second quarter (Q2)', 'third quarter (Q3)', 'least-watched quarter (Q4)'];
   const info = $('blkInfo'); info.textContent = '';
   const add = (tag, text) => { const e = document.createElement(tag); e.textContent = text; info.append(e); return e; };
-  add('b', CH[cur].name + ': ' + b.name); info.append(document.createElement('br'));
-  add('span', 'Leans ' + b.leans + ' of this channel, until ' + hm(b.end) + '. Next: ' + nx.name + '.');
+  add('b', CH[cur].name + ': ' + b.label); info.append(document.createElement('br'));
+  add('span', 'Leans ' + b.leans + ' of this channel' + (b.era ? ', and towards the ' + b.era.name + ' (' + b.era.count + ' videos here)' : '') + ', until ' + hm(b.end) + '. Next: ' + nx.label + '.');
   if (slot && s) {
     const q = s.quarter.get(slot.v.id); info.append(document.createElement('br'));
-    add('span', 'Playing now: ' + (q === undefined ? 'no view count yet' : QN[q] + ', ' + slot.v.views.toLocaleString('en') + ' views') + '.');
+    add('span', 'Playing now: ' + (q === undefined ? 'no view count yet' : QN[q] + ', ' + slot.v.views.toLocaleString('en') + ' views') + ', ' + (slot.v.year == null ? 'no year' : slot.v.year + (b.era && inEra(slot.v, b.era) ? ' (this block\'s decade)' : '')) + '.');
   }
   const ol = $('blkList'); ol.textContent = '';
   CH.forEach((c, i) => {
     const bi = blockAt(i, now), li = document.createElement('li');
     li.setAttribute('aria-current', i === cur);
-    for (const [cl, tx] of [['', String(i + 1).padStart(2, '0')], ['', c.name + ': ' + bi.name], ['t', 'until ' + hm(bi.end)]]) { const sp = document.createElement('span'); if (cl) sp.className = cl; sp.textContent = tx; li.append(sp); }
+    for (const [cl, tx] of [['', String(i + 1).padStart(2, '0')], ['', c.name + ': ' + bi.label], ['t', 'until ' + hm(bi.end)]]) { const sp = document.createElement('span'); if (cl) sp.className = cl; sp.textContent = tx; li.append(sp); }
     ol.append(li);
   });
 }
