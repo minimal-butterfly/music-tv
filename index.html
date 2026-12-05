@@ -408,6 +408,7 @@ function play() {
 }
 function tune(i) {
   cur = (i + CH.length) % CH.length;
+  if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
   theme(); if (on) ident(); play();
@@ -418,6 +419,7 @@ function holdNext() {                          // video is over but its slot isn
   ident(n ? 'Up next: ' + n.artist + ', ' + n.title : '', true);
 }
 function onState(e) {
+  if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; }
   if (e.data === YT.PlayerState.PLAYING && slot) {
     if (over) { player.pauseVideo(); return; }    // never replay the tail of a finished video
     const exp = slotAt(cur), d = player.getDuration();
@@ -430,11 +432,25 @@ function onState(e) {
   }
   if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) holdNext();
 }
-function onErr() { if (slot) { bad.add(slot.v.id); play(); } }
+// A video that fails is skipped. But when several fail in a row, YouTube is almost always refusing this
+// browser for a while (too many requests), not the videos being broken: then don't write them off,
+// wait, and try again, instead of racing through the whole channel and making the block worse.
+let errRun = [], retryT = 0, backoff = 60;
+function onErr(e) {
+  if (!slot || retryT) return;
+  const code = e && e.data;
+  if (code === 100 || code === 2) { bad.add(slot.v.id); errRun = []; setTimeout(play, 1500); return; }  // really removed or a bad link
+  errRun.push(slot.v.id); bad.add(slot.v.id);
+  if (errRun.length < 3) { setTimeout(play, 2500); return; }
+  errRun.forEach(id => bad.delete(id)); errRun = [];
+  ident('YouTube is pausing playback here for a bit. Trying again in ' + (backoff >= 60 ? Math.round(backoff / 60) + ' min' : backoff + ' s') + '.', true);
+  retryT = setTimeout(() => { retryT = 0; $('ident').classList.remove('show'); play(); }, backoff * 1000);
+  backoff = Math.min(backoff * 2, 600);
+}
 
 setInterval(() => {
   if (!slot) return;
-  if (Date.now() >= slot.end) {
+  if (Date.now() >= slot.end && !retryT) {
     if (pending) applyLineup();                // new songs land between videos, never mid-video
     $('ident').classList.remove('show'); play();
   }
