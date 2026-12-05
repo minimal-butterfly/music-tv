@@ -133,10 +133,10 @@ body{isolation:isolate}
   <footer class="now" id="now" aria-live="polite">
     <div class="artist" id="artist">Off air</div>
     <div class="flip">
-      <button class="fsb" id="fsBtn" aria-label="Full screen (F)" title="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-      <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" title="Mute (space bar)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
-      <button id="up" aria-label="Previous channel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
-      <button id="down" aria-label="Next channel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
+      <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+      <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
+      <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
     </div>
     <div class="title" id="title"></div>
     <div class="more" id="more"></div>
@@ -164,6 +164,13 @@ html.fs .fsx{display:grid}
 html.fs.awake .fsx{opacity:1}
 html.fs:not(.awake) .tv{cursor:none}
 .fsx svg,.flip svg{width:20px;height:20px}
+/* hover labels to the left of the switch buttons: same height and border as the button */
+.flip button{position:relative}
+.flip button::before{content:attr(data-label);position:absolute;right:calc(100% + 6px);top:-2px;bottom:-2px;display:flex;align-items:center;
+  padding:0 12px;white-space:nowrap;font-size:14px;font-weight:600;line-height:1;color:var(--ink);background:var(--bg);border:2px solid currentColor;
+  opacity:0;transform:translateX(4px);pointer-events:none;transition:opacity .15s,transform .15s}
+@media (hover:hover){ .flip button:hover::before{opacity:1;transform:none} }
+.flip button:focus-visible::before{opacity:1;transform:none}
 </style>
 
 <style>
@@ -646,7 +653,7 @@ function toggleMute() {
   muted = !muted; muted ? player.mute() : player.unMute();
   $('muteBtn').textContent = muted ? 'Unmute' : 'Mute';
   const k = $('muteKey'), label = (muted ? 'Unmute' : 'Mute') + ' (space bar)';
-  k.setAttribute('aria-pressed', muted); k.setAttribute('aria-label', label); k.title = label;
+  k.setAttribute('aria-pressed', muted); k.setAttribute('aria-label', label); k.dataset.label = (muted ? 'Unmute' : 'Mute') + ' (Space)';
   $('mutedTag').hidden = !muted;
   if (on) flashMute(muted ? 'Muted' : 'Unmuted');
 }
