@@ -2900,6 +2900,153 @@ window.CHANNELS = [
     "year": 1985,
     "dur": 258,
     "type": "Visualizer"
+   },
+   {
+    "id": "XVk8hDyeIXc",
+    "artist": "Chris & Cosey",
+    "title": "October (Love Song)",
+    "year": 1983,
+    "type": "Visualizer"
+   },
+   {
+    "id": "RYoQx82y91s",
+    "artist": "Chris & Cosey",
+    "title": "Walking Through Heaven",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "s9sVxsypyEM",
+    "artist": "Chris & Cosey",
+    "title": "Driving Blind",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "yuX_WTKFjFc",
+    "artist": "Chris & Cosey",
+    "title": "Talk to Me",
+    "year": 1984,
+    "type": "Visualizer"
+   },
+   {
+    "id": "n75CSW8kylo",
+    "artist": "Covenant",
+    "title": "Call the Ships to Port",
+    "year": 2002,
+    "type": "Visualizer"
+   },
+   {
+    "id": "grMCijvIqOA",
+    "artist": "Covenant",
+    "title": "Like Tears in Rain",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "1t2xXfXC4QM",
+    "artist": "Qual",
+    "title": "How Many Graves?",
+    "year": 2018
+   },
+   {
+    "id": "JOCq8gseuZo",
+    "artist": "Qual",
+    "title": "Come With Me",
+    "year": 2025,
+    "director": "William Maybelline"
+   },
+   {
+    "id": "m8xm80WjHnw",
+    "artist": "Qual",
+    "title": "Inject Your Mind",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "pD24NW4A3CI",
+    "artist": "Qual",
+    "title": "Equinox of Death",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "BOgAxJO1WMc",
+    "artist": "Years of Denial",
+    "title": "Life Is a Theater",
+    "year": 2020,
+    "director": "Unn"
+   },
+   {
+    "id": "41Ry43Ow8jg",
+    "artist": "Years of Denial",
+    "title": "Dancing with Demons",
+    "year": 2023
+   },
+   {
+    "id": "it47TBjmXT8",
+    "artist": "Years of Denial",
+    "title": "Devil in a Skirt",
+    "year": 2025
+   },
+   {
+    "id": "J-rAH3S688Q",
+    "artist": "Years of Denial",
+    "title": "We Are the Party",
+    "year": 2025
+   },
+   {
+    "id": "A6qmSBlhNik",
+    "artist": "Molchat Doma",
+    "title": "Discoteque",
+    "year": 2020,
+    "director": "Alexey Terehoff"
+   },
+   {
+    "id": "c69eHlQrKaY",
+    "artist": "Molchat Doma",
+    "title": "Kletka",
+    "year": 2018
+   },
+   {
+    "id": "Fg2CvKG39Rc",
+    "artist": "Molchat Doma",
+    "title": "Toska",
+    "year": 2018,
+    "director": "blood.doves"
+   },
+   {
+    "id": "x1U1Ue_5kq8",
+    "artist": "Killing Joke",
+    "title": "Eighties",
+    "year": 1984
+   },
+   {
+    "id": "skUUVejxDZc",
+    "artist": "Killing Joke",
+    "title": "Pandemonium",
+    "year": 1994
+   },
+   {
+    "id": "y5ooHJtMsGY",
+    "artist": "Christian Death",
+    "title": "Romeo's Distress",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "n4AVrAruFhM",
+    "artist": "Christian Death",
+    "title": "Spiritual Cramp",
+    "year": 1982,
+    "type": "Visualizer"
+   },
+   {
+    "id": "vzYLV2nWyQ8",
+    "artist": "Christian Death",
+    "title": "Cavity – First Communion",
+    "year": 1982,
+    "type": "Visualizer"
    }
   ]
  },
