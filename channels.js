@@ -2363,6 +2363,12 @@ window.CHANNELS = [
     "title": "All Is Full of Love",
     "year": 1999,
     "director": "Chris Cunningham"
+   },
+   {
+    "id": "onPUVEAcxLs",
+    "artist": "Chase Icon",
+    "title": "Bands On Me",
+    "year": 2025
    }
   ]
  },
