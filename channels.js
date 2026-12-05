@@ -3301,14 +3301,6 @@ window.CHANNELS = [
     "type": "Live set"
    },
    {
-    "id": "Bj8425Ma6F8",
-    "artist": "Laurent Garnier",
-    "title": "Boiler Room x Dekmantel",
-    "year": 2013,
-    "dur": 3305,
-    "type": "Live set"
-   },
-   {
     "id": "bTcAdNWqR_s",
     "artist": "Héctor Oaks",
     "title": "Boiler Room x Instytut",
