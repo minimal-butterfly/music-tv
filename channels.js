@@ -1217,6 +1217,154 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "I Want You",
     "year": 2004
+   },
+   {
+    "id": "7InTkBxPtK4",
+    "artist": "Tate McRae",
+    "title": "Sports car",
+    "year": 2025
+   },
+   {
+    "id": "VCLxJd1d84s",
+    "artist": "The Pussycat Dolls",
+    "title": "Buttons (feat. Snoop Dogg)",
+    "year": 2006
+   },
+   {
+    "id": "TGmM2l39LEs",
+    "artist": "Charli xcx",
+    "title": "Nuclear Seasons",
+    "year": 2012
+   },
+   {
+    "id": "ABhDiXbUaBE",
+    "artist": "Charli xcx",
+    "title": "Break the Rules",
+    "year": 2014
+   },
+   {
+    "id": "AOPMlIIg_38",
+    "artist": "Charli xcx",
+    "title": "Boom Clap",
+    "year": 2014
+   },
+   {
+    "id": "3fkt91iye4c",
+    "artist": "Charli xcx",
+    "title": "Breaking Up",
+    "year": 2014
+   },
+   {
+    "id": "qfAqtFuGjWM",
+    "artist": "Charli xcx",
+    "title": "Vroom Vroom",
+    "year": 2016
+   },
+   {
+    "id": "mPRy1B4t5YA",
+    "artist": "Charli xcx",
+    "title": "Boys",
+    "year": 2017
+   },
+   {
+    "id": "6-v1b9waHWY",
+    "artist": "Charli xcx",
+    "title": "1999 (with Troye Sivan)",
+    "year": 2018
+   },
+   {
+    "id": "chSZCtLrgz8",
+    "artist": "Charli xcx",
+    "title": "Gone (with Christine and the Queens)",
+    "year": 2019
+   },
+   {
+    "id": "kjAuUXdSFaM",
+    "artist": "Charli xcx",
+    "title": "Good Ones",
+    "year": 2021
+   },
+   {
+    "id": "dhYM5zMvFQk",
+    "artist": "Charli xcx",
+    "title": "Used to Know Me",
+    "year": 2022
+   },
+   {
+    "id": "cwZ1L_0QLjw",
+    "artist": "Charli xcx",
+    "title": "Von dutch",
+    "year": 2024,
+    "director": "TORSO"
+   },
+   {
+    "id": "huGd4efgdPA",
+    "artist": "Charli xcx",
+    "title": "Guess (feat. Billie Eilish)",
+    "year": 2024
+   },
+   {
+    "id": "CPWxExGk7PM",
+    "artist": "Charli xcx",
+    "title": "Apple",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "oftolPu9qp4",
+    "artist": "PinkPantheress",
+    "title": "Boy's a liar Pt. 2 (with Ice Spice)",
+    "year": 2023
+   },
+   {
+    "id": "QrcrrIlKen0",
+    "artist": "PinkPantheress",
+    "title": "I must apologise",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "fd6tyv8GowY",
+    "artist": "PinkPantheress",
+    "title": "Capable of love",
+    "year": 2023,
+    "director": "Aidan Zamiri"
+   },
+   {
+    "id": "6ztwSTu5B8A",
+    "artist": "PinkPantheress",
+    "title": "Mosquito",
+    "year": 2023
+   },
+   {
+    "id": "eiPX0qqT_Nk",
+    "artist": "PinkPantheress",
+    "title": "Nice to meet you (feat. Central Cee)",
+    "year": 2023
+   },
+   {
+    "id": "IrEFKJnl1H8",
+    "artist": "PinkPantheress",
+    "title": "Tonight",
+    "year": 2025
+   },
+   {
+    "id": "TFWXqLSr4ZM",
+    "artist": "PinkPantheress",
+    "title": "Illegal",
+    "year": 2025
+   },
+   {
+    "id": "X18av7mN7Rw",
+    "artist": "PinkPantheress",
+    "title": "Romeo",
+    "year": 2025
+   },
+   {
+    "id": "qRAJowgHqxA",
+    "artist": "PinkPantheress",
+    "title": "Girl Like Me",
+    "year": 2026
    }
   ]
  },
