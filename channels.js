@@ -3138,6 +3138,33 @@ window.CHANNELS = [
     "title": "Cavity – First Communion",
     "year": 1982,
     "type": "Visualizer"
+   },
+   {
+    "id": "iWDGtCj9A1M",
+    "artist": "Silent Servant",
+    "title": "Sampler 1 B1 (Regis Edit)",
+    "year": 2010,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9PVBwPkXCio",
+    "artist": "Silent Servant",
+    "title": "Invocation of Lust",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ffNBMegYS1c",
+    "artist": "Silent Servant",
+    "title": "A Path Eternal",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TdRUzT6Eci0",
+    "artist": "Silent Servant",
+    "title": "M-90",
+    "type": "Visualizer"
    }
   ]
  },
@@ -4868,6 +4895,48 @@ window.CHANNELS = [
     "year": 2026,
     "dur": 201,
     "type": "Visualizer"
+   },
+   {
+    "id": "xcdOBLH_AXs",
+    "artist": "Model 500",
+    "title": "No UFO's (Vocal)",
+    "year": 1985,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Hs5uqACOY1E",
+    "artist": "Model 500",
+    "title": "Night Drive (Thru-Babylon)",
+    "year": 1985,
+    "type": "Visualizer"
+   },
+   {
+    "id": "KBz0sCLdJR4",
+    "artist": "Model 500",
+    "title": "Time Space Transmat",
+    "year": 1985,
+    "type": "Visualizer"
+   },
+   {
+    "id": "sFJXda3KjbM",
+    "artist": "Model 500",
+    "title": "Sound of Stereo",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "WHnrZz1DH9I",
+    "artist": "Model 500",
+    "title": "Techno Music (M500 Version)",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Y43yVCqhMKU",
+    "artist": "Model 500",
+    "title": "Neptune",
+    "year": 1994,
+    "type": "Visualizer"
    }
   ]
  },
@@ -6431,6 +6500,114 @@ window.CHANNELS = [
     "artist": "Alessandro Cortini",
     "title": "Corri",
     "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "bqoRBIKJc2g",
+    "artist": "Oklou",
+    "title": "family and friends",
+    "year": 2024
+   },
+   {
+    "id": "haEH7C1lpNI",
+    "artist": "Oklou",
+    "title": "harvest sky (ft. underscores)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "qs9b2qhsSvc",
+    "artist": "Oklou",
+    "title": "galore",
+    "year": 2020
+   },
+   {
+    "id": "PwXOgzmTbVU",
+    "artist": "Arca",
+    "title": "Desafío",
+    "year": 2017,
+    "director": "Jesse Kanda"
+   },
+   {
+    "id": "0WKWZ9y-dvU",
+    "artist": "Arca",
+    "title": "Reverie",
+    "year": 2017,
+    "director": "Jesse Kanda"
+   },
+   {
+    "id": "AZKPd3k6O6A",
+    "artist": "Arca",
+    "title": "Mequetrefe",
+    "year": 2020,
+    "director": "Carlos Sáez, Arca, Kynan Puru Watt"
+   },
+   {
+    "id": "RDzyyTHLQfo",
+    "artist": "Arca",
+    "title": "KLK (feat. Rosalía)",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "7iedUG5Kpis",
+    "artist": "Floating Points",
+    "title": "Del Oro",
+    "year": 2024
+   },
+   {
+    "id": "WezWspsKgpM",
+    "artist": "Floating Points",
+    "title": "Anasickmodular",
+    "year": 2019,
+    "director": "Hamill Industries"
+   },
+   {
+    "id": "JFd7t7rFbCY",
+    "artist": "Floating Points",
+    "title": "Problems",
+    "year": 2022
+   },
+   {
+    "id": "MWLpR6Fsc6Q",
+    "artist": "Floating Points",
+    "title": "Birth4000",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "CSEKLX6OUFI",
+    "artist": "Floating Points",
+    "title": "Last Bloom",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "c8TB_7tDMKQ",
+    "artist": "Baseck",
+    "title": "TIME TO PARTY",
+    "year": 2022,
+    "director": "Derek Holguin (Lucid Interval)"
+   },
+   {
+    "id": "i347xRkq62k",
+    "artist": "Aura T-09 & Baseck",
+    "title": "West Coast (Pt. 1)",
+    "year": 2022,
+    "director": "Recsoverto & Julien Marmar"
+   },
+   {
+    "id": "EDg52ePLVHE",
+    "artist": "Baseck",
+    "title": "145",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "mVcosr0RSV8",
+    "artist": "Baseck",
+    "title": "L.I.F.E.",
+    "year": 2019,
     "type": "Visualizer"
    }
   ]
