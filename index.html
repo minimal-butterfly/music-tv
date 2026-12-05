@@ -38,7 +38,7 @@ body{isolation:isolate}
 .netbar{margin:0;display:flex;align-items:center;justify-content:center;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s;gap:18px}
 .nb-name{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .nb-name span{overflow:hidden;text-overflow:ellipsis}
-.nb-logo{width:18px;height:18px;flex:none}
+.nb-logo{width:14px;height:14px;flex:none}
 @media (max-width:520px){.nb-motto{display:none}}   /* small phones: logo and name only, so "Live from Berlin" fits */
 .live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
 .rec{width:9px;height:9px;border-radius:50%;background:#ff2a2a;box-shadow:0 0 0 2px color-mix(in srgb,#ff2a2a 30%,transparent);animation:rec 1.2s steps(1,end) infinite}
@@ -75,7 +75,7 @@ body{isolation:isolate}
 .menu-btn:focus-visible{border-color:currentColor;background:var(--bg);gap:10px;padding-left:12px}
 .menu-btn:focus-visible .ml{max-width:6em;opacity:1}
 </style>
-<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="6.5" width="20" height="15" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6.6" y="13" width="2.8" height="5" rx=".7" fill="currentColor"/><rect x="10.6" y="10" width="2.8" height="8" rx=".7" fill="currentColor"/><rect x="14.6" y="12" width="2.8" height="6" rx=".7" fill="currentColor"/></svg><span id="netbar">TBA TV<span class="nb-motto"> · Taste Beats Algorithms</span></span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
+<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="currentColor"/><rect x="2" y="2" width="1" height="1" fill="currentColor"/><rect x="4" y="2" width="1" height="1" fill="currentColor"/><rect x="0" y="3" width="1" height="1" fill="currentColor"/><rect x="2" y="3" width="1" height="1" fill="currentColor"/><rect x="6" y="3" width="1" height="1" fill="currentColor"/><rect x="2" y="4" width="1" height="1" fill="currentColor"/><rect x="4" y="4" width="1" height="1" fill="currentColor"/><rect x="0" y="5" width="1" height="1" fill="currentColor"/><rect x="2" y="5" width="1" height="1" fill="currentColor"/><rect x="4" y="5" width="1" height="1" fill="currentColor"/><rect x="6" y="5" width="1" height="1" fill="currentColor"/><rect x="0" y="6" width="1" height="1" fill="currentColor"/><rect x="2" y="6" width="1" height="1" fill="currentColor"/><rect x="4" y="6" width="1" height="1" fill="currentColor"/><rect x="6" y="6" width="1" height="1" fill="currentColor"/></svg><span id="netbar">TBA TV<span class="nb-motto"> · Taste Beats Algorithms</span></span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -224,7 +224,7 @@ html.fs:not(.awake) .tv{cursor:none}
 <style>
 .splash{position:fixed;inset:0;z-index:30;background:#0c0c0c;color:#f3efe6;display:grid;place-items:center;align-content:center;gap:22px;padding:24px;text-align:center}
 .splash h1{margin:0;display:flex;align-items:center;justify-content:center;gap:.22em;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
-.splash h1 svg{width:.9em;height:.9em;flex:none}
+.splash h1 svg{width:.76em;height:.76em;flex:none;margin-bottom:.03em}
 .splash p{margin:0;max-width:34ch;opacity:.8}
 .power{width:112px;height:112px;border-radius:50%;border:3px solid #f3efe6;display:grid;place-items:center;transition:transform .15s,background .15s}
 .power:hover{background:#ff3b1f;border-color:#ff3b1f}
@@ -234,7 +234,7 @@ html.fs:not(.awake) .tv{cursor:none}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
-  <h1><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10.5 3.5 16 9l5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="3.5" y="9" width="25" height="19" rx="4.5" fill="currentColor"/><rect x="8.5" y="17" width="4" height="7" rx="1" fill="#0c0c0c"/><rect x="14" y="12.5" width="4" height="11.5" rx="1" fill="#ff3b1f"/><rect x="19.5" y="15" width="4" height="9" rx="1" fill="#0c0c0c"/></svg><span id="netName">TBA TV</span></h1>
+  <h1><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#ff3b1f"/><rect x="2" y="2" width="1" height="1" fill="currentColor"/><rect x="4" y="2" width="1" height="1" fill="#ff3b1f"/><rect x="0" y="3" width="1" height="1" fill="#ff3b1f"/><rect x="2" y="3" width="1" height="1" fill="currentColor"/><rect x="6" y="3" width="1" height="1" fill="#ff3b1f"/><rect x="2" y="4" width="1" height="1" fill="currentColor"/><rect x="4" y="4" width="1" height="1" fill="currentColor"/><rect x="0" y="5" width="1" height="1" fill="currentColor"/><rect x="2" y="5" width="1" height="1" fill="currentColor"/><rect x="4" y="5" width="1" height="1" fill="currentColor"/><rect x="6" y="5" width="1" height="1" fill="currentColor"/><rect x="0" y="6" width="1" height="1" fill="currentColor"/><rect x="2" y="6" width="1" height="1" fill="currentColor"/><rect x="4" y="6" width="1" height="1" fill="currentColor"/><rect x="6" y="6" width="1" height="1" fill="currentColor"/></svg><span id="netName">TBA TV</span></h1>
   <p>Taste beats algorithms. Music television, programmed by people.</p>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
