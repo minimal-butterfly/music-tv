@@ -4296,6 +4296,15 @@ window.CHANNELS = [
     "dur": 235,
     "views": 1770819,
     "pop": "Indie"
+   },
+   {
+    "id": "fjWvi4jWSfM",
+    "artist": "SPK",
+    "title": "Junk Funk",
+    "year": 1984,
+    "dur": 360,
+    "views": 21829,
+    "pop": "Dungeon"
    }
   ]
  },
