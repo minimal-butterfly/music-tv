@@ -146,6 +146,13 @@ body{isolation:isolate}
 .more a{color:inherit}
 .next{grid-column:1/-1;font-size:14px;opacity:.7;margin-top:6px}
 .flip{display:flex;flex-direction:column;gap:2px;grid-row:1/3;grid-column:2}
+/* Wide screens: the button column rises into the empty margin beside the player, so it doesn't make the bottom row
+   (and with it the player) give up height. The stage keeps a gutter on both sides so the player never reaches it. */
+@media (min-width:900px){
+  .stage{padding:0 64px}
+  .now{position:relative;padding-right:64px}
+  .flip{position:absolute;right:0;bottom:0}
+}
 .flip button{border:2px solid currentColor;display:grid;place-items:center}
 .flip svg{width:20px;height:20px}
 .flip .vol{position:relative;display:grid;margin-bottom:6px}
