@@ -1604,6 +1604,107 @@ window.CHANNELS = [
     "artist": "Lil' Kim feat. Lil' Cease",
     "title": "Crush On You",
     "year": 1997
+   },
+   {
+    "id": "-1pMMIe4hb4",
+    "artist": "Kate Bush",
+    "title": "Wuthering Heights (Version 1)",
+    "year": 1978
+   },
+   {
+    "id": "6xckBwPdo1c",
+    "artist": "Kate Bush",
+    "title": "Babooshka",
+    "year": 1980
+   },
+   {
+    "id": "M2Wa0LdCsvM",
+    "artist": "Kate Bush",
+    "title": "The Dreaming",
+    "year": 1982
+   },
+   {
+    "id": "pllRW9wETzw",
+    "artist": "Kate Bush",
+    "title": "Cloudbusting",
+    "year": 1985
+   },
+   {
+    "id": "VerK4zwMRQw",
+    "artist": "Kate Bush",
+    "title": "Hounds of Love",
+    "year": 1986
+   },
+   {
+    "id": "NTUcoR8_pyE",
+    "artist": "Kate Bush",
+    "title": "Experiment IV",
+    "year": 1986
+   },
+   {
+    "id": "h1DDndY0FLI",
+    "artist": "Kate Bush",
+    "title": "The Sensual World",
+    "year": 1989
+   },
+   {
+    "id": "UXzx--YefD8",
+    "artist": "Kate Bush",
+    "title": "This Woman's Work",
+    "year": 1989
+   },
+   {
+    "id": "C-u5WLJ9Yk4",
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time",
+    "year": 1998,
+    "director": "Nigel Dick"
+   },
+   {
+    "id": "CduA0TULnow",
+    "artist": "Britney Spears",
+    "title": "Oops!...I Did It Again",
+    "year": 2000,
+    "director": "Nigel Dick"
+   },
+   {
+    "id": "LOZuxwVk7TU",
+    "artist": "Britney Spears",
+    "title": "Toxic",
+    "year": 2004,
+    "director": "Joseph Kahn"
+   },
+   {
+    "id": "8YzabSdk7ZA",
+    "artist": "Britney Spears",
+    "title": "Everytime",
+    "year": 2004,
+    "director": "David LaChapelle"
+   },
+   {
+    "id": "dIOH8Trfas4",
+    "artist": "Britney Spears",
+    "title": "My Prerogative",
+    "year": 2004
+   },
+   {
+    "id": "elueA2rofoo",
+    "artist": "Britney Spears",
+    "title": "Gimme More",
+    "year": 2007
+   },
+   {
+    "id": "u4FF6MpcsRw",
+    "artist": "Britney Spears",
+    "title": "Piece of Me",
+    "year": 2007
+   },
+   {
+    "id": "rMqayQ-U74s",
+    "artist": "Britney Spears",
+    "title": "Womanizer (Director's Cut)",
+    "year": 2008,
+    "director": "Joseph Kahn"
    }
   ]
  },
