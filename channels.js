@@ -1276,7 +1276,10 @@ window.CHANNELS = [
     "title": "I Rise",
     "year": 2019,
     "director": "Peter Matkiwsky",
-    "type": "Visualizer"
+    "dur": 225,
+    "type": "Visualizer",
+    "views": 76167,
+    "pop": "Dungeon"
    },
    {
     "id": "nU2eApGw_TU",
@@ -1464,7 +1467,10 @@ window.CHANNELS = [
     "title": "Because of Love",
     "year": 1994,
     "director": "Beth McCarthy-Miller",
-    "type": "Visualizer"
+    "dur": 261,
+    "type": "Visualizer",
+    "views": 1163892,
+    "pop": "Indie"
    },
    {
     "id": "rrQrxtT3WfQ",
@@ -1580,7 +1586,10 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Doesn't Really Matter",
     "year": 2000,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 278,
+    "views": 8908579,
+    "pop": "Indie"
    },
    {
     "id": "J551f-TyqjY",
@@ -2343,7 +2352,10 @@ window.CHANNELS = [
     "artist": "Björk",
     "title": "Bachelorette",
     "year": 1997,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 319,
+    "views": 4348697,
+    "pop": "Indie"
    },
    {
     "id": "u0cS1FaKPWY",
@@ -2425,7 +2437,10 @@ window.CHANNELS = [
    {
     "id": "tZ7_ufLazwM",
     "artist": "Curve",
-    "title": "Horror Head"
+    "title": "Horror Head",
+    "dur": 231,
+    "views": 1108341,
+    "pop": "Indie"
    },
    {
     "id": "IZ3i80B0qKg",
@@ -2695,7 +2710,10 @@ window.CHANNELS = [
     "artist": "A Perfect Circle",
     "title": "Imagine",
     "year": 2004,
-    "type": "Visualizer"
+    "dur": 288,
+    "type": "Visualizer",
+    "views": 2733709,
+    "pop": "Indie"
    },
    {
     "id": "vFw9fHN6Bhc",
@@ -5246,7 +5264,10 @@ window.CHANNELS = [
     "artist": "Jeff Mills",
     "title": "The Bells",
     "year": 2017,
-    "type": "Visualizer"
+    "dur": 286,
+    "type": "Visualizer",
+    "views": 169443,
+    "pop": "Underground"
    },
    {
     "id": "BxswjGQvqX8",
@@ -5615,7 +5636,10 @@ window.CHANNELS = [
     "artist": "Kraftwerk",
     "title": "The Robots",
     "year": 1978,
-    "type": "Visualizer"
+    "dur": 373,
+    "type": "Visualizer",
+    "views": 2869060,
+    "pop": "Indie"
    },
    {
     "id": "Bh9I5k8NeeE",
@@ -6063,7 +6087,10 @@ window.CHANNELS = [
     "artist": "Yellow Magic Orchestra",
     "title": "Behind the Mask (Live at the Greek Theatre, 1979)",
     "year": 1979,
-    "type": "Live performance"
+    "dur": 213,
+    "type": "Live performance",
+    "views": 1166595,
+    "pop": "Indie"
    },
    {
     "id": "YkTyQ0kgmzs",
@@ -6089,7 +6116,10 @@ window.CHANNELS = [
     "artist": "Egyptian Lover",
     "title": "Freak-A-Holic",
     "year": 1986,
-    "type": "Visualizer"
+    "dur": 277,
+    "type": "Visualizer",
+    "views": 81779,
+    "pop": "Dungeon"
    },
    {
     "id": "yfeVYNEFzOY",
@@ -6320,7 +6350,10 @@ window.CHANNELS = [
     "id": "VikpaKuk4hI",
     "artist": "I-F",
     "title": "Secret Desire (Vox)",
-    "type": "Visualizer"
+    "dur": 297,
+    "type": "Visualizer",
+    "views": 7168,
+    "pop": "Dungeon"
    },
    {
     "id": "3lQ1I0eceBo",
@@ -7200,7 +7233,10 @@ window.CHANNELS = [
     "artist": "Björk",
     "title": "Play Dead",
     "year": 1993,
-    "director": "Danny Cannon"
+    "director": "Danny Cannon",
+    "dur": 241,
+    "views": 1381777,
+    "pop": "Indie"
    },
    {
     "id": "EpLL4AiojFI",
@@ -8705,7 +8741,10 @@ window.CHANNELS = [
     "artist": "Oklou",
     "title": "family and friends",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 177,
+    "type": "Visualizer",
+    "views": 2102,
+    "pop": "Dungeon"
    },
    {
     "id": "haEH7C1lpNI",
