@@ -7789,16 +7789,6 @@ window.CHANNELS = [
     "pop": "Dungeon"
    },
    {
-    "id": "IkUKFdacHvo",
-    "artist": "Jamie xx",
-    "title": "I Know There's Gonna Be (Good Times) (feat. Young Thug & Popcaan)",
-    "year": 2015,
-    "dur": 214,
-    "type": "Visualizer",
-    "views": 12731035,
-    "pop": "Mainstream"
-   },
-   {
     "id": "yhXTwIH0e4U",
     "artist": "Jamie xx",
     "title": "Loud Places (feat. Romy)",
