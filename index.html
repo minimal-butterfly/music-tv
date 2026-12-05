@@ -132,6 +132,7 @@ body{isolation:isolate}
       <div class="hit" id="hit" role="button" tabindex="0" aria-label="Show credits. Swipe up or down to change channel"></div>
       <div class="bug logo" id="bug"></div>
       <div class="lower" id="lower"><b id="lArtist"></b><span id="lTitle"></span></div>
+      <div class="vosd" id="vosd" aria-hidden="true"><span>VOL</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="prog" id="prog"></div>
     </div>
   </main>
@@ -147,7 +148,7 @@ body{isolation:isolate}
 .flip{display:flex;flex-direction:column;gap:2px;grid-row:1/3;grid-column:2}
 .flip button{border:2px solid currentColor;display:grid;place-items:center}
 .flip svg{width:20px;height:20px}
-.flip .mute{margin-bottom:6px}
+.flip .vol{position:relative;display:grid;margin-bottom:6px}
 .flip .mute .on{display:none}
 .flip .mute[aria-pressed="true"] .on{display:block}
 .flip .mute[aria-pressed="true"] .off{display:none}
@@ -158,7 +159,10 @@ body{isolation:isolate}
     <div class="artist" id="artist">Off air</div>
     <div class="flip">
       <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-      <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+      <div class="vol" id="volWrap">
+        <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+        <div class="vpanel"><input class="vrange" id="volRange" type="range" min="0" max="100" step="1" value="100" aria-label="Volume (+ and − keys)"></div>
+      </div>
       <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
       <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
     </div>
@@ -202,6 +206,28 @@ html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
   box-sizing:border-box;max-width:0;padding:0;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:600;line-height:1;
   color:var(--ink);background:var(--bg);border:2px solid currentColor;border-right:0;opacity:0;pointer-events:none;
   transition:max-width .2s,padding .2s,opacity .15s}
+/* volume: the slider rolls out of the sound button the same way the labels do */
+.flip .mute::before{display:none}
+.vpanel{position:absolute;right:100%;top:0;bottom:0;display:flex;align-items:center;box-sizing:border-box;width:0;padding:0;overflow:hidden;
+  background:var(--bg);color:var(--ink);border:2px solid currentColor;border-right:0;opacity:0;pointer-events:none;transition:width .2s,padding .2s,opacity .15s}
+.vol.show .vpanel,.vol:focus-within .vpanel{width:180px;padding:0 10px 0 14px;opacity:1;pointer-events:auto}
+@media (hover:hover){ .vol:hover .vpanel{width:180px;padding:0 10px 0 14px;opacity:1;pointer-events:auto} }
+.vrange{-webkit-appearance:none;appearance:none;width:100%;min-width:120px;height:22px;margin:0;background:transparent;color:inherit;cursor:pointer;--v:100%}
+.vrange::-webkit-slider-runnable-track{height:6px;border:2px solid currentColor;background:linear-gradient(90deg,currentColor var(--v),transparent var(--v))}
+.vrange::-moz-range-track{height:6px;border:2px solid currentColor;background:linear-gradient(90deg,currentColor var(--v),transparent var(--v))}
+.vrange::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:20px;margin-top:-9px;background:var(--acc);border:2px solid currentColor;border-radius:0}
+.vrange::-moz-range-thumb{width:8px;height:16px;background:var(--acc);border:2px solid currentColor;border-radius:0}
+.vrange:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.vrow{display:flex;align-items:center;gap:12px;margin-top:10px;font-weight:600}
+.vrow .vrange{flex:1;max-width:260px;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+.novol .vpanel,.novol .vrow{display:none}
+/* on-screen volume, like an old set: VOL and ten blocks */
+.vosd{position:absolute;right:3%;bottom:8%;z-index:4;display:flex;align-items:center;gap:.35em;font-weight:800;font-size:clamp(12px,1.8vw,18px);letter-spacing:.06em;color:#fff;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.7));opacity:0;transition:opacity .25s;pointer-events:none}
+html.fs .vosd{font-size:clamp(14px,1.8vw,40px);font-size:clamp(14px,1.8cqw,40px)}
+.vosd.show{opacity:1;transition:none}
+.vosd i{display:block;width:.5em;height:1em;border:.12em solid currentColor;box-sizing:border-box}
+.vosd i.f{background:currentColor}
 @media (hover:hover){
   .flip button:hover::before{max-width:16em;padding:0 4px 0 12px;opacity:1;pointer-events:auto}
   .flip button:hover:not([aria-pressed="true"]){background:var(--bg);border-left-color:transparent}
@@ -301,6 +327,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
     <button class="pill" id="shareBtn">Copy channel link</button>
     <button class="pill" id="refreshBtn" title="Refresh (R)">Refresh lineup</button>
   </div>
+  <label class="vrow">Volume <input class="vrange" id="volRange2" type="range" min="0" max="100" step="1" value="100"></label>
   <h2>About</h2>
   <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
   <div id="sugWrap">
@@ -746,7 +773,7 @@ $('hit').addEventListener('dblclick', () => { if (canFs) toggleFs(); });
 /* ── controls ── */
 $('power').onclick = () => {
   on = true; $('splash').classList.add('gone');
-  if (ready) { if (!muted) player.unMute(); player.setVolume(100); player.playVideo(); }
+  if (ready) { if (!muted) player.unMute(); player.setVolume(vol); player.playVideo(); }
   ident();
 };
 $('up').onclick = () => tune(cur - 1);
@@ -772,6 +799,8 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); tune(cur + 1); }
   else if (/^[1-9]$/.test(e.key) && +e.key <= CH.length) tune(+e.key - 1);
   else if (e.key === 'm') toggleMute();
+  else if ((e.key === '+' || e.key === '=') && !e.metaKey && !e.ctrlKey && !noVol) setVol(vol + 10);
+  else if ((e.key === '-' || e.key === '_') && !e.metaKey && !e.ctrlKey && !noVol) setVol(vol - 10);
   else if (e.key === 'r' && !e.metaKey && !e.ctrlKey) refreshNow();
   else if (e.key === 'f' && !e.metaKey && !e.ctrlKey && canFs) toggleFs();
   else if (e.key === ' ' && on && !e.target.closest('#sheet')) { e.preventDefault(); if (!e.repeat) toggleMute(); }
@@ -800,15 +829,32 @@ $('sug').addEventListener('submit', async e => {
 function openMenu() { renderList(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
-function toggleMute() {
+function toggleMute(quiet) {
   if (!ready) return;
   muted = !muted; muted ? player.mute() : player.unMute();
   $('muteBtn').textContent = muted ? 'Unmute' : 'Mute';
   const k = $('muteKey'), label = (muted ? 'Unmute' : 'Mute') + ' (space bar)';
   k.setAttribute('aria-pressed', muted); k.setAttribute('aria-label', label); k.dataset.label = (muted ? 'Unmute' : 'Mute') + ' (Space)';
   $('mutedTag').hidden = !muted;
-  if (on) flashMute(muted ? 'Muted' : 'Unmuted');
+  if (on && !quiet) flashMute(muted ? 'Muted' : 'Unmuted');
 }
+/* ── volume: remembered on this device. iPhones and iPads ignore volume set by a page, so there only the buttons on the phone work */
+let vol = 100, vosdT = 0;
+try { const v = localStorage.getItem('vol'); if (v !== null && +v >= 0 && +v <= 100) vol = +v; } catch (e) {}
+const noVol = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (noVol) root.classList.add('novol');
+function setVol(v, osd = true) {
+  vol = Math.max(0, Math.min(100, Math.round(v)));
+  try { localStorage.setItem('vol', vol); } catch (e) {}
+  document.querySelectorAll('.vrange').forEach(r => { if (+r.value !== vol) r.value = vol; r.style.setProperty('--v', vol + '%'); });
+  if (ready) { player.setVolume(vol); if (muted && vol > 0) toggleMute(true); }
+  if (osd && on) {
+    document.querySelectorAll('#vosd i').forEach((b, k) => b.classList.toggle('f', k < Math.round(vol / 10)));
+    $('vosd').classList.add('show'); clearTimeout(vosdT); vosdT = setTimeout(() => $('vosd').classList.remove('show'), 1500);
+  }
+}
+document.querySelectorAll('.vrange').forEach(r => r.addEventListener('input', () => setVol(+r.value)));
+setVol(vol, false);
 let flashT = 0;
 function flashMute(word) {                         // full-screen "Muted" / "Unmuted" for about half a second
   const f = $('mflash'); $('mWord').textContent = word;
@@ -816,8 +862,8 @@ function flashMute(word) {                         // full-screen "Muted" / "Unm
   clearTimeout(flashT); flashT = setTimeout(() => f.classList.remove('go'), 540);
 }
 $('mutedTag').onclick = e => { e.stopPropagation(); if (muted) toggleMute(); };
-$('muteBtn').onclick = toggleMute;
-$('muteKey').onclick = toggleMute;
+$('muteBtn').onclick = () => toggleMute();
+$('muteKey').onclick = () => toggleMute();
 function copy(text, btn) {
   const done = () => { const t = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = t, 1400); };
   navigator.clipboard.writeText(text).then(done).catch(() => { $('mOut').value = text; $('mOut').select(); });
@@ -835,7 +881,7 @@ window.onYouTubeIframeAPIReady = () => {
   const vars = { autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, iv_load_policy: 3, disablekb: 1, fs: 0 };
   if (location.protocol.startsWith('http')) vars.origin = location.origin;
   player = new YT.Player('yt', { playerVars: vars, events: {
-    onReady: () => { ready = true; play(); if (on) { muted ? player.mute() : player.unMute(); player.playVideo(); } },
+    onReady: () => { ready = true; player.setVolume(vol); play(); if (on) { muted ? player.mute() : player.unMute(); player.playVideo(); } },
     onStateChange: onState, onError: onErr } });
 };
 const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.body.append(s);
