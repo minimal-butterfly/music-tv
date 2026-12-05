@@ -2429,6 +2429,12 @@ window.CHANNELS = [
     "artist": "Chase Icon",
     "title": "Detour",
     "year": 2025
+   },
+   {
+    "id": "TYAr3LnX6Ns",
+    "artist": "Six Sex",
+    "title": "boyfree",
+    "year": 2026
    }
   ]
  },
