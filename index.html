@@ -161,7 +161,7 @@ body{isolation:isolate}
       <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       <div class="vol" id="volWrap">
         <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
-        <div class="vpanel"><input class="vrange" id="volRange" type="range" min="0" max="100" step="1" value="100" aria-label="Volume (+ and − keys)"></div>
+        <div class="vpanel"><button type="button" class="vlab" id="volLab" tabindex="-1">Mute (Space)</button><input class="vrange" id="volRange" type="range" min="0" max="100" step="1" value="100" aria-label="Volume (+ and − keys)"><span class="vnum" id="volNum">Vol 100</span></div>
       </div>
       <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
       <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
@@ -208,10 +208,15 @@ html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
   transition:max-width .2s,padding .2s,opacity .15s}
 /* volume: the slider rolls out of the sound button the same way the labels do */
 .flip .mute::before{display:none}
-.vpanel{position:absolute;right:100%;top:0;bottom:0;display:flex;align-items:center;box-sizing:border-box;width:0;padding:0;overflow:hidden;
-  background:var(--bg);color:var(--ink);border:2px solid currentColor;border-right:0;opacity:0;pointer-events:none;transition:width .2s,padding .2s,opacity .15s}
-.vol.show .vpanel,.vol:focus-within .vpanel{width:180px;padding:0 10px 0 14px;opacity:1;pointer-events:auto}
-@media (hover:hover){ .vol:hover .vpanel{width:180px;padding:0 10px 0 14px;opacity:1;pointer-events:auto} }
+.vpanel{position:absolute;right:100%;top:0;bottom:0;display:flex;align-items:center;gap:12px;box-sizing:border-box;max-width:0;padding:0;overflow:hidden;white-space:nowrap;
+  font-size:14px;font-weight:600;line-height:1;background:var(--bg);color:var(--ink);border:2px solid currentColor;border-right:0;opacity:0;pointer-events:none;
+  transition:max-width .2s,padding .2s,opacity .15s}
+.vol.show .vpanel,.vol:has(:focus-visible) .vpanel{max-width:30em;padding:0 8px 0 12px;opacity:1;pointer-events:auto}
+@media (hover:hover){ .vol:hover .vpanel{max-width:30em;padding:0 8px 0 12px;opacity:1;pointer-events:auto} }
+.flip .vpanel .vlab{border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer;display:inline}
+.flip .vpanel .vlab::before{display:none}
+.vpanel .vrange{width:120px;min-width:120px;flex:none}
+.vnum{min-width:4.2em;font-variant-numeric:tabular-nums;opacity:.85}
 .vrange{-webkit-appearance:none;appearance:none;width:100%;min-width:120px;height:22px;margin:0;background:transparent;color:inherit;cursor:pointer;--v:100%}
 .vrange::-webkit-slider-runnable-track{height:6px;border:2px solid currentColor;background:linear-gradient(90deg,currentColor var(--v),transparent var(--v))}
 .vrange::-moz-range-track{height:6px;border:2px solid currentColor;background:linear-gradient(90deg,currentColor var(--v),transparent var(--v))}
@@ -834,7 +839,7 @@ function toggleMute(quiet) {
   muted = !muted; muted ? player.mute() : player.unMute();
   $('muteBtn').textContent = muted ? 'Unmute' : 'Mute';
   const k = $('muteKey'), label = (muted ? 'Unmute' : 'Mute') + ' (space bar)';
-  k.setAttribute('aria-pressed', muted); k.setAttribute('aria-label', label); k.dataset.label = (muted ? 'Unmute' : 'Mute') + ' (Space)';
+  k.setAttribute('aria-pressed', muted); k.setAttribute('aria-label', label); k.dataset.label = (muted ? 'Unmute' : 'Mute') + ' (Space)'; $('volLab').textContent = k.dataset.label;
   $('mutedTag').hidden = !muted;
   if (on && !quiet) flashMute(muted ? 'Muted' : 'Unmuted');
 }
@@ -847,6 +852,7 @@ function setVol(v, osd = true) {
   vol = Math.max(0, Math.min(100, Math.round(v)));
   try { localStorage.setItem('vol', vol); } catch (e) {}
   document.querySelectorAll('.vrange').forEach(r => { if (+r.value !== vol) r.value = vol; r.style.setProperty('--v', vol + '%'); });
+  $('volNum').textContent = 'Vol ' + vol;
   if (ready) { player.setVolume(vol); if (muted && vol > 0) toggleMute(true); }
   if (osd && on) {
     document.querySelectorAll('#vosd i').forEach((b, k) => b.classList.toggle('f', k < Math.round(vol / 10)));
@@ -864,6 +870,8 @@ function flashMute(word) {                         // full-screen "Muted" / "Unm
 $('mutedTag').onclick = e => { e.stopPropagation(); if (muted) toggleMute(); };
 $('muteBtn').onclick = () => toggleMute();
 $('muteKey').onclick = () => toggleMute();
+$('volLab').onclick = () => toggleMute();
+$('volLab').onmousedown = e => e.preventDefault();   // don't take focus, so the panel closes when the pointer leaves
 function copy(text, btn) {
   const done = () => { const t = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = t, 1400); };
   navigator.clipboard.writeText(text).then(done).catch(() => { $('mOut').value = text; $('mOut').select(); });
