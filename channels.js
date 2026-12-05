@@ -2847,7 +2847,7 @@ window.CHANNELS = [
  {
   "id": "dungeon",
   "name": "Dungeon",
-  "tagline": "Music to endure",
+  "tagline": "The weird, the dark, and the eerie",
   "curator": "",
   "theme": {
    "bg": "#0a0a0a",
