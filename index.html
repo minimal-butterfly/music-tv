@@ -316,6 +316,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
 .sheet p{margin:6px 0;font-size:15px;opacity:.85}
+.plog{white-space:pre-wrap;font-size:12.5px;line-height:1.5;min-height:1.5em;margin:8px 0 0;opacity:.85}
 #blkInfo{border:2px solid currentColor;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.45}
 #blkInfo b{font-size:18px}
 .blklist{list-style:none;margin:6px 0 0;padding:0;font-size:14px}
@@ -382,6 +383,9 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <p>Every hour each channel moves to the next block. A block leans towards part of the channel's own view ranking, split into quarters from most to least watched. Only you see this.</p>
   <div id="blkInfo" aria-live="polite"></div>
   <ol class="blklist" id="blkList"></ol>
+  <h2>Playback fixes</h2>
+  <p>What the player had to correct on this device since the page opened: falling out of sync, wrong speed, videos that stopped early. Empty is good.</p>
+  <pre id="plog" class="plog"></pre>
   </div>
 </aside>
 <div id="probe"><div id="probeEl"></div></div>
@@ -665,6 +669,8 @@ function tune(i) {
   endGap(); theme(); if (on) ident(); play();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
+  let t = '?', d = '?'; try { t = Math.round(player.getCurrentTime()); d = Math.round(player.getDuration()); } catch (x) {}
+  note('intermission: video stopped at ' + t + ' s of ' + d + ' s (listed ' + slot.v.dur + ' s), ' + Math.round((slot.end - Date.now()) / 1000) + ' s of the slot left');
   over = true;
   ident(holdLine(), true, true);
 }
@@ -723,6 +729,32 @@ const stillPlaying = () => {                   // the schedule says there's stil
   const exp = slotAt(cur), L = realLen(slot && slot.v);
   return exp && slot && exp.v.id === slot.v.id && L && exp.off < L - 3 ? exp : null;
 };
+// A short log of what playback had to correct, shown in the admin tools, so an odd gap can be explained afterwards.
+const plog = [];
+function note(msg) {
+  const t = new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/Berlin' });
+  plog.unshift(t + '  ' + CH[cur].name + ' · ' + (slot ? slot.v.artist + ', ' + slot.v.title : '') + ': ' + msg);
+  plog.length = Math.min(plog.length, 12);
+  const el = $('plog'); if (el) el.textContent = plog.join('\n');
+}
+// Keep checking sync while a video plays, not only when it starts: a signed-in YouTube account can resume a video
+// from where it was last left, or play it at a remembered speed, after the first check has passed.
+let lastSync = 0;
+setInterval(() => {
+  if (!ready || !on || over || !slot || Date.now() - lastSync < 5000) return;
+  lastSync = Date.now();
+  try {
+    if (player.getPlayerState() !== YT.PlayerState.PLAYING) return;
+    const rate = player.getPlaybackRate ? player.getPlaybackRate() : 1;
+    if (rate !== 1) { player.setPlaybackRate(1); note('speed was ' + rate + '×, set back to 1×'); }
+    const exp = slotAt(cur); if (!exp || exp.v.id !== slot.v.id) return;
+    const t = player.getCurrentTime(), L = realLen(slot.v) || player.getDuration() || slot.v.dur;
+    if (Math.abs(t - exp.off) > 4 && exp.off < L - 2) {
+      note('player was ' + Math.round(Math.abs(t - exp.off)) + ' s ' + (t > exp.off ? 'ahead' : 'behind') + ', moved to ' + Math.round(exp.off) + ' s');
+      player.seekTo(exp.off, true);
+    }
+  } catch (x) {}
+}, 1000);
 function onState(e) {
   if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; learnLength(); if (!over) endGap(); }
   if (e.data === YT.PlayerState.PLAYING && slot) {
@@ -742,7 +774,7 @@ function onState(e) {
   }
   if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) {
     const exp = stillPlaying();                   // "ended" well before the known end: an ad finished, not the video
-    if (exp) { player.seekTo(exp.off, true); player.playVideo(); } else holdNext();
+    if (exp) { note('"ended" at ' + Math.round(exp.off) + ' s of ' + realLen(slot.v) + ' s: carried on'); player.seekTo(exp.off, true); player.playVideo(); } else holdNext();
   }
   // a click in the uncovered corner can pause the video: it's TV, so carry on playing
   if (e.data === YT.PlayerState.PAUSED && on && !over && !measuring) setTimeout(() => { try { if (!over && !measuring && player.getPlayerState() === YT.PlayerState.PAUSED) player.playVideo(); } catch (x) {} }, 800);
