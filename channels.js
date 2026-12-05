@@ -4479,6 +4479,1233 @@ window.CHANNELS = [
     "year": 2023,
     "director": "Zane Crowther",
     "dur": 180
+   },
+   {
+    "id": "d8T5dMi4qr8",
+    "artist": "Eartheater",
+    "title": "Crushing",
+    "year": 2023
+   },
+   {
+    "id": "_IpR57fwW44",
+    "artist": "Eartheater",
+    "title": "Volcano",
+    "year": 2020,
+    "director": "Rick Farin & Claire Cochran"
+   },
+   {
+    "id": "Q3ONfnUoZl0",
+    "artist": "Eartheater",
+    "title": "Below the Clavicle",
+    "year": 2024
+   },
+   {
+    "id": "wMGyY6ufADE",
+    "artist": "Eartheater",
+    "title": "Scripture",
+    "year": 2021
+   },
+   {
+    "id": "16jqD-SZ-B0",
+    "artist": "Eartheater",
+    "title": "Faith Consuming Hope",
+    "year": 2020
+   },
+   {
+    "id": "hP9imbh4SoE",
+    "artist": "Eartheater",
+    "title": "Curtains",
+    "year": 2018
+   },
+   {
+    "id": "cAi9tHXGRak",
+    "artist": "Eartheater",
+    "title": "Mitosis",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "u4KxEma_NDQ",
+    "artist": "Eartheater",
+    "title": "Pure Smile Snake Venom",
+    "year": 2023
+   },
+   {
+    "id": "Z1qOadiBk-U",
+    "artist": "Eartheater",
+    "title": "Clean Break",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "WM4HA-VysZ4",
+    "artist": "Eartheater",
+    "title": "Sugarcane Switch",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "o84Mggq6RuM",
+    "artist": "Eartheater",
+    "title": "Peripheral",
+    "year": 2018,
+    "director": "Eartheater"
+   },
+   {
+    "id": "JOY95uuX8HU",
+    "artist": "Eartheater",
+    "title": "Inhale Baby (feat. Odwalla1221)",
+    "year": 2018,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Gwv0liUD8c4",
+    "artist": "Eartheater",
+    "title": "Crown Jewel",
+    "year": 2026,
+    "director": "Justin Conte"
+   },
+   {
+    "id": "L2oTh2bUc_k",
+    "artist": "Eartheater",
+    "title": "Face in the Moon",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "NIlHsiGkAY4",
+    "artist": "Eartheater",
+    "title": "Supersoaker",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "-icgM6KsDkA",
+    "artist": "Eartheater",
+    "title": "Solid Liquid Gas",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "IuVeQv6Z2H0",
+    "artist": "Eartheater",
+    "title": "High Tide",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "bp5xmAsuXnA",
+    "artist": "Eartheater",
+    "title": "Preservation",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "bdNueA8TbzE",
+    "artist": "Eartheater",
+    "title": "Peripheral (album version)",
+    "year": 2018,
+    "type": "Visualizer"
+   },
+   {
+    "id": "a9dbM2zx2wM",
+    "artist": "Björk",
+    "title": "Army of Me",
+    "year": 1995,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "-TS6tWNG6bA",
+    "artist": "Björk",
+    "title": "Human Behaviour",
+    "year": 1993,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "nL7hsvPPQzE",
+    "artist": "Björk",
+    "title": "Venus as a Boy",
+    "year": 1993,
+    "director": "Sophie Muller"
+   },
+   {
+    "id": "mQnEpd5xc4o",
+    "artist": "Björk",
+    "title": "Pagan Poetry",
+    "year": 2001,
+    "director": "Nick Knight"
+   },
+   {
+    "id": "MjRNFaNUfr4",
+    "artist": "Björk",
+    "title": "Triumph of a Heart",
+    "year": 2005,
+    "director": "Spike Jonze"
+   },
+   {
+    "id": "yHMlpQoOWX0",
+    "artist": "Björk",
+    "title": "Nature Is Ancient",
+    "year": 2002,
+    "director": "Lynn Fox"
+   },
+   {
+    "id": "VtVxwro56Ow",
+    "artist": "Björk",
+    "title": "It's Oh So Quiet",
+    "year": 1995,
+    "director": "Spike Jonze"
+   },
+   {
+    "id": "JNJv-Ebi67I",
+    "artist": "Björk",
+    "title": "Bachelorette",
+    "year": 1997,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "IgmFmxnKTFc",
+    "artist": "Björk",
+    "title": "Big Time Sensuality (The Fluke Minimix)",
+    "year": 1993,
+    "director": "Stéphane Sednaoui"
+   },
+   {
+    "id": "jdqe9XJrA5g",
+    "artist": "Björk",
+    "title": "Possibly Maybe",
+    "year": 1996,
+    "director": "Stéphane Sednaoui"
+   },
+   {
+    "id": "qlv3ZzFd_xg",
+    "artist": "Björk",
+    "title": "Hunter",
+    "year": 1998,
+    "director": "Paul White"
+   },
+   {
+    "id": "AGjGh74n_9U",
+    "artist": "Björk",
+    "title": "Isobel",
+    "year": 1995,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "9ep57VrDPOo",
+    "artist": "Björk",
+    "title": "Play Dead",
+    "year": 1993,
+    "director": "Danny Cannon"
+   },
+   {
+    "id": "EpLL4AiojFI",
+    "artist": "Björk",
+    "title": "Hidden Place",
+    "year": 2001,
+    "director": "Inez van Lamsweerde & Vinoodh Matadin"
+   },
+   {
+    "id": "4P5xSntVWQE",
+    "artist": "Björk",
+    "title": "Declare Independence",
+    "year": 2007,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "MSV3ujF5uuc",
+    "artist": "Björk",
+    "title": "Crystalline",
+    "year": 2011,
+    "director": "Michel Gondry"
+   },
+   {
+    "id": "5Onwb4-mEpQ",
+    "artist": "Björk",
+    "title": "Wanderlust",
+    "year": 2008,
+    "director": "Encyclopedia Pictura"
+   },
+   {
+    "id": "w5tV-mNNUxY",
+    "artist": "Björk",
+    "title": "Stonemilker",
+    "year": 2015,
+    "director": "Andrew Thomas Huang"
+   },
+   {
+    "id": "6VrqR_GfvzE",
+    "artist": "Björk",
+    "title": "Arisen My Senses",
+    "year": 2017,
+    "director": "Jesse Kanda"
+   },
+   {
+    "id": "paT-4nW3h7s",
+    "artist": "Caterina Barbieri",
+    "title": "Broken Melody",
+    "year": 2022
+   },
+   {
+    "id": "km6DIApaX-4",
+    "artist": "Caterina Barbieri",
+    "title": "At Your Gamut",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2_OC6hh6Tqs",
+    "artist": "Caterina Barbieri",
+    "title": "Swirls of You",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "r3uxTe7K1rg",
+    "artist": "Caterina Barbieri",
+    "title": "Perennial Fantas",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dPLZ3y74pTg",
+    "artist": "Caterina Barbieri",
+    "title": "Alphabet of Light",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "jy8Y_wE67zU",
+    "artist": "Caterina Barbieri",
+    "title": "Life at Altitude",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ek7xKCbehDk",
+    "artist": "Caterina Barbieri",
+    "title": "Memory Leak",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dGfYTu8ltXE",
+    "artist": "Caterina Barbieri",
+    "title": "Impatience, Magma (with Bendik Giske)",
+    "year": 2026,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9VkoC78lRns",
+    "artist": "Caterina Barbieri",
+    "title": "Alignment, Orbits (with Bendik Giske)",
+    "year": 2026,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TGHCk_tzPJw",
+    "artist": "Caterina Barbieri",
+    "title": "Math of You",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "VCsl3PuCmG4",
+    "artist": "Caterina Barbieri",
+    "title": "Fantas",
+    "year": 2019
+   },
+   {
+    "id": "I5w69tUeZYI",
+    "artist": "Caterina Barbieri",
+    "title": "Terminal Clock",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Zezlrfy2N1M",
+    "artist": "Caterina Barbieri",
+    "title": "Knot of Spirit (with Lyra Pramuk)",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "BjqPrKeAMD0",
+    "artist": "Caterina Barbieri",
+    "title": "The Landscape Listens",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "D6u5ysozMLo",
+    "artist": "Caterina Barbieri",
+    "title": "Fantas Variation for Voices",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Bb6pcFO_tvc",
+    "artist": "Caterina Barbieri",
+    "title": "Pinnacles of You",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "I_3mCDJ_iWc",
+    "artist": "Holly Herndon",
+    "title": "Home",
+    "year": 2014
+   },
+   {
+    "id": "nHujh3yA3BE",
+    "artist": "Holly Herndon",
+    "title": "Chorus",
+    "year": 2014,
+    "director": "Akihiko Taniguchi"
+   },
+   {
+    "id": "sc9OjL6Mjqo",
+    "artist": "Holly Herndon",
+    "title": "Godmother (with Jlin, feat. Spawn)",
+    "year": 2018
+   },
+   {
+    "id": "rvNqNgHAEys",
+    "artist": "Holly Herndon",
+    "title": "Frontier",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QM_nsa7kmjk",
+    "artist": "Holly Herndon",
+    "title": "Unequal",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TGfWlCmDw1A",
+    "artist": "Holly Herndon",
+    "title": "Interference",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dA4tU93PRKE",
+    "artist": "Holly Herndon",
+    "title": "New Ways To Love",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TD7isODYgpU",
+    "artist": "Holly Herndon",
+    "title": "Lonely At The Top",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dF7NapXb8yM",
+    "artist": "Holly Herndon",
+    "title": "An Exit",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "etQ1Bheuv0k",
+    "artist": "Holly Herndon",
+    "title": "DAO",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "jzvGbIJJ1sg",
+    "artist": "Holly Herndon",
+    "title": "Movement",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "GpLtjjKjZWg",
+    "artist": "Holly Herndon",
+    "title": "Jolene (feat. Holly+)",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "8cHddLEL3sY",
+    "artist": "Holly Herndon",
+    "title": "Fear, Uncertainty, Doubt",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "kgxzbleRg2g",
+    "artist": "Holly Herndon",
+    "title": "Alienation",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "M53ZKU6iPE8",
+    "artist": "Holly Herndon",
+    "title": "Extreme Love",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "p5KJ3jQGOho",
+    "artist": "Holly Herndon",
+    "title": "SWIM",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Sjl94xTWo6A",
+    "artist": "Holly Herndon",
+    "title": "Crawler",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ZFe0Bcngp64",
+    "artist": "Holly Herndon",
+    "title": "Birth",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UBJ9mm7sYQI",
+    "artist": "Holly Herndon",
+    "title": "Fade",
+    "year": 2012,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6NLEp6awMQQ",
+    "artist": "Jamie xx",
+    "title": "KILL DEM",
+    "year": 2022
+   },
+   {
+    "id": "EmvUY_RgsG0",
+    "artist": "Jamie xx",
+    "title": "Waited All Night (feat. Romy & Oliver Sim)",
+    "year": 2024,
+    "director": "Connor Campbell"
+   },
+   {
+    "id": "DtHpJLKpWrg",
+    "artist": "Jamie xx",
+    "title": "LET'S DO IT AGAIN",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wk28cgCG3Ho",
+    "artist": "Jamie xx",
+    "title": "All Under One Roof Raving",
+    "year": 2014,
+    "type": "Visualizer"
+   },
+   {
+    "id": "rcaf9pBdhrw",
+    "artist": "Jamie xx",
+    "title": "Idontknow",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "xeKSdJqFM6o",
+    "artist": "Jamie xx",
+    "title": "Baddy On The Floor (feat. Honey Dijon)",
+    "year": 2024,
+    "director": "CC Studios"
+   },
+   {
+    "id": "rx2Eg3tDtGs",
+    "artist": "Jamie xx",
+    "title": "Hold Tight",
+    "year": 2017,
+    "type": "Visualizer"
+   },
+   {
+    "id": "IkUKFdacHvo",
+    "artist": "Jamie xx",
+    "title": "I Know There's Gonna Be (Good Times) (feat. Young Thug & Popcaan)",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "yhXTwIH0e4U",
+    "artist": "Jamie xx",
+    "title": "Loud Places (feat. Romy)",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9xO_sZsrf7s",
+    "artist": "Jamie xx",
+    "title": "Sleep Sound",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6rMTLK2xutM",
+    "artist": "Jamie xx",
+    "title": "Girl",
+    "year": 2014,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ayfGcnqGShg",
+    "artist": "Jamie xx",
+    "title": "Still Summer",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "onUx_GApX-o",
+    "artist": "Jamie xx",
+    "title": "Treat Each Other Right",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "27VkGzrtHio",
+    "artist": "Jamie xx",
+    "title": "Dafodil (feat. Kelsey Lu, John Glacier & Panda Bear)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "tsL_4xLJ7so",
+    "artist": "Jamie xx",
+    "title": "Life (feat. Robyn)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hHbQwZ4NnaE",
+    "artist": "Jamie xx",
+    "title": "Breather",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "vvQhVfBXmM0",
+    "artist": "Jamie xx",
+    "title": "F.U. (feat. Erykah Badu)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "NpiZompj1Hk",
+    "artist": "Jamie xx",
+    "title": "Far Nearer",
+    "year": 2011,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Fc1ypKkPbmk",
+    "artist": "Jamie xx",
+    "title": "Stranger in a Room (feat. Oliver Sim)",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "iCdJAYup7xg",
+    "artist": "Iceboy Violet",
+    "title": "VANITY (with Jennifer Walton)",
+    "year": 2021,
+    "director": "Laila Majid"
+   },
+   {
+    "id": "bdWZNgAywWI",
+    "artist": "Iceboy Violet",
+    "title": "Fragmentary (Eraser) (with Nueen)",
+    "year": 2024,
+    "director": "Mimi Bow"
+   },
+   {
+    "id": "5hCJeKv99U0",
+    "artist": "Iceboy Violet",
+    "title": "Black Gold (with Florence Sinclair)",
+    "year": 2023,
+    "director": "Rawtape"
+   },
+   {
+    "id": "VaoqKXBf54s",
+    "artist": "Iceboy Violet",
+    "title": "Pixel Petals (with Nueen)",
+    "year": 2024,
+    "director": "Filipe Baptista"
+   },
+   {
+    "id": "q26RE7TCZBY",
+    "artist": "Iceboy Violet",
+    "title": "Closer (with Nueen)",
+    "year": 2024
+   },
+   {
+    "id": "_Z4w0Tr6EwM",
+    "artist": "Iceboy Violet",
+    "title": "Lillith (feat. Blackhaine & Daemon)",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "3F3Xh7unX3I",
+    "artist": "Iceboy Violet",
+    "title": "Are U Connected",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "R9PhFmHbaF4",
+    "artist": "Iceboy Violet",
+    "title": "Emley lights us moor (with aya)",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "M28ytN6An9k",
+    "artist": "Iceboy Violet",
+    "title": "Sweet (I'm Free) (with Rainy Miller, Space Afrika & RenzNiro)",
+    "year": 2023,
+    "type": "Visualizer"
+   },
+   {
+    "id": "m1ce20_tHfU",
+    "artist": "Iceboy Violet",
+    "title": "AIOA (with Older Brother) (Metrist Retrace)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "b-YvuvTeIno",
+    "artist": "Iceboy Violet",
+    "title": "Heartbreak of a Broken Stitch (with Nueen & Harriet Morley)",
+    "year": 2024,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6aYbioMSr6A",
+    "artist": "Blackhaine",
+    "title": "Consumer",
+    "year": 2026,
+    "director": "Elena Isolini"
+   },
+   {
+    "id": "KFv_l4DPM_k",
+    "artist": "Blackhaine",
+    "title": "The Wind",
+    "year": 2026
+   },
+   {
+    "id": "cqLYfwDKYZ0",
+    "artist": "Blackhaine",
+    "title": "B£E (with Space Afrika)",
+    "year": 2021
+   },
+   {
+    "id": "PoCVMNdZQwQ",
+    "artist": "Blackhaine",
+    "title": "Womb",
+    "year": 2020,
+    "type": "Live performance"
+   },
+   {
+    "id": "MYzii4efE3M",
+    "artist": "Blackhaine",
+    "title": "I'm Only Here",
+    "year": 2020,
+    "type": "Live performance"
+   },
+   {
+    "id": "iqX1I8ql0XA",
+    "artist": "Blackhaine",
+    "title": "Be Right Now / We Walk Away",
+    "year": 2024
+   },
+   {
+    "id": "t2Cr-IkaMrI",
+    "artist": "Blackhaine",
+    "title": "Stained Materials",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "baCHLa7KRSA",
+    "artist": "Blackhaine",
+    "title": "Saints in the Wethouse",
+    "year": 2026,
+    "type": "Visualizer"
+   },
+   {
+    "id": "It49zaNhinU",
+    "artist": "Blackhaine",
+    "title": "Black Lights on the M6",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "qmh6f7mm2Gk",
+    "artist": "Blackhaine",
+    "title": "Pavements",
+    "year": 2022,
+    "type": "Visualizer"
+   },
+   {
+    "id": "P8QKFkJGYt0",
+    "artist": "Blackhaine",
+    "title": "Death in June",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "HAGwejZ8olY",
+    "artist": "Blackhaine",
+    "title": "The Fall (feat. Iceboy Violet)",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2vala-FjSLk",
+    "artist": "Blackhaine",
+    "title": "Throat",
+    "year": 2021
+   },
+   {
+    "id": "qmlJveN9IkI",
+    "artist": "Oneohtrix Point Never",
+    "title": "Boring Angel",
+    "year": 2013
+   },
+   {
+    "id": "1UztCDH2xuQ",
+    "artist": "Oneohtrix Point Never",
+    "title": "Animals (Director's Cut)",
+    "year": 2016
+   },
+   {
+    "id": "uvDzaQOSZ3E",
+    "artist": "Oneohtrix Point Never",
+    "title": "Problem Areas",
+    "year": 2013,
+    "director": "Takeshi Murata"
+   },
+   {
+    "id": "qMQJF-7Y2h0",
+    "artist": "Oneohtrix Point Never",
+    "title": "Black Snow",
+    "year": 2018,
+    "director": "Daniel Lopatin"
+   },
+   {
+    "id": "iTjn1d-d2II",
+    "artist": "Oneohtrix Point Never",
+    "title": "MYRIAD",
+    "year": 2018
+   },
+   {
+    "id": "LVO8fbXmPlc",
+    "artist": "Oneohtrix Point Never",
+    "title": "g.o.d. flame",
+    "year": 2015
+   },
+   {
+    "id": "6iKPkxfljBY",
+    "artist": "Oneohtrix Point Never",
+    "title": "Lost But Never Alone",
+    "year": 2020
+   },
+   {
+    "id": "ePd98MUEFJ0",
+    "artist": "Oneohtrix Point Never",
+    "title": "I Bite Through It",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "w5azY0dH67U",
+    "artist": "Oneohtrix Point Never",
+    "title": "Long Road Home",
+    "year": 2020
+   },
+   {
+    "id": "gSg1Jir1leI",
+    "artist": "Oneohtrix Point Never",
+    "title": "Cherry Blue",
+    "year": 2025,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dQpLiqke4Is",
+    "artist": "Oneohtrix Point Never",
+    "title": "Nil Admirari",
+    "year": 2010,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Ctk3n1V4VP0",
+    "artist": "Oneohtrix Point Never",
+    "title": "Returnal",
+    "year": 2010,
+    "type": "Visualizer"
+   },
+   {
+    "id": "w1X5r5hkSdk",
+    "artist": "Oneohtrix Point Never",
+    "title": "Andro",
+    "year": 2011,
+    "type": "Visualizer"
+   },
+   {
+    "id": "c5u7IYJBdc0",
+    "artist": "Oneohtrix Point Never",
+    "title": "Chrome Country (KCRW Session)",
+    "year": 2019,
+    "type": "Visualizer"
+   },
+   {
+    "id": "TzZ6-OqjoIg",
+    "artist": "Oneohtrix Point Never",
+    "title": "The Pure and the Damned (feat. Iggy Pop)",
+    "year": 2017,
+    "director": "Safdie Brothers"
+   },
+   {
+    "id": "SLfWKghJTWs",
+    "artist": "Oneohtrix Point Never",
+    "title": "Measuring Ruins",
+    "year": 2025,
+    "type": "Visualizer"
+   },
+   {
+    "id": "XVvxdy67pos",
+    "artist": "Oneohtrix Point Never",
+    "title": "D.I.S.",
+    "year": 2025,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QC9WT_BdJfo",
+    "artist": "Oneohtrix Point Never",
+    "title": "Still Life (Excerpt)",
+    "year": 2013,
+    "director": "Nate Boyce"
+   },
+   {
+    "id": "zVX7lYDCbaQ",
+    "artist": "Oneohtrix Point Never",
+    "title": "Mutant Standard",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "-dRHPGyF614",
+    "artist": "Autechre",
+    "title": "Montreal",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dmslZ4ZB13E",
+    "artist": "Autechre",
+    "title": "Eutow",
+    "year": 1995,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ViwZRYk9P7M",
+    "artist": "Autechre",
+    "title": "Dael",
+    "year": 1995,
+    "type": "Visualizer"
+   },
+   {
+    "id": "G_jyeolji_8",
+    "artist": "Autechre",
+    "title": "Rae",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "NXhhDQ2hm9Y",
+    "artist": "Autechre",
+    "title": "AE_LIVE_ZAGREB_061116",
+    "year": 2016,
+    "type": "Live set"
+   },
+   {
+    "id": "c5PVSafTLXE",
+    "artist": "Autechre",
+    "title": "Second Bad Vilbel",
+    "year": 1995,
+    "director": "Chris Cunningham"
+   },
+   {
+    "id": "cLzwNmfYOaU",
+    "artist": "Autechre",
+    "title": "Basscadet",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "FTVf5BC4LV8",
+    "artist": "Autechre",
+    "title": "Cichli",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "dnZAedxwVlQ",
+    "artist": "Autechre",
+    "title": "Altibzz",
+    "year": 2008,
+    "type": "Visualizer"
+   },
+   {
+    "id": "mdhtm6qjmhU",
+    "artist": "Autechre",
+    "title": "Flutter",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "0zXKcOVB-1w",
+    "artist": "Autechre",
+    "title": "Acroyear2",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UJ76iblZcZ8",
+    "artist": "Autechre",
+    "title": "Teartear",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "0nijTPtDfDs",
+    "artist": "Autechre",
+    "title": "Yulquen",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2JxhPX_xFhA",
+    "artist": "Autechre",
+    "title": "y7",
+    "year": 2010,
+    "type": "Visualizer"
+   },
+   {
+    "id": "MWCSw_cNxKc",
+    "artist": "Squarepusher",
+    "title": "Come On My Selector",
+    "year": 1997,
+    "director": "Chris Cunningham"
+   },
+   {
+    "id": "Ou609cWSFHM",
+    "artist": "Squarepusher",
+    "title": "Iambic 9 Poetry",
+    "year": 2004,
+    "type": "Visualizer"
+   },
+   {
+    "id": "s0AOTdzyiLg",
+    "artist": "Squarepusher",
+    "title": "Beep Street",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "9XaB_LmlqL0",
+    "artist": "Squarepusher",
+    "title": "Tommib",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "cAvdRtOdRcM",
+    "artist": "Squarepusher",
+    "title": "K2 Central",
+    "year": 2026
+   },
+   {
+    "id": "Mp0JLqc8oTQ",
+    "artist": "Squarepusher",
+    "title": "Theme From Ernest Borgnine",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wiycAAoaK2k",
+    "artist": "Squarepusher",
+    "title": "Squarepusher Theme",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "v8PvoUkcjE4",
+    "artist": "Squarepusher",
+    "title": "My Red Hot Car (Girl)",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "I3t1QjTM8tk",
+    "artist": "Squarepusher",
+    "title": "Rustic Raver",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "RPN9H1xsOhs",
+    "artist": "Squarepusher",
+    "title": "Nervelevers",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "jRVkh7gpY1E",
+    "artist": "Squarepusher",
+    "title": "Vortrack",
+    "year": 2020,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Zqy_AtKKRC8",
+    "artist": "Squarepusher",
+    "title": "Stor Eiglass",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "I3e1YCLV9bA",
+    "artist": "Squarepusher",
+    "title": "Hello Meow (live at KOKO, London)",
+    "year": 2006,
+    "type": "Live performance"
+   },
+   {
+    "id": "sjybzwxORz0",
+    "artist": "Squarepusher",
+    "title": "Dark Steering",
+    "year": 2012
+   },
+   {
+    "id": "XyUSykPVlYc",
+    "artist": "Squarepusher",
+    "title": "303 Scopem Hard (live at Hackney Empire, 2012)",
+    "year": 2012,
+    "director": "The Film Atelier",
+    "type": "Live performance"
+   },
+   {
+    "id": "e_Ue_P7vcRE",
+    "artist": "Aphex Twin",
+    "title": "Blackbox Life Recorder 21f",
+    "year": 2023
+   },
+   {
+    "id": "38RMZ9H7Cg8",
+    "artist": "Aphex Twin",
+    "title": "On",
+    "year": 1993,
+    "director": "Jarvis Cocker"
+   },
+   {
+    "id": "SqayDnQ2wmw",
+    "artist": "Aphex Twin",
+    "title": "T69 Collapse",
+    "year": 2018,
+    "director": "Weirdcore"
+   },
+   {
+    "id": "KFeUBOJgaLU",
+    "artist": "Aphex Twin",
+    "title": "Ventolin",
+    "year": 1995,
+    "director": "Steven Doughton & Gavin Wilson"
+   },
+   {
+    "id": "9_-99eBBhFc",
+    "artist": "Aphex Twin",
+    "title": "Donkey Rhubarb",
+    "year": 1995
+   },
+   {
+    "id": "RUAJ8KLGqis",
+    "artist": "Aphex Twin",
+    "title": "minipops 67 [120.2][source field mix]",
+    "year": 2014,
+    "type": "Visualizer"
+   },
+   {
+    "id": "sWcLccMuCA8",
+    "artist": "Aphex Twin",
+    "title": "Xtal",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "OtAweb0IV14",
+    "artist": "Aphex Twin",
+    "title": "Pulsewidth",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "uxTdTaNIUxo",
+    "artist": "Aphex Twin",
+    "title": "Avril 14th",
+    "year": 2001,
+    "type": "Visualizer"
+   },
+   {
+    "id": "-yNHlKAzyVA",
+    "artist": "Aphex Twin",
+    "title": "Flim",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "6yy-Es6rp3U",
+    "artist": "Aphex Twin",
+    "title": "Girl/Boy Song",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "UoNlG9g1E2E",
+    "artist": "Aphex Twin",
+    "title": "#3",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "BoIr6gBMzw8",
+    "artist": "Aphex Twin",
+    "title": "Ageispolis",
+    "year": 1992
+   },
+   {
+    "id": "ulj5UJ5GHvE",
+    "artist": "Aphex Twin",
+    "title": "Alberto Balsalm",
+    "year": 1995,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Xxk-ryO6J2I",
+    "artist": "Aphex Twin",
+    "title": "Heliosphan",
+    "year": 1992,
+    "type": "Visualizer"
    }
   ]
  },
