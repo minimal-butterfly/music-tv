@@ -60,7 +60,8 @@ window.CHANNELS = [
     "id": "mhHrrVlshQ8",
     "artist": "MARINA",
     "title": "Electra Heart",
-    "year": 2012
+    "year": 2012,
+    "dur": 204
    },
    {
     "id": "0W-N1DqpmiM",
@@ -74,13 +75,15 @@ window.CHANNELS = [
     "id": "zxs0N9_94Zs",
     "artist": "ADÉLA",
     "title": "KGB",
-    "year": 2026
+    "year": 2026,
+    "dur": 215
    },
    {
     "id": "3cV6pnvCVM4",
     "artist": "Peaches",
     "title": "Fuck the Pain Away",
     "year": 2000,
+    "dur": 249,
     "type": "Live performance"
    },
    {
@@ -94,37 +97,44 @@ window.CHANNELS = [
     "id": "KKSz4NE6PwY",
     "artist": "Aaliyah",
     "title": "One in a Million",
-    "year": 1996
+    "year": 1996,
+    "dur": 305
    },
    {
     "id": "WJW-VvmRKsE",
     "artist": "Charli xcx",
-    "title": "360"
+    "title": "360",
+    "dur": 264
    },
    {
     "id": "l227G1KSWks",
     "artist": "Kelela",
-    "title": "Frontline"
+    "title": "Frontline",
+    "dur": 341
    },
    {
     "id": "4zEQJrggKgk",
     "artist": "Caroline Polachek",
-    "title": "Billions"
+    "title": "Billions",
+    "dur": 295
    },
    {
     "id": "VIKQBN6mckQ",
     "artist": "Rochelle Jordan",
-    "title": "Doing It Too"
+    "title": "Doing It Too",
+    "dur": 203
    },
    {
     "id": "OAwaNWGLM0c",
     "artist": "Janet Jackson",
-    "title": "Rhythm Nation"
+    "title": "Rhythm Nation",
+    "dur": 266
    },
    {
     "id": "f5qICl3Fr3w",
     "artist": "Gwen Stefani",
-    "title": "What You Waiting For?"
+    "title": "What You Waiting For?",
+    "dur": 319
    },
    {
     "id": "Mzybwwf2HoQ",
@@ -159,7 +169,8 @@ window.CHANNELS = [
    {
     "id": "Zh4t2TaeA38",
     "artist": "Tinashe",
-    "title": "Melatonin"
+    "title": "Melatonin",
+    "dur": 229
    },
    {
     "id": "pHCdS7O248g",
@@ -200,12 +211,14 @@ window.CHANNELS = [
    {
     "id": "w_HA5Czhtx4",
     "artist": "Tori Amos",
-    "title": "Cornflake Girl"
+    "title": "Cornflake Girl",
+    "dur": 235
    },
    {
     "id": "Omrp4QR_Rpo",
     "artist": "Kylie Minogue",
-    "title": "Slow"
+    "title": "Slow",
+    "dur": 241
    },
    {
     "id": "63vqob-MljQ",
@@ -216,35 +229,41 @@ window.CHANNELS = [
    {
     "id": "GEPVHz-VC54",
     "artist": "Marion",
-    "title": "I Go To Sleep"
+    "title": "I Go To Sleep",
+    "dur": 155
    },
    {
     "id": "NbxqtbqyoRk",
     "artist": "Fiona Apple",
-    "title": "Fast As You Can"
+    "title": "Fast As You Can",
+    "dur": 236
    },
    {
     "id": "8mGBaXPlri8",
     "artist": "t.A.T.u.",
-    "title": "All The Things She Said"
+    "title": "All The Things She Said",
+    "dur": 227
    },
    {
     "id": "TGwZ7MNtBFU",
     "artist": "Gwen Stefani",
-    "title": "Cool"
+    "title": "Cool",
+    "dur": 247
    },
    {
     "id": "nAerTAjLpF0",
     "artist": "Grace Jones",
     "title": "Slave to the Rhythm",
     "year": 1985,
-    "director": "Jean-Paul Goude"
+    "director": "Jean-Paul Goude",
+    "dur": 289
    },
    {
     "id": "ysIl0qMK1ps",
     "artist": "Róisín Murphy",
     "title": "Overpowered",
-    "year": 2007
+    "year": 2007,
+    "dur": 236
    },
    {
     "id": "qeMFqkcPYcg",
@@ -258,7 +277,8 @@ window.CHANNELS = [
     "artist": "Grimes",
     "title": "Oblivion",
     "year": 2012,
-    "director": "Emily Kai Bock & Claire Boucher"
+    "director": "Emily Kai Bock & Claire Boucher",
+    "dur": 252
    },
    {
     "id": "kEmWsCJzIs4",
@@ -272,7 +292,8 @@ window.CHANNELS = [
     "artist": "Sade",
     "title": "Smooth Operator",
     "year": 1984,
-    "director": "Julien Temple"
+    "director": "Julien Temple",
+    "dur": 258
    },
    {
     "id": "i3Jv9fNPjgk",
@@ -309,19 +330,22 @@ window.CHANNELS = [
     "artist": "Christina Aguilera",
     "title": "Dirrty (feat. Redman)",
     "year": 2002,
-    "director": "David LaChapelle"
+    "director": "David LaChapelle",
+    "dur": 283
    },
    {
     "id": "CsJi7OQBJYA",
     "artist": "Shygirl",
     "title": "Coochie (a bedtime story)",
-    "year": 2022
+    "year": 2022,
+    "dur": 203
    },
    {
     "id": "w24EE2ns2UM",
     "artist": "Tinashe",
     "title": "Crash Out",
-    "year": 2026
+    "year": 2026,
+    "dur": 199
    },
    {
     "id": "ICGSngMW_18",
@@ -335,6 +359,7 @@ window.CHANNELS = [
     "id": "2D-UTGXnTdc",
     "artist": "Ayesha Erotica & Mo Beats",
     "title": "Yummy (Righteous Remix)",
+    "dur": 193,
     "type": "Visualizer"
    },
    {
@@ -348,7 +373,8 @@ window.CHANNELS = [
     "id": "-GY9DWIfpwc",
     "artist": "Moloko",
     "title": "The Time Is Now",
-    "year": 2000
+    "year": 2000,
+    "dur": 269
    },
    {
     "id": "3sB4Iv_tM7U",
@@ -376,13 +402,15 @@ window.CHANNELS = [
     "id": "Q-gu1KETjVY",
     "artist": "Janet Jackson",
     "title": "The Pleasure Principle",
-    "year": 1987
+    "year": 1987,
+    "dur": 312
    },
    {
     "id": "ujnq2v6R02U",
     "artist": "Janet Jackson",
     "title": "Nasty",
-    "year": 1986
+    "year": 1986,
+    "dur": 270
    },
    {
     "id": "XS088Opj9o0",
@@ -435,14 +463,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Burning Up",
     "year": 1983,
-    "director": "Steve Barron"
+    "director": "Steve Barron",
+    "dur": 220
    },
    {
     "id": "ThHz9wlBeLU",
     "artist": "Madonna",
     "title": "Lucky Star",
     "year": 1984,
-    "director": "Arthur Pierson"
+    "director": "Arthur Pierson",
+    "dur": 242
    },
    {
     "id": "rSaC-YbSDpo",
@@ -473,28 +503,32 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Crazy for You",
     "year": 1985,
-    "director": "Harold Becker"
+    "director": "Harold Becker",
+    "dur": 238
    },
    {
     "id": "52iW3lcpK5M",
     "artist": "Madonna",
     "title": "Into the Groove",
     "year": 1985,
-    "director": "Susan Seidelman"
+    "director": "Susan Seidelman",
+    "dur": 231
    },
    {
     "id": "mWtpd8mS5jw",
     "artist": "Madonna",
     "title": "Dress You Up",
     "year": 1985,
-    "director": "Daniel Kleinman"
+    "director": "Daniel Kleinman",
+    "dur": 282
    },
    {
     "id": "IzAO9A9GjgI",
     "artist": "Madonna",
     "title": "Live to Tell",
     "year": 1986,
-    "director": "James Foley"
+    "director": "James Foley",
+    "dur": 275
    },
    {
     "id": "G333Is7VPOg",
@@ -509,28 +543,32 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Open Your Heart",
     "year": 1986,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 272
    },
    {
     "id": "hprvTQTLdrc",
     "artist": "Madonna",
     "title": "Express Yourself",
     "year": 1989,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 300
    },
    {
     "id": "vSycbDch2Es",
     "artist": "Madonna",
     "title": "Dear Jessie",
     "year": 1989,
-    "director": "Derek Hayes"
+    "director": "Derek Hayes",
+    "dur": 266
    },
    {
     "id": "GuJQSAiODqI",
     "artist": "Madonna",
     "title": "Vogue",
     "year": 1990,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 293
    },
    {
     "id": "KaOftMiyDp0",
@@ -544,21 +582,24 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Gambler",
     "year": 1985,
-    "director": "Harold Becker"
+    "director": "Harold Becker",
+    "dur": 225
    },
    {
     "id": "P51LunEV3Sk",
     "artist": "Madonna",
     "title": "True Blue",
     "year": 1986,
-    "director": "James Foley"
+    "director": "James Foley",
+    "dur": 242
    },
    {
     "id": "zpzdgmqIHOQ",
     "artist": "Madonna",
     "title": "La Isla Bonita",
     "year": 1987,
-    "director": "Mary Lambert"
+    "director": "Mary Lambert",
+    "dur": 241
    },
    {
     "id": "r0qDBYiOBrc",
@@ -573,21 +614,24 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Cherish",
     "year": 1989,
-    "director": "Herb Ritts"
+    "director": "Herb Ritts",
+    "dur": 278
    },
    {
     "id": "qvVvN0QvzTk",
     "artist": "Madonna",
     "title": "Oh Father",
     "year": 1989,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 293
    },
    {
     "id": "Np_Y740aReI",
     "artist": "Madonna",
     "title": "Justify My Love",
     "year": 1990,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 299
    },
    {
     "id": "WyhdvRWEWRw",
@@ -610,7 +654,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Bad Girl",
     "year": 1993,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 364
    },
    {
     "id": "P0kJ3r9j5MQ",
@@ -641,7 +686,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Secret",
     "year": 1994,
-    "director": "Melodie McDaniel"
+    "director": "Melodie McDaniel",
+    "dur": 271
    },
    {
     "id": "XDeiovnCv1o",
@@ -664,7 +710,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Human Nature",
     "year": 1995,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 274
    },
    {
     "id": "zyFzpBAZICc",
@@ -679,7 +726,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Ray of Light",
     "year": 1998,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 307
    },
    {
     "id": "6rsdGjNWiIw",
@@ -702,42 +750,48 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Nothing Really Matters",
     "year": 1999,
-    "director": "Johan Renck"
+    "director": "Johan Renck",
+    "dur": 282
    },
    {
     "id": "Sdz2oW0NMFk",
     "artist": "Madonna",
     "title": "Music",
     "year": 2000,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 287
    },
    {
     "id": "gLFWRDsx5AI",
     "artist": "Madonna",
     "title": "Don't Tell Me",
     "year": 2000,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 279
    },
    {
     "id": "Dsh0TfIKhoE",
     "artist": "Madonna",
     "title": "Beautiful Stranger",
     "year": 1999,
-    "director": "Brett Ratner"
+    "director": "Brett Ratner",
+    "dur": 275
    },
    {
     "id": "X4RDB-mMDJg",
     "artist": "Madonna",
     "title": "American Pie",
     "year": 2000,
-    "director": "Philipp Stölzl"
+    "director": "Philipp Stölzl",
+    "dur": 275
    },
    {
     "id": "qYwgG2oyUbA",
     "artist": "Madonna",
     "title": "What It Feels Like for a Girl",
     "year": 2001,
-    "director": "Guy Ritchie"
+    "director": "Guy Ritchie",
+    "dur": 275
    },
    {
     "id": "VlbaJA7aO9M",
@@ -752,7 +806,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "American Life",
     "year": 2003,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 233
    },
    {
     "id": "uaNLvjCkYDE",
@@ -767,14 +822,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Love Profusion",
     "year": 2004,
-    "director": "Luc Besson"
+    "director": "Luc Besson",
+    "dur": 229
    },
    {
     "id": "rdccTOcX7o4",
     "artist": "Madonna",
     "title": "Sorry",
     "year": 2006,
-    "director": "Jamie King"
+    "director": "Jamie King",
+    "dur": 286
    },
    {
     "id": "ObjtMmTRyrM",
@@ -789,28 +846,32 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Jump",
     "year": 2006,
-    "director": "Jonas Åkerlund & Brett Capseed"
+    "director": "Jonas Åkerlund & Brett Capseed",
+    "dur": 213
    },
    {
     "id": "aAQZPBwz2CI",
     "artist": "Madonna",
     "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
     "year": 2008,
-    "director": "Jonas & François"
+    "director": "Jonas & François",
+    "dur": 245
    },
    {
     "id": "aQRLSBUNupg",
     "artist": "Madonna",
     "title": "Give It 2 Me (feat. Pharrell)",
     "year": 2008,
-    "director": "Tom Munro & Nathan Rissman"
+    "director": "Tom Munro & Nathan Rissman",
+    "dur": 254
    },
    {
     "id": "Hf42_fRUOAs",
     "artist": "Madonna",
     "title": "Miles Away",
     "year": 2009,
-    "director": "Nathan Rissman"
+    "director": "Nathan Rissman",
+    "dur": 231
    },
    {
     "id": "lWTDR6ztcnQ",
@@ -849,49 +910,56 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Living for Love",
     "year": 2015,
-    "director": "J.A.C.K."
+    "director": "J.A.C.K.",
+    "dur": 246
    },
    {
     "id": "GgDxv0Qg_Rg",
     "artist": "Madonna",
     "title": "Ghosttown",
     "year": 2015,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 328
    },
    {
     "id": "7hPMmzKs62w",
     "artist": "Madonna",
     "title": "Bitch I'm Madonna (feat. Nicki Minaj)",
     "year": 2015,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 243
    },
    {
     "id": "xAxNaLAR2to",
     "artist": "Madonna",
     "title": "Medellín (with Maluma)",
     "year": 2019,
-    "director": "Diana Kunst & Mau Morgó"
+    "director": "Diana Kunst & Mau Morgó",
+    "dur": 401
    },
    {
     "id": "KpBEtsrwng4",
     "artist": "Madonna",
     "title": "Crave (feat. Swae Lee)",
     "year": 2019,
-    "director": "Nuno Xico"
+    "director": "Nuno Xico",
+    "dur": 262
    },
    {
     "id": "6Uagw4zser8",
     "artist": "Madonna",
     "title": "Dark Ballet",
     "year": 2019,
-    "director": "Emmanuel Adjei"
+    "director": "Emmanuel Adjei",
+    "dur": 376
    },
    {
     "id": "zv-sdTOw5cs",
     "artist": "Madonna",
     "title": "God Control",
     "year": 2019,
-    "director": "Jonas Åkerlund"
+    "director": "Jonas Åkerlund",
+    "dur": 502
    },
    {
     "id": "8g-tXgvJlBQ",
@@ -929,14 +997,16 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Love Don't Live Here Anymore",
     "year": 1996,
-    "director": "Jean-Baptiste Mondino"
+    "director": "Jean-Baptiste Mondino",
+    "dur": 280
    },
    {
     "id": "lTLq2bIrndU",
     "artist": "Madonna",
     "title": "You Must Love Me",
     "year": 1996,
-    "director": "Alan Parker"
+    "director": "Alan Parker",
+    "dur": 193
    },
    {
     "id": "KD_1Z8iUDho",
@@ -951,7 +1021,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Hey You",
     "year": 2007,
-    "director": "Madonna & Johan Söderberg"
+    "director": "Madonna & Johan Söderberg",
+    "dur": 274
    },
    {
     "id": "qOJB-6fVMEQ",
@@ -965,7 +1036,8 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Batuka",
     "year": 2019,
-    "director": "Emmanuel Adjei"
+    "director": "Emmanuel Adjei",
+    "dur": 361
    },
    {
     "id": "aYQW2VyTURk",
@@ -980,35 +1052,40 @@ window.CHANNELS = [
     "artist": "Madonna",
     "title": "Bring Your Love (with Sabrina Carpenter)",
     "year": 2026,
-    "director": "TORSO"
+    "director": "TORSO",
+    "dur": 246
    },
    {
     "id": "vmI3BB86RZs",
     "artist": "Janet Jackson",
     "title": "Dream Street",
     "year": 1984,
-    "director": "Debbie Allen"
+    "director": "Debbie Allen",
+    "dur": 239
    },
    {
     "id": "r9uizdKZAGE",
     "artist": "Janet Jackson",
     "title": "What Have You Done for Me Lately",
     "year": 1986,
-    "director": "Brian Jones & Piers Ashworth"
+    "director": "Brian Jones & Piers Ashworth",
+    "dur": 230
    },
    {
     "id": "EaleKN9GQ54",
     "artist": "Janet Jackson",
     "title": "When I Think of You",
     "year": 1986,
-    "director": "Julien Temple"
+    "director": "Julien Temple",
+    "dur": 286
    },
    {
     "id": "GPTK7LOj24k",
     "artist": "Janet Jackson",
     "title": "Let's Wait Awhile",
     "year": 1987,
-    "director": "Dominic Sena"
+    "director": "Dominic Sena",
+    "dur": 310
    },
    {
     "id": "IVF0zcqr9Dg",
@@ -1023,35 +1100,40 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Escapade",
     "year": 1990,
-    "director": "Peter Smillie"
+    "director": "Peter Smillie",
+    "dur": 288
    },
    {
     "id": "JgeAUejUZhg",
     "artist": "Janet Jackson",
     "title": "Alright",
     "year": 1990,
-    "director": "Julien Temple"
+    "director": "Julien Temple",
+    "dur": 448
    },
    {
     "id": "-5ecZWwO_hQ",
     "artist": "Janet Jackson",
     "title": "Come Back to Me",
     "year": 1990,
-    "director": "Dominic Sena"
+    "director": "Dominic Sena",
+    "dur": 322
    },
    {
     "id": "qH-rPt1ftSo",
     "artist": "Janet Jackson",
     "title": "Black Cat",
     "year": 1990,
-    "director": "Wayne Isham"
+    "director": "Wayne Isham",
+    "dur": 302
    },
    {
     "id": "n0dqk6Vybeo",
     "artist": "Janet Jackson",
     "title": "Love Will Never Do (Without You)",
     "year": 1990,
-    "director": "Herb Ritts"
+    "director": "Herb Ritts",
+    "dur": 291
    },
    {
     "id": "LH8xbDGv7oY",
@@ -1066,21 +1148,24 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "The Best Things in Life Are Free (with Luther Vandross)",
     "year": 1992,
-    "director": "Paris Barclay"
+    "director": "Paris Barclay",
+    "dur": 168
    },
    {
     "id": "2b_KfAGiglc",
     "artist": "Janet Jackson",
     "title": "That's the Way Love Goes",
     "year": 1993,
-    "director": "René Elizondo Jr."
+    "director": "René Elizondo Jr.",
+    "dur": 322
    },
    {
     "id": "DwSc-BLyLuw",
     "artist": "Janet Jackson",
     "title": "If (All Dance Version)",
     "year": 1993,
-    "director": "Dominic Sena"
+    "director": "Dominic Sena",
+    "dur": 316
    },
    {
     "id": "qUHtwV8wkOU",
@@ -1125,21 +1210,24 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Scream (with Michael Jackson)",
     "year": 1995,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 288
    },
    {
     "id": "AtoyLKHmy1c",
     "artist": "Janet Jackson",
     "title": "Runaway",
     "year": 1995,
-    "director": "Marcus Nispel"
+    "director": "Marcus Nispel",
+    "dur": 219
    },
    {
     "id": "DLjtdiNLK10",
     "artist": "Janet Jackson",
     "title": "Twenty Foreplay",
     "year": 1996,
-    "director": "Keir McFarlane"
+    "director": "Keir McFarlane",
+    "dur": 260
    },
    {
     "id": "7SXKHiPQPhk",
@@ -1154,7 +1242,8 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "I Get Lonely",
     "year": 1998,
-    "director": "Paul Hunter"
+    "director": "Paul Hunter",
+    "dur": 284
    },
    {
     "id": "sO2-iFjjht4",
@@ -1169,14 +1258,16 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "You",
     "year": 1998,
-    "director": "David Mallet"
+    "director": "David Mallet",
+    "dur": 247
    },
    {
     "id": "VjuHhfVoGkg",
     "artist": "Janet Jackson",
     "title": "Every Time",
     "year": 1998,
-    "director": "Matthew Rolston & Howard Schatz"
+    "director": "Matthew Rolston & Howard Schatz",
+    "dur": 260
    },
    {
     "id": "pXaZXcvxDu0",
@@ -1214,34 +1305,39 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "All Nite (Don't Stop)",
     "year": 2004,
-    "director": "Francis Lawrence"
+    "director": "Francis Lawrence",
+    "dur": 269
    },
    {
     "id": "PYCAvP57MzA",
     "artist": "Janet Jackson",
     "title": "Call on Me (feat. Nelly)",
     "year": 2006,
-    "director": "Hype Williams"
+    "director": "Hype Williams",
+    "dur": 234
    },
    {
     "id": "bHaEgO1FMeA",
     "artist": "Janet Jackson",
     "title": "So Excited (feat. Khia)",
     "year": 2006,
-    "director": "Joseph Kahn"
+    "director": "Joseph Kahn",
+    "dur": 208
    },
    {
     "id": "wU0ucfoBcXM",
     "artist": "Janet Jackson",
     "title": "Feedback",
     "year": 2008,
-    "director": "Saam Farahmand"
+    "director": "Saam Farahmand",
+    "dur": 243
    },
    {
     "id": "XY7Qc_VMKmk",
     "artist": "Janet Jackson",
     "title": "Rock with U",
-    "year": 2008
+    "year": 2008,
+    "dur": 232
    },
    {
     "id": "nbZAyU1hz4k",
@@ -1256,20 +1352,23 @@ window.CHANNELS = [
     "artist": "Janet Jackson",
     "title": "Nothing",
     "year": 2010,
-    "director": "Tim Palen"
+    "director": "Tim Palen",
+    "dur": 248
    },
    {
     "id": "2_t0ffY3JvE",
     "artist": "Janet Jackson",
     "title": "No Sleeep (feat. J. Cole)",
     "year": 2015,
-    "director": "Dave Meyers"
+    "director": "Dave Meyers",
+    "dur": 271
    },
    {
     "id": "apWCDxj0jtg",
     "artist": "Janet Jackson",
     "title": "Dammn Baby",
-    "year": 2016
+    "year": 2016,
+    "dur": 197
    },
    {
     "id": "seh_fZJqB94",
@@ -1282,111 +1381,129 @@ window.CHANNELS = [
     "id": "Hce2pQvJ6eA",
     "artist": "Janet Jackson",
     "title": "I Want You",
-    "year": 2004
+    "year": 2004,
+    "dur": 217
    },
    {
     "id": "7InTkBxPtK4",
     "artist": "Tate McRae",
     "title": "Sports car",
-    "year": 2025
+    "year": 2025,
+    "dur": 187
    },
    {
     "id": "VCLxJd1d84s",
     "artist": "The Pussycat Dolls",
     "title": "Buttons (feat. Snoop Dogg)",
-    "year": 2006
+    "year": 2006,
+    "dur": 236
    },
    {
     "id": "TGmM2l39LEs",
     "artist": "Charli xcx",
     "title": "Nuclear Seasons",
-    "year": 2012
+    "year": 2012,
+    "dur": 235
    },
    {
     "id": "ABhDiXbUaBE",
     "artist": "Charli xcx",
     "title": "Break the Rules",
-    "year": 2014
+    "year": 2014,
+    "dur": 206
    },
    {
     "id": "AOPMlIIg_38",
     "artist": "Charli xcx",
     "title": "Boom Clap",
-    "year": 2014
+    "year": 2014,
+    "dur": 177
    },
    {
     "id": "3fkt91iye4c",
     "artist": "Charli xcx",
     "title": "Breaking Up",
-    "year": 2014
+    "year": 2014,
+    "dur": 209
    },
    {
     "id": "qfAqtFuGjWM",
     "artist": "Charli xcx",
     "title": "Vroom Vroom",
-    "year": 2016
+    "year": 2016,
+    "dur": 202
    },
    {
     "id": "mPRy1B4t5YA",
     "artist": "Charli xcx",
     "title": "Boys",
-    "year": 2017
+    "year": 2017,
+    "dur": 167
    },
    {
     "id": "6-v1b9waHWY",
     "artist": "Charli xcx",
     "title": "1999 (with Troye Sivan)",
-    "year": 2018
+    "year": 2018,
+    "dur": 209
    },
    {
     "id": "chSZCtLrgz8",
     "artist": "Charli xcx",
     "title": "Gone (with Christine and the Queens)",
-    "year": 2019
+    "year": 2019,
+    "dur": 249
    },
    {
     "id": "kjAuUXdSFaM",
     "artist": "Charli xcx",
     "title": "Good Ones",
-    "year": 2021
+    "year": 2021,
+    "dur": 169
    },
    {
     "id": "dhYM5zMvFQk",
     "artist": "Charli xcx",
     "title": "Used to Know Me",
-    "year": 2022
+    "year": 2022,
+    "dur": 175
    },
    {
     "id": "cwZ1L_0QLjw",
     "artist": "Charli xcx",
     "title": "Von dutch",
     "year": 2024,
-    "director": "TORSO"
+    "director": "TORSO",
+    "dur": 214
    },
    {
     "id": "huGd4efgdPA",
     "artist": "Charli xcx",
     "title": "Guess (feat. Billie Eilish)",
-    "year": 2024
+    "year": 2024,
+    "dur": 161
    },
    {
     "id": "CPWxExGk7PM",
     "artist": "Charli xcx",
     "title": "Apple",
     "year": 2024,
+    "dur": 155,
     "type": "Visualizer"
    },
    {
     "id": "oftolPu9qp4",
     "artist": "PinkPantheress",
     "title": "Boy's a liar Pt. 2 (with Ice Spice)",
-    "year": 2023
+    "year": 2023,
+    "dur": 136
    },
    {
     "id": "QrcrrIlKen0",
     "artist": "PinkPantheress",
     "title": "I must apologise",
     "year": 2021,
+    "dur": 109,
     "type": "Visualizer"
    },
    {
@@ -1394,43 +1511,50 @@ window.CHANNELS = [
     "artist": "PinkPantheress",
     "title": "Capable of love",
     "year": 2023,
-    "director": "Aidan Zamiri"
+    "director": "Aidan Zamiri",
+    "dur": 248
    },
    {
     "id": "6ztwSTu5B8A",
     "artist": "PinkPantheress",
     "title": "Mosquito",
-    "year": 2023
+    "year": 2023,
+    "dur": 159
    },
    {
     "id": "eiPX0qqT_Nk",
     "artist": "PinkPantheress",
     "title": "Nice to meet you (feat. Central Cee)",
-    "year": 2023
+    "year": 2023,
+    "dur": 174
    },
    {
     "id": "IrEFKJnl1H8",
     "artist": "PinkPantheress",
     "title": "Tonight",
-    "year": 2025
+    "year": 2025,
+    "dur": 177
    },
    {
     "id": "TFWXqLSr4ZM",
     "artist": "PinkPantheress",
     "title": "Illegal",
-    "year": 2025
+    "year": 2025,
+    "dur": 153
    },
    {
     "id": "X18av7mN7Rw",
     "artist": "PinkPantheress",
     "title": "Romeo",
-    "year": 2025
+    "year": 2025,
+    "dur": 185
    },
    {
     "id": "qRAJowgHqxA",
     "artist": "PinkPantheress",
     "title": "Girl Like Me",
-    "year": 2026
+    "year": 2026,
+    "dur": 157
    }
   ]
  },
@@ -1459,26 +1583,30 @@ window.CHANNELS = [
     "id": "WPpDyIJdasg",
     "artist": "Deftones",
     "title": "Change (In the House of Flies)",
-    "year": 2000
+    "year": 2000,
+    "dur": 237
    },
    {
     "id": "ImKY6TZEyrI",
     "artist": "Mazzy Star",
     "title": "Fade Into You",
     "year": 1993,
-    "director": "Kevin Kerslake"
+    "director": "Kevin Kerslake",
+    "dur": 261
    },
    {
     "id": "GpBFOJ3R0M4",
     "artist": "Garbage",
     "title": "Only Happy When It Rains",
     "year": 1995,
-    "director": "Samuel Bayer"
+    "director": "Samuel Bayer",
+    "dur": 242
    },
    {
     "id": "xD5No_JRrZw",
     "artist": "Type O Negative",
-    "title": "Love You To Death"
+    "title": "Love You To Death",
+    "dur": 290
    },
    {
     "id": "1gxZIL4zpIQ",
@@ -1500,119 +1628,140 @@ window.CHANNELS = [
    {
     "id": "O_IIAYZL1R4",
     "artist": "Deftones",
-    "title": "Digital Bath"
+    "title": "Digital Bath",
+    "dur": 253
    },
    {
     "id": "2eBZqmL8ehg",
     "artist": "Sneaker Pimps",
-    "title": "6 Underground"
+    "title": "6 Underground",
+    "dur": 236
    },
    {
     "id": "aW2PcOyAWwM",
     "artist": "Cat Power",
-    "title": "Cross Bones Style"
+    "title": "Cross Bones Style",
+    "dur": 208
    },
    {
     "id": "tSRYvYN1ayw",
     "artist": "Lamb",
-    "title": "Gorecki"
+    "title": "Gorecki",
+    "dur": 227
    },
    {
     "id": "7EgB__YratE",
     "artist": "The Jesus and Mary Chain",
-    "title": "Just Like Honey"
+    "title": "Just Like Honey",
+    "dur": 182
    },
    {
     "id": "9ygsixNsPSc",
     "artist": "Ministry",
-    "title": "N.W.O."
+    "title": "N.W.O.",
+    "dur": 330
    },
    {
     "id": "1HasXw1gyqw",
     "artist": "Sepultura",
-    "title": "Roots Bloody Roots"
+    "title": "Roots Bloody Roots",
+    "dur": 248
    },
    {
     "id": "9r7X3f2gFz4",
     "artist": "Talking Heads",
-    "title": "Girlfriend Is Better"
+    "title": "Girlfriend Is Better",
+    "dur": 312
    },
    {
     "id": "2Chgc6vwmuo",
     "artist": "Ministry",
-    "title": "Stigmata"
+    "title": "Stigmata",
+    "dur": 543
    },
    {
     "id": "4D2qcbu26gs",
     "artist": "The Stone Roses",
-    "title": "I Wanna Be Adored"
+    "title": "I Wanna Be Adored",
+    "dur": 274
    },
    {
     "id": "iWIADZKU9dw",
     "artist": "Flyleaf",
-    "title": "I'm So Sick"
+    "title": "I'm So Sick",
+    "dur": 175
    },
    {
     "id": "WZWFcjNCHAw",
     "artist": "Helena Baz",
-    "title": "The Floor"
+    "title": "The Floor",
+    "dur": 240
    },
    {
     "id": "gU7tX5YJghc",
     "artist": "My Bloody Valentine",
     "title": "Soon",
     "year": 1990,
-    "director": "Angus Cameron"
+    "director": "Angus Cameron",
+    "dur": 208
    },
    {
     "id": "SDTSUwIZdMk",
     "artist": "Sonic Youth",
     "title": "Kool Thing",
-    "year": 1990
+    "year": 1990,
+    "dur": 248
    },
    {
     "id": "lbq4G1TjKYg",
     "artist": "PJ Harvey",
     "title": "Down by the Water",
-    "year": 1995
+    "year": 1995,
+    "dur": 190
    },
    {
     "id": "tPgf_btTFlc",
     "artist": "Pixies",
     "title": "Here Comes Your Man",
-    "year": 1989
+    "year": 1989,
+    "dur": 199
    },
    {
     "id": "O3dWBLoU--E",
     "artist": "Hole",
     "title": "Celebrity Skin",
-    "year": 1998
+    "year": 1998,
+    "dur": 164
    },
    {
     "id": "4aeETEoNfOg",
     "artist": "The Smashing Pumpkins",
     "title": "'1979",
     "year": 1996,
-    "director": "Jonathan Dayton & Valerie Faris"
+    "director": "Jonathan Dayton & Valerie Faris",
+    "dur": 261
    },
    {
     "id": "6KnYw4EwYGc",
     "artist": "Cocteau Twins",
     "title": "Heaven or Las Vegas",
-    "year": 1990
+    "year": 1990,
+    "dur": 231
    },
    {
     "id": "oIFLtNYI3Ls",
     "artist": "Radiohead",
     "title": "Just",
     "year": 1995,
-    "director": "Jamie Thraves"
+    "director": "Jamie Thraves",
+    "dur": 245
    },
    {
     "id": "fxvkI9MTQw4",
     "artist": "The Breeders",
     "title": "Cannonball",
-    "year": 1993
+    "year": 1993,
+    "dur": 224
    },
    {
     "id": "MQSnDo5jPMM",
@@ -1634,7 +1783,8 @@ window.CHANNELS = [
     "id": "z71df68qLp0",
     "artist": "Wolf Alice",
     "title": "Moaning Lisa Smile",
-    "year": 2015
+    "year": 2015,
+    "dur": 169
    },
    {
     "id": "xTgKRCXybSM",
@@ -1734,54 +1884,62 @@ window.CHANNELS = [
     "artist": "Sonic Youth",
     "title": "Mildred Pierce",
     "year": 1990,
-    "director": "Dave Markey"
+    "director": "Dave Markey",
+    "dur": 128
    },
    {
     "id": "N3gN9Up6hmc",
     "artist": "Sonic Youth",
     "title": "100%",
     "year": 1992,
-    "director": "Spike Jonze & Tamra Davis"
+    "director": "Spike Jonze & Tamra Davis",
+    "dur": 154
    },
    {
     "id": "WS5-uNL9h_Q",
     "artist": "Sonic Youth",
     "title": "Drunken Butterfly",
-    "year": 1992
+    "year": 1992,
+    "dur": 182
    },
    {
     "id": "Y21VecIIdBI",
     "artist": "Sonic Youth",
     "title": "Superstar",
     "year": 1994,
-    "director": "Dave Markey"
+    "director": "Dave Markey",
+    "dur": 248
    },
    {
     "id": "2CXD8PK6Djc",
     "artist": "Sonic Youth",
     "title": "Sunday",
     "year": 1998,
-    "director": "Harmony Korine"
+    "director": "Harmony Korine",
+    "dur": 240
    },
    {
     "id": "rP3ovD8ZSS4",
     "artist": "Sonic Youth",
     "title": "Incinerate",
-    "year": 2006
+    "year": 2006,
+    "dur": 293
    },
    {
     "id": "y2Gf0MmRz9g",
     "artist": "Sonic Youth",
     "title": "Death Valley '69 (with Lydia Lunch)",
     "year": 1985,
-    "director": "Richard Kern & Judith Barry"
+    "director": "Richard Kern & Judith Barry",
+    "dur": 321
    },
    {
     "id": "Y8MFqJ22kSs",
     "artist": "Sonic Youth",
     "title": "Disappearer",
     "year": 1990,
-    "director": "Tony Oursler"
+    "director": "Tony Oursler",
+    "dur": 250
    },
    {
     "id": "reSOp1domrU",
@@ -1796,34 +1954,39 @@ window.CHANNELS = [
     "artist": "Sonic Youth",
     "title": "Youth Against Fascism",
     "year": 1992,
-    "director": "Nick Egan"
+    "director": "Nick Egan",
+    "dur": 219
    },
    {
     "id": "RIIEbrMXs20",
     "artist": "Sonic Youth",
     "title": "Sugar Kane",
     "year": 1992,
-    "director": "Nick Egan"
+    "director": "Nick Egan",
+    "dur": 301
    },
    {
     "id": "8JGBNkLM9_8",
     "artist": "Sonic Youth",
     "title": "Bull in the Heather",
     "year": 1994,
-    "director": "Tamra Davis"
+    "director": "Tamra Davis",
+    "dur": 182
    },
    {
     "id": "fJWJcSTPNpM",
     "artist": "Sonic Youth",
     "title": "Little Trouble Girl",
     "year": 1995,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 265
    },
    {
     "id": "dPgkeQkjD8w",
     "artist": "Ike Yard",
     "title": "Night After Night",
     "year": 1982,
+    "dur": 210,
     "type": "Visualizer"
    },
    {
@@ -1831,6 +1994,7 @@ window.CHANNELS = [
     "artist": "Ike Yard",
     "title": "M. Kurtz",
     "year": 1982,
+    "dur": 338,
     "type": "Visualizer"
    },
    {
@@ -1838,6 +2002,7 @@ window.CHANNELS = [
     "artist": "Ike Yard",
     "title": "NCR",
     "year": 1982,
+    "dur": 313,
     "type": "Visualizer"
    },
    {
@@ -1845,6 +2010,7 @@ window.CHANNELS = [
     "artist": "Ike Yard",
     "title": "Loss",
     "year": 1982,
+    "dur": 454,
     "type": "Visualizer"
    },
    {
@@ -1852,6 +2018,7 @@ window.CHANNELS = [
     "artist": "Ike Yard",
     "title": "Kino",
     "year": 1982,
+    "dur": 428,
     "type": "Visualizer"
    },
    {
@@ -1866,7 +2033,8 @@ window.CHANNELS = [
     "artist": "Nine Inch Nails",
     "title": "The Perfect Drug",
     "year": 1997,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 251
    }
   ]
  },
@@ -1888,37 +2056,44 @@ window.CHANNELS = [
    {
     "id": "GTtzB17SKwQ",
     "artist": "Skinny Puppy",
-    "title": "Assimilate"
+    "title": "Assimilate",
+    "dur": 472
    },
    {
     "id": "VEAuMiKqP-4",
     "artist": "Depeche Mode",
-    "title": "Behind The Wheel"
+    "title": "Behind The Wheel",
+    "dur": 251
    },
    {
     "id": "ao-Sahfy7Hg",
     "artist": "Nine Inch Nails",
-    "title": "Head Like A Hole"
+    "title": "Head Like A Hole",
+    "dur": 272
    },
    {
     "id": "5QML71sBu1E",
     "artist": "Placebo",
-    "title": "Taste In Men"
+    "title": "Taste In Men",
+    "dur": 239
    },
    {
     "id": "cGvZyrhObrg",
     "artist": "Depeche Mode",
-    "title": "In Your Room"
+    "title": "In Your Room",
+    "dur": 290
    },
    {
     "id": "amR6-neQBPE",
     "artist": "Siouxsie and the Banshees",
-    "title": "Happy House"
+    "title": "Happy House",
+    "dur": 231
    },
    {
     "id": "XqQfB1TOE3E",
     "artist": "Nitzer Ebb",
-    "title": "I Give To You"
+    "title": "I Give To You",
+    "dur": 265
    },
    {
     "id": "Qxqq5vahHKk",
@@ -1987,7 +2162,8 @@ window.CHANNELS = [
     "id": "LWz0JC7afNQ",
     "artist": "Echo & the Bunnymen",
     "title": "The Killing Moon",
-    "year": 1984
+    "year": 1984,
+    "dur": 294
    },
    {
     "id": "tkOr12AQpnU",
@@ -2001,25 +2177,29 @@ window.CHANNELS = [
     "artist": "DAF",
     "title": "Als wär’s das letzte Mal (live, Berlin 2018)",
     "year": 2018,
+    "dur": 237,
     "type": "Live performance"
    },
    {
     "id": "dTISF4ZwjMg",
     "artist": "Ministry",
     "title": "Every Day Is Halloween",
-    "year": 1984
+    "year": 1984,
+    "dur": 319
    },
    {
     "id": "9pKFp5cQwjM",
     "artist": "She Past Away",
     "title": "Ritüel (The Soft Moon Remix)",
-    "year": 2019
+    "year": 2019,
+    "dur": 260
    },
    {
     "id": "xPnWOem7jok",
     "artist": "Covenant",
     "title": "Dead Stars",
-    "year": 2000
+    "year": 2000,
+    "dur": 294
    },
    {
     "id": "SQhjT0B9ZBU",
@@ -2033,13 +2213,15 @@ window.CHANNELS = [
     "artist": "Xmal Deutschland",
     "title": "Incubus Succubus",
     "year": 1983,
+    "dur": 321,
     "type": "Visualizer"
    },
    {
     "id": "ImyPz4tqPFU",
     "artist": "Kælan Mikla",
     "title": "Kalt",
-    "year": 2015
+    "year": 2015,
+    "dur": 241
    },
    {
     "id": "4WzNvsREvX4",
@@ -2061,6 +2243,7 @@ window.CHANNELS = [
     "artist": "Liaisons Dangereuses",
     "title": "Los Niños Del Parque",
     "year": 1981,
+    "dur": 303,
     "type": "Visualizer"
    },
    {
@@ -2068,6 +2251,7 @@ window.CHANNELS = [
     "artist": "The Cure",
     "title": "One Hundred Years (live, Live 8 Paris 2005)",
     "year": 2005,
+    "dur": 415,
     "type": "Live performance"
    },
    {
@@ -2075,20 +2259,23 @@ window.CHANNELS = [
     "artist": "The Cure",
     "title": "Pictures Of You",
     "year": 1990,
-    "director": "Tim Pope"
+    "director": "Tim Pope",
+    "dur": 504
    },
    {
     "id": "7ZsQdLlvuk4",
     "artist": "The Cure",
     "title": "Fascination Street",
     "year": 1989,
-    "director": "Tim Pope"
+    "director": "Tim Pope",
+    "dur": 270
    },
    {
     "id": "cWOvVuZ6HuQ",
     "artist": "SPK",
     "title": "Metal Dance (original 7\")",
     "year": 1983,
+    "dur": 289,
     "type": "Visualizer"
    },
    {
@@ -2096,6 +2283,7 @@ window.CHANNELS = [
     "artist": "SPK",
     "title": "Flesh and Steel",
     "year": 1984,
+    "dur": 322,
     "type": "Visualizer"
    },
    {
@@ -2103,116 +2291,133 @@ window.CHANNELS = [
     "artist": "Nine Inch Nails",
     "title": "Down in It",
     "year": 1989,
-    "director": "Eric Zimmerman"
+    "director": "Eric Zimmerman",
+    "dur": 235
    },
    {
     "id": "kuoFiIFkdAA",
     "artist": "Nine Inch Nails",
     "title": "Wish",
     "year": 1992,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 225
    },
    {
     "id": "GHPkJkBS1vE",
     "artist": "Nine Inch Nails",
     "title": "March of the Pigs",
     "year": 1994,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 184
    },
    {
     "id": "PTFwQP86BRs",
     "artist": "Nine Inch Nails",
     "title": "Closer (Director's Cut)",
     "year": 1994,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 282
    },
    {
     "id": "P6eYUoA9Di8",
     "artist": "Nine Inch Nails",
     "title": "Hurt",
     "year": 1995,
-    "director": "Simon Maxwell"
+    "director": "Simon Maxwell",
+    "dur": 316
    },
    {
     "id": "P9BfvPjsXXw",
     "artist": "Nine Inch Nails",
     "title": "We're in This Together",
     "year": 1999,
-    "director": "Mark Pellington"
+    "director": "Mark Pellington",
+    "dur": 378
    },
    {
     "id": "G4lTMOmH8Dw",
     "artist": "Nine Inch Nails",
     "title": "Into the Void",
     "year": 2000,
-    "director": "Walter Stern"
+    "director": "Walter Stern",
+    "dur": 252
    },
    {
     "id": "omWQzYycyJk",
     "artist": "Nine Inch Nails",
     "title": "Starsuckers, Inc.",
     "year": 2000,
-    "director": "Robert Hales"
+    "director": "Robert Hales",
+    "dur": 253
    },
    {
     "id": "GBFwXoyjU2E",
     "artist": "Nine Inch Nails",
     "title": "Deep",
     "year": 2001,
-    "director": "Enda McCallion"
+    "director": "Enda McCallion",
+    "dur": 240
    },
    {
     "id": "xwhBRJStz7w",
     "artist": "Nine Inch Nails",
     "title": "The Hand That Feeds",
     "year": 2005,
-    "director": "Rob Sheridan"
+    "director": "Rob Sheridan",
+    "dur": 222
    },
    {
     "id": "wwvLlEtxX3o",
     "artist": "Nine Inch Nails",
     "title": "Only",
     "year": 2005,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 267
    },
    {
     "id": "qSsRt_1l740",
     "artist": "Nine Inch Nails",
     "title": "Survivalism",
     "year": 2007,
-    "director": "Rob Sheridan, Alex Lieu & Trent Reznor"
+    "director": "Rob Sheridan, Alex Lieu & Trent Reznor",
+    "dur": 227
    },
    {
     "id": "1RN6pT3zL44",
     "artist": "Nine Inch Nails",
     "title": "Came Back Haunted",
     "year": 2013,
-    "director": "David Lynch"
+    "director": "David Lynch",
+    "dur": 256
    },
    {
     "id": "SnMyroAH0rg",
     "artist": "Nine Inch Nails",
     "title": "As Alive As You Need Me to Be",
-    "year": 2025
+    "year": 2025,
+    "dur": 228
    },
    {
     "id": "ZeSN4PntOos",
     "artist": "Boy Harsher",
     "title": "Motion",
     "year": 2017,
-    "director": "MJ Bernier"
+    "director": "MJ Bernier",
+    "dur": 237
    },
    {
     "id": "YdZwVbPMtvQ",
     "artist": "Boy Harsher",
     "title": "Send Me a Vision",
-    "year": 2019
+    "year": 2019,
+    "dur": 306
    },
    {
     "id": "6Tu7ZjmdSYc",
     "artist": "Boy Harsher",
     "title": "Pain",
     "year": 2016,
+    "dur": 440,
     "type": "Visualizer"
    },
    {
@@ -2220,97 +2425,112 @@ window.CHANNELS = [
     "artist": "Boy Harsher",
     "title": "Tower",
     "year": 2021,
+    "dur": 209,
     "type": "Visualizer"
    },
    {
     "id": "3vfzZg7hl7Y",
     "artist": "Boy Harsher",
     "title": "Machina (feat. Mariana Saldaña)",
-    "year": 2022
+    "year": 2022,
+    "dur": 272
    },
    {
     "id": "oYz-8ElDHBQ",
     "artist": "Boy Harsher",
     "title": "Jeans",
     "year": 2026,
-    "director": "Boy Harsher"
+    "director": "Boy Harsher",
+    "dur": 216
    },
    {
     "id": "CxDwfZ_ftvg",
     "artist": "Boy Harsher",
     "title": "Hard Beat",
-    "year": 2026
+    "year": 2026,
+    "dur": 235
    },
    {
     "id": "3aXGJZmOxBM",
     "artist": "Front 242",
     "title": "Welcome to Paradise",
     "year": 1988,
+    "dur": 304,
     "type": "Visualizer"
    },
    {
     "id": "hnaZ83UD6Z0",
     "artist": "Boy Harsher",
     "title": "Autonomy (feat. Lucy & Cooper B. Handy)",
-    "year": 2022
+    "year": 2022,
+    "dur": 290
    },
    {
     "id": "n4oFcaVY8iQ",
     "artist": "Front 242",
     "title": "Tragedy >For You<",
     "year": 1990,
-    "director": "Anton Corbijn"
+    "director": "Anton Corbijn",
+    "dur": 274
    },
    {
     "id": "SiubPx6tjSk",
     "artist": "Front 242",
     "title": "Rhythm of Time",
     "year": 1991,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 226
    },
    {
     "id": "rhJZrRV5YKo",
     "artist": "Bauhaus",
     "title": "Ziggy Stardust",
-    "year": 1982
+    "year": 1982,
+    "dur": 193
    },
    {
     "id": "OMOKpcY12jI",
     "artist": "Bauhaus",
     "title": "Bela Lugosi's Dead (Riverside)",
     "year": 1982,
+    "dur": 371,
     "type": "Live performance"
    },
    {
     "id": "sCluiViSnNA",
     "artist": "Bauhaus",
     "title": "Telegram Sam",
-    "year": 1980
+    "year": 1980,
+    "dur": 133
    },
    {
     "id": "AXlFjRcV0FY",
     "artist": "Bauhaus",
     "title": "Ziggy Stardust (Top of the Pops)",
     "year": 1982,
+    "dur": 191,
     "type": "Live performance"
    },
    {
     "id": "duR7mRzx-M8",
     "artist": "Bauhaus",
     "title": "Lagartija Nick",
-    "year": 1982
+    "year": 1982,
+    "dur": 202
    },
    {
     "id": "YRNu8S-YoMM",
     "artist": "Bauhaus",
     "title": "Dark Entries",
-    "year": 1980
+    "year": 1980,
+    "dur": 198
    },
    {
     "id": "dRG40b2UI38",
     "artist": "Bauhaus",
     "title": "Bite My Hip",
     "year": 2018,
+    "dur": 172,
     "type": "Visualizer"
    },
    {
@@ -2318,6 +2538,7 @@ window.CHANNELS = [
     "artist": "Bauhaus",
     "title": "The Passion of Lovers",
     "year": 1981,
+    "dur": 231,
     "type": "Visualizer"
    },
    {
@@ -2325,6 +2546,7 @@ window.CHANNELS = [
     "artist": "Bauhaus",
     "title": "Kick in the Eye",
     "year": 1981,
+    "dur": 218,
     "type": "Visualizer"
    },
    {
@@ -2332,25 +2554,29 @@ window.CHANNELS = [
     "artist": "Bauhaus",
     "title": "Spirit",
     "year": 1982,
+    "dur": 226,
     "type": "Visualizer"
    },
    {
     "id": "k8CJGFMa4pY",
     "artist": "Front 242",
     "title": "Religion",
-    "year": 1993
+    "year": 1993,
+    "dur": 214
    },
    {
     "id": "io46cpsWDew",
     "artist": "Front 242",
     "title": "Animal",
-    "year": 1993
+    "year": 1993,
+    "dur": 229
    },
    {
     "id": "XP7TxTAmKXU",
     "artist": "The Chameleons",
     "title": "Up the Down Escalator (Generation 80, Belgian TV)",
     "year": 1983,
+    "dur": 258,
     "type": "Live performance"
    },
    {
@@ -2358,6 +2584,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Swamp Thing",
     "year": 1986,
+    "dur": 357,
     "type": "Visualizer"
    },
    {
@@ -2365,6 +2592,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Tears",
     "year": 1986,
+    "dur": 308,
     "type": "Visualizer"
    },
    {
@@ -2372,6 +2600,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Soul in Isolation",
     "year": 1986,
+    "dur": 448,
     "type": "Visualizer"
    },
    {
@@ -2379,6 +2608,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Second Skin",
     "year": 1983,
+    "dur": 411,
     "type": "Visualizer"
    },
    {
@@ -2386,6 +2616,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Don't Fall",
     "year": 1983,
+    "dur": 247,
     "type": "Visualizer"
    },
    {
@@ -2393,6 +2624,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Up the Down Escalator",
     "year": 1983,
+    "dur": 238,
     "type": "Visualizer"
    },
    {
@@ -2400,6 +2632,7 @@ window.CHANNELS = [
     "artist": "The Chameleons",
     "title": "Singing Rule Britannia",
     "year": 1985,
+    "dur": 258,
     "type": "Visualizer"
    }
   ]
@@ -2423,7 +2656,8 @@ window.CHANNELS = [
     "artist": "Laibach",
     "title": "Država",
     "year": 1986,
-    "director": "Daniel Landin"
+    "director": "Daniel Landin",
+    "dur": 295
    },
    {
     "id": "nIvMmTsZVLo",
@@ -2439,35 +2673,41 @@ window.CHANNELS = [
     "title": "Something I Can Never Have",
     "year": 2002,
     "director": "Rob Sheridan",
+    "dur": 394,
     "type": "Live performance"
    },
    {
     "id": "46u_Ggsub1A",
     "artist": "Chelsea Wolfe",
     "title": "Carrion Flowers",
-    "year": 2015
+    "year": 2015,
+    "dur": 293
    },
    {
     "id": "jNOMv1B9di4",
     "artist": "Haus Arafna",
     "title": "Colony Collapse",
-    "year": 2010
+    "year": 2010,
+    "dur": 224
    },
    {
     "id": "-qxa91EwFco",
     "artist": "Death Grips",
-    "title": "Beware"
+    "title": "Beware",
+    "dur": 353
    },
    {
     "id": "HRcgQ_e3w4g",
     "artist": "Throbbing Gristle",
-    "title": "Discipline (live)"
+    "title": "Discipline (live)",
+    "dur": 535
    },
    {
     "id": "Xs6m9HeWXck",
     "artist": "Swans",
     "title": "Oxygen (live at Pitchfork 2013)",
     "year": 2013,
+    "dur": 580,
     "type": "Live performance"
    },
    {
@@ -2475,25 +2715,29 @@ window.CHANNELS = [
     "artist": "Lingua Ignota",
     "title": "Do You Doubt Me Traitor (live)",
     "year": 2019,
+    "dur": 556,
     "type": "Live performance"
    },
    {
     "id": "MaxmYOjNXzQ",
     "artist": "Pharmakon",
     "title": "Somatic",
-    "year": 2017
+    "year": 2017,
+    "dur": 166
    },
    {
     "id": "eZ2lBvcUMYs",
     "artist": "Godflesh",
     "title": "Christbait Rising",
-    "year": 1989
+    "year": 1989,
+    "dur": 326
    },
    {
     "id": "Ri8gHEURCmA",
     "artist": "Deafheaven",
     "title": "Dream House (live, Paris 2013)",
     "year": 2013,
+    "dur": 612,
     "type": "Live performance"
    },
    {
@@ -2501,26 +2745,30 @@ window.CHANNELS = [
     "artist": "Einstürzende Neubauten",
     "title": "Halber Mensch",
     "year": 1985,
-    "director": "Sogo Ishii"
+    "director": "Sogo Ishii",
+    "dur": 3376
    },
    {
     "id": "zFwPBhKwZLc",
     "artist": "Portishead",
     "title": "Machine Gun",
-    "year": 2008
+    "year": 2008,
+    "dur": 273
    },
    {
     "id": "ED1qih0yXpE",
     "artist": "Author & Punisher",
     "title": "Thrush",
     "year": 2025,
-    "director": "Lucile Lejoly"
+    "director": "Lucile Lejoly",
+    "dur": 349
    },
    {
     "id": "npOmrRkrpIc",
     "artist": "Puce Mary",
     "title": "Live at Ende Tymes X",
     "year": 2019,
+    "dur": 1091,
     "type": "Live set"
    },
    {
@@ -2528,6 +2776,7 @@ window.CHANNELS = [
     "artist": "Sunn O)))",
     "title": "Troubled Air",
     "year": 2019,
+    "dur": 706,
     "type": "Visualizer"
    },
    {
@@ -2535,6 +2784,7 @@ window.CHANNELS = [
     "artist": "Merzbow",
     "title": "Boiler Room Tokyo",
     "year": 2014,
+    "dur": 1305,
     "type": "Live set"
    },
    {
@@ -2542,31 +2792,36 @@ window.CHANNELS = [
     "artist": "Coil",
     "title": "Tainted Love",
     "year": 1985,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 394
    },
    {
     "id": "sXZDdQMKaDo",
     "artist": "Emperor",
     "title": "I Am the Black Wizards (live)",
+    "dur": 329,
     "type": "Live performance"
    },
    {
     "id": "HCysz_0Hicg",
     "artist": "Behemoth",
     "title": "Ov Fire and the Void",
-    "year": 2009
+    "year": 2009,
+    "dur": 309
    },
    {
     "id": "m-sf8tGXWss",
     "artist": "Wolves in the Throne Room",
     "title": "Primal Chasm (Gift of Fire)",
-    "year": 2021
+    "year": 2021,
+    "dur": 264
    },
    {
     "id": "nPNlvTBkgjI",
     "artist": "Lustmord & Karin Park",
     "title": "Live at Wrocław Industrial Festival",
     "year": 2024,
+    "dur": 600,
     "type": "Live set"
    },
    {
@@ -2574,26 +2829,30 @@ window.CHANNELS = [
     "artist": "Prurient",
     "title": "Live at Saint Vitus",
     "year": 2015,
+    "dur": 2707,
     "type": "Live set"
    },
    {
     "id": "iqQsI3ZKGrU",
     "artist": "Uniform",
     "title": "The Shadow of God’s Hand",
-    "year": 2020
+    "year": 2020,
+    "dur": 234
    },
    {
     "id": "M7JjLix4FYI",
     "artist": "Earth",
     "title": "Full Performance (Live on KEXP)",
     "year": 2023,
+    "dur": 1952,
     "type": "Live set"
    },
    {
     "id": "CKChJ0lIkkU",
     "artist": "The Body",
     "title": "The Myth Arc",
-    "year": 2016
+    "year": 2016,
+    "dur": 286
    },
    {
     "id": "6YmFe0eBSJA",
@@ -2608,6 +2867,7 @@ window.CHANNELS = [
     "artist": "Throbbing Gristle",
     "title": "Dream Machine",
     "year": 1979,
+    "dur": 465,
     "type": "Visualizer"
    },
    {
@@ -2615,6 +2875,7 @@ window.CHANNELS = [
     "artist": "SPK",
     "title": "Slogun",
     "year": 1979,
+    "dur": 375,
     "type": "Visualizer"
    },
    {
@@ -2622,88 +2883,102 @@ window.CHANNELS = [
     "artist": "SPK",
     "title": "Mekano (full 7\", 1979)",
     "year": 1979,
+    "dur": 775,
     "type": "Visualizer"
    },
    {
     "id": "8oW-d71G78M",
     "artist": "Godflesh",
     "title": "Avalanche Master Song",
-    "year": 1990
+    "year": 1990,
+    "dur": 329
    },
    {
     "id": "ra9bprHxcqE",
     "artist": "Godflesh",
     "title": "Slavestate",
-    "year": 1991
+    "year": 1991,
+    "dur": 247
    },
    {
     "id": "xT0puCcvHZU",
     "artist": "Godflesh",
     "title": "Crush My Soul",
-    "year": 1995
+    "year": 1995,
+    "dur": 268
    },
    {
     "id": "jjlBOPLWZyw",
     "artist": "Author & Punisher",
     "title": "Terrorbird",
-    "year": 2012
+    "year": 2012,
+    "dur": 276
    },
    {
     "id": "wwnbz0IQGvc",
     "artist": "Author & Punisher",
     "title": "Shame",
-    "year": 2015
+    "year": 2015,
+    "dur": 331
    },
    {
     "id": "X5a7df6O5PE",
     "artist": "Coil",
     "title": "Windowpane",
     "year": 1990,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 345
    },
    {
     "id": "49MYJkEazIg",
     "artist": "Chelsea Wolfe",
     "title": "Feral Love",
-    "year": 2013
+    "year": 2013,
+    "dur": 228
    },
    {
     "id": "2sb5TszDqYE",
     "artist": "Chelsea Wolfe",
     "title": "16 Psyche",
-    "year": 2017
+    "year": 2017,
+    "dur": 259
    },
    {
     "id": "sWehEZQzvPA",
     "artist": "Chelsea Wolfe",
     "title": "Spun",
-    "year": 2017
+    "year": 2017,
+    "dur": 328
    },
    {
     "id": "L0o2GraeMlo",
     "artist": "Chelsea Wolfe",
     "title": "Whispers in the Echo Chamber",
     "year": 2023,
-    "director": "George Gallardo Kattah"
+    "director": "George Gallardo Kattah",
+    "dur": 257
    },
    {
     "id": "JTm1aClf-fg",
     "artist": "Chelsea Wolfe",
     "title": "Tunnel Lights",
     "year": 2023,
-    "director": "George Gallardo Kattah"
+    "director": "George Gallardo Kattah",
+    "dur": 269
    },
    {
     "id": "a4KJRuADHQE",
     "artist": "Chelsea Wolfe",
     "title": "Everything Turns Blue",
-    "year": 2024
+    "year": 2024,
+    "dur": 272
    },
    {
     "id": "Sa37foVGI84",
     "artist": "Chelsea Wolfe",
     "title": "Place in the Sun (Unbound)",
-    "year": 2024
+    "year": 2024,
+    "dur": 273
    },
    {
     "id": "jOeJ9CTEZ-A",
@@ -2711,6 +2986,7 @@ window.CHANNELS = [
     "title": "Perverts",
     "year": 2025,
     "director": "Hayden Anhedonia",
+    "dur": 726,
     "type": "Visualizer"
    },
    {
@@ -2718,7 +2994,8 @@ window.CHANNELS = [
     "artist": "Ethel Cain",
     "title": "Vacillator",
     "year": 2025,
-    "director": "Hayden Anhedonia & Silken Weinberg"
+    "director": "Hayden Anhedonia & Silken Weinberg",
+    "dur": 465
    },
    {
     "id": "qvIURYg4qY4",
@@ -2726,45 +3003,52 @@ window.CHANNELS = [
     "title": "Thatorchia",
     "year": 2025,
     "director": "Hayden Anhedonia",
+    "dur": 465,
     "type": "Visualizer"
    },
    {
     "id": "fjWvi4jWSfM",
     "artist": "SPK",
     "title": "Junk Funk",
-    "year": 1984
+    "year": 1984,
+    "dur": 360
    },
    {
     "id": "WuoVbIOiT74",
     "artist": "SPK",
     "title": "Breathless",
-    "year": 1987
+    "year": 1987,
+    "dur": 173
    },
    {
     "id": "p9NhTaa7lGA",
     "artist": "Godflesh",
     "title": "Mothra",
-    "year": 1992
+    "year": 1992,
+    "dur": 287
    },
    {
     "id": "dO3schSBOw0",
     "artist": "Author & Punisher",
     "title": "Void, Null, Alive",
-    "year": 2015
+    "year": 2015,
+    "dur": 300
    },
    {
     "id": "pBGj6QKUi3k",
     "artist": "Coil",
     "title": "Love's Secret Domain (2006 edit)",
     "year": 1991,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 251
    },
    {
     "id": "qENlUoCwNH8",
     "artist": "Coil",
     "title": "The Snow (Answers Come in Dreams II)",
     "year": 1991,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 247
    },
    {
     "id": "SnkDpUbsqLE",
@@ -2772,6 +3056,7 @@ window.CHANNELS = [
     "title": "Onanist",
     "year": 2025,
     "director": "Hayden Anhedonia",
+    "dur": 384,
     "type": "Visualizer"
    },
    {
@@ -2780,6 +3065,7 @@ window.CHANNELS = [
     "title": "Etienne",
     "year": 2025,
     "director": "Hayden Anhedonia",
+    "dur": 523,
     "type": "Visualizer"
    },
    {
@@ -2787,104 +3073,119 @@ window.CHANNELS = [
     "artist": "Nine Inch Nails",
     "title": "Down in It",
     "year": 1989,
-    "director": "Eric Zimmerman"
+    "director": "Eric Zimmerman",
+    "dur": 235
    },
    {
     "id": "ao-Sahfy7Hg",
     "artist": "Nine Inch Nails",
     "title": "Head Like a Hole",
     "year": 1990,
-    "director": "Eric Zimmerman"
+    "director": "Eric Zimmerman",
+    "dur": 272
    },
    {
     "id": "kuoFiIFkdAA",
     "artist": "Nine Inch Nails",
     "title": "Wish",
     "year": 1992,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 225
    },
    {
     "id": "GHPkJkBS1vE",
     "artist": "Nine Inch Nails",
     "title": "March of the Pigs",
     "year": 1994,
-    "director": "Peter Christopherson"
+    "director": "Peter Christopherson",
+    "dur": 184
    },
    {
     "id": "PTFwQP86BRs",
     "artist": "Nine Inch Nails",
     "title": "Closer (Director's Cut)",
     "year": 1994,
-    "director": "Mark Romanek"
+    "director": "Mark Romanek",
+    "dur": 282
    },
    {
     "id": "P6eYUoA9Di8",
     "artist": "Nine Inch Nails",
     "title": "Hurt",
     "year": 1995,
-    "director": "Simon Maxwell"
+    "director": "Simon Maxwell",
+    "dur": 316
    },
    {
     "id": "P9BfvPjsXXw",
     "artist": "Nine Inch Nails",
     "title": "We're in This Together",
     "year": 1999,
-    "director": "Mark Pellington"
+    "director": "Mark Pellington",
+    "dur": 378
    },
    {
     "id": "G4lTMOmH8Dw",
     "artist": "Nine Inch Nails",
     "title": "Into the Void",
     "year": 2000,
-    "director": "Walter Stern"
+    "director": "Walter Stern",
+    "dur": 252
    },
    {
     "id": "omWQzYycyJk",
     "artist": "Nine Inch Nails",
     "title": "Starsuckers, Inc.",
     "year": 2000,
-    "director": "Robert Hales"
+    "director": "Robert Hales",
+    "dur": 253
    },
    {
     "id": "GBFwXoyjU2E",
     "artist": "Nine Inch Nails",
     "title": "Deep",
     "year": 2001,
-    "director": "Enda McCallion"
+    "director": "Enda McCallion",
+    "dur": 240
    },
    {
     "id": "xwhBRJStz7w",
     "artist": "Nine Inch Nails",
     "title": "The Hand That Feeds",
     "year": 2005,
-    "director": "Rob Sheridan"
+    "director": "Rob Sheridan",
+    "dur": 222
    },
    {
     "id": "wwvLlEtxX3o",
     "artist": "Nine Inch Nails",
     "title": "Only",
     "year": 2005,
-    "director": "David Fincher"
+    "director": "David Fincher",
+    "dur": 267
    },
    {
     "id": "qSsRt_1l740",
     "artist": "Nine Inch Nails",
     "title": "Survivalism",
     "year": 2007,
-    "director": "Rob Sheridan, Alex Lieu & Trent Reznor"
+    "director": "Rob Sheridan, Alex Lieu & Trent Reznor",
+    "dur": 227
    },
    {
     "id": "1RN6pT3zL44",
     "artist": "Nine Inch Nails",
     "title": "Came Back Haunted",
     "year": 2013,
-    "director": "David Lynch"
+    "director": "David Lynch",
+    "dur": 256
    },
    {
     "id": "SnMyroAH0rg",
     "artist": "Nine Inch Nails",
     "title": "As Alive As You Need Me to Be",
-    "year": 2025
+    "year": 2025,
+    "dur": 228
    }
   ]
  },
@@ -2915,6 +3216,7 @@ window.CHANNELS = [
     "artist": "Paula Temple",
     "title": "Hybrid live set, Dour 2016",
     "year": 2016,
+    "dur": 126,
     "type": "Live set"
    },
    {
@@ -2938,6 +3240,7 @@ window.CHANNELS = [
     "artist": "Ellen Allien",
     "title": "Boiler Room Berlin",
     "year": 2012,
+    "dur": 4247,
     "type": "Live set"
    },
    {
@@ -2945,6 +3248,7 @@ window.CHANNELS = [
     "artist": "Marcel Dettmann",
     "title": "Boiler Room Berlin",
     "year": 2012,
+    "dur": 3564,
     "type": "Live set"
    },
    {
@@ -2952,6 +3256,7 @@ window.CHANNELS = [
     "artist": "Robert Hood",
     "title": "Junction 2: Connections",
     "year": 2020,
+    "dur": 6364,
     "type": "Live set"
    },
    {
@@ -2967,6 +3272,7 @@ window.CHANNELS = [
     "artist": "DVS1",
     "title": "Boiler Room x Decibel Festival",
     "year": 2012,
+    "dur": 2984,
     "type": "Live set"
    },
    {
@@ -2974,6 +3280,7 @@ window.CHANNELS = [
     "artist": "Len Faki",
     "title": "Boiler Room Berlin",
     "year": 2014,
+    "dur": 5573,
     "type": "Live set"
    },
    {
@@ -2981,6 +3288,7 @@ window.CHANNELS = [
     "artist": "Rødhåd",
     "title": "Boiler Room Berlin 5th Birthday",
     "year": 2015,
+    "dur": 3535,
     "type": "Live set"
    },
    {
@@ -2988,6 +3296,7 @@ window.CHANNELS = [
     "artist": "VTSS",
     "title": "Boiler Room x Dekmantel",
     "year": 2022,
+    "dur": 3706,
     "type": "Live set"
    },
    {
@@ -2995,6 +3304,7 @@ window.CHANNELS = [
     "artist": "Kobosil",
     "title": "Boiler Room Berlin",
     "year": 2013,
+    "dur": 3576,
     "type": "Live set"
    },
    {
@@ -3002,6 +3312,7 @@ window.CHANNELS = [
     "artist": "Laurent Garnier",
     "title": "Boiler Room x Dekmantel",
     "year": 2013,
+    "dur": 3305,
     "type": "Live set"
    },
    {
@@ -3009,6 +3320,7 @@ window.CHANNELS = [
     "artist": "Héctor Oaks",
     "title": "Boiler Room x Instytut",
     "year": 2021,
+    "dur": 3582,
     "type": "Live set"
    },
    {
@@ -3016,6 +3328,7 @@ window.CHANNELS = [
     "artist": "Dax J",
     "title": "Boiler Room x Eristoff \"Into the Dark\"",
     "year": 2018,
+    "dur": 7279,
     "type": "Live set"
    },
    {
@@ -3030,6 +3343,7 @@ window.CHANNELS = [
     "artist": "The Brvtalist (Mercury 200)",
     "title": "HÖR Berlin, February 2020",
     "year": 2020,
+    "dur": 3582,
     "type": "Live set"
    },
    {
@@ -3037,6 +3351,7 @@ window.CHANNELS = [
     "artist": "Private Persons (Locked Club)",
     "title": "HÖR Berlin, October 2019",
     "year": 2019,
+    "dur": 3728,
     "type": "Live set"
    },
    {
@@ -3044,6 +3359,7 @@ window.CHANNELS = [
     "artist": "SPFDJ",
     "title": "HÖR Berlin: Herrensauna showcase, July 2020",
     "year": 2020,
+    "dur": 3506,
     "type": "Live set"
    },
    {
@@ -3051,6 +3367,7 @@ window.CHANNELS = [
     "artist": "Elen Payne",
     "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
     "year": 2024,
+    "dur": 3352,
     "type": "Live set"
    },
    {
@@ -3058,6 +3375,7 @@ window.CHANNELS = [
     "artist": "Rebekah",
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
     "year": 2024,
+    "dur": 3345,
     "type": "Live set"
    },
    {
@@ -3065,6 +3383,7 @@ window.CHANNELS = [
     "artist": "BLANKA",
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
+    "dur": 3337,
     "type": "Live set"
    },
    {
@@ -3072,6 +3391,7 @@ window.CHANNELS = [
     "artist": "KUKO",
     "title": "HÖR Berlin: Adrenaline showcase, October 2024",
     "year": 2024,
+    "dur": 3280,
     "type": "Live set"
    },
    {
@@ -3079,6 +3399,7 @@ window.CHANNELS = [
     "artist": "Laure Croft",
     "title": "HÖR Berlin, February 2024",
     "year": 2024,
+    "dur": 3308,
     "type": "Live set"
    },
    {
@@ -3086,6 +3407,7 @@ window.CHANNELS = [
     "artist": "Mindmistake",
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, April 2024",
     "year": 2024,
+    "dur": 3360,
     "type": "Live set"
    },
    {
@@ -3093,6 +3415,7 @@ window.CHANNELS = [
     "artist": "Héctor Oaks",
     "title": "HÖR Berlin, May 2025",
     "year": 2025,
+    "dur": 3353,
     "type": "Live set"
    },
    {
@@ -3100,6 +3423,7 @@ window.CHANNELS = [
     "artist": "Tigerhead",
     "title": "HÖR Berlin, 2025",
     "year": 2025,
+    "dur": 3339,
     "type": "Live set"
    },
    {
@@ -3107,6 +3431,7 @@ window.CHANNELS = [
     "artist": "Ancient Methods",
     "title": "HÖR Berlin, November 2024",
     "year": 2024,
+    "dur": 3250,
     "type": "Live set"
    },
    {
@@ -3114,6 +3439,7 @@ window.CHANNELS = [
     "artist": "Elen Payne",
     "title": "HÖR Berlin: Kindcrime showcase, December 2024",
     "year": 2024,
+    "dur": 3488,
     "type": "Live set"
    },
    {
@@ -3121,6 +3447,7 @@ window.CHANNELS = [
     "artist": "Kaufmann",
     "title": "HÖR Berlin: Carbon showcase, 2025",
     "year": 2025,
+    "dur": 3345,
     "type": "Live set"
    },
    {
@@ -3128,6 +3455,7 @@ window.CHANNELS = [
     "artist": "Jane",
     "title": "HÖR Berlin: Cruelmachine showcase, July 2024",
     "year": 2024,
+    "dur": 3354,
     "type": "Live set"
    },
    {
@@ -3135,6 +3463,7 @@ window.CHANNELS = [
     "artist": "Franky B",
     "title": "HÖR Berlin: Go Hard or Go Hardcore showcase, 2024",
     "year": 2024,
+    "dur": 3252,
     "type": "Live set"
    },
    {
@@ -3142,6 +3471,7 @@ window.CHANNELS = [
     "artist": "Angioma",
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
+    "dur": 3325,
     "type": "Live set"
    },
    {
@@ -3149,12 +3479,14 @@ window.CHANNELS = [
     "artist": "Volpe",
     "title": "HÖR Berlin: Room Trax showcase, 2024",
     "year": 2024,
+    "dur": 3235,
     "type": "Live set"
    },
    {
     "id": "WvyvwlowHWM",
     "artist": "Yousuke Yukimatsu",
     "title": "HÖR Berlin: Midnight Shift showcase",
+    "dur": 3258,
     "type": "Live set"
    }
   ]
@@ -3176,7 +3508,8 @@ window.CHANNELS = [
    {
     "id": "OFoxh3dhp_Y",
     "artist": "DJ Assault",
-    "title": "Sex On The Beach"
+    "title": "Sex On The Beach",
+    "dur": 219
    },
    {
     "id": "dU2ilEANNjA",
@@ -3189,25 +3522,29 @@ window.CHANNELS = [
     "artist": "Cybotron",
     "title": "Clear",
     "year": 1983,
+    "dur": 292,
     "type": "Visualizer"
    },
    {
     "id": "9J3lwZjHenA",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Planet Rock",
-    "year": 1982
+    "year": 1982,
+    "dur": 239
    },
    {
     "id": "6mGD2oIlzN4",
     "artist": "Egyptian Lover",
     "title": "Egypt, Egypt",
-    "year": 1984
+    "year": 1984,
+    "dur": 408
    },
    {
     "id": "OdJy_g1G7Ho",
     "artist": "Helena Hauff",
     "title": "Boiler Room x Dekmantel",
     "year": 2017,
+    "dur": 3462,
     "type": "Live set"
    },
    {
@@ -3215,6 +3552,7 @@ window.CHANNELS = [
     "artist": "DJ Stingray",
     "title": "Boiler Room x Dekmantel",
     "year": 2016,
+    "dur": 3424,
     "type": "Live set"
    },
    {
@@ -3228,7 +3566,8 @@ window.CHANNELS = [
     "artist": "Mr. Oizo",
     "title": "Flat Beat",
     "year": 1999,
-    "director": "Quentin Dupieux"
+    "director": "Quentin Dupieux",
+    "dur": 187
    },
    {
     "id": "0S43IwBF0uM",
@@ -3243,6 +3582,7 @@ window.CHANNELS = [
     "artist": "Dopplereffekt",
     "title": "Live at the British Library",
     "year": 2023,
+    "dur": 277,
     "type": "Live set"
    },
    {
@@ -3257,13 +3597,15 @@ window.CHANNELS = [
     "id": "Yxep-gS-Btg",
     "artist": "Yellow Magic Orchestra",
     "title": "Rydeen",
-    "year": 1980
+    "year": 1980,
+    "dur": 258
    },
    {
     "id": "3dS-9iHxpl4",
     "artist": "Model 500",
     "title": "Live, Boiler Room x Eristoff",
     "year": 2019,
+    "dur": 3388,
     "type": "Live set"
    },
    {
@@ -3271,6 +3613,7 @@ window.CHANNELS = [
     "artist": "Aux 88",
     "title": "Live @ Kontaktor",
     "year": 2019,
+    "dur": 3363,
     "type": "Live set"
    },
    {
@@ -3286,12 +3629,14 @@ window.CHANNELS = [
     "artist": "Legowelt",
     "title": "808 Live Set, Boiler Room Santiago",
     "year": 2018,
+    "dur": 3784,
     "type": "Live set"
    },
    {
     "id": "u3pNroSUBbA",
     "artist": "Galaxian",
     "title": "Boiler Room live set",
+    "dur": 3402,
     "type": "Live set"
    },
    {
@@ -3307,6 +3652,7 @@ window.CHANNELS = [
     "artist": "Underground Resistance presents Timeline",
     "title": "Boiler Room live",
     "year": 2015,
+    "dur": 3695,
     "type": "Live set"
    },
    {
@@ -3314,176 +3660,203 @@ window.CHANNELS = [
     "artist": "Zapp & Roger",
     "title": "More Bounce to the Ounce (live 1998)",
     "year": 1998,
+    "dur": 205,
     "type": "Live performance"
    },
    {
     "id": "tIAZTV_sYtk",
     "artist": "I-F",
-    "title": "Space Invaders Are Smoking Grass"
+    "title": "Space Invaders Are Smoking Grass",
+    "dur": 367
    },
    {
     "id": "zz3-ZUG4_18",
     "artist": "Daft Punk",
-    "title": "Rollin' & Scratchin' (live, Los Angeles 1997)"
+    "title": "Rollin' & Scratchin' (live, Los Angeles 1997)",
+    "dur": 518
    },
    {
     "id": "VubH7FuW6TQ",
     "artist": "Daft Punk",
-    "title": "Indo Silver Club"
+    "title": "Indo Silver Club",
+    "dur": 275
    },
    {
     "id": "mmi60Bd4jSs",
     "artist": "Daft Punk",
     "title": "Da Funk",
     "year": 1997,
-    "director": "Spike Jonze"
+    "director": "Spike Jonze",
+    "dur": 334
    },
    {
     "id": "K0HSD_i2DvA",
     "artist": "Daft Punk",
     "title": "Around the World",
     "year": 1997,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 242
    },
    {
     "id": "DBHipNYuAZk",
     "artist": "Daft Punk",
     "title": "Burnin'",
     "year": 1997,
-    "director": "Seb Janiak"
+    "director": "Seb Janiak",
+    "dur": 225
    },
    {
     "id": "uURB-vo9rZ4",
     "artist": "Daft Punk",
     "title": "Revolution 909",
     "year": 1998,
-    "director": "Roman Coppola"
+    "director": "Roman Coppola",
+    "dur": 234
    },
    {
     "id": "6TOXw9zQCAc",
     "artist": "Daft Punk",
     "title": "Fresh",
-    "year": 1998
+    "year": 1998,
+    "dur": 242
    },
    {
     "id": "FGBhQbmPwH8",
     "artist": "Daft Punk",
     "title": "One More Time",
     "year": 2000,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 321
    },
    {
     "id": "L93-7vRfxNs",
     "artist": "Daft Punk",
     "title": "Aerodynamic",
     "year": 2001,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 213
    },
    {
     "id": "FxzBvqY5PP0",
     "artist": "Daft Punk",
     "title": "Digital Love",
     "year": 2001,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 265
    },
    {
     "id": "gAjR4_CbPpQ",
     "artist": "Daft Punk",
     "title": "Harder, Better, Faster, Stronger",
     "year": 2001,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 223
    },
    {
     "id": "sOS9aOIXPEk",
     "artist": "Daft Punk",
     "title": "Something About Us",
     "year": 2003,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 228
    },
    {
     "id": "dKJfJMMsqX4",
     "artist": "Daft Punk",
     "title": "Face to Face",
     "year": 2003,
-    "director": "Leiji Matsumoto"
+    "director": "Leiji Matsumoto",
+    "dur": 238
    },
    {
     "id": "sFZjqVnWBhc",
     "artist": "Daft Punk",
     "title": "Robot Rock",
     "year": 2005,
-    "director": "Daft Punk"
+    "director": "Daft Punk",
+    "dur": 197
    },
    {
     "id": "D8K90hX4PrE",
     "artist": "Daft Punk",
     "title": "Technologic",
     "year": 2005,
-    "director": "Daft Punk"
+    "director": "Daft Punk",
+    "dur": 176
    },
    {
     "id": "StACmxSQKY8",
     "artist": "Daft Punk",
     "title": "Television Rules the Nation",
-    "year": 2005
+    "year": 2005,
+    "dur": 193
    },
    {
     "id": "QwRlt1XyOg0",
     "artist": "Daft Punk",
     "title": "The Prime Time of Your Life",
     "year": 2006,
-    "director": "Tony Gardner"
+    "director": "Tony Gardner",
+    "dur": 245
    },
    {
     "id": "a5uQMwRMHcs",
     "artist": "Daft Punk",
     "title": "Instant Crush (feat. Julian Casablancas)",
     "year": 2013,
-    "director": "Warren Fu"
+    "director": "Warren Fu",
+    "dur": 340
    },
    {
     "id": "NF-kLy44Hls",
     "artist": "Daft Punk",
     "title": "Lose Yourself to Dance (feat. Pharrell Williams & Nile Rodgers)",
-    "year": 2013
+    "year": 2013,
+    "dur": 250
    },
    {
     "id": "ZbbTmR6Xaag",
     "artist": "Daft Punk",
     "title": "Contact",
     "year": 2025,
-    "director": "Epic Games & Magnopus"
+    "director": "Epic Games & Magnopus",
+    "dur": 288
    },
    {
     "id": "GEnx9xS79Lc",
     "artist": "Kraftwerk",
     "title": "The Model",
-    "year": 1978
+    "year": 1978,
+    "dur": 219
    },
    {
     "id": "QVKs1gIIjyk",
     "artist": "Kraftwerk",
     "title": "Computer Love",
-    "year": 1981
+    "year": 1981,
+    "dur": 251
    },
    {
     "id": "6ozWOe9WEU8",
     "artist": "Kraftwerk",
     "title": "Pocket Calculator",
-    "year": 1981
+    "year": 1981,
+    "dur": 232
    },
    {
     "id": "rTe7U92ecX8",
     "artist": "Kraftwerk",
     "title": "Tour de France",
-    "year": 1983
+    "year": 1983,
+    "dur": 193
    },
    {
     "id": "JNl6-Lt6ETY",
     "artist": "Kraftwerk",
     "title": "Musique Non Stop",
     "year": 1986,
-    "director": "Rebecca Allen"
+    "director": "Rebecca Allen",
+    "dur": 253
    },
    {
     "id": "28f6znYxFfM",
@@ -3503,6 +3876,7 @@ window.CHANNELS = [
     "artist": "Yellow Magic Orchestra",
     "title": "Firecracker (live at NHK Hall, 1980)",
     "year": 1980,
+    "dur": 280,
     "type": "Live performance"
    },
    {
@@ -3516,13 +3890,15 @@ window.CHANNELS = [
     "id": "YkTyQ0kgmzs",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Renegades of Funk",
-    "year": 1983
+    "year": 1983,
+    "dur": 353
    },
    {
     "id": "cqXLFt3Yfcg",
     "artist": "Afrika Bambaataa & The Soulsonic Force",
     "title": "Unity Part 1 (with James Brown)",
     "year": 1984,
+    "dur": 205,
     "type": "Visualizer"
    },
    {
@@ -3536,6 +3912,7 @@ window.CHANNELS = [
     "artist": "Egyptian Lover",
     "title": "Girls",
     "year": 1984,
+    "dur": 425,
     "type": "Visualizer"
    },
    {
@@ -3543,6 +3920,7 @@ window.CHANNELS = [
     "artist": "Egyptian Lover",
     "title": "Computer Love (Sweet Dreams)",
     "year": 1984,
+    "dur": 194,
     "type": "Visualizer"
    },
    {
@@ -3550,6 +3928,7 @@ window.CHANNELS = [
     "artist": "Egyptian Lover",
     "title": "The Lover",
     "year": 1984,
+    "dur": 331,
     "type": "Visualizer"
    },
    {
@@ -3557,6 +3936,7 @@ window.CHANNELS = [
     "artist": "Egyptian Lover",
     "title": "Cyborg",
     "year": 1986,
+    "dur": 333,
     "type": "Visualizer"
    },
    {
@@ -3564,6 +3944,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Bubble Metropolis",
     "year": 1993,
+    "dur": 355,
     "type": "Visualizer"
    },
    {
@@ -3571,6 +3952,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Positron Island",
     "year": 1993,
+    "dur": 246,
     "type": "Visualizer"
    },
    {
@@ -3578,6 +3960,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Aquabahn",
     "year": 1995,
+    "dur": 129,
     "type": "Visualizer"
    },
    {
@@ -3585,6 +3968,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Andreaen Sand Dunes",
     "year": 1999,
+    "dur": 377,
     "type": "Visualizer"
    },
    {
@@ -3592,6 +3976,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Digital Tsunami",
     "year": 2002,
+    "dur": 382,
     "type": "Visualizer"
    },
    {
@@ -3599,6 +3984,7 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Welcome to Drexciya",
     "year": 1992,
+    "dur": 135,
     "type": "Visualizer"
    },
    {
@@ -3606,12 +3992,14 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Take Your Mind",
     "year": 1992,
+    "dur": 163,
     "type": "Visualizer"
    },
    {
     "id": "h7CZM77cxow",
     "artist": "Drexciya",
     "title": "You Don't Know",
+    "dur": 354,
     "type": "Visualizer"
    },
    {
@@ -3619,18 +4007,21 @@ window.CHANNELS = [
     "artist": "Drexciya",
     "title": "Black Sea (Aqualung Version)",
     "year": 2015,
+    "dur": 398,
     "type": "Visualizer"
    },
    {
     "id": "9_hlcb727JI",
     "artist": "Japanese Telecom",
-    "title": "Japanese Animation"
+    "title": "Japanese Animation",
+    "dur": 211
    },
    {
     "id": "5tznHYcwEKU",
     "artist": "Japanese Telecom",
     "title": "Remote Transmitter",
     "year": 2001,
+    "dur": 360,
     "type": "Visualizer"
    },
    {
@@ -3638,6 +4029,7 @@ window.CHANNELS = [
     "artist": "Japanese Telecom",
     "title": "Cigarette Lighter",
     "year": 2001,
+    "dur": 246,
     "type": "Visualizer"
    },
    {
@@ -3645,18 +4037,21 @@ window.CHANNELS = [
     "artist": "Japanese Telecom",
     "title": "Japanese Matrix",
     "year": 2001,
+    "dur": 15,
     "type": "Visualizer"
    },
    {
     "id": "CSQDOiyACCM",
     "artist": "Japanese Telecom",
     "title": "Kubi",
+    "dur": 191,
     "type": "Visualizer"
    },
    {
     "id": "xFuSdO_-Esg",
     "artist": "DJ Stingray",
     "title": "Boiler Room Cologne",
+    "dur": 3550,
     "type": "Live set"
    },
    {
@@ -3664,6 +4059,7 @@ window.CHANNELS = [
     "artist": "DJ Stingray",
     "title": "SECTION. presents DJ Stingray 313",
     "year": 2026,
+    "dur": 3597,
     "type": "Live set"
    },
    {
@@ -3671,6 +4067,7 @@ window.CHANNELS = [
     "artist": "DJ Stingray",
     "title": "b2b DJ Mell G, RA Live @ Listen Festival",
     "year": 2025,
+    "dur": 3815,
     "type": "Live set"
    },
    {
@@ -3678,6 +4075,7 @@ window.CHANNELS = [
     "artist": "I-F",
     "title": "Boiler Room x Dekmantel DJ set",
     "year": 2017,
+    "dur": 3431,
     "type": "Live set"
    },
    {
@@ -3685,6 +4083,7 @@ window.CHANNELS = [
     "artist": "I-F",
     "title": "Boiler Room x Expedition Festival Rotterdam",
     "year": 2014,
+    "dur": 4168,
     "type": "Live set"
    },
    {
@@ -3703,19 +4102,22 @@ window.CHANNELS = [
     "id": "2CXq1rsoojo",
     "artist": "Miss Kittin & The Hacker",
     "title": "1982",
-    "year": 1997
+    "year": 1997,
+    "dur": 188
    },
    {
     "id": "Q38CTU6BlRk",
     "artist": "Miss Kittin & The Hacker",
     "title": "Frank Sinatra",
-    "year": 1997
+    "year": 1997,
+    "dur": 234
    },
    {
     "id": "qLVhctlfiWk",
     "artist": "Miss Kittin & The Hacker",
     "title": "Stock Exchange",
     "year": 2001,
+    "dur": 350,
     "type": "Visualizer"
    },
    {
@@ -3723,13 +4125,15 @@ window.CHANNELS = [
     "artist": "Miss Kittin & The Hacker",
     "title": "19",
     "year": 2022,
-    "director": "Régis Brochier"
+    "director": "Régis Brochier",
+    "dur": 237
    },
    {
     "id": "Q008_iKQHvg",
     "artist": "Miss Kittin & The Hacker",
     "title": "Ostbahnhof",
     "year": 2022,
+    "dur": 317,
     "type": "Visualizer"
    },
    {
@@ -3737,19 +4141,22 @@ window.CHANNELS = [
     "artist": "Miss Kittin",
     "title": "Maneki Neko",
     "year": 2013,
-    "director": "San Charoenchai"
+    "director": "San Charoenchai",
+    "dur": 177
    },
    {
     "id": "oko3X25GcFI",
     "artist": "Miss Kittin",
     "title": "Professional Distortion",
-    "year": 2008
+    "year": 2008,
+    "dur": 237
    },
    {
     "id": "HCRXf_D0y7U",
     "artist": "Miss Kittin",
     "title": "Requiem for a Hit",
     "year": 2004,
+    "dur": 312,
     "type": "Visualizer"
    },
    {
@@ -3757,6 +4164,7 @@ window.CHANNELS = [
     "artist": "The Hacker",
     "title": "Fadin' Away",
     "year": 2000,
+    "dur": 335,
     "type": "Visualizer"
    },
    {
@@ -3764,6 +4172,7 @@ window.CHANNELS = [
     "artist": "The Hacker",
     "title": "Fadin' Away (Dima aka Vitalic Remix)",
     "year": 2000,
+    "dur": 336,
     "type": "Visualizer"
    },
    {
@@ -3771,6 +4180,7 @@ window.CHANNELS = [
     "artist": "The Hacker",
     "title": "Nothing Lasts",
     "year": 2000,
+    "dur": 393,
     "type": "Visualizer"
    },
    {
@@ -3778,6 +4188,7 @@ window.CHANNELS = [
     "artist": "The Hacker",
     "title": "We Come Alive (with Rein)",
     "year": 2026,
+    "dur": 201,
     "type": "Visualizer"
    }
   ]
@@ -3801,83 +4212,97 @@ window.CHANNELS = [
     "artist": "Aphex Twin",
     "title": "Come to Daddy",
     "year": 1997,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 351
    },
    {
     "id": "ev3vENli7wQ",
     "artist": "Autechre",
     "title": "Gantz Graf",
     "year": 2002,
-    "director": "Alex Rutterford"
+    "director": "Alex Rutterford",
+    "dur": 235
    },
    {
     "id": "9JE6rUwfckI",
     "artist": "Björk",
     "title": "All Is Full of Love",
     "year": 1999,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 256
    },
    {
     "id": "pcHI5d5ZK7w",
     "artist": "Eartheater",
-    "title": "Wasp In The Fig"
+    "title": "Wasp In The Fig",
+    "dur": 224
    },
    {
     "id": "m_S0qCeA-pc",
     "artist": "SOPHIE",
     "title": "It's Okay to Cry",
-    "year": 2017
+    "year": 2017,
+    "dur": 232
    },
    {
     "id": "KNmyFPPGoL4",
     "artist": "FITNESSS",
-    "title": "F44/Doubt"
+    "title": "F44/Doubt",
+    "dur": 183
    },
    {
     "id": "rtYrwiKISBw",
     "artist": "Ouri",
-    "title": "Paris (ft. Oli XL)"
+    "title": "Paris (ft. Oli XL)",
+    "dur": 202
    },
    {
     "id": "STP4cCpyScE",
     "artist": "Oklou",
-    "title": "Obvious"
+    "title": "Obvious",
+    "dur": 166
    },
    {
     "id": "bV-hSgL1R74",
     "artist": "Orbital",
-    "title": "Halcyon"
+    "title": "Halcyon",
+    "dur": 567
    },
    {
     "id": "TbJE-KVZvTA",
     "artist": "Charli xcx",
-    "title": "Forever"
+    "title": "Forever",
+    "dur": 242
    },
    {
     "id": "afhy9n3e-uQ",
     "artist": "Tiffany Day",
-    "title": "Everything I've Ever Wanted"
+    "title": "Everything I've Ever Wanted",
+    "dur": 316
    },
    {
     "id": "gfGz4MTQ28I",
     "artist": "Arca",
     "title": "Nonbinary",
     "year": 2020,
-    "director": "Frederik Heyman"
+    "director": "Frederik Heyman",
+    "dur": 140
    },
    {
     "id": "td-e4i2BL_Q",
     "artist": "Oneohtrix Point Never",
     "title": "Sticky Drama",
     "year": 2015,
-    "director": "Jon Rafman"
+    "director": "Jon Rafman",
+    "dur": 347
    },
    {
     "id": "r4sROgbaeOs",
     "artist": "Holly Herndon",
     "title": "Eternal",
     "year": 2019,
-    "director": "Mathew Dryhurst"
+    "director": "Mathew Dryhurst",
+    "dur": 304
    },
    {
     "id": "GlhV-OKHecI",
@@ -3892,21 +4317,24 @@ window.CHANNELS = [
     "artist": "Fever Ray",
     "title": "If I Had a Heart",
     "year": 2009,
-    "director": "Andreas Nilsson"
+    "director": "Andreas Nilsson",
+    "dur": 245
    },
    {
     "id": "mWzZnxPAQhs",
     "artist": "The Knife",
     "title": "Silent Shout",
     "year": 2006,
-    "director": "Andreas Nilsson"
+    "director": "Andreas Nilsson",
+    "dur": 292
    },
    {
     "id": "nhbGVa0Y60w",
     "artist": "Machine Girl",
     "title": "Psychic Attack",
     "year": 2024,
-    "director": "Zev Deans"
+    "director": "Zev Deans",
+    "dur": 267
    },
    {
     "id": "4sk0uDbM5lc",
@@ -3920,7 +4348,8 @@ window.CHANNELS = [
     "artist": "Jamie xx",
     "title": "Gosh",
     "year": 2016,
-    "director": "Romain Gavras"
+    "director": "Romain Gavras",
+    "dur": 323
    },
    {
     "id": "u7K72X4eo_s",
@@ -3935,19 +4364,22 @@ window.CHANNELS = [
     "artist": "Caterina Barbieri",
     "title": "Modular live set, Boiler Room x Genelec",
     "year": 2018,
+    "dur": 2656,
     "type": "Live set"
    },
    {
     "id": "5ntcVE3AQsg",
     "artist": "Floating Points",
     "title": "Silhouettes",
-    "year": 2015
+    "year": 2015,
+    "dur": 232
    },
    {
     "id": "k3J4d4RbeWc",
     "artist": "Ryoji Ikeda",
     "title": "Data.Matrix (live, Sónar 2010)",
     "year": 2010,
+    "dur": 538,
     "type": "Live performance"
    },
    {
@@ -3962,7 +4394,8 @@ window.CHANNELS = [
     "artist": "Baseck",
     "title": "BASS IN YA FACE",
     "year": 2025,
-    "director": "Strangeloop"
+    "director": "Strangeloop",
+    "dur": 218
    },
    {
     "id": "xouLR3XcFWQ",
@@ -3976,6 +4409,7 @@ window.CHANNELS = [
     "artist": "Andy Stott",
     "title": "New Romantic",
     "year": 2016,
+    "dur": 339,
     "type": "Visualizer"
    },
    {
@@ -3983,6 +4417,7 @@ window.CHANNELS = [
     "artist": "Andy Stott",
     "title": "Numb",
     "year": 2012,
+    "dur": 390,
     "type": "Visualizer"
    },
    {
@@ -3990,6 +4425,7 @@ window.CHANNELS = [
     "artist": "Andy Stott",
     "title": "Leaving",
     "year": 2012,
+    "dur": 223,
     "type": "Visualizer"
    },
    {
@@ -3997,6 +4433,7 @@ window.CHANNELS = [
     "artist": "Andy Stott",
     "title": "Hatch The Plan",
     "year": 2012,
+    "dur": 520,
     "type": "Visualizer"
    },
    {
@@ -4011,13 +4448,15 @@ window.CHANNELS = [
     "artist": "Aphex Twin",
     "title": "Korg Funk 5",
     "year": 2025,
-    "director": "Nadia Lee Cohen"
+    "director": "Nadia Lee Cohen",
+    "dur": 230
    },
    {
     "id": "ibKOKHkd0jw",
     "artist": "Skream",
     "title": "Floral",
     "year": 2022,
+    "dur": 297,
     "type": "Visualizer"
    },
    {
@@ -4025,6 +4464,7 @@ window.CHANNELS = [
     "artist": "Aphex Twin",
     "title": "Vordhosbn",
     "year": 2001,
+    "dur": 291,
     "type": "Visualizer"
    },
    {
@@ -4032,24 +4472,28 @@ window.CHANNELS = [
     "artist": "Aphex Twin",
     "title": "Nannou",
     "year": 1999,
-    "director": "Laurent Briet"
+    "director": "Laurent Briet",
+    "dur": 253
    },
    {
     "id": "h614MVKd278",
     "artist": "Blackhaine",
-    "title": "Saddleworth"
+    "title": "Saddleworth",
+    "dur": 295
    },
    {
     "id": "yXnwXxhIVT8",
     "artist": "Iceboy Violet",
-    "title": "Even The Pigeons Look Like Opps"
+    "title": "Even The Pigeons Look Like Opps",
+    "dur": 155
    },
    {
     "id": "9O4vG1hDx9c",
     "artist": "Iceboy Violet",
     "title": "Wounded Coogi",
     "year": 2023,
-    "director": "Zane Crowther"
+    "director": "Zane Crowther",
+    "dur": 180
    }
   ]
  },
@@ -4072,13 +4516,15 @@ window.CHANNELS = [
     "id": "A2zKARkpDW4",
     "artist": "Boards of Canada",
     "title": "Dayvan Cowboy",
-    "year": 2006
+    "year": 2006,
+    "dur": 276
    },
    {
     "id": "z9tECKZ60zk",
     "artist": "Ryuichi Sakamoto",
     "title": "Merry Christmas Mr. Lawrence (Playing the Piano 2022)",
     "year": 2022,
+    "dur": 353,
     "type": "Live performance"
    },
    {
@@ -4087,38 +4533,44 @@ window.CHANNELS = [
     "title": "Spiegel im Spiegel (Max Ruisi & Siwan Rhys)",
     "year": 2026,
     "director": "Jessie Rodger",
+    "dur": 639,
     "type": "Live performance"
    },
    {
     "id": "OlaTeXX3uH8",
     "artist": "Brian Eno",
     "title": "An Ending (Ascent)",
-    "year": 2019
+    "year": 2019,
+    "dur": 261
    },
    {
     "id": "ViHikTJ5niI",
     "artist": "Laraaji",
     "title": "Flow Goes The Universe (live, Sydney Opera House)",
     "year": 2025,
+    "dur": 1325,
     "type": "Live performance"
    },
    {
     "id": "TdBq4ogAc5A",
     "artist": "Rafael Anton Irrisari",
     "title": "Peripeteia",
-    "year": 2020
+    "year": 2020,
+    "dur": 2550
    },
    {
     "id": "mjnAE5go9dI",
     "artist": "William Basinski",
     "title": "The Disintegration Loops",
-    "year": 2002
+    "year": 2002,
+    "dur": 3816
    },
    {
     "id": "Qe115KOzhnY",
     "artist": "Stars of the Lid",
     "title": "Tippy's Demise (live, Holy Trinity Church, Leeds)",
     "year": 2008,
+    "dur": 600,
     "type": "Live performance"
    },
    {
@@ -4126,6 +4578,7 @@ window.CHANNELS = [
     "artist": "Grouper",
     "title": "Live at FORM Arcosanti",
     "year": 2018,
+    "dur": 2713,
     "type": "Live set"
    },
    {
@@ -4133,6 +4586,7 @@ window.CHANNELS = [
     "artist": "Tim Hecker",
     "title": "Virginal I / The Piano Drop (live, Pitchfork 2012)",
     "year": 2012,
+    "dur": 520,
     "type": "Live performance"
    },
    {
@@ -4140,6 +4594,7 @@ window.CHANNELS = [
     "artist": "Hiroshi Yoshimura",
     "title": "Green",
     "year": 1986,
+    "dur": 314,
     "type": "Visualizer"
    },
    {
@@ -4147,19 +4602,22 @@ window.CHANNELS = [
     "artist": "Steve Reich",
     "title": "Music for 18 Musicians (eighth blackbird)",
     "year": 2011,
+    "dur": 3956,
     "type": "Live set"
    },
    {
     "id": "kLe42LkN-mo",
     "artist": "Julianna Barwick",
     "title": "Inspirit",
-    "year": 2020
+    "year": 2020,
+    "dur": 248
    },
    {
     "id": "DuOTVW7p1cU",
     "artist": "Midori Takada",
     "title": "Solo drum piece (live, Barbican 2017)",
     "year": 2017,
+    "dur": 197,
     "type": "Live performance"
    },
    {
@@ -4167,6 +4625,7 @@ window.CHANNELS = [
     "artist": "Harold Budd & Laraaji",
     "title": "Live in a cave, Lanzarote 1989",
     "year": 1989,
+    "dur": 979,
     "type": "Live performance"
    },
    {
