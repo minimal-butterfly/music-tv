@@ -3393,6 +3393,196 @@ window.CHANNELS = [
     "title": "Ritüel (The Soft Moon Remix)",
     "year": 2019,
     "dur": 260
+   },
+   {
+    "id": "05hAQWiX4F4",
+    "artist": "Behemoth",
+    "title": "O Father O Satan O Sun!",
+    "year": 2014
+   },
+   {
+    "id": "Cx01fOYsc6E",
+    "artist": "Behemoth",
+    "title": "Ora Pro Nobis Lucifer",
+    "year": 2014
+   },
+   {
+    "id": "SnTL1L8a6YI",
+    "artist": "Behemoth",
+    "title": "Blow Your Trumpets Gabriel",
+    "year": 2013
+   },
+   {
+    "id": "OGGwv3Zjq88",
+    "artist": "Behemoth",
+    "title": "The Satanist",
+    "year": 2014,
+    "director": "Andrzej Dragan"
+   },
+   {
+    "id": "Dhfy9TPga-c",
+    "artist": "Behemoth",
+    "title": "Bartzabel",
+    "year": 2018
+   },
+   {
+    "id": "g7yxjTcM7Bs",
+    "artist": "Behemoth",
+    "title": "Wolves ov Siberia",
+    "year": 2018
+   },
+   {
+    "id": "HKWqzjQAv14",
+    "artist": "Behemoth",
+    "title": "Ecclesia Diabolica Catholica",
+    "year": 2018
+   },
+   {
+    "id": "GDhNyE6GC2U",
+    "artist": "Coil",
+    "title": "Ostia (The Death of Pasolini)",
+    "year": 1986,
+    "type": "Visualizer"
+   },
+   {
+    "id": "FT0UW88DJ1U",
+    "artist": "Coil",
+    "title": "Further Back and Faster",
+    "year": 1991,
+    "type": "Visualizer"
+   },
+   {
+    "id": "bM7NhrBV988",
+    "artist": "Coil",
+    "title": "Things Happen",
+    "year": 1991,
+    "type": "Visualizer"
+   },
+   {
+    "id": "F4IVeVnSyjA",
+    "artist": "Coil",
+    "title": "Amber Rain",
+    "year": 2005,
+    "type": "Visualizer"
+   },
+   {
+    "id": "yye87QfPsWA",
+    "artist": "Nurse With Wound",
+    "title": "Salt Marie Celeste",
+    "year": 2003,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QfqxQZMvid8",
+    "artist": "Nurse With Wound",
+    "title": "Soliloquy for Lilith 1",
+    "year": 1988,
+    "type": "Visualizer"
+   },
+   {
+    "id": "a4_jJ_Zi9eE",
+    "artist": "Nurse With Wound",
+    "title": "Rock'n Roll Station",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "XX1530GNc6U",
+    "artist": "Electric Wizard",
+    "title": "See You in Hell",
+    "year": 2017,
+    "director": "Marek Steven"
+   },
+   {
+    "id": "FSySb9yGhdA",
+    "artist": "Electric Wizard",
+    "title": "Funeralopolis",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "4rWsvW14u9o",
+    "artist": "Electric Wizard",
+    "title": "Dopethrone",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "pV_6WYwYkr8",
+    "artist": "Electric Wizard",
+    "title": "We Hate You",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "K71wJXO6Fls",
+    "artist": "Electric Wizard",
+    "title": "Return Trip",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hThAlY3Q2Kw",
+    "artist": "Dead Can Dance",
+    "title": "The Host of Seraphim",
+    "year": 1988,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ariSCwZp_Lc",
+    "artist": "Dead Can Dance",
+    "title": "Yulunga (Spirit Dance)",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "w5Oug2Iy3Mk",
+    "artist": "Dead Can Dance",
+    "title": "Cantara",
+    "year": 1987,
+    "type": "Visualizer"
+   },
+   {
+    "id": "MOUcFkKgprA",
+    "artist": "Dead Can Dance",
+    "title": "The Carnival Is Over",
+    "year": 1993,
+    "type": "Visualizer"
+   },
+   {
+    "id": "pgPLzgSvC-U",
+    "artist": "Dead Can Dance",
+    "title": "Sanvean",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "nj6YamxIv4o",
+    "artist": "Merzbow",
+    "title": "Woodpecker No. 1",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "02dYpw8Ac9o",
+    "artist": "Merzbow",
+    "title": "Spiral Blast",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "vya3Q9I12yc",
+    "artist": "Merzbow",
+    "title": "My Station Rock",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "-CpHe7xTpuY",
+    "artist": "Merzbow",
+    "title": "Worms Plastic Earthbound",
+    "year": 1996,
+    "type": "Visualizer"
    }
   ]
  },
