@@ -317,6 +317,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .chlist button[aria-current=true] .nm{color:var(--acc)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .sheet p{margin:6px 0;font-size:15px;opacity:.85}
 .plog{white-space:pre-wrap;font-size:12.5px;line-height:1.5;min-height:1.5em;margin:8px 0 0;opacity:.85}
 #blkInfo{border:2px solid currentColor;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.45}
@@ -349,6 +350,11 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
     <button class="pill" id="refreshBtn" title="Refresh (R)">Refresh lineup</button>
   </div>
   <label class="vrow">Volume <input class="vrange" id="volRange2" type="range" min="0" max="100" step="1" value="100"></label>
+  <h2>Channel surfing</h2>
+  <p>Move on to the next channel by itself after a few videos. Changing channel yourself starts the count again.</p>
+  <div class="row" id="autoSeg" role="group" aria-label="Switch channel automatically">
+    <button class="pill" data-n="0">Off</button><button class="pill" data-n="2">After 2 videos</button><button class="pill" data-n="5">After 5</button><button class="pill" data-n="10">After 10</button>
+  </div>
   <h2>About</h2>
   <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
   <div id="sugWrap">
@@ -412,6 +418,10 @@ const NAME = window.NETWORK_NAME || 'TBA';
 const $ = id => document.getElementById(id);
 const bad = new Set();            // videos that failed here (blocked / removed)
 let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, identT = 0, muted = false, over = false;
+// Channel surfing: after `autoN` videos on one channel, move on to the next channel that has something on (0 = off).
+// `watched` counts the videos that have ended since the last change of channel.
+let autoN = 0, watched = 0;
+try { const a = +localStorage.getItem('autoN'); if ([2, 5, 10].includes(a)) autoN = a; } catch (e) {}
 
 document.title = NAME + ' - ' + (window.NETWORK_MOTTO || 'Taste Before Algorithm');
 $('netbar').textContent = document.title;   // hidden: the top bar shows only the logo
@@ -655,7 +665,13 @@ function credits() {
   if (bits) more.append(bits + ' · ');
   const a = document.createElement('a'); a.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Watch on YouTube';
   more.append(a);
-  $('next').textContent = slot.next && slot.next.id !== v.id ? 'Next: ' + slot.next.artist + ', ' + slot.next.title : '';
+  const hop = on && autoN && watched >= autoN - 1 ? nextLive(cur) : cur;
+  $('next').textContent = hop !== cur ? 'Next: switching to CH ' + (hop + 1) + ', ' + CH[hop].name
+    : slot.next && slot.next.id !== v.id ? 'Next: ' + slot.next.artist + ', ' + slot.next.title : '';
+}
+function nextLive(from) {                       // the next channel (in order) with something on air
+  for (let k = 1; k < CH.length; k++) { const i = (from + k) % CH.length; if (slotAt(i)) return i; }
+  return from;
 }
 function renderList() {
   $('chlist').innerHTML = '';
@@ -693,7 +709,7 @@ function play() {
   showLower();
 }
 function tune(i) {
-  cur = (i + CH.length) % CH.length;
+  cur = (i + CH.length) % CH.length; watched = 0;
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
@@ -830,6 +846,11 @@ setInterval(() => {
   if (!slot) return;
   if (Date.now() >= slot.end && !retryT) {
     if (pending) applyLineup();                // new songs land between videos, never mid-video
+    if (on && autoN && ++watched >= autoN) {   // channel surfing: this channel's turn is over
+      const n = nextLive(cur);
+      if (n !== cur) { note('auto-switch after ' + autoN + ' videos: CH ' + (n + 1)); tune(n); return; }
+      watched = 0;
+    }
     const showing = over && $('ident').classList.contains('show');
     if (!showing) $('ident').classList.remove('show');
     play(); if (on) gap(showing);
@@ -937,6 +958,13 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'i' || e.key === 'Enter') tapInfo();
   else if (e.key === 'Escape') closeMenu();
 });
+function renderAuto() { document.querySelectorAll('#autoSeg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === autoN)); }
+document.querySelectorAll('#autoSeg button').forEach(b => b.onclick = () => {
+  autoN = +b.dataset.n; watched = 0;
+  try { localStorage.setItem('autoN', autoN); } catch (e) {}
+  renderAuto(); credits();
+});
+renderAuto();
 /* ── admin tools: open the site once with #admin to show them on this device ── */
 try { if (location.hash === '#admin') localStorage.setItem('admin', '1'); if (localStorage.getItem('admin') === '1') $('tools').hidden = false; } catch (e) {}
 
