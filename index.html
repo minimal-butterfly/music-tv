@@ -716,11 +716,23 @@ function learnLength() {
     if (!m[v.id]) { m[v.id] = Math.round(d); localStorage.setItem('mtv-measured', JSON.stringify(m)); }
   } catch (e) {}
 }
+// What YouTube reports can't always be trusted: around an ad (signed-out viewers get them) the embed can say the video
+// ended, or give the ad's length as the video's. When we know a video's real length, believe that instead.
+const realLen = v => (v && v.measured ? v.dur : 0);
+const stillPlaying = () => {                   // the schedule says there's still real video left to show
+  const exp = slotAt(cur), L = realLen(slot && slot.v);
+  return exp && slot && exp.v.id === slot.v.id && L && exp.off < L - 3 ? exp : null;
+};
 function onState(e) {
   if (e.data === YT.PlayerState.PLAYING) { errRun = []; backoff = 60; learnLength(); if (!over) endGap(); }
   if (e.data === YT.PlayerState.PLAYING && slot) {
-    if (over) { player.pauseVideo(); return; }    // never replay the tail of a finished video
-    const exp = slotAt(cur), d = player.getDuration();
+    if (over) {                                  // we thought the video had finished
+      const exp = stillPlaying();
+      if (!exp) { player.pauseVideo(); return; } // it had: never replay the tail of a finished video
+      over = false; $('ident').classList.remove('show');   // it hadn't (an ad ended): carry on
+    }
+    const exp = slotAt(cur), L = realLen(slot.v), d0 = player.getDuration();
+    const d = L && (!d0 || Math.abs(d0 - L) > 5) ? L : d0;   // a length far from the known one is an ad's
     if (exp && exp.v.id === slot.v.id) {
       // the clock is past the real end (listed length longer than the video): don't seek into the tail
       if (d && exp.off >= d - 1.5) { player.pauseVideo(); if (Date.now() < slot.end - 800) holdNext(); return; }
@@ -728,7 +740,10 @@ function onState(e) {
       if (Math.abs(player.getCurrentTime() - exp.off) > 4) player.seekTo(Math.min(exp.off, d ? d - 2 : exp.off), true);
     }
   }
-  if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) holdNext();
+  if (e.data === YT.PlayerState.ENDED && slot && Date.now() < slot.end - 800) {
+    const exp = stillPlaying();                   // "ended" well before the known end: an ad finished, not the video
+    if (exp) { player.seekTo(exp.off, true); player.playVideo(); } else holdNext();
+  }
   // a click in the uncovered corner can pause the video: it's TV, so carry on playing
   if (e.data === YT.PlayerState.PAUSED && on && !over && !measuring) setTimeout(() => { try { if (!over && !measuring && player.getPlayerState() === YT.PlayerState.PAUSED) player.playVideo(); } catch (x) {} }, 800);
 }
