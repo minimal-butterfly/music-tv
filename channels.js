@@ -2176,156 +2176,224 @@ window.CHANNELS = [
     "artist": "Shygirl",
     "title": "Cleo",
     "year": 2021,
-    "director": "Trinity Ellis"
+    "director": "Trinity Ellis",
+    "dur": 230,
+    "views": 1763278,
+    "pop": "Indie"
    },
    {
     "id": "Ltpxk7L-bVg",
     "artist": "Shygirl",
     "title": "Shlut",
-    "year": 2022
+    "year": 2022,
+    "dur": 183,
+    "views": 678876,
+    "pop": "Underground"
    },
    {
     "id": "GDiYXYgYraY",
     "artist": "Shygirl",
     "title": "Alyse",
-    "year": 2026
+    "year": 2026,
+    "dur": 348,
+    "views": 212861,
+    "pop": "Underground"
    },
    {
     "id": "oyLe3EyJutk",
     "artist": "Shygirl",
     "title": "Lucky[Hymn]",
-    "year": 2026
+    "year": 2026,
+    "dur": 232,
+    "views": 235809,
+    "pop": "Underground"
    },
    {
     "id": "59Fom3Fic4s",
     "artist": "Shygirl",
     "title": "Mantra",
     "year": 2026,
-    "director": "Austen Taylor Pease"
+    "director": "Austen Taylor Pease",
+    "dur": 300,
+    "views": 161884,
+    "pop": "Underground"
    },
    {
     "id": "hu_XwnAiMXg",
     "artist": "CupcakKe",
     "title": "LGBT",
-    "year": 2016
+    "year": 2016,
+    "dur": 161,
+    "views": 9007138,
+    "pop": "Indie"
    },
    {
     "id": "8Xiam-_n8G4",
     "artist": "CupcakKe",
     "title": "Ballerina Coupe",
-    "year": 2025
+    "year": 2025,
+    "dur": 155,
+    "views": 981136,
+    "pop": "Underground"
    },
    {
     "id": "AAtRwomhsZQ",
     "artist": "CupcakKe",
     "title": "Alcoholic",
-    "year": 2026
+    "year": 2026,
+    "dur": 214,
+    "views": 584071,
+    "pop": "Underground"
    },
    {
     "id": "Tc1IphRx1pk",
     "artist": "Grace Jones",
     "title": "Pull Up to the Bumper",
-    "year": 1981
+    "year": 1981,
+    "dur": 238,
+    "views": 10688034,
+    "pop": "Mainstream"
    },
    {
     "id": "nIN3IE3DHqc",
     "artist": "Grace Jones",
     "title": "I've Seen That Face Before (Libertango)",
-    "year": 1981
+    "year": 1981,
+    "dur": 290,
+    "views": 37444835,
+    "pop": "Mainstream"
    },
    {
-    "id": "FgMn2OJmx3w",
+    "id": "lsiq8JfDifU",
     "artist": "Grace Jones",
     "title": "Corporate Cannibal",
-    "year": 2008,
-    "director": "Nick Hooker"
+    "year": 2008
    },
    {
     "id": "sfIRPpIvv2M",
     "artist": "Grace Jones",
     "title": "Private Life",
     "year": 1980,
-    "type": "Visualizer"
+    "dur": 280,
+    "type": "Visualizer",
+    "views": 21697,
+    "pop": "Dungeon"
    },
    {
     "id": "Vkfpi2H8tOE",
     "artist": "Laurie Anderson",
     "title": "O Superman",
-    "year": 1981
+    "year": 1981,
+    "dur": 507,
+    "views": 9928840,
+    "pop": "Indie"
    },
    {
     "id": "Xtuj3BC1lBo",
     "artist": "Laurie Anderson",
     "title": "Sharkey's Day",
-    "year": 1984
+    "year": 1984,
+    "dur": 268,
+    "views": 89882,
+    "pop": "Dungeon"
    },
    {
     "id": "1eTSL2kopP4",
     "artist": "Laurie Anderson",
     "title": "Language Is a Virus",
     "year": 1986,
-    "director": "Laurie Anderson"
+    "director": "Laurie Anderson",
+    "dur": 234,
+    "views": 171225,
+    "pop": "Underground"
    },
    {
     "id": "kcPc18SG6uA",
     "artist": "Sade",
     "title": "The Sweetest Taboo",
-    "year": 1985
+    "year": 1985,
+    "dur": 303,
+    "views": 133320246,
+    "pop": "Mainstream"
    },
    {
     "id": "_WcWHZc8s2I",
     "artist": "Sade",
     "title": "No Ordinary Love",
     "year": 1992,
-    "director": "Sophie Muller"
+    "director": "Sophie Muller",
+    "dur": 242,
+    "views": 223867917,
+    "pop": "Mainstream"
    },
    {
     "id": "MmOau-PMWJk",
     "artist": "Sade",
     "title": "Kiss of Life",
     "year": 1993,
-    "director": "Albert Watson"
+    "director": "Albert Watson",
+    "dur": 252,
+    "views": 95538683,
+    "pop": "Mainstream"
    },
    {
     "id": "pKhfoKOTwZY",
     "artist": "Sade",
     "title": "Cherish the Day",
-    "year": 1993
+    "year": 1993,
+    "dur": 264,
+    "views": 68936253,
+    "pop": "Mainstream"
    },
    {
     "id": "C8QJmI_V3j4",
     "artist": "Sade",
     "title": "By Your Side",
     "year": 2000,
-    "director": "Sophie Muller"
+    "director": "Sophie Muller",
+    "dur": 266,
+    "views": 139735334,
+    "pop": "Mainstream"
    },
    {
     "id": "p0mRIhK9seg",
     "artist": "Björk",
     "title": "Human Behaviour",
     "year": 1993,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 255,
+    "views": 9159859,
+    "pop": "Indie"
    },
    {
     "id": "jPeheoBa2_Y",
     "artist": "Björk",
     "title": "Army of Me",
     "year": 1995,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 267,
+    "views": 16274427,
+    "pop": "Mainstream"
    },
    {
     "id": "htobTBlCvUU",
     "artist": "Björk",
     "title": "It's Oh So Quiet",
     "year": 1995,
-    "director": "Spike Jonze"
+    "director": "Spike Jonze",
+    "dur": 240,
+    "views": 20559683,
+    "pop": "Mainstream"
    },
    {
     "id": "6CSiU0j_lFA",
     "artist": "Björk",
     "title": "Hyperballad",
     "year": 1996,
-    "director": "Michel Gondry"
+    "director": "Michel Gondry",
+    "dur": 240,
+    "views": 4923264,
+    "pop": "Indie"
    },
    {
     "id": "JNJv-Ebi67I",
@@ -2342,526 +2410,781 @@ window.CHANNELS = [
     "artist": "Björk",
     "title": "All Is Full of Love",
     "year": 1999,
-    "director": "Chris Cunningham"
+    "director": "Chris Cunningham",
+    "dur": 250,
+    "views": 5303904,
+    "pop": "Indie"
    },
    {
     "id": "onPUVEAcxLs",
     "artist": "Chase Icon",
     "title": "Bands On Me",
-    "year": 2025
+    "year": 2025,
+    "dur": 169,
+    "views": 626285,
+    "pop": "Underground"
    },
    {
     "id": "0w23z-COfXI",
     "artist": "Chase Icon",
     "title": "I'm Perfect",
-    "year": 2021
+    "year": 2021,
+    "dur": 167,
+    "views": 731199,
+    "pop": "Underground"
    },
    {
     "id": "vcj1Pz2Aoq8",
     "artist": "Chase Icon",
     "title": "Like Me",
-    "year": 2022
+    "year": 2022,
+    "dur": 119,
+    "views": 293,
+    "pop": "Dungeon"
    },
    {
     "id": "BMj6pFrL7Cg",
     "artist": "Chase Icon",
     "title": "You Can't Come To My Party",
-    "year": 2022
+    "year": 2022,
+    "dur": 155,
+    "views": 326707,
+    "pop": "Underground"
    },
    {
     "id": "RVrR309aA6w",
     "artist": "Chase Icon",
     "title": "Bang (My Body)",
-    "year": 2022
+    "year": 2022,
+    "dur": 188,
+    "views": 1359609,
+    "pop": "Indie"
    },
    {
     "id": "GNWpNyRUOlY",
     "artist": "Chase Icon",
     "title": "Girl Like Chase",
-    "year": 2024
+    "year": 2024,
+    "dur": 129,
+    "views": 63777,
+    "pop": "Dungeon"
    },
    {
     "id": "-HbfI8Th8aM",
     "artist": "Chase Icon",
     "title": "Job Application",
-    "year": 2024
+    "year": 2024,
+    "dur": 111,
+    "views": 4902387,
+    "pop": "Indie"
    },
    {
     "id": "gzbCYYFMQME",
     "artist": "Chase Icon",
     "title": "Missed Connections",
-    "year": 2025
+    "year": 2025,
+    "dur": 164,
+    "views": 456484,
+    "pop": "Underground"
    },
    {
     "id": "F5VX5auVIg8",
     "artist": "Chase Icon",
     "title": "Bang 2",
-    "year": 2025
+    "year": 2025,
+    "dur": 102,
+    "views": 105677,
+    "pop": "Underground"
    },
    {
     "id": "8CXTBPOKnGs",
     "artist": "Chase Icon",
     "title": "Bubblegum",
-    "year": 2025
+    "year": 2025,
+    "dur": 163,
+    "views": 190360,
+    "pop": "Underground"
    },
    {
     "id": "E7MVcyxQYPw",
     "artist": "Chase Icon",
     "title": "Detour",
-    "year": 2025
+    "year": 2025,
+    "dur": 118,
+    "views": 15543,
+    "pop": "Dungeon"
    },
    {
     "id": "TYAr3LnX6Ns",
     "artist": "Six Sex",
     "title": "boyfree",
-    "year": 2026
+    "year": 2026,
+    "dur": 173,
+    "views": 763612,
+    "pop": "Underground"
    },
    {
     "id": "hhvW8qB-W3M",
     "artist": "Slayyyter",
     "title": "BEAT UP CHANEL$",
-    "year": 2025
+    "year": 2025,
+    "dur": 218,
+    "views": 5274620,
+    "pop": "Indie"
    },
    {
     "id": "t3jBDhnhS8U",
     "artist": "Slayyyter",
     "title": "GAS STATION",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 218,
+    "views": 2067861,
+    "pop": "Indie"
    },
    {
     "id": "3sfk5MQ9XQk",
     "artist": "Slayyyter",
     "title": "$T. LOSER",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 216,
+    "views": 1056918,
+    "pop": "Indie"
    },
    {
     "id": "UwzF9AZGhfY",
     "artist": "Slayyyter",
     "title": "CANNIBALISM!",
-    "year": 2026
+    "year": 2026,
+    "dur": 206,
+    "views": 2710998,
+    "pop": "Indie"
    },
    {
     "id": "oQfWa3WQXqg",
     "artist": "Slayyyter",
     "title": "brand new chanel$",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 240,
+    "views": 5943981,
+    "pop": "Indie"
    },
    {
     "id": "L43gRv9Et2w",
     "artist": "Slayyyter",
     "title": "crank 2",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 252,
+    "views": 2850790,
+    "pop": "Indie"
    },
    {
     "id": "CY_mohRjzqM",
     "artist": "Slayyyter",
     "title": "hey boyyy",
-    "year": 2026
+    "year": 2026,
+    "dur": 280,
+    "views": 1765148,
+    "pop": "Indie"
    },
    {
     "id": "HChwSYA4NKo",
     "artist": "Slayyyter",
     "title": "nekromantik!",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 209,
+    "views": 241069,
+    "pop": "Underground"
    },
    {
     "id": "vZ6W_-BFGBs",
     "artist": "Slayyyter",
     "title": "*hymn*",
     "year": 2026,
-    "director": "Slayyyter"
+    "director": "Slayyyter",
+    "dur": 201,
+    "views": 132099,
+    "pop": "Underground"
    },
    {
     "id": "NxnTxDWbGpg",
     "artist": "Slayyyter",
     "title": "Erotic Electronic",
-    "year": 2023
+    "year": 2023,
+    "dur": 143,
+    "views": 2852457,
+    "pop": "Indie"
    },
    {
     "id": "U8gtVljq4cg",
     "artist": "Slayyyter",
     "title": "I Love Hollywood!",
-    "year": 2023
+    "year": 2023,
+    "dur": 238,
+    "views": 1493198,
+    "pop": "Indie"
    },
    {
     "id": "I3FUcbnW12I",
     "artist": "Slayyyter",
     "title": "Out Of Time",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 189,
+    "type": "Visualizer",
+    "views": 1241351,
+    "pop": "Indie"
    },
    {
     "id": "KdH-Kj5iiTc",
     "artist": "Slayyyter",
     "title": "Clouds",
-    "year": 2021
+    "year": 2021,
+    "dur": 193,
+    "views": 1163325,
+    "pop": "Indie"
    },
    {
     "id": "1s_lpkO1T1k",
     "artist": "Slayyyter",
     "title": "Mine",
-    "year": 2019
+    "year": 2019,
+    "dur": 169,
+    "views": 1138817,
+    "pop": "Indie"
    },
    {
     "id": "y6VY9_KvGK0",
     "artist": "Slayyyter",
     "title": "Daddy AF",
-    "year": 2019
+    "year": 2019,
+    "dur": 152,
+    "views": 2557111,
+    "pop": "Indie"
    },
    {
     "id": "Pn6ey6HOkP4",
     "artist": "ADÉLA",
     "title": "SUPERSCAR",
     "year": 2024,
-    "director": "likeromeo, Miguel Zárate, ADÉLA"
+    "director": "likeromeo, Miguel Zárate, ADÉLA",
+    "dur": 195,
+    "views": 15306472,
+    "pop": "Mainstream"
    },
    {
     "id": "vDHs_jzvXGM",
     "artist": "ADÉLA",
     "title": "HOMEWRECKED",
     "year": 2024,
-    "type": "Visualizer"
+    "dur": 175,
+    "type": "Visualizer",
+    "views": 792000,
+    "pop": "Underground"
    },
    {
     "id": "UdS3gV0_MA8",
     "artist": "ADÉLA",
     "title": "MACHINE GIRL",
-    "year": 2025
+    "year": 2025,
+    "dur": 185,
+    "views": 5648985,
+    "pop": "Indie"
    },
    {
     "id": "oCvdBnRj67k",
     "artist": "ADÉLA",
     "title": "SexOnTheBeat",
-    "year": 2025
+    "year": 2025,
+    "dur": 204,
+    "views": 8329183,
+    "pop": "Indie"
    },
    {
     "id": "0ijm2Xui5N8",
     "artist": "ADÉLA",
     "title": "Ain't In LA",
-    "year": 2026
+    "year": 2026,
+    "dur": 220,
+    "views": 65216454,
+    "pop": "Mainstream"
    },
    {
     "id": "TT2OMsMe5aU",
     "artist": "ADÉLA",
     "title": "Red Bottoms",
-    "year": 2026
+    "year": 2026,
+    "dur": 189,
+    "views": 6211884,
+    "pop": "Indie"
    },
    {
     "id": "uTMuqL0qx08",
     "artist": "Aaliyah",
     "title": "Are You That Somebody",
-    "year": 1998
+    "year": 1998,
+    "dur": 264,
+    "views": 14112819,
+    "pop": "Mainstream"
    },
    {
     "id": "3HSJU5fDg0A",
     "artist": "Aaliyah",
     "title": "Rock the Boat",
-    "year": 2001
+    "year": 2001,
+    "dur": 328,
+    "views": 18809074,
+    "pop": "Mainstream"
    },
    {
     "id": "y25stK5ymlA",
     "artist": "Annie Lennox",
     "title": "Walking on Broken Glass",
-    "year": 1992
+    "year": 1992,
+    "dur": 239,
+    "views": 41162287,
+    "pop": "Mainstream"
    },
    {
     "id": "HQCHd__Zd1w",
     "artist": "Annie Lennox",
     "title": "Precious",
-    "year": 1992
+    "year": 1992,
+    "dur": 226,
+    "views": 4950104,
+    "pop": "Indie"
    },
    {
     "id": "pjbNLVQ_Iwk",
     "artist": "Annie Lennox",
     "title": "Little Bird",
-    "year": 1993
+    "year": 1993,
+    "dur": 277,
+    "views": 17517581,
+    "pop": "Mainstream"
    },
    {
     "id": "NSkboTTTmpg",
     "artist": "Annie Lennox",
     "title": "No More \"I Love You's\"",
-    "year": 1995
+    "year": 1995,
+    "dur": 303,
+    "views": 92673130,
+    "pop": "Mainstream"
    },
    {
     "id": "5NPBIwQyPWE",
     "artist": "Avril Lavigne",
     "title": "Complicated",
-    "year": 2002
+    "year": 2002,
+    "dur": 254,
+    "views": 948412288,
+    "pop": "Mainstream"
    },
    {
     "id": "TIy3n2b7V9k",
     "artist": "Avril Lavigne",
     "title": "Sk8er Boi",
-    "year": 2002
+    "year": 2002,
+    "dur": 219,
+    "views": 321043288,
+    "pop": "Mainstream"
    },
    {
     "id": "LOcKckBLouM",
     "artist": "Avril Lavigne",
     "title": "Losing Grip",
-    "year": 2003
+    "year": 2003,
+    "dur": 236,
+    "views": 83412648,
+    "pop": "Mainstream"
    },
    {
     "id": "Bg59q4puhmg",
     "artist": "Avril Lavigne",
     "title": "Girlfriend",
-    "year": 2007
+    "year": 2007,
+    "dur": 228,
+    "views": 731632738,
+    "pop": "Mainstream"
    },
    {
     "id": "WGU_4-5RaxU",
     "artist": "Blondie",
     "title": "Heart Of Glass",
-    "year": 1979
+    "year": 1979,
+    "dur": 223,
+    "views": 687010885,
+    "pop": "Mainstream"
    },
    {
     "id": "O_WLw_0DFQQ",
     "artist": "Blondie",
     "title": "Atomic",
-    "year": 1980
+    "year": 1980,
+    "dur": 255,
+    "views": 41456158,
+    "pop": "Mainstream"
    },
    {
     "id": "6ZAWNgEbdqA",
     "artist": "Blondie",
     "title": "Maria",
-    "year": 1999
+    "year": 1999,
+    "dur": 249,
+    "views": 19220077,
+    "pop": "Mainstream"
    },
    {
     "id": "kIDWgqDBNXA",
     "artist": "Christina Aguilera",
     "title": "Genie In A Bottle",
-    "year": 1999
+    "year": 1999,
+    "dur": 217,
+    "views": 399562078,
+    "pop": "Mainstream"
    },
    {
     "id": "eAfyFTzZDMM",
     "artist": "Christina Aguilera",
     "title": "Beautiful",
-    "year": 2002
+    "year": 2002,
+    "dur": 240,
+    "views": 159257094,
+    "pop": "Mainstream"
    },
    {
     "id": "PstrAfoMKlc",
     "artist": "Christina Aguilera",
     "title": "Fighter",
-    "year": 2003
+    "year": 2003,
+    "dur": 245,
+    "views": 138493398,
+    "pop": "Mainstream"
    },
    {
     "id": "8x7Ta89QLo4",
     "artist": "Christina Aguilera",
     "title": "Ain't No Other Man",
-    "year": 2006
+    "year": 2006,
+    "dur": 293,
+    "views": 100486845,
+    "pop": "Mainstream"
    },
    {
     "id": "wt-tHcQR67Y",
     "artist": "Christina Aguilera",
     "title": "Not Myself Tonight",
-    "year": 2010
+    "year": 2010,
+    "dur": 187,
+    "views": 46926526,
+    "pop": "Mainstream"
    },
    {
     "id": "OydK91JjFOw",
     "artist": "FKA twigs",
     "title": "Papi Pacify",
     "year": 2013,
-    "director": "FKA twigs & Tom Beard"
+    "director": "FKA twigs & Tom Beard",
+    "dur": 302,
+    "views": 12620331,
+    "pop": "Mainstream"
    },
    {
     "id": "3yDP9MKVhZc",
     "artist": "FKA twigs",
     "title": "Two Weeks",
-    "year": 2014
+    "year": 2014,
+    "dur": 255,
+    "views": 40222456,
+    "pop": "Mainstream"
    },
    {
     "id": "YkLjqFpBh84",
     "artist": "FKA twigs",
     "title": "cellophane",
-    "year": 2019
+    "year": 2019,
+    "dur": 261,
+    "views": 23323963,
+    "pop": "Mainstream"
    },
    {
     "id": "KnGSVIZGkQo",
     "artist": "FKA twigs",
     "title": "Eusexua",
     "year": 2024,
-    "director": "Jordan Hemingway"
+    "director": "Jordan Hemingway",
+    "dur": 477,
+    "views": 7755896,
+    "pop": "Indie"
    },
    {
     "id": "QnXjISlKLuE",
     "artist": "Fiona Apple",
     "title": "Shadowboxer",
-    "year": 1996
+    "year": 1996,
+    "dur": 326,
+    "views": 12860985,
+    "pop": "Mainstream"
    },
    {
     "id": "FFOzayDpWoI",
     "artist": "Fiona Apple",
     "title": "Criminal",
-    "year": 1997
+    "year": 1997,
+    "dur": 264,
+    "views": 55463640,
+    "pop": "Mainstream"
    },
    {
     "id": "CmlnO1EwCT4",
     "artist": "Fiona Apple",
     "title": "Across the Universe",
-    "year": 1998
+    "year": 1998,
+    "dur": 257,
+    "views": 8929166,
+    "pop": "Indie"
    },
    {
     "id": "BK30r_SIZ-g",
     "artist": "Fiona Apple",
     "title": "Paper Bag",
-    "year": 2000
+    "year": 2000,
+    "dur": 220,
+    "views": 16944572,
+    "pop": "Mainstream"
    },
    {
     "id": "Tv9YoYCKNoE",
     "artist": "Grimes",
     "title": "Flesh without Blood / Life in the Vivid Dream",
     "year": 2015,
-    "director": "Grimes"
+    "director": "Grimes",
+    "dur": 412,
+    "views": 33326674,
+    "pop": "Mainstream"
    },
    {
     "id": "c2EJMd7ZN7w",
     "artist": "Grimes",
     "title": "Kill V. Maim",
-    "year": 2016
+    "year": 2016,
+    "dur": 278,
+    "views": 30487918,
+    "pop": "Mainstream"
    },
    {
     "id": "eTLTXDHrgtw",
     "artist": "Grimes",
     "title": "Venus Fly (feat. Janelle Monáe)",
     "year": 2017,
-    "director": "Grimes"
+    "director": "Grimes",
+    "dur": 445,
+    "views": 15183068,
+    "pop": "Mainstream"
    },
    {
     "id": "Gj5L9SYhoSE",
     "artist": "MARINA",
     "title": "Primadonna",
-    "year": 2012
+    "year": 2012,
+    "dur": 239,
+    "views": 151712209,
+    "pop": "Mainstream"
    },
    {
     "id": "vKNcuTWzTVw",
     "artist": "MARINA",
     "title": "How to Be a Heartbreaker",
-    "year": 2012
+    "year": 2012,
+    "dur": 236,
+    "views": 91306894,
+    "pop": "Mainstream"
    },
    {
     "id": "F1JTlnHGa90",
     "artist": "MARINA",
     "title": "Venus Fly Trap",
-    "year": 2021
+    "year": 2021,
+    "dur": 182,
+    "views": 8957719,
+    "pop": "Indie"
    },
    {
     "id": "QzdefT9nNOM",
     "artist": "Peaches",
     "title": "Boys Wanna Be Her",
-    "year": 2006
+    "year": 2006,
+    "dur": 235,
+    "views": 787359,
+    "pop": "Underground"
    },
    {
     "id": "X2hvkiuxRAE",
     "artist": "Peaches",
     "title": "Talk to Me",
-    "year": 2009
+    "year": 2009,
+    "dur": 206,
+    "views": 5028507,
+    "pop": "Indie"
    },
    {
     "id": "smKf_cQCdeo",
     "artist": "Robyn",
     "title": "With Every Heartbeat (with Kleerup)",
-    "year": 2007
+    "year": 2007,
+    "dur": 173,
+    "views": 2925929,
+    "pop": "Indie"
    },
    {
     "id": "-3a2qoyONVA",
     "artist": "Robyn",
     "title": "Hang With Me",
-    "year": 2010
+    "year": 2010,
+    "dur": 224,
+    "views": 8034861,
+    "pop": "Indie"
    },
    {
     "id": "_OfzbVDXC-Q",
     "artist": "Robyn",
     "title": "Call Your Girlfriend",
-    "year": 2011
+    "year": 2011,
+    "dur": 181,
+    "views": 155974,
+    "pop": "Underground"
    },
    {
     "id": "j0iZaiu_7jA",
     "artist": "Rochelle Jordan",
     "title": "LOVE U GOOD",
-    "year": 2021
+    "year": 2021,
+    "dur": 234,
+    "views": 121303,
+    "pop": "Underground"
    },
    {
     "id": "Z3mBlxQfGjs",
     "artist": "Rochelle Jordan",
     "title": "TTW (Dance With Me)",
     "year": 2025,
-    "director": "KLSH"
+    "director": "KLSH",
+    "dur": 242,
+    "views": 23277,
+    "pop": "Dungeon"
    },
    {
     "id": "p_4coiRG_BI",
     "artist": "ROSALÍA",
     "title": "Pienso en tu mirá",
     "year": 2018,
-    "director": "CANADA"
+    "director": "CANADA",
+    "dur": 245,
+    "views": 110256335,
+    "pop": "Mainstream"
    },
    {
     "id": "mUBMPaj0L3o",
     "artist": "ROSALÍA",
     "title": "Di mi nombre",
-    "year": 2018
+    "year": 2018,
+    "dur": 181,
+    "views": 110801814,
+    "pop": "Mainstream"
    },
    {
     "id": "6o7bCAZSxsg",
     "artist": "ROSALÍA",
     "title": "SAOKO",
-    "year": 2022
+    "year": 2022,
+    "dur": 141,
+    "views": 95207833,
+    "pop": "Mainstream"
    },
    {
     "id": "htQBS2Ikz6c",
     "artist": "ROSALÍA",
     "title": "Berghain (feat. Björk & Yves Tumor)",
-    "year": 2025
+    "year": 2025,
+    "dur": 207,
+    "views": 47804210,
+    "pop": "Mainstream"
    },
    {
     "id": "qj1BNgz5Muk",
     "artist": "Róisín Murphy",
     "title": "Let Me Know",
-    "year": 2007
+    "year": 2007,
+    "dur": 239,
+    "views": 2281631,
+    "pop": "Indie"
    },
    {
     "id": "_Khh8NB-qBo",
     "artist": "Róisín Murphy",
     "title": "Murphy's Law",
-    "year": 2020
+    "year": 2020,
+    "dur": 480,
+    "views": 1798582,
+    "pop": "Indie"
    },
    {
     "id": "gwS9BIqbffU",
     "artist": "Stevie Nicks",
     "title": "Stand Back",
-    "year": 1983
+    "year": 1983,
+    "dur": 272,
+    "views": 31820895,
+    "pop": "Mainstream"
    },
    {
     "id": "UQl62w71Ets",
     "artist": "Stevie Nicks",
     "title": "Talk To Me",
-    "year": 1985
+    "year": 1985,
+    "dur": 260,
+    "views": 20775649,
+    "pop": "Mainstream"
    },
    {
     "id": "HSYr0etDzRM",
     "artist": "Tori Amos",
     "title": "Silent All These Years",
-    "year": 1992
+    "year": 1992,
+    "dur": 257,
+    "views": 4385536,
+    "pop": "Indie"
    },
    {
     "id": "9ipCKIxdHTs",
     "artist": "Tori Amos",
     "title": "Crucify",
-    "year": 1992
+    "year": 1992,
+    "dur": 270,
+    "views": 8423058,
+    "pop": "Indie"
    },
    {
     "id": "_PDlGUdDF8Y",
     "artist": "Tori Amos",
     "title": "Winter",
-    "year": 1992
+    "year": 1992,
+    "dur": 279,
+    "views": 5741608,
+    "pop": "Indie"
    },
    {
     "id": "weWtRqoSUOI",
     "artist": "Tori Amos",
     "title": "Caught a Lite Sneeze",
-    "year": 1996
+    "year": 1996,
+    "dur": 267,
+    "views": 2852364,
+    "pop": "Indie"
    },
    {
     "id": "pwnefUaKCbc",
@@ -3886,102 +4209,150 @@ window.CHANNELS = [
     "artist": "My Bloody Valentine",
     "title": "Feed Me With Your Kiss",
     "year": 1988,
-    "director": "Douglas Hart"
+    "director": "Douglas Hart",
+    "dur": 233,
+    "views": 370106,
+    "pop": "Underground"
    },
    {
     "id": "L3hYEwCmMhY",
     "artist": "My Bloody Valentine",
     "title": "You Made Me Realise",
     "year": 1988,
-    "director": "Douglas Hart"
+    "director": "Douglas Hart",
+    "dur": 227,
+    "views": 792401,
+    "pop": "Underground"
    },
    {
     "id": "is-3lC00DeY",
     "artist": "My Bloody Valentine",
     "title": "All I Need",
     "year": 1988,
-    "type": "Visualizer"
+    "dur": 186,
+    "type": "Visualizer",
+    "views": 100477,
+    "pop": "Underground"
    },
    {
     "id": "PpXZAmeQDqY",
     "artist": "My Bloody Valentine",
     "title": "To Here Knows When",
     "year": 1990,
-    "director": "Angus Cameron"
+    "director": "Angus Cameron",
+    "dur": 288,
+    "views": 638051,
+    "pop": "Underground"
    },
    {
     "id": "Byf4fkE8x_Q",
     "artist": "My Bloody Valentine",
     "title": "Swallow",
     "year": 1991,
-    "director": "Angus Cameron"
+    "director": "Angus Cameron",
+    "dur": 230,
+    "views": 160002,
+    "pop": "Underground"
    },
    {
     "id": "nwfCoKNI5hs",
     "artist": "My Bloody Valentine",
     "title": "Only Shallow",
     "year": 1991,
-    "director": "Angus Cameron"
+    "director": "Angus Cameron",
+    "dur": 223,
+    "views": 1528032,
+    "pop": "Indie"
    },
    {
     "id": "y2FQ3ih0MoE",
     "artist": "My Bloody Valentine",
     "title": "Only Tomorrow",
-    "year": 2013
+    "year": 2013,
+    "dur": 382,
+    "views": 1644009,
+    "pop": "Indie"
    },
    {
     "id": "UUc5y1NljXI",
     "artist": "My Bloody Valentine",
     "title": "Who Sees You",
-    "year": 2013
+    "year": 2013,
+    "dur": 373,
+    "views": 927439,
+    "pop": "Underground"
    },
    {
     "id": "VJ0axgeNbWU",
     "artist": "My Bloody Valentine",
     "title": "If I Am",
-    "year": 2013
+    "year": 2013,
+    "dur": 235,
+    "views": 678387,
+    "pop": "Underground"
    },
    {
     "id": "VpoOjoiYcWY",
     "artist": "My Bloody Valentine",
     "title": "New You",
-    "year": 2013
+    "year": 2013,
+    "dur": 300,
+    "views": 1023688,
+    "pop": "Indie"
    },
    {
     "id": "mbgWjujwvwo",
     "artist": "Slowdive",
     "title": "Shine",
-    "year": 1991
+    "year": 1991,
+    "dur": 316,
+    "views": 4028962,
+    "pop": "Indie"
    },
    {
     "id": "vBo1sN0Ovyo",
     "artist": "Slowdive",
     "title": "Catch The Breeze",
-    "year": 1991
+    "year": 1991,
+    "dur": 263,
+    "views": 241083,
+    "pop": "Underground"
    },
    {
     "id": "jkM3M3zGcGE",
     "artist": "Slowdive",
     "title": "Alison",
-    "year": 1993
+    "year": 1993,
+    "dur": 228,
+    "views": 3976453,
+    "pop": "Indie"
    },
    {
     "id": "MKYY0IlTMw4",
     "artist": "Slowdive",
     "title": "When the Sun Hits",
-    "year": 1993
+    "year": 1993,
+    "dur": 290,
+    "views": 24382829,
+    "pop": "Mainstream"
    },
    {
     "id": "Ogn-mqe-nsU",
     "artist": "Slowdive",
     "title": "Machine Gun",
-    "year": 1993
+    "year": 1993,
+    "dur": 272,
+    "views": 643107,
+    "pop": "Underground"
    },
    {
     "id": "NYsX51qP40o",
     "artist": "Slowdive",
     "title": "Dagger",
-    "year": 1993
+    "year": 1993,
+    "dur": 219,
+    "views": 2696946,
+    "pop": "Indie"
    },
    {
     "id": "ogCih4OavoY",
@@ -3989,146 +4360,218 @@ window.CHANNELS = [
     "title": "Star Roving",
     "year": 2017,
     "director": "Nathan David Smith",
-    "type": "Visualizer"
+    "dur": 339,
+    "type": "Visualizer",
+    "views": 6756054,
+    "pop": "Indie"
    },
    {
     "id": "BxwAPBxc0lU",
     "artist": "Slowdive",
     "title": "Sugar for the Pill",
-    "year": 2017
+    "year": 2017,
+    "dur": 272,
+    "views": 10507609,
+    "pop": "Mainstream"
    },
    {
     "id": "_kB2ot1PWy8",
     "artist": "Slowdive",
     "title": "Don't Know Why",
     "year": 2017,
-    "director": "Grant Singer"
+    "director": "Grant Singer",
+    "dur": 282,
+    "views": 1280924,
+    "pop": "Indie"
    },
    {
     "id": "G9RpHfPyEx8",
     "artist": "Slowdive",
     "title": "kisses",
-    "year": 2023
+    "year": 2023,
+    "dur": 238,
+    "views": 4403101,
+    "pop": "Indie"
    },
    {
     "id": "0qanF-91aJo",
     "artist": "Black Sabbath",
     "title": "Paranoid",
-    "year": 1970
+    "year": 1970,
+    "dur": 172,
+    "views": 411968089,
+    "pop": "Mainstream"
    },
    {
     "id": "bc5Nk1DXyEY",
     "artist": "Black Sabbath",
     "title": "War Pigs",
-    "year": 1970
+    "year": 1970,
+    "dur": 475,
+    "views": 59678465,
+    "pop": "Mainstream"
    },
    {
     "id": "F01UTYg79KY",
     "artist": "Black Sabbath",
     "title": "Iron Man",
-    "year": 1970
+    "year": 1970,
+    "dur": 355,
+    "views": 36852588,
+    "pop": "Mainstream"
    },
    {
     "id": "bm2N2nHqITY",
     "artist": "Black Sabbath",
     "title": "Planet Caravan",
-    "year": 1970
+    "year": 1970,
+    "dur": 270,
+    "views": 4455925,
+    "pop": "Indie"
    },
    {
     "id": "rR1nZLeQl1A",
     "artist": "Black Sabbath",
     "title": "Children of the Grave",
-    "year": 1971
+    "year": 1971,
+    "dur": 315,
+    "views": 4847080,
+    "pop": "Indie"
    },
    {
     "id": "8eleGPkE9Gk",
     "artist": "Black Sabbath",
     "title": "Sweet Leaf",
-    "year": 1971
+    "year": 1971,
+    "dur": 304,
+    "views": 6464421,
+    "pop": "Indie"
    },
    {
     "id": "ESE0ohvyOmA",
     "artist": "Black Sabbath",
     "title": "Changes",
-    "year": 1972
+    "year": 1972,
+    "dur": 283,
+    "views": 5100907,
+    "pop": "Indie"
    },
    {
     "id": "mfTpjrzas5E",
     "artist": "Black Sabbath",
     "title": "Sabbath Bloody Sabbath",
-    "year": 1973
+    "year": 1973,
+    "dur": 205,
+    "views": 12625429,
+    "pop": "Mainstream"
    },
    {
     "id": "8pXLQF7Tdkc",
     "artist": "Black Sabbath",
     "title": "Neon Knights",
-    "year": 1980
+    "year": 1980,
+    "dur": 243,
+    "views": 6683302,
+    "pop": "Indie"
    },
    {
     "id": "R8VFpGhP0JU",
     "artist": "Black Sabbath",
     "title": "Die Young",
-    "year": 1980
+    "year": 1980,
+    "dur": 261,
+    "views": 11873868,
+    "pop": "Mainstream"
    },
    {
     "id": "hnLwHOVXkWE",
     "artist": "Queens of the Stone Age",
     "title": "Monsters In The Parasol",
-    "year": 2000
+    "year": 2000,
+    "dur": 216,
+    "views": 3933412,
+    "pop": "Indie"
    },
    {
     "id": "s88r_q7oufE",
     "artist": "Queens of the Stone Age",
     "title": "No One Knows",
-    "year": 2002
+    "year": 2002,
+    "dur": 259,
+    "views": 213124161,
+    "pop": "Mainstream"
    },
    {
     "id": "DcHKOC64KnE",
     "artist": "Queens of the Stone Age",
     "title": "Go With The Flow",
-    "year": 2003
+    "year": 2003,
+    "dur": 192,
+    "views": 101011263,
+    "pop": "Mainstream"
    },
    {
     "id": "g5GrSPUAj4E",
     "artist": "Queens of the Stone Age",
     "title": "First It Giveth",
-    "year": 2003
+    "year": 2003,
+    "dur": 201,
+    "views": 11771860,
+    "pop": "Mainstream"
    },
    {
     "id": "hGRqnNEOpe0",
     "artist": "Queens of the Stone Age",
     "title": "Little Sister",
-    "year": 2005
+    "year": 2005,
+    "dur": 178,
+    "views": 53957989,
+    "pop": "Mainstream"
    },
    {
     "id": "69e8oa85F3g",
     "artist": "Queens of the Stone Age",
     "title": "In My Head",
-    "year": 2005
+    "year": 2005,
+    "dur": 241,
+    "views": 26398554,
+    "pop": "Mainstream"
    },
    {
     "id": "0wTxqHbJOzg",
     "artist": "Queens of the Stone Age",
     "title": "Make It Wit Chu",
-    "year": 2007
+    "year": 2007,
+    "dur": 239,
+    "views": 40778927,
+    "pop": "Mainstream"
    },
    {
     "id": "BgVfjXA_QY0",
     "artist": "Queens of the Stone Age",
     "title": "3's & 7's",
-    "year": 2007
+    "year": 2007,
+    "dur": 228,
+    "views": 19399150,
+    "pop": "Mainstream"
    },
    {
     "id": "3lw6MZBmY-U",
     "artist": "Queens of the Stone Age",
     "title": "The Way You Used To Do",
-    "year": 2017
+    "year": 2017,
+    "dur": 300,
+    "views": 13663889,
+    "pop": "Mainstream"
    },
    {
     "id": "oHDaKtx6bGY",
     "artist": "Queens of the Stone Age",
     "title": "Sick, Sick, Sick",
-    "year": 2007
+    "year": 2007,
+    "dur": 218,
+    "views": 14291995,
+    "pop": "Mainstream"
    }
   ]
  },
@@ -5118,6 +5561,139 @@ window.CHANNELS = [
     "dur": 360,
     "views": 21829,
     "pop": "Dungeon"
+   },
+   {
+    "id": "AZrcsOQrhNE",
+    "artist": "Crash Course in Science",
+    "title": "Cardboard Lamb",
+    "year": 1981
+   },
+   {
+    "id": "w6BxtJxM2yk",
+    "artist": "Crash Course in Science",
+    "title": "Flying Turns",
+    "year": 1981
+   },
+   {
+    "id": "0icxXgGCDpI",
+    "artist": "Staatseinde",
+    "title": "Grauw",
+    "year": 2023
+   },
+   {
+    "id": "cnvUQBXN1vQ",
+    "artist": "Staatseinde",
+    "title": "Playmobil",
+    "year": 2012
+   },
+   {
+    "id": "H9Ft8Ivfg0A",
+    "artist": "Staatseinde",
+    "title": "Midtsommernatt",
+    "year": 2024
+   },
+   {
+    "id": "83Io5fWI_eQ",
+    "artist": "Staatseinde",
+    "title": "Ruimtevaart Vooruit (2022 Refix)",
+    "year": 2022
+   },
+   {
+    "id": "bIIGKV27FaY",
+    "artist": "Grauzone",
+    "title": "Eisbär",
+    "year": 1981
+   },
+   {
+    "id": "4-TMBz2e7-I",
+    "artist": "The Vanishing",
+    "title": "Lovesick",
+    "year": 2004,
+    "director": "Michele Armstrong & Scott F. Moffett"
+   },
+   {
+    "id": "Q48xx5NZg18",
+    "artist": "Absolute Body Control",
+    "title": "Figures",
+    "year": 1983
+   },
+   {
+    "id": "LmW9JzYW8I8",
+    "artist": "Linear Movement",
+    "title": "Night in June",
+    "year": 2010
+   },
+   {
+    "id": "Giy_tSmnaZI",
+    "artist": "Opera Multi Steel",
+    "title": "Ils s'éloignent",
+    "year": 2010
+   },
+   {
+    "id": "nbdKcjCi2N4",
+    "artist": "Bal Paré",
+    "title": "Palais d'Amour",
+    "year": 1985
+   },
+   {
+    "id": "wlQ759valHM",
+    "artist": "Eleven Pond",
+    "title": "Watching Trees",
+    "year": 1986
+   },
+   {
+    "id": "hqADlwtIM_U",
+    "artist": "End of Data",
+    "title": "Dans votre monde",
+    "year": 2010
+   },
+   {
+    "id": "gxr2Y2G0HKI",
+    "artist": "The Actor",
+    "title": "Lights",
+    "year": 1982
+   },
+   {
+    "id": "r58GHxePCac",
+    "artist": "oto",
+    "title": "Anyway",
+    "year": 2010
+   },
+   {
+    "id": "cvjcn2OQDM0",
+    "artist": "Ruth",
+    "title": "Polaroïd/Roman/Photo",
+    "year": 1985
+   },
+   {
+    "id": "h5U0v5aZ1rI",
+    "artist": "Stereo",
+    "title": "Somewhere in the Night",
+    "year": 1982
+   },
+   {
+    "id": "lVYl32t9uNE",
+    "artist": "The Neon Judgement",
+    "title": "The Fashion Party",
+    "year": 1983
+   },
+   {
+    "id": "-bfykw4KnX8",
+    "artist": "Land of Giants",
+    "title": "Cannibal Dolls",
+    "year": 2010
+   },
+   {
+    "id": "QoQ1eIuggwI",
+    "artist": "Days of Sorrow",
+    "title": "Travel",
+    "year": 1984
+   },
+   {
+    "id": "ryqQfzQxqyA",
+    "artist": "Twilight Ritual",
+    "title": "Closed Circuit",
+    "year": 2010
    }
   ]
  },
@@ -6069,295 +6645,442 @@ window.CHANNELS = [
     "id": "QDI5rg4ggyc",
     "artist": "Pharmakon",
     "title": "Crawling on Bruised Knees",
-    "year": 2013
+    "year": 2013,
+    "dur": 396,
+    "views": 27603,
+    "pop": "Dungeon"
    },
    {
     "id": "OMQK8yYuGKs",
     "artist": "Pharmakon",
     "title": "Ache",
-    "year": 2013
+    "year": 2013,
+    "dur": 424,
+    "views": 11914,
+    "pop": "Dungeon"
    },
    {
     "id": "Q3ixwADEPBM",
     "artist": "Pharmakon",
     "title": "Pitted",
-    "year": 2013
+    "year": 2013,
+    "dur": 359,
+    "views": 7528,
+    "pop": "Dungeon"
    },
    {
     "id": "ufAaT-1ys34",
     "artist": "Pharmakon",
     "title": "Milkweed / It Hangs Heavy",
-    "year": 2013
+    "year": 2013,
+    "dur": 435,
+    "views": 18522,
+    "pop": "Dungeon"
    },
    {
     "id": "UUeFkP9jTpM",
     "artist": "Pharmakon",
     "title": "Primitive Struggle",
-    "year": 2014
+    "year": 2014,
+    "dur": 130,
+    "views": 4700,
+    "pop": "Dungeon"
    },
    {
     "id": "FF2k0w8qEfY",
     "artist": "Pharmakon",
     "title": "Body Betrays Itself",
-    "year": 2014
+    "year": 2014,
+    "dur": 305,
+    "views": 17268,
+    "pop": "Dungeon"
    },
    {
     "id": "ivsyrwVSvCg",
     "artist": "Pharmakon",
     "title": "Vacuum",
-    "year": 2014
+    "year": 2014,
+    "dur": 92,
+    "views": 8402,
+    "pop": "Dungeon"
    },
    {
     "id": "DFgZqSDRHFI",
     "artist": "Pharmakon",
     "title": "Bestial Burden (short film)",
     "year": 2014,
-    "director": "Nina Hartmann & Margaret Chardiet"
+    "director": "Nina Hartmann & Margaret Chardiet",
+    "dur": 962,
+    "views": 20113,
+    "pop": "Dungeon"
    },
    {
     "id": "unew_Dxz_3c",
     "artist": "Pharmakon",
     "title": "WITHER AND WARP",
-    "year": 2024
+    "year": 2024,
+    "dur": 520,
+    "views": 7463,
+    "pop": "Dungeon"
    },
    {
     "id": "uJy3oyjV2io",
     "artist": "Pharmakon",
     "title": "METHANAL DOLL",
-    "year": 2024
+    "year": 2024,
+    "dur": 321,
+    "views": 2864,
+    "pop": "Dungeon"
    },
    {
     "id": "LkiQF6hZEmQ",
     "artist": "Lana Del Rabies",
     "title": "He Won't Speak My Name",
-    "year": 2016
+    "year": 2016,
+    "dur": 183,
+    "views": 1191,
+    "pop": "Dungeon"
    },
    {
     "id": "4Nug0_QEQkQ",
     "artist": "Lana Del Rabies",
     "title": "Denial",
-    "year": 2016
+    "year": 2016,
+    "dur": 143,
+    "views": 1160,
+    "pop": "Dungeon"
    },
    {
     "id": "bbwiZcMAjCQ",
     "artist": "Lana Del Rabies",
     "title": "Ghost",
-    "year": 2018
+    "year": 2018,
+    "dur": 340,
+    "views": 2667,
+    "pop": "Dungeon"
    },
    {
     "id": "WeMQQDzmKno",
     "artist": "Lana Del Rabies",
     "title": "Vicious End",
-    "year": 2018
+    "year": 2018,
+    "dur": 214,
+    "views": 3602,
+    "pop": "Dungeon"
    },
    {
     "id": "dnfJsCJG7B4",
     "artist": "Lana Del Rabies",
     "title": "Unwilling",
-    "year": 2018
+    "year": 2018,
+    "dur": 216,
+    "views": 2383,
+    "pop": "Dungeon"
    },
    {
     "id": "5dyFFLtzYq4",
     "artist": "Lana Del Rabies",
     "title": "Hallowed is The Earth",
-    "year": 2023
+    "year": 2023,
+    "dur": 273,
+    "views": 16363,
+    "pop": "Dungeon"
    },
    {
     "id": "nW5Jl96S8vc",
     "artist": "Lana Del Rabies",
     "title": "Prayers of Consequence",
-    "year": 2023
+    "year": 2023,
+    "dur": 236,
+    "views": 13155,
+    "pop": "Dungeon"
    },
    {
     "id": "6akYGYyu33Y",
     "artist": "Lana Del Rabies",
     "title": "Master",
-    "year": 2023
+    "year": 2023,
+    "dur": 453,
+    "views": 2785,
+    "pop": "Dungeon"
    },
    {
     "id": "xoguQNbdPH0",
     "artist": "Lana Del Rabies",
     "title": "Mourning",
-    "year": 2023
+    "year": 2023,
+    "dur": 558,
+    "views": 1699,
+    "pop": "Dungeon"
    },
    {
     "id": "RvT9c9Je5tA",
     "artist": "Lana Del Rabies",
     "title": "Annihilate",
     "year": 2026,
-    "director": "Lana Del Rabies / Sam An"
+    "director": "Lana Del Rabies / Sam An",
+    "dur": 195,
+    "views": 17415,
+    "pop": "Dungeon"
    },
    {
     "id": "emL_ANlGvEw",
     "artist": "Throbbing Gristle",
     "title": "Zyklon B Zombie",
-    "year": 1977
+    "year": 1977,
+    "dur": 232,
+    "views": 7988,
+    "pop": "Dungeon"
    },
    {
     "id": "WiWGzn39v54",
     "artist": "Throbbing Gristle",
     "title": "Hamburger Lady",
-    "year": 1978
+    "year": 1978,
+    "dur": 250,
+    "views": 133554,
+    "pop": "Underground"
    },
    {
     "id": "XMHVfDT5CWg",
     "artist": "Throbbing Gristle",
     "title": "Subhuman",
-    "year": 1978
+    "year": 1978,
+    "dur": 173,
+    "views": 4485,
+    "pop": "Dungeon"
    },
    {
     "id": "XvVjQNIpstQ",
     "artist": "Throbbing Gristle",
     "title": "United",
-    "year": 1978
+    "year": 1978,
+    "dur": 244,
+    "views": 10889,
+    "pop": "Dungeon"
    },
    {
     "id": "T4e7zUZuvHs",
     "artist": "Throbbing Gristle",
     "title": "Hot on the Heels of Love",
-    "year": 1979
+    "year": 1979,
+    "dur": 261,
+    "views": 132188,
+    "pop": "Underground"
    },
    {
     "id": "ipGtdaY7gxE",
     "artist": "Throbbing Gristle",
     "title": "Persuasion",
-    "year": 1979
+    "year": 1979,
+    "dur": 394,
+    "views": 46702,
+    "pop": "Dungeon"
    },
    {
     "id": "P6rwX9pwpoI",
     "artist": "Throbbing Gristle",
     "title": "Convincing People",
-    "year": 1979
+    "year": 1979,
+    "dur": 290,
+    "views": 66878,
+    "pop": "Dungeon"
    },
    {
     "id": "9MY4AUnZdpo",
     "artist": "Throbbing Gristle",
     "title": "What a Day",
-    "year": 1979
+    "year": 1979,
+    "dur": 276,
+    "views": 43778,
+    "pop": "Dungeon"
    },
    {
     "id": "rRqRb-LIU6s",
     "artist": "Throbbing Gristle",
     "title": "Six Six Sixties",
-    "year": 1979
+    "year": 1979,
+    "dur": 126,
+    "views": 39032,
+    "pop": "Dungeon"
    },
    {
     "id": "EeOOI5M9gtg",
     "artist": "Throbbing Gristle",
     "title": "Still Walking",
-    "year": 1979
+    "year": 1979,
+    "dur": 289,
+    "views": 58858,
+    "pop": "Dungeon"
    },
    {
     "id": "vqnbC8WAACA",
     "artist": "Chris Carter",
     "title": "Solidit",
-    "year": 1980
+    "year": 1980,
+    "dur": 231,
+    "views": 5904,
+    "pop": "Dungeon"
    },
    {
     "id": "BPez_Uu-iVk",
     "artist": "Chris Carter",
-    "title": "Beat"
+    "title": "Beat",
+    "dur": 283,
+    "views": 2707,
+    "pop": "Dungeon"
    },
    {
     "id": "-biwRNJZWWo",
     "artist": "Chris Carter",
-    "title": "Convicting People"
+    "title": "Convicting People",
+    "dur": 290,
+    "views": 3347,
+    "pop": "Dungeon"
    },
    {
     "id": "PMV5vkA6TEM",
     "artist": "Chris Carter",
     "title": "Durlin",
-    "year": 2018
+    "year": 2018,
+    "dur": 178,
+    "views": 2716,
+    "pop": "Dungeon"
    },
    {
     "id": "ZSueu7SWrFc",
     "artist": "Chris Carter",
     "title": "Modularity",
-    "year": 2018
+    "year": 2018,
+    "dur": 289,
+    "views": 8771,
+    "pop": "Dungeon"
    },
    {
     "id": "_hhQRC0piPo",
     "artist": "Chris Carter",
     "title": "Arts Vetus",
-    "year": 2018
+    "year": 2018,
+    "dur": 179,
+    "views": 1216,
+    "pop": "Dungeon"
    },
    {
     "id": "hVacWMJurbM",
     "artist": "Chris Carter",
     "title": "Lab Test",
-    "year": 2018
+    "year": 2018,
+    "dur": 195,
+    "views": 2061,
+    "pop": "Dungeon"
    },
    {
     "id": "29WBZTecFEw",
     "artist": "Chris Carter",
     "title": "Uysring (Daniel Avery Remix)",
-    "year": 2018
+    "year": 2018,
+    "dur": 404,
+    "views": 4863,
+    "pop": "Dungeon"
    },
    {
     "id": "4GVrjeOyOHU",
     "artist": "Chris Carter",
     "title": "Blissters (Radiophonic Workshop Remix)",
-    "year": 2018
+    "year": 2018,
+    "dur": 198,
+    "views": 1702,
+    "pop": "Dungeon"
    },
    {
     "id": "9RpWRQ1V_BA",
     "artist": "Coil",
     "title": "Red Queen",
-    "year": 1999
+    "year": 1999,
+    "dur": 658,
+    "views": 29101,
+    "pop": "Dungeon"
    },
    {
     "id": "bGuQbRFxZ74",
     "artist": "Coil",
     "title": "Are You Shivering?",
-    "year": 1999
+    "year": 1999,
+    "dur": 577,
+    "views": 55362,
+    "pop": "Dungeon"
    },
    {
     "id": "NJwXooDlpNk",
     "artist": "Coil",
     "title": "The Dreamer Is Still Asleep",
-    "year": 1999
+    "year": 1999,
+    "dur": 600,
+    "views": 39505,
+    "pop": "Dungeon"
    },
    {
     "id": "kI8Jf4rQdY0",
     "artist": "Coil",
     "title": "Fire of the Mind",
-    "year": 2005
+    "year": 2005,
+    "dur": 314,
+    "views": 197908,
+    "pop": "Underground"
    },
    {
     "id": "W5zlA1xmuno",
     "artist": "Coil",
     "title": "The Last Amethyst Deceiver",
-    "year": 2005
+    "year": 2005,
+    "dur": 612,
+    "views": 89816,
+    "pop": "Dungeon"
    },
    {
     "id": "6wEtG9sEpQI",
     "artist": "Coil",
     "title": "Tattooed Man",
-    "year": 2005
+    "year": 2005,
+    "dur": 394,
+    "views": 124110,
+    "pop": "Underground"
    },
    {
     "id": "oQzbEfHqoSg",
     "artist": "Coil",
     "title": "Triple Sun",
-    "year": 2005
+    "year": 2005,
+    "dur": 227,
+    "views": 117147,
+    "pop": "Underground"
    },
    {
     "id": "fnDQWVu2G6s",
     "artist": "Coil",
     "title": "It's in My Blood",
-    "year": 2005
+    "year": 2005,
+    "dur": 292,
+    "views": 59024,
+    "pop": "Dungeon"
    },
    {
     "id": "5u7e5_ACHuc",
     "artist": "Coil",
     "title": "Heaven's Blade",
-    "year": 2005
+    "year": 2005,
+    "dur": 254,
+    "views": 53535,
+    "pop": "Dungeon"
    },
    {
     "id": "6lDCNHJqZ84",
     "artist": "Coil",
     "title": "Going Up",
-    "year": 2005
+    "year": 2005,
+    "dur": 510,
+    "views": 233577,
+    "pop": "Underground"
    }
   ]
  },
@@ -10004,63 +10727,93 @@ window.CHANNELS = [
     "artist": "Machine Girl",
     "title": "Ass2Mars",
     "year": 2024,
-    "director": "Sandy Loaf"
+    "director": "Sandy Loaf",
+    "dur": 230,
+    "views": 364076,
+    "pop": "Underground"
    },
    {
     "id": "4HolYenvF6w",
     "artist": "Machine Girl",
     "title": "Until I Die",
     "year": 2024,
-    "director": "Bryan M. Ferguson"
+    "director": "Bryan M. Ferguson",
+    "dur": 249,
+    "views": 896524,
+    "pop": "Underground"
    },
    {
     "id": "NAytqCrMHv0",
     "artist": "Machine Girl",
     "title": "Motherfather",
     "year": 2024,
-    "director": "John Lee"
+    "director": "John Lee",
+    "dur": 217,
+    "views": 258869,
+    "pop": "Underground"
    },
    {
     "id": "ESZ_O0_anJU",
     "artist": "Machine Girl",
     "title": "Come On Baby, Scrape My Data",
-    "year": 2025
+    "year": 2025,
+    "dur": 194,
+    "views": 704307,
+    "pop": "Underground"
    },
    {
     "id": "nh5TjC3ZIDg",
     "artist": "Machine Girl",
     "title": "Rabbit Season",
-    "year": 2025
+    "year": 2025,
+    "dur": 247,
+    "views": 215644,
+    "pop": "Underground"
    },
    {
     "id": "R5tW_pjzRY8",
     "artist": "Machine Girl",
     "title": "Dread Architect (feat. Drumcorps)",
-    "year": 2025
+    "year": 2025,
+    "dur": 302,
+    "views": 115011,
+    "pop": "Underground"
    },
    {
     "id": "dVsdh98eapI",
     "artist": "Machine Girl",
     "title": "Krystle (URL Cyber Palace Mix)",
-    "year": 2014
+    "year": 2014,
+    "dur": 216,
+    "views": 1635019,
+    "pop": "Indie"
    },
    {
     "id": "baYqvk5Db80",
     "artist": "Machine Girl",
     "title": "Ghost",
-    "year": 2014
+    "year": 2014,
+    "dur": 186,
+    "views": 5594277,
+    "pop": "Indie"
    },
    {
     "id": "Il_51tSLadg",
     "artist": "Machine Girl",
     "title": "Mchngrl vs Wlfgrl",
-    "year": 2017
+    "year": 2017,
+    "dur": 311,
+    "views": 438788,
+    "pop": "Underground"
    },
    {
     "id": "NbkAdwgPCwo",
     "artist": "Machine Girl",
     "title": "Devil Speak",
-    "year": 2020
+    "year": 2020,
+    "dur": 205,
+    "views": 152949,
+    "pop": "Underground"
    }
   ]
  },
