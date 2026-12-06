@@ -11471,6 +11471,13 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 15557,
     "pop": "Dungeon"
+   },
+   {
+    "id": "muV_905EwrQ",
+    "artist": "Willix",
+    "title": "blue_pool [1 Hour Loop]",
+    "year": 2023,
+    "type": "Visualizer"
    }
   ]
  }
