@@ -1182,16 +1182,6 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
-    "id": "zv-sdTOw5cs",
-    "artist": "Madonna",
-    "title": "God Control",
-    "year": 2019,
-    "director": "Jonas Åkerlund",
-    "dur": 502,
-    "views": 10823534,
-    "pop": "Mainstream"
-   },
-   {
     "id": "8g-tXgvJlBQ",
     "artist": "Madonna",
     "title": "Angel",
