@@ -4578,7 +4578,7 @@ window.CHANNELS = [
  {
   "id": "leather",
   "name": "Leather",
-  "tagline": "Goth paradise. Dark music you dance to.",
+  "tagline": "Goths on the dancefloor",
   "curator": "",
   "theme": {
    "bg": "#2a0a10",
