@@ -495,13 +495,12 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 /* each row: number | name over what's on now | that channel's logo, in the menu's ink, sized to fit 120px */
 .chlist .lg{grid-row:1/3;grid-column:3;align-self:center;justify-self:end;line-height:1;white-space:nowrap;--logo-ink:var(--ink);filter:url(#rough-soft-sm);pointer-events:none}
 .chlist .lg.logo--wide,.chlist .lg.logo--pixel{-webkit-text-stroke-width:1px}
-/* hover or keyboard focus: the row previews its channel. Its own colours (--h*, set per row in renderList) take over
-   the local --bg/--ink/--acc, so the name, track line, rule and logo all switch to that channel's palette */
-.chlist button{margin:0 -10px;width:calc(100% + 20px);padding-left:10px;padding-right:10px;transition:background .15s,color .15s}
-.chlist button:hover,.chlist button:focus-visible{--bg:var(--hbg);--ink:var(--hink);--acc:var(--hacc);color:var(--hink);
-  background:linear-gradient(180deg,color-mix(in srgb,var(--hbg) 94%,#fff),var(--hbg) 50%,color-mix(in srgb,var(--hbg) 95%,#000))}
-.chlist button:hover .lg,.chlist button:focus-visible .lg{--logo-ink:var(--hlogo,var(--hink))}
-.chlist button:hover .lg[data-shadow],.chlist button:focus-visible .lg[data-shadow]{--logo-shadow:var(--hshadow)}
+/* hover or keyboard focus: the channel name, number and logo turn that channel's signature colour (--hc, set per row
+   in renderList), lightened or darkened just enough to read on the current menu at 3:1, the WCAG level for large
+   text (the 20px bold name, the logo). The small track line keeps the menu's ink, so it stays at full contrast. */
+.chlist .n,.chlist .nm,.chlist .lg{transition:color .15s}
+.chlist button:hover :is(.n,.nm),.chlist button:focus-visible :is(.n,.nm){color:var(--hc)}
+.chlist button:hover .lg,.chlist button:focus-visible .lg{--ink:var(--hc);--logo-ink:var(--hc);color:var(--hc)}   /* color: for styles that use currentColor */
 .chlist .n{grid-row:1/3;font-weight:800;opacity:.6;padding-top:4px}
 .chlist .nm{font-weight:800;font-size:20px}
 .chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -955,10 +954,7 @@ function renderList() {
     b.querySelector('.nm').textContent = c.name;
     b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
     setLogo(b.querySelector('.lg'), c);
-    const t = c.theme, st = b.style;        // this channel's palette, used on hover
-    st.setProperty('--hbg', t.bg); st.setProperty('--hink', t.ink); st.setProperty('--hacc', t.accent);
-    if (t.logoInk) st.setProperty('--hlogo', t.logoInk);
-    if (t.logoShadow) { st.setProperty('--hshadow', t.logoShadow); b.querySelector('.lg').dataset.shadow = ''; }
+    b.style.setProperty('--hc', readable(signature(c.theme), CH[cur].theme.bg, 3));   // hover colour: this channel's, readable here
     b.onclick = () => { closeMenu(); tune(i); };
     li.append(b); $('chlist').append(li);
   });
@@ -968,6 +964,25 @@ function renderList() {
     CH.forEach(c => { const l = document.createElement('span'); l.className = 'logo'; setLogo(l, c); sc.append(l); });
     $('sCount').textContent = CH.length + ' channels on air';
   }
+}
+// Contrast helpers (WCAG): luminance of a #rrggbb colour, and the colour nudged toward white or black in 4% steps
+// until it reads against the background at the given ratio (4.5:1 normal text, 3:1 large text).
+function lum(hex) { const lin = v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
+  const [r, g, b] = [1, 3, 5].map(i => lin(parseInt(hex.slice(i, i + 2), 16) / 255)); return .2126 * r + .7152 * g + .0722 * b; }
+const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+function readable(col, bg, min = 4.5) {
+  const to = lum(bg) < .18 ? 255 : 0, c = [1, 3, 5].map(i => parseInt(col.slice(i, i + 2), 16));
+  for (let t = 0; t <= 1.0001; t += .04) {
+    const hex = '#' + c.map(v => Math.round(v + (to - v) * t).toString(16).padStart(2, '0')).join('');
+    if (contrast(hex, bg) >= min) return hex;
+  }
+  return to ? '#ffffff' : '#000000';
+}
+// A channel's signature colour: its logo colour, background or accent, whichever comes first with real colour in it
+// (chroma >= 20%). Near-black or near-white channels (Leather, Feedback) then show their accent; all-grey ones stay grey.
+function signature(t) {
+  const chroma = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); return (Math.max(...c) - Math.min(...c)) / 255; };
+  return [t.logoInk, t.bg, t.accent].find(h => h && chroma(h) >= .2) || t.bg;
 }
 const LIST_LOGO = { pixel: 34, expanded: 18 };   // start sizes: Bytesized draws small, BBH Bartle very wide; others 26px
 function fitList() {
