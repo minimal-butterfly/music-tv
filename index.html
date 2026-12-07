@@ -248,6 +248,38 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
   </footer>
 </div>
 
+<!-- footer: always visible at the bottom of the screen -->
+<footer class="site-foot">
+  <span>&copy; 2026 TBA</span>
+  <a href="mailto:contact@tbatv.live">contact@tbatv.live</a>
+  <span class="yt-long">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.</span><span class="yt-short">Videos via YouTube</span>
+</footer>
+
+<!-- below the fold: plain links and words for search engines (and anyone who scrolls) -->
+<section class="seo" aria-labelledby="seoH">
+  <div class="seo-in">
+    <h2 id="seoH">TBA &ndash; Taste Before Algorithm</h2>
+    <p>TBA is music television from Berlin, programmed by people instead of an algorithm. Each channel is a hand-picked lineup of music videos and live sets running on a shared clock, so everyone tuned in watches the same video at the same moment, like TV.</p>
+    <h3>Channels</h3>
+    <ul class="seo-ch">
+      <li><a href="#divas">Divas</a> <span>Pop, rock and electronic divas: the icons next to the left-field.</span></li>
+      <li><a href="#feedback">Feedback</a> <span>Gritty, noisy, heavy, dreamy</span></li>
+      <li><a href="#leather">Leather</a> <span>Goths on the dancefloor</span></li>
+      <li><a href="#dungeon">Dungeon</a> <span>The weird, the dark, and the eerie</span></li>
+      <li><a href="#strobe">Strobe</a> <span>Techno sets.</span></li>
+      <li><a href="#robots">Robots</a> <span>Electro.</span></li>
+      <li><a href="#hyper">Hyper</a> <span>Music of the future.</span></li>
+      <li><a href="#paracetamol">Paracetamol</a> <span>Healing music: ambient, classical, slow and sweet.</span></li>
+    </ul>
+    <h3>About</h3>
+    <ul class="seo-links">
+      <li><a href="mailto:contact@tbatv.live">Contact: contact@tbatv.live</a></li>
+      <li><a href="#top" data-top>Back to the TV</a></li>
+    </ul>
+    <p class="seo-yt">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.</p>
+  </div>
+</section>
+
 <style>
 /* Phone on its side: the set goes full screen, branding moves onto the picture */
 @media (orientation:landscape) and (max-height:540px){
@@ -351,10 +383,38 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 @keyframes imSweep{0%,12%,100%{fill:currentColor}4%{fill:var(--acc)}}
 </style>
 <style>
+/* FOOTER (always on screen) and the SEO section below the fold */
+.site-foot{display:flex;align-items:center;gap:8px 18px;height:var(--F);padding:0 max(16px,env(safe-area-inset-left));font-size:12px;white-space:nowrap;overflow:hidden;
+  background:var(--box-grad);border-top:2px solid var(--ink)}
+.site-foot a{color:inherit;font-weight:600}
+.site-foot .yt-long{display:none;opacity:.75;overflow:hidden;text-overflow:ellipsis}
+.site-foot .yt-short{opacity:.75}
+.seo{background:var(--box-grad);border-top:2px solid var(--ink);padding:36px max(16px,env(safe-area-inset-left)) 48px}
+.seo-in{max-width:1100px}
+.seo h2{margin:0 0 10px;font-size:22px;font-weight:800}
+.seo h3{margin:28px 0 10px;font-size:13px;font-weight:800;opacity:.7;text-transform:uppercase;letter-spacing:.04em}
+.seo p{margin:0;max-width:70ch;font-size:15px;line-height:1.5;opacity:.85}
+.seo ul{list-style:none;margin:0;padding:0}
+.seo-ch{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 28px}
+.seo-ch a,.seo-links a{color:inherit;font-weight:800}
+.seo-ch span{display:block;font-size:14px;opacity:.75}
+.seo-links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.seo .seo-yt{margin-top:28px;font-size:13px;opacity:.7}
+.sheet-yt{margin:34px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
+.sheet-yt a{color:inherit}
+.splash .s-foot{grid-column:1/-1;padding:12px 20px;font-size:11.5px;line-height:1.45;color:rgba(243,239,230,.6)}
+.splash .s-foot a{color:inherit}
+/* phones: the TV fills the screen above the footer; the page scrolls down to the SEO section */
+body{overflow-x:hidden;overflow-y:auto}
+.app{height:calc(100dvh - 30px - env(safe-area-inset-top) - var(--F))}
+/* full screen and phone landscape: just the picture */
+html.fs :is(.site-foot,.seo){display:none}
+@media (orientation:landscape) and (max-height:540px){ :is(.site-foot,.seo){display:none} body{overflow:hidden} .app{height:100dvh} .stage{padding:0} }   /* the cell padding must not shrink the sideways picture */
+html.fs body{overflow:hidden}
 /* CELLS (Dec 2026 redesign): every block is a ruled cell. Info cells are solid --box panels (a calmer tint of
    the channel colour); every other cell is a window onto the channel's animated GIF.
    Phones keep their stacked layout, now as full-width cells; desktop becomes a broadcast grid. */
-:root{--box:color-mix(in srgb,var(--bg) 84%,#fff);
+:root{--F:34px;--box:color-mix(in srgb,var(--bg) 84%,#fff);
   /* a slight top-lit gradient lifts the panels off the GIF: a touch lighter at the top, a touch darker at the bottom */
   --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
   --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
@@ -374,13 +434,17 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
    controls) and as tall as the screen allows (top row 112px, credits row at least 112px). The picture row is
    exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
 @media (min-width:900px) and (min-height:541px){
-  html:not(.fs){overflow:hidden}
-  html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
-    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) minmax(112px,1fr);
-    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
+  html:not(.fs){overflow-x:hidden;overflow-y:auto}
+  html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px - var(--F)) * 16 / 9);overflow:visible;--S:calc((100vw - var(--V)) / 2);display:grid;
+    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) max(112px, calc(100dvh - 114px - var(--V) * 9 / 16 - var(--F))) var(--F) auto;
+    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft" "seo seo seo seo";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
+  html:not(.fs) .site-foot{grid-area:ft;border-top:0;box-shadow:inset 0 0 0 1px var(--ink);padding:0 24px}
+  html:not(.fs) .site-foot .yt-long{display:block}
+  html:not(.fs) .site-foot .yt-short{display:none}
+  html:not(.fs) .seo{grid-area:seo;border-top:0;box-shadow:inset 0 1px 0 0 var(--ink);padding:44px 24px 64px}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: TBA, live clock, menu */
   html:not(.fs) .netbar{grid-area:net;height:auto;padding:14px 14px 0 18px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;font-size:12px}
@@ -389,7 +453,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal}
   html:not(.fs) .live time{white-space:nowrap}
   html:not(.fs) .live > span{white-space:nowrap}
-  html:not(.fs) .bar .menu-btn{position:fixed;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
+  html:not(.fs) .bar .menu-btn{position:absolute;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
   html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
@@ -489,6 +553,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
   <div class="s-chans" id="sChans" aria-hidden="true"></div>
+  <p class="s-foot">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
   </div>
 </div>
@@ -601,6 +666,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <p>What the player had to correct on this device since the page opened: falling out of sync, wrong speed, videos that stopped early. Empty is good.</p>
   <pre id="plog" class="plog"></pre>
   </div>
+  <p class="sheet-yt">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
 </aside>
 <div id="probe"><div id="probeEl"></div></div>
 
@@ -1330,6 +1396,7 @@ function renderBlocks() {                      // admin tools: what block each c
 setInterval(() => { if ($('sheet').classList.contains('open')) renderBlocks(); }, 30000);
 function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
+document.querySelectorAll('.seo a[href^="#"]').forEach(a => a.addEventListener('click', e => { if (a.hasAttribute('data-top')) e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); }));
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
 function toggleMute(quiet) {
   if (!ready) return;
