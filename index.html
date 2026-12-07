@@ -367,7 +367,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .now{background:var(--box-grad);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 @media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
 
-/* Desktop: 4 columns x 3 rows.  TBA + menu, live below | GIF with the tagline box | channel logo
+/* Desktop: 4 columns x 3 rows.  channel logo | GIF with the tagline box | TBA + menu, live below
                                   GIF   | picture | picture | GIF
                                   credits | credits | GIF (controls float on its right end)
    --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
@@ -377,7 +377,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs){overflow:hidden}
   html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
     grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) minmax(112px,1fr);
-    grid-template-areas:"net hd hd hd" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
+    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
@@ -389,18 +389,18 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal}
   html:not(.fs) .live time{white-space:nowrap}
   html:not(.fs) .live > span{white-space:nowrap}
-  html:not(.fs) .bar .menu-btn{position:fixed;top:14px;left:calc(var(--S) - 60px);z-index:6;margin:0}   /* right end of the left cell, opposite TBA */
+  html:not(.fs) .bar .menu-btn{position:fixed;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:end;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
-    box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
+    box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
   html:not(.fs) .chno{display:none}   /* the number now leads the tagline */
   html:not(.fs) .top .logo{margin:0}
   /* tagline: its own outlined box, centred over the picture in the top row */
   /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
      behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
-  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;right:calc(100% + 32px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
+  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;left:calc(100% + 32px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
     line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
   html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
@@ -877,8 +877,8 @@ function frameTag() {
   const tag = $('tag'), band = tag && tag.querySelector('.band');
   if (!tag) return; tag.querySelector('.frame')?.remove();
   if (!band || !DESK.matches) return;
-  const top = document.querySelector('.top').getBoundingClientRect(), left = document.querySelector('.netbar').getBoundingClientRect();
-  tag.style.maxWidth = Math.max(200, Math.min(560, top.left - 32 - (left.right + 40))) + 'px';   // between the left cell and the channel box   // between TBA (+ room for frame ends) and the channel box
+  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
+  tag.style.maxWidth = Math.max(200, Math.min(560, net.left - 40 - (top.right + 32))) + 'px';   // between the channel box and the right cell   // between TBA (+ room for frame ends) and the channel box
   const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'box';
   if (!w || !h) return;
   const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
