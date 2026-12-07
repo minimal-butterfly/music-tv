@@ -39,7 +39,7 @@ body{isolation:isolate}
 .nb-name{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .nb-name span{overflow:hidden;text-overflow:ellipsis}
 .nb-logo{width:33px;height:15px;flex:none}   /* 3 screen pixels per logo pixel */
-.menu-logo{width:33px;height:15px;display:block}
+.menu-logo{width:33px;height:15px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
 .live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
 /* record light: white, with a thin ink ring so it still shows on pale channels. It and the TBA mark blink on an
@@ -332,9 +332,9 @@ html.fs .vosd{font-size:clamp(14px,1.8vw,40px);font-size:clamp(14px,1.8cqw,40px)
 .ident p{margin:0;max-width:32ch;font-size:17px}
 .ident small{font-weight:800;font-size:13px;opacity:.75}
 /* tiny TBA mark: top left of the screen while a video plays, and on every ident */
-.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;transform:skewX(-8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
 html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
-.ident .imark{position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
+.ident .imark{transform:skewX(-8deg);position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
 /* intermission: the gap between two videos. Pixel lettering in the logo's style, drawn by JS */
 .ident .imw{display:none;width:min(86vw,760px);height:auto;color:var(--ink);overflow:visible}
 .ident.im .imw{display:block}
@@ -507,8 +507,13 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chlist button[aria-current=true] .nm{color:var(--acc)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
-.pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
+.pill{border:2px solid currentColor;padding:8px 14px;font-weight:600;transition:background-color .15s,color .15s}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* menu buttons on hover / keyboard focus: an ink wash; a pressed pill lifts slightly toward the panel colour */
+.pill:hover,.pill:focus-visible{background-color:color-mix(in srgb,var(--ink) 14%,transparent)}
+.pill[aria-pressed=true]:hover,.pill[aria-pressed=true]:focus-visible{background-color:color-mix(in srgb,var(--ink) 84%,var(--bg))}
+#closeBtn{display:grid;place-items:center;border:2px solid transparent;transition:background-color .15s,border-color .15s}
+#closeBtn:hover,#closeBtn:focus-visible{background-color:color-mix(in srgb,var(--ink) 14%,transparent);border-color:currentColor}
 .sheet p{margin:6px 0;font-size:15px;opacity:.85}
 .plog{white-space:pre-wrap;font-size:12.5px;line-height:1.5;min-height:1.5em;margin:8px 0 0;opacity:.85}
 #blkInfo{border:2px solid currentColor;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.45}
