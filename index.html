@@ -294,7 +294,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 
 /* Desktop: 4 columns x 3 rows.  channel | GIF (tagline box floats here) | network
                                   GIF   | picture | picture | GIF
-                                  credits | credits | GIF | controls
+                                  credits | credits | GIF (controls float on its right end)
    --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
    controls) and as tall as the screen allows (top row 112px, credits row at least 112px). The picture row is
    exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
@@ -302,7 +302,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs){overflow:hidden}
   html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
     grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) minmax(112px,1fr);
-    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 ctl";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
+    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
@@ -327,16 +327,17 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
   html:not(.fs) .cred{grid-area:cr;background:var(--box);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
-  html:not(.fs) .artist{font-size:28px}
+  html:not(.fs) .artist{font-size:24px}
   html:not(.fs) .title{font-size:15px}
   html:not(.fs) .next{margin-top:10px;font-size:14px}
-  /* controls cell: a 2x2 console */
-  html:not(.fs) .flip{grid-area:ctl;position:relative;right:auto;bottom:auto;background:var(--box);display:grid;grid-template-columns:repeat(2,44px);grid-auto-rows:44px;gap:6px;place-content:center}
+  /* controls cell: four buttons in a row, on the right end of the bottom row. Like the channel cell it hugs its
+     content (never narrower than the column above it) and the GIF window .g2 fills the rest behind it. */
+  html:not(.fs) .flip{grid-area:g2;justify-self:end;width:fit-content;min-width:var(--S);z-index:1;padding:0 20px;position:relative;right:auto;bottom:auto;background:var(--box);
+    display:grid;grid-template-columns:repeat(4,44px);grid-auto-rows:44px;gap:6px;place-content:center;box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}
   html:not(.fs) .flip button,html:not(.fs) .flip .vol{position:static;margin:0}
   html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
   /* hover labels and the volume slider roll out to the left of the cell, level with their row */
-  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 47px);bottom:auto;height:44px}
-  html:not(.fs) #up::before,html:not(.fs) #down::before{top:calc(50% + 3px)}
+  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 22px);bottom:auto;height:44px}
   html:not(.fs) .flip button:hover:not([aria-pressed="true"]),html:not(.fs) .flip button:focus-visible:not([aria-pressed="true"]){border-left-color:currentColor}
 }
 </style>
