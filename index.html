@@ -183,6 +183,7 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
 </style>
   <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div><div class="fill fill-cr" aria-hidden="true"></div>
+  <aside class="join join-side" aria-label="Volunteers wanted"><h2>Join the TBA&rsquo;s programming team!</h2><p>We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
   <main class="stage">
     <div class="tv" id="tv">
       <div id="yt"></div>
@@ -365,7 +366,7 @@ html.fs .tvmark{width:clamp(33px,3.1vw,76px);width:clamp(33px,3.1cqw,76px)}
 .bots ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .bots a{color:inherit;font-weight:800}
 .bots li span{display:block}
-.sheet-yt{margin:34px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
+.sheet-yt{margin:28px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
 .sheet-yt a{color:inherit}
 .splash .s-foot{grid-column:1/-1;padding:16px var(--px);font-size:11px;line-height:1.5;color:rgba(243,239,230,.5)}
 .splash .s-foot a{color:inherit}
@@ -384,7 +385,7 @@ html.fs body{overflow:hidden}
   --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
   --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
 .cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
-.gcell,.fill,.np-tag{display:none}
+.gcell,.fill,.np-tag,.join-side{display:none}
 .netbar{border-bottom-width:2px}
 .app{gap:0;padding:0}
 .top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
@@ -414,7 +415,13 @@ html.fs body{overflow:hidden}
   html:not(.fs){--hatch:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--ink) 70%,transparent) 0 2px,transparent 2px 11px)}   /* 2px lines, the same weight as the rules, a little lighter */
   html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:var(--hatch),var(--box-grad);overflow:visible;pointer-events:none}
   html:not(.fs) .fill{display:block;box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink);background:var(--hatch),var(--box-grad);z-index:1}
-  html:not(.fs) .fill-cr{grid-area:cr}   /* hatching behind the credits box: whatever the text leaves free */
+  html:not(.fs) .fill-cr{grid-area:cr}
+  /* volunteers note: a panel at the top of the right column, under the menu cell */
+  html:not(.fs) .join-side{display:block;grid-area:gr;align-self:start;max-height:100%;overflow:auto;z-index:2;margin:0;padding:16px 16px 18px;background:var(--box-grad);color:var(--ink);
+    box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink);font-size:13px;line-height:1.4;overflow-wrap:break-word}
+  html:not(.fs) .join-side h2{margin:0 0 8px;font-size:15px;font-weight:800;line-height:1.2}
+  html:not(.fs) .join-side p{margin:0 0 8px}
+  html:not(.fs) .join-side p:last-child{margin:0}   /* hatching behind the credits box: whatever the text leaves free */
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
   html:not(.fs) .nb-logo{width:90px;height:56px}   /* 6 screen pixels per logo pixel */
   html:not(.fs) .bar .menu-btn{position:absolute;top:0;right:0;z-index:6;margin:0;width:calc(var(--S) + 1px);height:56px;padding:0 18px 0 20px;gap:12px;justify-content:space-between;border:0;color:var(--ink);background:var(--box-grad);
@@ -518,13 +525,27 @@ html.fs body{overflow:hidden}
 <style>
 .sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg) var(--sheet-grad);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
 .sheet.open{transform:none}
-.sheet header{display:flex;justify-content:space-between;align-items:center}
-.sheet header strong{display:grid;gap:8px;justify-items:start}
-.sheet .contact{font-size:13px;font-weight:600;color:inherit;opacity:.75;text-underline-offset:3px}
-.sheet .contact:hover,.sheet .contact:focus-visible{opacity:1}
-.sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
-.chlist{list-style:none;margin:0;padding:0}
-.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+/* menu header: an ink bar with the TBA mark and the close button, stuck to the top while the menu scrolls */
+.sh-head{position:sticky;top:calc(-1 * max(16px,env(safe-area-inset-top)));z-index:3;display:flex;justify-content:space-between;align-items:center;
+  margin:calc(-1 * max(16px,env(safe-area-inset-top))) -20px 0;padding:max(12px,env(safe-area-inset-top)) 12px 12px 20px;background:var(--ink);color:var(--bg)}
+.sh-head #closeBtn{color:var(--bg);border-color:transparent}
+.sheet .sh-head #closeBtn:is(:hover,:focus-visible){background:var(--bg)!important;color:var(--ink);border-color:var(--bg)!important}
+/* sections: a 2px rule and a small capital label, like the rules on the main screen */
+.sheet .sec{margin-top:28px}
+.sheet .sh-head + .sec{margin-top:20px}
+.sheet .sec > h2,#sugWrap > h2,#tools h2{margin:0 0 12px;padding-top:10px;border-top:2px solid var(--ink);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.sheet h2{font-size:13px;font-weight:800;margin:26px 0 8px}
+.sheet .sec .row{margin-top:10px}
+.sheet .sec > h2 + .row,.sheet .sec > h2 + .vrow{margin-top:0}
+/* volunteers note in the menu: the one framed box, so it reads as an invitation, not a setting */
+.join-menu{border:2px solid var(--ink);padding:16px 16px 18px}
+.join-menu h2{margin:0 0 8px!important;padding:0!important;border:0!important;font-size:17px!important;letter-spacing:0!important;text-transform:none!important;line-height:1.25}
+.sheet .join-menu p{font-size:14px;opacity:1;margin:0 0 8px}
+.sheet .join-menu p:last-child{margin:0}
+.join a{color:inherit;font-weight:800;text-underline-offset:3px}
+.sec-help p{font-size:13px!important;opacity:.75!important;margin:0!important}
+.chlist{list-style:none;margin:0 -12px;padding:0}
+.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
 /* each row: number | name over what's on now | that channel's logo, in the menu's ink, sized to fit 120px */
 .chlist .lg{grid-row:1/3;grid-column:3;align-self:center;justify-self:end;line-height:1;white-space:nowrap;--logo-ink:var(--ink);filter:url(#rough-soft-sm);pointer-events:none}
 .chlist .lg.logo--wide,.chlist .lg.logo--pixel{-webkit-text-stroke-width:1px}
@@ -532,12 +553,13 @@ html.fs body{overflow:hidden}
    in renderList), lightened or darkened just enough to read on the current menu at 3:1, the WCAG level for large
    text (the 20px bold name, the logo). The small track line keeps the menu's ink, so it stays at full contrast. */
 .chlist .n,.chlist .nm,.chlist .lg{transition:color .15s}
-.chlist button:hover :is(.n,.nm),.chlist button:focus-visible :is(.n,.nm){color:var(--hc)}
-.chlist button:hover .lg,.chlist button:focus-visible .lg{--ink:var(--hc);--logo-ink:var(--hc);color:var(--hc)}   /* color: for styles that use currentColor */
+.chlist button:not([aria-current=true]):is(:hover,:focus-visible) :is(.n,.nm){color:var(--hc)}
+.chlist button:not([aria-current=true]):is(:hover,:focus-visible) .lg{--ink:var(--hc);--logo-ink:var(--hc);color:var(--hc)}   /* color: for styles that use currentColor */
 .chlist .n{grid-row:1/3;font-weight:800;opacity:.6;padding-top:4px}
 .chlist .nm{font-weight:800;font-size:20px}
 .chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chlist button[aria-current=true] .nm{color:var(--acc)}
+.chlist button[aria-current=true]{background:var(--ink);color:var(--bg);border-bottom-color:var(--ink)}
+.chlist button[aria-current=true] .lg{--ink:var(--bg);--logo-ink:var(--bg);color:var(--bg)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .pill{border:2px solid currentColor;padding:8px 14px;font-weight:600;transition:background-color .15s,color .15s}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -573,27 +595,38 @@ html.fs body{overflow:hidden}
 .flip button:not([aria-pressed="true"]):focus-visible::before{background:var(--ink);color:var(--box);border-color:var(--ink)!important}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
-  <header>
-    <strong><svg class="menu-logo" viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span><a class="contact" href="mailto:info@tbatv.live">Contact: info@tbatv.live</a></strong>
+  <header class="sh-head">
+    <svg class="menu-logo" viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span>
     <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
-  <h2>Channels</h2>
-  <ul class="chlist" id="chlist"></ul>
-  <h2>Sound and sharing</h2>
-  <div class="row">
-    <button class="pill" id="muteBtn">Mute</button>
-    <button class="pill" id="shareBtn">Copy channel link</button>
-    <button class="pill" id="refreshBtn" title="Refresh (R)">Refresh lineup</button>
-  </div>
-  <label class="vrow">Volume <input class="vrange" id="volRange2" type="range" min="0" max="100" step="1" value="100"></label>
-  <h2>Channel surfing</h2>
-  <p>Move on to the next channel by itself after a few videos. Changing channel yourself starts the count again.</p>
-  <div class="row" id="autoSeg" role="group" aria-label="Switch channel automatically">
-    <button class="pill" data-n="0">Off</button><button class="pill" data-n="2">After 2 videos</button><button class="pill" data-n="5">After 5</button><button class="pill" data-n="10">After 10</button>
-  </div>
-  <h2>About</h2>
-  <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
-  <div id="sugWrap">
+  <section class="sec">
+    <h2>Channels</h2>
+    <ul class="chlist" id="chlist"></ul>
+  </section>
+  <section class="sec">
+    <h2>Sound</h2>
+    <label class="vrow">Volume <input class="vrange" id="volRange2" type="range" min="0" max="100" step="1" value="100"></label>
+    <div class="row"><button class="pill" id="muteBtn">Mute</button></div>
+  </section>
+  <section class="sec">
+    <h2>Channel surfing</h2>
+    <p>Move on to the next channel by itself after a few videos. Changing channel yourself starts the count again.</p>
+    <div class="row" id="autoSeg" role="group" aria-label="Switch channel automatically">
+      <button class="pill" data-n="0">Off</button><button class="pill" data-n="2">After 2 videos</button><button class="pill" data-n="5">After 5</button><button class="pill" data-n="10">After 10</button>
+    </div>
+  </section>
+  <section class="sec">
+    <h2>Share</h2>
+    <div class="row"><button class="pill" id="shareBtn">Copy channel link</button></div>
+  </section>
+  <section class="sec">
+    <aside class="join join-menu" aria-label="Volunteers wanted"><h2>Join the TBA&rsquo;s programming team!</h2><p>We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
+  </section>
+  <section class="sec">
+    <h2>About</h2>
+    <p>Every video is picked by a person. Each channel runs on a shared clock, so everyone tuned in is watching the same thing right now.</p>
+  </section>
+  <div id="sugWrap" class="sec">
   <h2>Suggest a video</h2>
   <p>Something that belongs on one of the channels? Send it in. Every suggestion is checked by hand before it goes on air.</p>
   <form class="sug" id="sug" name="suggest-video" method="POST" data-netlify="true" netlify-honeypot="bot-field">
@@ -631,6 +664,10 @@ html.fs body{overflow:hidden}
   <p>What the player had to correct on this device since the page opened: falling out of sync, wrong speed, videos that stopped early. Empty is good.</p>
   <pre id="plog" class="plog"></pre>
   </div>
+  <section class="sec sec-help">
+    <p>Video stuck, or the lineup looks out of date?</p>
+    <div class="row"><button class="pill" id="refreshBtn" title="Refresh (R)">Refresh lineup</button></div>
+  </section>
   <p class="sheet-yt">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
   <!-- plain words and links for search engines, at the very bottom of the menu -->
   <section class="bots" aria-labelledby="botsH">
@@ -1425,6 +1462,7 @@ function copy(text, btn) {
   const done = () => { const t = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = t, 1400); };
   navigator.clipboard.writeText(text).then(done).catch(() => { $('mOut').value = text; $('mOut').select(); });
 }
+document.querySelectorAll('.join-link').forEach(a => a.addEventListener('click', e => e.preventDefault()));   // placeholder until the form exists
 $('shareBtn').onclick = e => copy(location.href.split('#')[0] + '#' + CH[cur].id, e.currentTarget);
 
 /* ── start ── */
