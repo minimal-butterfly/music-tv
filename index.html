@@ -84,7 +84,8 @@ body{isolation:isolate}
 .menu-btn:focus-visible{border-color:currentColor;background:var(--bg);gap:10px;padding-left:12px}
 .menu-btn:focus-visible .ml{max-width:6em;opacity:1}
 </style>
-<!-- logo texture (recreates Figma's Texture effect): wobbly edges from two layers of noise. A theme turns it on with "logoTexture": true -->
+<!-- logo texture (recreates Figma's Texture effect): wobbly edges from two layers of noise.
+     Every logo gets the subtle version; "logoTexture": true in a theme gives the strong one, false turns it off -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="rough" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
     <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
@@ -98,6 +99,20 @@ body{isolation:isolate}
     <feDisplacementMap in="SourceGraphic" in2="n1" scale="3" xChannelSelector="R" yChannelSelector="G" result="d1"/>
     <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
     <feDisplacementMap in="d1" in2="n2" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <!-- every other channel: the same edges, more subtle -->
+  <filter id="rough-soft" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="2.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <!--   ...and for their corner logo -->
+  <filter id="rough-soft-sm" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
 </svg>
 <p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i><span>Live<span class="from"> from Berlin</span></span><time id="liveTime"></time></span></p>
@@ -763,7 +778,8 @@ function theme() {
   r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
   r.setProperty('--bgfade', t.bgFade ?? .45);
   r.setProperty('--box', t.box || boxOf(t.bg, t.ink));
-  r.setProperty('--logo-filter', t.logoTexture ? 'url(#rough)' : ''); r.setProperty('--logo-filter-sm', t.logoTexture ? 'url(#rough-sm)' : '');
+  const tex = t.logoTexture === true ? 'rough' : t.logoTexture === false ? '' : 'rough-soft';
+  r.setProperty('--logo-filter', tex ? 'url(#' + tex + ')' : ''); r.setProperty('--logo-filter-sm', tex ? 'url(#' + tex + '-sm)' : '');
   r.setProperty('--logo-ink', t.logoInk || ''); r.setProperty('--logo-shadow', t.logoShadow || '');   // empty = use ink / accent
   document.querySelector('meta[name=theme-color]').content = c.theme.bg;
   chLabel();
