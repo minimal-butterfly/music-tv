@@ -371,7 +371,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .bots li span{display:block}
 .sheet-yt{margin:34px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
 .sheet-yt a{color:inherit}
-.splash .s-foot{grid-column:1/-1;padding:12px 20px;font-size:11.5px;line-height:1.45;color:rgba(243,239,230,.6)}
+.splash .s-foot{grid-column:1/-1;padding:14px 24px;font-size:11px;line-height:1.5;color:rgba(243,239,230,.5)}
 .splash .s-foot a{color:inherit}
 /* phones: the TV fills the screen above the footer; the page scrolls down to the SEO section */
 body{overflow-x:hidden;overflow-y:auto}
@@ -404,26 +404,29 @@ html.fs body{overflow:hidden}
    exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
 @media (min-width:900px) and (min-height:541px){
   html:not(.fs){overflow:hidden}   /* everything fits the screen now that the bot info lives in the menu */
-  html:not(.fs) body{--H:112px;--V:min(100vw - 280px, (100dvh - var(--H) - 112px - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
-    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(112px, calc(100dvh - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F);
+  html:not(.fs) body{--H:108px;--B:100px;--V:min(100vw - 200px, (100dvh - var(--H) - var(--B) - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
+    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(var(--B), calc(100dvh - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F);
     grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
   html:not(.fs) .site-foot{grid-area:ft;border-top:0;box-shadow:inset 0 0 0 1px var(--ink);padding:0 24px}
-  .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
+  .g1{grid-row:1;grid-column:1/-1}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
      Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 10px 13px 18px;border:0;background:var(--box-grad);align-items:flex-end;justify-content:flex-start;font-size:12px;overflow:visible}
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:none;box-shadow:none!important;overflow:visible;pointer-events:none}
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
   html:not(.fs) .nb-logo{width:66px;height:30px}   /* 6 screen pixels per logo pixel */
-  html:not(.fs) .bar .menu-btn{position:absolute;top:8px;right:8px;z-index:6;margin:0}   /* top right corner of the right cell */
+  html:not(.fs) .bar .menu-btn{position:absolute;top:0;right:0;z-index:6;margin:0;height:56px;padding:0 18px 0 20px;gap:12px;border:0;color:var(--ink);background:var(--box-grad);
+    box-shadow:inset 0 0 0 1px var(--ink),-1px 1px 0 0 var(--ink)}   /* +1px outside on the left and bottom: full 2px rules against the GIF window */
+  html:not(.fs) .menu-btn .ml{max-width:none;opacity:1;font-size:15px;font-weight:700;transition:none}
+  html:not(.fs) .menu-btn:is(:hover,:focus-visible){background:var(--ink);color:var(--box);padding-left:20px;gap:12px}
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
   html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
-  html:not(.fs) .chno{display:block;padding-top:12px;line-height:1}   /* CH number over the logo (the header row is 112px to fit it) */
+  html:not(.fs) .chno{display:block;padding-top:10px;line-height:1}   /* CH number over the logo */
   /* logo centred in the space above the tagline bar */
   html:not(.fs) .top .logo{margin:auto 0}
   /* tagline: a contrasting bar along the bottom of the channel box, edge to edge, in the channel's ink.
@@ -438,7 +441,7 @@ html.fs body{overflow:hidden}
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
+  html:not(.fs) .cred{grid-area:cr;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:8px 24px;border:0}
   html:not(.fs) .artist{font-size:24px}
   html:not(.fs) .title{font-size:15px;margin-top:6px}
   html:not(.fs) .next{margin-top:10px;font-size:14px}
@@ -483,12 +486,13 @@ html.fs body{overflow:hidden}
 .splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
   --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
 .splash .card > *{background:var(--cell);margin:0;min-width:0}
-.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
+.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:36px 24px 12px}
+.splash .card > :is(.s-logo,.s-line){background:#181818}   /* one flat panel: logo and line read as a single cell */
 .splash .s-logo svg{width:clamp(150px,34vw,220px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
-.splash .s-line{grid-column:1/-1;padding:14px 22px;font-size:15px;line-height:1.4;color:rgba(243,239,230,.85)}
+.splash .s-line{grid-column:1/-1;margin-top:-2px!important;padding:6px 28px 30px;font-size:16px;line-height:1.45;color:rgba(243,239,230,.72);text-wrap:balance}   /* -2px: one cell with the logo, no rule between */
 /* power: a square console button filling its cell, like the controls on the main page */
-.power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 24px;min-height:72px;font-weight:700;font-size:15px;color:#f3efe6;transition:background .15s,color .15s}
-.power svg{width:26px;height:26px;flex:none}
+.power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 24px;min-height:84px;font-weight:800;font-size:22px;letter-spacing:.01em;color:#0c0c0c;background:#f3efe6!important;transition:background .15s,color .15s}
+.power svg{width:30px;height:30px;flex:none}
 .power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
 .power:active{background:#e0331a!important}
 .warn{background:#ff3b1f!important;color:#0c0c0c;padding:10px 14px;font-weight:600;display:none;grid-column:1/-1;text-align:left}
@@ -894,7 +898,7 @@ function placeMark() {
   const name = document.querySelector('.nb-name'); if (!name) return;
   document.body.style.removeProperty('--tbaX');
   if (!DESK.matches || document.documentElement.classList.contains('fs')) return;
-  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
+  const top = document.querySelector('.top').getBoundingClientRect(), net = $('menuBtn').getBoundingClientRect();
   const half = name.offsetWidth / 2, c = innerWidth / 2;
   if (top.right + 24 > c - half) document.body.style.setProperty('--tbaX', ((top.right + net.left) / 2 + 1) + 'px');
 }
