@@ -995,8 +995,7 @@ function theme() {
   refit();
   $('iNo').textContent = 'CH ' + (cur + 1);
   const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
-  if (c.tagline) { const band = document.createElement('span'), pre = document.createElement('b'); band.className = 'band';
-    pre.className = 'pre'; pre.textContent = 'CH' + (cur + 1) + '.' + c.name + ' '; band.append(pre, c.tagline); tag.append(band); }
+  if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
   tag.className = 'tag f-' + (c.theme.tagFrame || 'box');   // plain box; a theme can still pick ribbon, slant, plaque, diamond, ticket, bubble, hud or pill
   frameTag();
   renderList();
