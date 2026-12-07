@@ -435,8 +435,8 @@ html.fs body{overflow:hidden}
    exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
 @media (min-width:900px) and (min-height:541px){
   html:not(.fs){overflow-x:hidden;overflow-y:auto}
-  html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px - var(--F)) * 16 / 9);overflow:visible;--S:calc((100vw - var(--V)) / 2);display:grid;
-    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) max(112px, calc(100dvh - 114px - var(--V) * 9 / 16 - var(--F))) var(--F) auto;
+  html:not(.fs) body{--H:100px;--V:min(100vw - 280px, (100dvh - var(--H) - 112px - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
+    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(112px, calc(100dvh - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F) auto;
     grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft" "seo seo seo seo";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
@@ -446,14 +446,14 @@ html.fs body{overflow:hidden}
   html:not(.fs) .site-foot .yt-short{display:none}
   html:not(.fs) .seo{grid-area:seo;border-top:0;box-shadow:inset 0 1px 0 0 var(--ink);padding:44px 24px 64px}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
-  /* network cell: TBA, live clock, menu */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:14px 14px 0 18px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;font-size:12px}
-  html:not(.fs) .nb-name{height:44px;flex:none}   /* TBA on the menu button's row (14-58px); the button sits opposite it */
-  html:not(.fs) .nb-logo{width:44px;height:20px}
-  html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal}
-  html:not(.fs) .live time{white-space:nowrap}
-  html:not(.fs) .live > span{white-space:nowrap}
-  html:not(.fs) .bar .menu-btn{position:absolute;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
+  /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
+     Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 10px 13px 18px;border:0;background:var(--box-grad);align-items:flex-end;justify-content:flex-start;font-size:12px;overflow:visible}
+  html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
+  html:not(.fs) .nb-logo{width:66px;height:30px}   /* 6 screen pixels per logo pixel */
+  html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal;min-width:0}
+  html:not(.fs) .live time{white-space:nowrap;flex-basis:100%;padding-left:16px}   /* the time under "Live", lined up with the word */
+  html:not(.fs) .bar .menu-btn{position:absolute;top:8px;right:8px;z-index:6;margin:0}   /* top right corner of the right cell */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
   html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
@@ -932,7 +932,17 @@ function refit() {                            // size the logos to their rows (a
   if (inner > 0) fit($('logo'), DESK.matches ? Math.min(240, innerWidth * .16) : inner - 8);   // desktop: the cell hugs the logo, so cap the logo (240px leaves the tagline room)
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
-  frameTag();
+  frameTag(); placeMark();
+}
+// TBA sits in the middle of the page, over the picture's centre line; if the channel box reaches it, it moves to
+// the middle of the space between the channel box and the menu cell instead.
+function placeMark() {
+  const name = document.querySelector('.nb-name'); if (!name) return;
+  document.body.style.removeProperty('--tbaX');
+  if (!DESK.matches || document.documentElement.classList.contains('fs')) return;
+  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
+  const half = name.offsetWidth / 2, c = innerWidth / 2;
+  if (top.right + 24 > c - half) document.body.style.setProperty('--tbaX', ((top.right + net.left) / 2 + 1) + 'px');
 }
 // Draw the tagline's frame as an SVG behind the text, in the band's own pixels (so every outline is exactly 2px).
 function frameTag() {
