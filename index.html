@@ -46,6 +46,13 @@ body{isolation:isolate}
    irregular beat from JS (blinker), sometimes together, sometimes one at a time */
 .rec{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
 .rec.off{opacity:.12}
+.tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none}
+.tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.tag .frame .shade{fill:color-mix(in srgb,var(--ink) 78%,var(--box));stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.tag .frame .tint{fill:color-mix(in srgb,var(--box) 70%,#fff)}
+.tag .frame .line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.tag .frame .dash{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:3 4}
+.tag .frame .edge{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
 .nb-logo.off{opacity:.15}
 @media (max-width:420px){.netbar{gap:10px;font-size:12px}}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
@@ -97,6 +104,9 @@ body{isolation:isolate}
 <!-- logo texture (recreates Figma's Texture effect): wobbly edges from two layers of noise.
      Every logo gets the subtle version; "logoTexture": true in a theme gives the strong one, false turns it off -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <linearGradient id="tagfill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" style="stop-color:color-mix(in srgb,var(--box) 93%,#fff)"/><stop offset=".45" style="stop-color:var(--box)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--box) 94%,#000)"/>
+  </linearGradient>
   <filter id="rough" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
     <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
     <feDisplacementMap in="SourceGraphic" in2="n1" scale="5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
@@ -381,16 +391,17 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .bar{display:block}
   html:not(.fs) .top .logo{margin:0}
   /* tagline: its own outlined box, centred over the picture in the top row */
-  /* tagline: a ribbon centred over the picture in the top row. The band (.band) sits in front; the two
-     notched tails (::before/::after) hang behind it, dropped 8px, in a deeper shade, like ends folded back. */
+  /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
+     behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
   html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(560px, 100vw - 840px));
     font-size:16px;line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
-  html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px;background:var(--box-grad);border:2px solid var(--ink)}
-  html:not(.fs) .tag::before,html:not(.fs) .tag::after{content:"";position:absolute;z-index:0;top:8px;bottom:-8px;width:44px;
-    background:color-mix(in srgb,var(--ink) 78%,var(--box))}
-  html:not(.fs) .tag::before{left:-28px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,14px 50%)}
-  html:not(.fs) .tag::after{right:-28px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%)}
+  html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
+  html:not(.fs) .tag.f-diamond .band,html:not(.fs) .tag.f-hud .band{padding:9px 28px}
+  html:not(.fs) .tag.f-ticket .band{padding:9px 26px 9px 40px}
+  html:not(.fs) .tag.f-bubble .band{padding:11px 30px}
+  html:not(.fs) .tag.f-pill .band{padding:9px 26px 9px 44px}   /* text starts after the cap's seam */
+  html:not(.fs) .tag .frame{display:block}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
@@ -823,6 +834,44 @@ function refit() {                            // size the logos to their rows (a
   if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
+  frameTag();
+}
+// Draw the tagline's frame as an SVG behind the text, in the band's own pixels (so every outline is exactly 2px).
+function frameTag() {
+  const tag = $('tag'), band = tag && tag.querySelector('.band');
+  if (!tag) return; tag.querySelector('.frame')?.remove();
+  if (!band || !DESK.matches) return;
+  const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'ribbon';
+  if (!w || !h) return;
+  const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
+  if (kind === 'ribbon') {            // band in front, notched tails dropped 8px behind it
+    o.push(P('shade', `M14 8H-30L-16 ${m + 8}L-30 ${h + 8}H14Z`), P('shade', `M${w - 14} 8H${w + 30}L${w + 16} ${m + 8}L${w + 30} ${h + 8}H${w - 14}Z`),
+           P('fill', `M1 1H${w - 1}V${h - 1}H1Z`));
+  } else if (kind === 'slant') {      // parallelogram leaning like the Feedback logo
+    o.push(P('fill', `M8 1H${w + 6}L${w - 8} ${h - 1}H-6Z`));
+  } else if (kind === 'plaque') {     // scooped-in corners, like an old engraved nameplate
+    const r = 9;
+    o.push(P('fill', `M${r} 1H${w - r}A${r - 1} ${r - 1} 0 0 0 ${w - 1} ${r}V${h - r}A${r - 1} ${r - 1} 0 0 0 ${w - r} ${h - 1}H${r}A${r - 1} ${r - 1} 0 0 0 1 ${h - r}V${r}A${r - 1} ${r - 1} 0 0 0 ${r} 1Z`));
+  } else if (kind === 'diamond') {    // stretched diamond: pointed ends
+    o.push(P('fill', `M-16 ${m}L4 1H${w - 4}L${w + 16} ${m}L${w - 4} ${h - 1}H4Z`));
+  } else if (kind === 'ticket') {     // rave ticket: bites out of both sides, perforated stub
+    const b = 7;
+    o.push(P('fill', `M1 1H${w - 1}V${m - b}A${b} ${b} 0 0 0 ${w - 1} ${m + b}V${h - 1}H1V${m + b}A${b} ${b} 0 0 0 1 ${m - b}Z`), P('dash', `M24 5V${h - 5}`));
+  } else if (kind === 'bubble') {     // comic speech bubble: an ellipse around the text with a tail down to the left
+    const cx = w / 2, cy = m, rx = w / 2 + 12, ry = m + 9, pt = a => [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
+    const a1 = 1.85, a2 = 2.25, [x1, y1] = pt(a1), [x2, y2] = pt(a2), tx = cx - rx * 0.62, ty = cy + ry + 16;
+    o.push(P('fill', `M${x1} ${y1}A${rx} ${ry} 0 1 0 ${x2} ${y2}L${tx} ${ty}Z`));
+  } else if (kind === 'hud') {        // sci-fi tab: cut corners and tick marks either side
+    const c = 10;
+    o.push(P('fill', `M${c} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}V${c}Z`), P('line', `M-12 ${m}H-4M${w + 4} ${m}H${w + 12}`),
+           P('line', `M${c + 4} -5H${c + 22}M${w - c - 22} ${h + 5}H${w - c - 4}`));
+  } else if (kind === 'pill') {       // capsule: a paler cap on the left, seamed off before the text starts
+    const r = m - 1, seam = m + 6;
+    o.push(P('fill', `M${m} 1H${w - m}A${r} ${r} 0 0 1 ${w - m} ${h - 1}H${m}A${r} ${r} 0 0 1 ${m} 1Z`),
+           P('tint', `M${seam} 2H${m}A${r - 1} ${r - 1} 0 0 0 ${m} ${h - 2}H${seam}Z`), P('line', `M${seam} 1V${h - 1}`),
+           P('edge', `M${m} 1H${w - m}A${r} ${r} 0 0 1 ${w - m} ${h - 1}H${m}A${r} ${r} 0 0 1 ${m} 1Z`));
+  }
+  tag.insertAdjacentHTML('afterbegin', `<svg class="frame" width="${w + 80}" height="${h + 80}" viewBox="-40 -40 ${w + 80} ${h + 80}" aria-hidden="true">${o.join('')}</svg>`);
 }
 if (document.fonts) document.fonts.addEventListener('loadingdone', refit);
 function theme() {
@@ -843,6 +892,8 @@ function theme() {
   $('iNo').textContent = 'CH ' + (cur + 1);
   const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
   if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
+  tag.className = 'tag f-' + (c.theme.tagFrame || 'ribbon');
+  frameTag();
   renderList();
 }
 function chLabel() {                          // "CH 1" (+ curator). The programming block is shown in the admin tools only.
