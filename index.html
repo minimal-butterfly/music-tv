@@ -449,25 +449,38 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 @keyframes roll{from{background-position:0 -100%,0 0,0 0}to{background-position:0 100%,0 0,0 0}}
 @keyframes flicker{0%,100%{opacity:1}12%{opacity:.9}14%{opacity:1}57%{opacity:.94}58%{opacity:1}}
 /* the welcome sits on a ruled panel, like the cells on the main screen */
-.splash .card{position:relative;z-index:1;display:grid;place-items:center;gap:22px;padding:36px clamp(24px,5vw,48px);max-width:100%;
-  background:linear-gradient(180deg,#1b1b1b 0%,#0c0c0c 45%,#060606 100%);border:2px solid #f3efe6}
-.splash h1{margin:0;display:flex;align-items:center;justify-content:center;gap:.22em;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
-.splash h1 svg{width:clamp(176px,34vw,264px);height:auto;flex:none}   /* the logo is the title */
-.splash p{margin:0;max-width:34ch;opacity:.8}
-.power{width:112px;height:112px;border-radius:50%;border:3px solid #f3efe6;display:grid;place-items:center;transition:transform .15s,background .15s}
-.power:hover{background:#ff3b1f;border-color:#ff3b1f}
-.power:active{transform:scale(.94)}
-.power svg{width:46px;height:46px}
-.warn{background:#ff3b1f;color:#0c0c0c;padding:10px 14px;font-weight:600;max-width:42ch;display:none}
+.splash h1{margin:0;font:inherit}
+/* the welcome is a little grid of ruled cells, like the main page: network mark, line, live clock + power, the
+   channel lineup. Rules are the 2px gaps showing the ink behind the cells. */
+.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px;padding:2px;background:#f3efe6;
+  --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
+.splash .card > *{background:var(--cell);margin:0;min-width:0}
+.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
+.splash .s-logo svg{width:clamp(150px,34vw,220px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
+.splash .s-line{grid-column:1/-1;padding:14px 22px;font-size:15px;line-height:1.4;color:rgba(243,239,230,.85)}
+.splash .s-live{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:14px 20px;text-align:left;font-size:13px}
+.splash .s-live b{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;white-space:nowrap;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.splash .s-live small{font-size:13px;opacity:.65}
+.splash .s-chans{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;padding:14px 16px;min-height:52px}
+.splash .s-chans .logo{font-size:17px;line-height:1;--ink:#f3efe6;--acc:#ff3b1f;--logo-ink:#f3efe6;filter:url(#rough-soft-sm);opacity:.9}
+.splash .s-chans .logo--wide,.splash .s-chans .logo--pixel{-webkit-text-stroke-width:1px}
+/* power: a square console button filling its cell, like the controls on the main page */
+.power{display:flex;align-items:center;gap:10px;padding:0 24px;min-height:72px;font-weight:700;font-size:15px;color:#f3efe6;transition:background .15s,color .15s}
+.power svg{width:26px;height:26px;flex:none}
+.power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
+.power:active{background:#e0331a!important}
+.warn{background:#ff3b1f!important;color:#0c0c0c;padding:10px 14px;font-weight:600;display:none;grid-column:1/-1;text-align:left}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
   <div class="card">
-  <h1><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
-  <p>Taste before algorithm. Music television, programmed by people.</p>
+  <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
+  <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
+  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <button class="power" id="power" aria-label="Turn on">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
+  <div class="s-chans" id="sChans" aria-hidden="true"></div>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
   </div>
 </div>
@@ -614,6 +627,7 @@ function liveClock() {
   const off = Math.round((local - utc) / 36e5);
   $('liveTime').textContent = t + ' ' + (off === 2 ? 'CEST' : 'CET');
   $('liveTime').dateTime = now.toISOString();
+  if ($('sTime')) $('sTime').textContent = $('liveTime').textContent;
 }
 liveClock(); setInterval(liveClock, 10000);
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
@@ -818,11 +832,11 @@ const DESK = matchMedia('(min-width:900px) and (min-height:541px)');
 // sometimes only the record light, now and then only the TBA mark. Off for reduced motion.
 (function blinker() {
   const still = matchMedia('(prefers-reduced-motion: reduce)');
-  const rec = document.querySelector('.netbar .rec'), mark = document.querySelector('.nb-logo');
-  if (!rec || !mark) return;
+  const recs = document.querySelectorAll('.rec'), mark = document.querySelector('.nb-logo');   // network bar + enter screen
+  if (!recs.length || !mark) return;
   (function tick() {
     const r = Math.random(), lit = still.matches;
-    rec.classList.toggle('off', !lit && r < .45);                 // both off (r < .2) or record only (.2-.45)
+    recs.forEach(rec => rec.classList.toggle('off', !lit && r < .45));   // both off (r < .2) or record only (.2-.45)
     mark.classList.toggle('off', !lit && (r < .2 || (r > .45 && r < .57)));   // both off, or TBA only (.45-.57)
     setTimeout(tick, 400 + Math.random() * 1000);
   })();
@@ -944,6 +958,11 @@ function renderList() {
     li.append(b); $('chlist').append(li);
   });
   fitList();
+  const sc = $('sChans');                   // enter screen: the lineup, each name in its own logo style
+  if (sc && !sc.childElementCount) {
+    CH.forEach(c => { const l = document.createElement('span'); l.className = 'logo'; setLogo(l, c); sc.append(l); });
+    $('sCount').textContent = CH.length + ' channels on air';
+  }
 }
 const LIST_LOGO = { pixel: 34, expanded: 18 };   // start sizes: Bytesized draws small, BBH Bartle very wide; others 26px
 function fitList() {
