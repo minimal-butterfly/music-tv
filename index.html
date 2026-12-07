@@ -456,24 +456,19 @@ html.fs body{overflow:hidden}
   html:not(.fs) .bar .menu-btn{position:absolute;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
   html:not(.fs) .chno{display:none}   /* the number now leads the tagline */
-  html:not(.fs) .top .logo{margin:0}
-  /* tagline: its own outlined box, centred over the picture in the top row */
-  /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
-     behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
-  html:not(.fs) .tag{position:absolute;z-index:2;top:56px;left:0;transform:translateY(-50%);   /* left: set by frameTag, 32px right of the channel box */
-   margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
-    line-height:1.35;text-align:center;opacity:1}
+  /* logo centred in the space above the tagline bar */
+  html:not(.fs) .top .logo{margin:auto 0}
+  /* tagline: a contrasting bar along the bottom of the channel box, edge to edge, in the channel's ink.
+     It sets the box width up to 520px; past that it wraps. */
+  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -24px;max-width:520px;font-size:13px;line-height:1.35;text-align:left;opacity:1;
+    background:var(--ink);color:var(--box)}
   html:not(.fs) .tag:empty{display:none}
-  html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
-  html:not(.fs) .tag.f-diamond .band,html:not(.fs) .tag.f-hud .band{padding:9px 28px}
-  html:not(.fs) .tag.f-ticket .band{padding:9px 26px 9px 40px}
-  html:not(.fs) .tag.f-bubble .band{padding:11px 30px}
-  html:not(.fs) .tag.f-pill .band{padding:9px 26px 9px 44px}   /* text starts after the cap's seam */
-  html:not(.fs) .tag .frame{display:block}
+  html:not(.fs) .tag .band{display:block;padding:7px 24px 8px}
+  html:not(.fs) .tag.f-box .frame{display:none}
   html:not(.fs) .tag .pre{display:inline;font-weight:800}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
@@ -943,7 +938,8 @@ function refit() {                            // size the logos to their rows (a
 function frameTag() {
   const tag = $('tag'), band = tag && tag.querySelector('.band');
   if (!tag) return; tag.querySelector('.frame')?.remove();
-  if (!band || !DESK.matches) return;
+  tag.style.left = tag.style.maxWidth = '';
+  if (!band || !DESK.matches || /\bf-box\b/.test(tag.className)) return;   // default: the bar in the channel box, no frame
   const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
   tag.style.maxWidth = Math.max(200, Math.min(560, net.left - 40 - (top.right + 32))) + 'px';   // between the channel box and the right cell
   tag.style.left = (top.right + scrollX + 32) + 'px';   // between TBA (+ room for frame ends) and the channel box
