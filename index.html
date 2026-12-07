@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;500;600;800;900&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&family=Rubik+Bubbles&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a TV set, not a website — one picture, nothing else competing.
    IDEA: flipping channels on an old set; every channel is its own station with its own ident.
@@ -39,11 +39,22 @@ body{isolation:isolate}
 .nb-name{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .nb-name span{overflow:hidden;text-overflow:ellipsis}
 .nb-logo{width:33px;height:15px;flex:none}   /* 3 screen pixels per logo pixel */
-.menu-logo{width:33px;height:15px;display:block}
+.menu-logo{width:33px;height:15px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
 .live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
-.rec{width:9px;height:9px;border-radius:50%;background:#ff2a2a;box-shadow:0 0 0 2px color-mix(in srgb,#ff2a2a 30%,transparent);animation:rec 1.2s steps(1,end) infinite}
-@keyframes rec{50%{opacity:.15}}
+/* record light: white, with a thin ink ring so it still shows on pale channels. It and the TBA mark blink on an
+   irregular beat from JS (blinker), sometimes together, sometimes one at a time */
+.rec{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
+.rec.off{opacity:.12}
+.tag .pre{display:none}   /* 'CH1.Divas' lead-in: desktop only (phones show CH 1 above the logo) */
+.tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
+.tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.tag .frame .shade{fill:color-mix(in srgb,var(--ink) 78%,var(--box));stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.tag .frame .tint{fill:color-mix(in srgb,var(--box) 70%,#fff)}
+.tag .frame .line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.tag .frame .dash{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:3 4}
+.tag .frame .edge{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.nb-logo.off{opacity:.15}
 @media (max-width:420px){.netbar{gap:10px;font-size:12px}}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
   padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
@@ -58,6 +69,23 @@ body{isolation:isolate}
 .logo--bubble{font-family:'Bagel Fat One',system-ui,sans-serif;text-transform:lowercase;color:var(--ink);text-shadow:.06em .06em 0 var(--acc)}
 .logo--wide{font-family:Unbounded,system-ui,sans-serif;font-weight:900;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px var(--ink);letter-spacing:.04em}
 .logo--gothic{font-family:UnifrakturMaguntia,serif;color:var(--ink);text-shadow:0 0 .18em var(--acc)}
+/* cal: rounded geometric caps with a hard offset shadow. Its own ink/shadow colours can come from theme.logoInk / theme.logoShadow */
+.logo--cal{font-family:'Cal Sans',system-ui,sans-serif;text-transform:uppercase;color:var(--logo-ink,var(--ink));text-shadow:.06em .06em 0 var(--logo-shadow,var(--acc))}
+/* expanded: BBH Bartle, an extra-wide grotesque */
+.logo--expanded{font-family:'BBH Bartle',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--logo-ink,var(--ink))}
+/* pixel: Bytesized pixel letters, drawn as a 2px outline only */
+.logo--pixel{font-family:Bytesized,monospace;text-transform:uppercase;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px var(--logo-ink,var(--ink))}
+/* optional texture on the big logos (the corner logo gets it only when large; see .bug) */
+.top .logo,.ident .logo{filter:var(--logo-filter,none)}
+/* the channel name in the header breathes: a slow, slight fade out and back in (off with reduced motion) */
+.top .logo{animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}
+/* the same top-lit lift on the flat bordered buttons (controls, menu pills, exit full screen, [muted] tag) */
+.flip > button,.flip .mute,.pill,.fsx,.mtag{background-image:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 55%,rgba(0,0,0,.08) 100%)}
+/* the TBA mark in the network bar: slanted, and breathing even more gently, on its own slower beat */
+.nb-logo{transform:skewX(-8deg)}
+/* bubbles: Rubik Bubbles, letters blown out of bubbles, lowercase, with a soft offset shadow */
+.logo--bubbles{font-family:'Rubik Bubbles',system-ui,sans-serif;text-transform:lowercase;letter-spacing:.01em;color:var(--logo-ink,var(--ink));text-shadow:.04em .05em 0 var(--logo-shadow,var(--acc))}
 .logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
 .top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
 .tag{margin:6px 0 0;max-width:20ch;font-size:12px;opacity:.85}
@@ -76,7 +104,41 @@ body{isolation:isolate}
 .menu-btn:focus-visible{border-color:currentColor;background:var(--bg);gap:10px;padding-left:12px}
 .menu-btn:focus-visible .ml{max-width:6em;opacity:1}
 </style>
-<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i>Live from Berlin <time id="liveTime"></time></span></p>
+<!-- logo texture (recreates Figma's Texture effect): wobbly edges from two layers of noise.
+     Every logo gets the subtle version; "logoTexture": true in a theme gives the strong one, false turns it off -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <linearGradient id="tagfill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" style="stop-color:color-mix(in srgb,var(--box) 96.5%,#fff)"/><stop offset=".45" style="stop-color:var(--box)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--box) 97%,#000)"/>
+  </linearGradient>
+  <filter id="rough" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <!-- the same texture, gentler, for the smaller corner logo on the picture -->
+  <filter id="rough-sm" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="3" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <!-- every other channel: the same edges, more subtle -->
+  <filter id="rough-soft" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="2.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <!--   ...and for their corner logo -->
+  <filter id="rough-soft-sm" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i><span>Live<span class="from"> from Berlin</span></span><time id="liveTime"></time></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -117,13 +179,18 @@ body{isolation:isolate}
 .mtag:not([hidden]){animation:mtagIn .3s .25s ease-out both}
 @keyframes mtagIn{from{opacity:0;transform:translate(-50%,-50%) scale(.96)}}
 .bug{position:absolute;top:4%;right:3%;z-index:3;font-size:clamp(14px,3vw,26px);opacity:.88;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
-.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh{color:#fff;-webkit-text-stroke-color:#fff}
+/* logo texture on the corner logo only when it is large: full screen and phone landscape (at 14-26px it would eat the letters) */
+html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}   /* full screen: the corner logo is big enough for the full header texture */
+@media (orientation:landscape) and (max-height:540px){ .bug{filter:var(--logo-filter-sm,) drop-shadow(0 1px 2px rgba(0,0,0,.5))} }
+.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh,.bug.logo--cal,.bug.logo--expanded,.bug.logo--bubbles{color:#fff;-webkit-text-stroke-color:#fff}
+.bug.logo--pixel{color:transparent;-webkit-text-stroke:1px #fff}   /* thinner outline at bug size, or the small letters fill in */
 .lower{position:absolute;left:3%;bottom:7%;z-index:3;max-width:70%;pointer-events:none;transform:translateX(-120%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .lower.show{transform:none}
 .lower b{display:inline-block;background:var(--acc);color:var(--bg);padding:4px 10px;font-weight:800;font-size:clamp(14px,2.2vw,22px)}
 .lower span{display:block;width:fit-content;background:var(--bg);color:var(--ink);padding:3px 10px;font-size:clamp(12px,1.6vw,16px)}
 .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
 </style>
+  <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div>
   <main class="stage">
     <div class="tv" id="tv">
       <div id="yt"></div>
@@ -138,14 +205,16 @@ body{isolation:isolate}
   </main>
 
 <style>
-.now{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:end}
-.artist{font-weight:800;font-size:clamp(22px,5.5vw,30px);line-height:1.05;text-wrap:balance}
-.title{font-size:17px;opacity:.9}
-.more{grid-column:1/-1;font-size:14px;opacity:.75;display:none}
+.now{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto auto auto auto;gap:4px 16px;align-items:end}
+/* the credits sit together at the bottom; the empty first row takes the height of the button column */
+.artist,.title,.more,.next{grid-column:1}.artist{grid-row:2}.title{grid-row:3}.more{grid-row:4}.next{grid-row:5}
+.artist{font-weight:900;font-size:clamp(22px,5.5vw,30px);line-height:1.05;text-wrap:balance}
+.title{font-size:17px;font-weight:500;opacity:.9;margin-top:4px}
+.more{font-size:14px;opacity:.75;display:none}
 .now.open .more{display:block}
 .more a{color:inherit}
-.next{grid-column:1/-1;font-size:14px;opacity:.7;margin-top:6px}
-.flip{display:flex;flex-direction:column;gap:2px;grid-row:1/3;grid-column:2}
+.next{font-size:14px;opacity:.7;margin-top:6px}
+.flip{display:flex;flex-direction:column;gap:2px;grid-row:1/-1;grid-column:2}
 /* Wide screens: the button column rises into the empty margin beside the player, so it doesn't make the bottom row
    (and with it the player) give up height. The stage keeps a gutter on both sides so the player never reaches it. */
 @media (min-width:900px){
@@ -163,7 +232,12 @@ body{isolation:isolate}
 .flip .mute[aria-pressed="true"] svg{color:var(--bg)}
 </style>
   <footer class="now" id="now" aria-live="polite">
-    <div class="artist" id="artist">Off air</div>
+    <div class="cred">
+      <div class="artist" id="artist">Off air</div>
+      <div class="title" id="title"></div>
+      <div class="more" id="more"></div>
+      <div class="next" id="next"></div>
+    </div>
     <div class="flip">
       <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       <div class="vol" id="volWrap">
@@ -173,11 +247,39 @@ body{isolation:isolate}
       <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
       <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
     </div>
-    <div class="title" id="title"></div>
-    <div class="more" id="more"></div>
-    <div class="next" id="next"></div>
   </footer>
 </div>
+
+<!-- footer: always visible at the bottom of the screen -->
+<footer class="site-foot">
+  <a href="mailto:contact@tbatv.live">contact@tbatv.live</a>
+  <span class="copy">&copy; 2026 TBA</span>
+</footer>
+
+<!-- below the fold: plain links and words for search engines (and anyone who scrolls) -->
+<section class="seo" aria-labelledby="seoH">
+  <div class="seo-in">
+    <h2 id="seoH">TBA &ndash; Taste Before Algorithm</h2>
+    <p>TBA is music television from Berlin, programmed by people instead of an algorithm. Each channel is a hand-picked lineup of music videos and live sets running on a shared clock, so everyone tuned in watches the same video at the same moment, like TV.</p>
+    <h3>Channels</h3>
+    <ul class="seo-ch">
+      <li><a href="#divas">Divas</a> <span>Pop, rock and electronic divas: the icons next to the left-field.</span></li>
+      <li><a href="#feedback">Feedback</a> <span>Gritty, noisy, heavy, dreamy</span></li>
+      <li><a href="#leather">Leather</a> <span>Goths on the dancefloor</span></li>
+      <li><a href="#dungeon">Dungeon</a> <span>The weird, the dark, and the eerie</span></li>
+      <li><a href="#strobe">Strobe</a> <span>Techno sets.</span></li>
+      <li><a href="#robots">Robots</a> <span>Electro.</span></li>
+      <li><a href="#hyper">Hyper</a> <span>Music of the future.</span></li>
+      <li><a href="#paracetamol">Paracetamol</a> <span>Healing music: ambient, classical, slow and sweet.</span></li>
+    </ul>
+    <h3>About</h3>
+    <ul class="seo-links">
+      <li><a href="mailto:contact@tbatv.live">Contact: contact@tbatv.live</a></li>
+      <li><a href="#top" data-top>Back to the TV</a></li>
+    </ul>
+    <p class="seo-yt">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.</p>
+  </div>
+</section>
 
 <style>
 /* Phone on its side: the set goes full screen, branding moves onto the picture */
@@ -259,21 +361,135 @@ html.fs .vosd{font-size:clamp(14px,1.8vw,40px);font-size:clamp(14px,1.8cqw,40px)
 .ident.show .logo{animation:punch .5s cubic-bezier(.2,1.4,.4,1)}
 @keyframes punch{from{transform:scale(.6);opacity:0}}
 .ident .logo--stencil{transform:skewX(-8deg)}
+/* the channel-change screen: Bytesized's pixel letters sit small in their em box, so they get more size;
+   BBH Bartle is extra wide, so it gets less and no longer runs edge to edge */
+.ident .logo--pixel{font-size:clamp(96px,34vw,280px);-webkit-text-stroke-width:.02em}   /* outline grows with the letters */
+.ident .logo--expanded{font-size:clamp(44px,10vw,130px)}
 .ident p{margin:0;max-width:32ch;font-size:17px}
 .ident small{font-weight:800;font-size:13px;opacity:.75}
 /* tiny TBA mark: top left of the screen while a video plays, and on every ident */
-.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;transform:skewX(-8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
 html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
-.ident .imark{position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
+.ident .imark{transform:skewX(-8deg);position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
 /* intermission: the gap between two videos. Pixel lettering in the logo's style, drawn by JS */
 .ident .imw{display:none;width:min(86vw,760px);height:auto;color:var(--ink);overflow:visible}
 .ident.im .imw{display:block}
 .ident.im .logo{font-size:clamp(40px,11vw,110px)}
+.ident.im .logo--pixel{font-size:clamp(56px,17vw,170px)}
+.ident.im .logo--expanded{font-size:clamp(30px,6vw,80px)}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
 @keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
 @keyframes imIn{from{opacity:0}}
 @keyframes imSweep{0%,12%,100%{fill:currentColor}4%{fill:var(--acc)}}
+</style>
+<style>
+/* FOOTER (always on screen) and the SEO section below the fold */
+.site-foot{display:flex;align-items:center;gap:8px 18px;height:var(--F);padding:0 max(16px,env(safe-area-inset-left));font-size:12px;white-space:nowrap;overflow:hidden;
+  background:var(--box-grad);border-top:2px solid var(--ink)}
+.site-foot a{color:inherit;font-weight:600}
+.site-foot .copy{margin-left:auto}
+.seo{background:var(--box-grad);border-top:2px solid var(--ink);padding:36px max(16px,env(safe-area-inset-left)) 48px}
+.seo-in{max-width:1100px}
+.seo h2{margin:0 0 10px;font-size:22px;font-weight:800}
+.seo h3{margin:28px 0 10px;font-size:13px;font-weight:800;opacity:.7;text-transform:uppercase;letter-spacing:.04em}
+.seo p{margin:0;max-width:70ch;font-size:15px;line-height:1.5;opacity:.85}
+.seo ul{list-style:none;margin:0;padding:0}
+.seo-ch{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 28px}
+.seo-ch a,.seo-links a{color:inherit;font-weight:800}
+.seo-ch span{display:block;font-size:14px;opacity:.75}
+.seo-links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.seo .seo-yt{margin-top:28px;font-size:13px;opacity:.7}
+.sheet-yt{margin:34px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
+.sheet-yt a{color:inherit}
+.splash .s-foot{grid-column:1/-1;padding:12px 20px;font-size:11.5px;line-height:1.45;color:rgba(243,239,230,.6)}
+.splash .s-foot a{color:inherit}
+/* phones: the TV fills the screen above the footer; the page scrolls down to the SEO section */
+body{overflow-x:hidden;overflow-y:auto}
+.app{height:calc(100dvh - 30px - env(safe-area-inset-top) - var(--F))}
+/* full screen and phone landscape: just the picture */
+html.fs :is(.site-foot,.seo){display:none}
+@media (orientation:landscape) and (max-height:540px){ :is(.site-foot,.seo){display:none} body{overflow:hidden} .app{height:100dvh} html .stage{padding:0} }   /* the cell padding must not shrink the sideways picture */
+html.fs body{overflow:hidden}
+/* CELLS (Dec 2026 redesign): every block is a ruled cell. Info cells are solid --box panels (a calmer tint of
+   the channel colour); every other cell is a window onto the channel's animated GIF.
+   Phones keep their stacked layout, now as full-width cells; desktop becomes a broadcast grid. */
+:root{--F:34px;--box:color-mix(in srgb,var(--bg) 84%,#fff);
+  /* a slight top-lit gradient lifts the panels off the GIF: a touch lighter at the top, a touch darker at the bottom */
+  --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
+  --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
+.cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
+.gcell{display:none}
+.netbar{border-bottom-width:2px}
+.app{gap:0;padding:0}
+.top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
+.stage{padding:14px max(16px,env(safe-area-inset-right)) 14px max(16px,env(safe-area-inset-left))}
+.now{background:var(--box-grad);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+@media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
+
+/* Desktop: 4 columns x 3 rows.  channel logo | GIF with the tagline box | TBA + menu, live below
+                                  GIF   | picture | picture | GIF
+                                  credits | credits | GIF (controls float on its right end)
+   --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
+   controls) and as tall as the screen allows (top row 112px, credits row at least 112px). The picture row is
+   exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
+@media (min-width:900px) and (min-height:541px){
+  html:not(.fs){overflow-x:hidden;overflow-y:auto}
+  html:not(.fs) body{--H:100px;--V:min(100vw - 280px, (100dvh - var(--H) - 112px - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
+    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(112px, calc(100dvh - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F) auto;
+    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft" "seo seo seo seo";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
+  html:not(.fs) .app,html:not(.fs) .now{display:contents}
+  html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
+  html:not(.fs) .gcell{display:block}
+  html:not(.fs) .site-foot{grid-area:ft;border-top:0;box-shadow:inset 0 0 0 1px var(--ink);padding:0 24px}
+  html:not(.fs) .seo{grid-area:seo;border-top:0;box-shadow:inset 0 1px 0 0 var(--ink);padding:44px 24px 64px}
+  .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
+  /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
+     Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 10px 13px 18px;border:0;background:var(--box-grad);align-items:flex-end;justify-content:flex-start;font-size:12px;overflow:visible}
+  html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
+  html:not(.fs) .nb-logo{width:66px;height:30px}   /* 6 screen pixels per logo pixel */
+  html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal;min-width:0}
+  html:not(.fs) .live time{white-space:nowrap;flex-basis:100%;padding-left:16px}   /* the time under "Live", lined up with the word */
+  html:not(.fs) .bar .menu-btn{position:absolute;top:8px;right:8px;z-index:6;margin:0}   /* top right corner of the right cell */
+  /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
+     column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+    box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
+  html:not(.fs) .bar{display:block}
+  html:not(.fs) .chno{display:none}   /* the number now leads the tagline */
+  /* logo centred in the space above the tagline bar */
+  html:not(.fs) .top .logo{margin:auto 0}
+  /* tagline: a contrasting bar along the bottom of the channel box, edge to edge, in the channel's ink.
+     It sets the box width up to 520px; past that it wraps. */
+  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -24px;max-width:520px;font-size:13px;line-height:1.35;text-align:left;opacity:1;
+    background:var(--ink);color:var(--box)}
+  html:not(.fs) .tag:empty{display:none}
+  html:not(.fs) .tag .band{display:block;padding:7px 24px 8px}
+  html:not(.fs) .tag.f-box .frame{display:none}
+  html:not(.fs) .tag .pre{display:inline;font-weight:800}
+  /* picture cell */
+  html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
+  html:not(.fs) .tv{box-shadow:none}
+  /* credits cell */
+  html:not(.fs) .cred{grid-area:cr;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
+  html:not(.fs) .artist{font-size:24px}
+  html:not(.fs) .title{font-size:15px;margin-top:6px}
+  html:not(.fs) .next{margin-top:10px;font-size:14px}
+  /* controls cell: four buttons in a row, on the right end of the bottom row. Like the channel cell it hugs its
+     content (never narrower than the column above it) and the GIF window .g2 fills the rest behind it. */
+  html:not(.fs) .flip{grid-area:g2;justify-self:end;width:fit-content;min-width:var(--S);z-index:1;padding:0 20px;position:relative;right:auto;bottom:auto;background:var(--box-grad);
+    display:grid;grid-template-columns:repeat(4,44px);grid-auto-rows:44px;gap:6px;place-content:center;box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}
+  html:not(.fs) .flip button,html:not(.fs) .flip .vol{position:static;margin:0}
+  html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
+  /* hover labels and the volume slider roll out to the left of the cell, level with their row */
+  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 22px);bottom:auto;height:44px}
+  /* while the volume slider is out, an invisible bridge (part of .vol) covers the full screen button between the
+     sound button and the slider, so the pointer can travel left to the slider without the panel closing or the
+     full screen button grabbing the hover. The sound button is the second of four: its left edge is 47px left of centre. */
+  html:not(.fs) .vol:hover::after{content:"";position:absolute;z-index:3;left:0;width:calc(50% - 47px);top:calc(50% - 22px);height:44px}
+  html:not(.fs) .flip button:hover:not([aria-pressed="true"]),html:not(.fs) .flip button:focus-visible:not([aria-pressed="true"]){border-left-color:currentColor}
+}
 </style>
 <div class="mflash" id="mflash" aria-hidden="true"><b id="mWord"></b></div>
 <div class="ident" id="ident" aria-hidden="true">
@@ -284,40 +500,89 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 </div>
 
 <style>
-.splash{position:fixed;inset:0;z-index:30;background:#0c0c0c;color:#f3efe6;display:grid;place-items:center;align-content:center;gap:22px;padding:24px;text-align:center}
-.splash h1{margin:0;display:flex;align-items:center;justify-content:center;gap:.22em;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
-.splash h1 svg{width:clamp(176px,34vw,264px);height:auto;flex:none}   /* the logo is the title */
-.splash p{margin:0;max-width:34ch;opacity:.8}
-.power{width:112px;height:112px;border-radius:50%;border:3px solid #f3efe6;display:grid;place-items:center;transition:transform .15s,background .15s}
-.power:hover{background:#ff3b1f;border-color:#ff3b1f}
-.power:active{transform:scale(.94)}
-.power svg{width:46px;height:46px}
-.warn{background:#ff3b1f;color:#0c0c0c;padding:10px 14px;font-weight:600;max-width:42ch;display:none}
+.splash{position:fixed;inset:0;z-index:30;color:#f3efe6;display:grid;place-items:center;align-content:center;padding:24px;text-align:center;overflow:hidden;
+  /* test card behind the welcome: colour bars (top 67%), the reversed strip (8%), and the bottom row (25%) */
+  background:
+    linear-gradient(90deg,#c0c0c0 0 14.29%,#c0c000 0 28.57%,#00c0c0 0 42.86%,#00c000 0 57.14%,#c000c0 0 71.43%,#c00000 0 85.71%,#0000c0 0) 0 0/100% 67% no-repeat,
+    linear-gradient(90deg,#0000c0 0 14.29%,#131313 0 28.57%,#c000c0 0 42.86%,#131313 0 57.14%,#00c0c0 0 71.43%,#131313 0 85.71%,#c0c0c0 0) 0 72.8%/100% 8% no-repeat,
+    linear-gradient(90deg,#00214c 0 17.86%,#ffffff 0 35.71%,#32006a 0 53.57%,#131313 0 71.43%,#090909 0 76.19%,#131313 0 80.95%,#1d1d1d 0 85.71%,#131313 0) 0 100%/100% 25% no-repeat,
+    #0c0c0c}
+/* on top of the card: dimming, scanlines, a bright band that rolls slowly down the screen, and a faint flicker */
+.splash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0,rgba(255,255,255,.09) 6%,transparent 12%) 0 0/100% 200%,
+    repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 4px),rgba(0,0,0,.38);
+  animation:roll 7s linear infinite,flicker 3.2s steps(1,end) infinite}
+@keyframes roll{from{background-position:0 -100%,0 0,0 0}to{background-position:0 100%,0 0,0 0}}
+@keyframes flicker{0%,100%{opacity:1}12%{opacity:.9}14%{opacity:1}57%{opacity:.94}58%{opacity:1}}
+/* the welcome sits on a ruled panel, like the cells on the main screen */
+.splash h1{margin:0;font:inherit}
+/* the welcome is a little grid of ruled cells, like the main page: network mark, line, live clock + power, the
+   channel lineup. Rules are the 2px gaps showing the ink behind the cells. */
+.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px;padding:2px;background:#f3efe6;
+  --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
+.splash .card > *{background:var(--cell);margin:0;min-width:0}
+.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
+.splash .s-logo svg{width:clamp(150px,34vw,220px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
+.splash .s-line{grid-column:1/-1;padding:14px 22px;font-size:15px;line-height:1.4;color:rgba(243,239,230,.85)}
+.splash .s-live{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:14px 20px;text-align:left;font-size:13px}
+.splash .s-live b{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;white-space:nowrap;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.splash .s-live small{font-size:13px;opacity:.65}
+.splash .s-chans{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;padding:14px 16px;min-height:52px}
+.splash .s-chans .logo{font-size:17px;line-height:1;--ink:#f3efe6;--acc:#ff3b1f;--logo-ink:#f3efe6;filter:url(#rough-soft-sm);opacity:.9}
+.splash .s-chans .logo--wide,.splash .s-chans .logo--pixel{-webkit-text-stroke-width:1px}
+/* power: a square console button filling its cell, like the controls on the main page */
+.power{display:flex;align-items:center;gap:10px;padding:0 24px;min-height:72px;font-weight:700;font-size:15px;color:#f3efe6;transition:background .15s,color .15s}
+.power svg{width:26px;height:26px;flex:none}
+.power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
+.power:active{background:#e0331a!important}
+.warn{background:#ff3b1f!important;color:#0c0c0c;padding:10px 14px;font-weight:600;display:none;grid-column:1/-1;text-align:left}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
-  <h1><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
-  <p>Taste before algorithm. Music television, programmed by people.</p>
+  <div class="card">
+  <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
+  <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
+  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <button class="power" id="power" aria-label="Turn on">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
+  <div class="s-chans" id="sChans" aria-hidden="true"></div>
+  <p class="s-foot">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
+  </div>
 </div>
 
 <style>
-.sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
+.sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg) var(--sheet-grad);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
 .sheet.open{transform:none}
 .sheet header{display:flex;justify-content:space-between;align-items:center}
+.sheet header strong{display:grid;gap:8px;justify-items:start}
+.sheet .contact{font-size:13px;font-weight:600;color:inherit;opacity:.75;text-underline-offset:3px}
+.sheet .contact:hover,.sheet .contact:focus-visible{opacity:1}
 .sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
 .chlist{list-style:none;margin:0;padding:0}
-.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+/* each row: number | name over what's on now | that channel's logo, in the menu's ink, sized to fit 120px */
+.chlist .lg{grid-row:1/3;grid-column:3;align-self:center;justify-self:end;line-height:1;white-space:nowrap;--logo-ink:var(--ink);filter:url(#rough-soft-sm);pointer-events:none}
+.chlist .lg.logo--wide,.chlist .lg.logo--pixel{-webkit-text-stroke-width:1px}
+/* hover or keyboard focus: the channel name, number and logo turn that channel's signature colour (--hc, set per row
+   in renderList), lightened or darkened just enough to read on the current menu at 3:1, the WCAG level for large
+   text (the 20px bold name, the logo). The small track line keeps the menu's ink, so it stays at full contrast. */
+.chlist .n,.chlist .nm,.chlist .lg{transition:color .15s}
+.chlist button:hover :is(.n,.nm),.chlist button:focus-visible :is(.n,.nm){color:var(--hc)}
+.chlist button:hover .lg,.chlist button:focus-visible .lg{--ink:var(--hc);--logo-ink:var(--hc);color:var(--hc)}   /* color: for styles that use currentColor */
 .chlist .n{grid-row:1/3;font-weight:800;opacity:.6;padding-top:4px}
 .chlist .nm{font-weight:800;font-size:20px}
 .chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chlist button[aria-current=true] .nm{color:var(--acc)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
-.pill{border:2px solid currentColor;padding:8px 14px;font-weight:600}
+.pill{border:2px solid currentColor;padding:8px 14px;font-weight:600;transition:background-color .15s,color .15s}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* menu buttons on hover / keyboard focus: an ink wash; a pressed pill lifts slightly toward the panel colour */
+.pill:hover,.pill:focus-visible{background-color:color-mix(in srgb,var(--ink) 14%,transparent)}
+.pill[aria-pressed=true]:hover,.pill[aria-pressed=true]:focus-visible{background-color:color-mix(in srgb,var(--ink) 84%,var(--bg))}
+#closeBtn{display:grid;place-items:center;border:2px solid transparent;transition:background-color .15s,border-color .15s}
+#closeBtn:hover,#closeBtn:focus-visible{background-color:color-mix(in srgb,var(--ink) 14%,transparent);border-color:currentColor}
 .sheet p{margin:6px 0;font-size:15px;opacity:.85}
 .plog{white-space:pre-wrap;font-size:12.5px;line-height:1.5;min-height:1.5em;margin:8px 0 0;opacity:.85}
 #blkInfo{border:2px solid currentColor;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.45}
@@ -338,7 +603,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
   <header>
-    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span></strong>
+    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span><a class="contact" href="mailto:info@tbatv.live">Contact: info@tbatv.live</a></strong>
     <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
   <h2>Channels</h2>
@@ -395,6 +660,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <p>What the player had to correct on this device since the page opened: falling out of sync, wrong speed, videos that stopped early. Empty is good.</p>
   <pre id="plog" class="plog"></pre>
   </div>
+  <p class="sheet-yt">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
 </aside>
 <div id="probe"><div id="probeEl"></div></div>
 
@@ -436,6 +702,7 @@ function liveClock() {
   const off = Math.round((local - utc) / 36e5);
   $('liveTime').textContent = t + ' ' + (off === 2 ? 'CEST' : 'CET');
   $('liveTime').dateTime = now.toISOString();
+  if ($('sTime')) $('sTime').textContent = $('liveTime').textContent;
 }
 liveClock(); setInterval(liveClock, 10000);
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
@@ -635,6 +902,90 @@ function fit(el, max) {                       // shrink a logo until it fits its
   while (el.offsetWidth > max && s > 22) { s -= 2; el.style.fontSize = s + 'px'; }
 }
 addEventListener('resize', () => theme());
+const DESK = matchMedia('(min-width:900px) and (min-height:541px)');
+// Network bar blink: every 0.4-1.4 s pick a state at random. Mostly both lit; sometimes both blink off together,
+// sometimes only the record light, now and then only the TBA mark. Off for reduced motion.
+(function blinker() {
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const recs = document.querySelectorAll('.rec'), mark = document.querySelector('.nb-logo');   // network bar + enter screen
+  if (!recs.length || !mark) return;
+  (function tick() {
+    const r = Math.random(), lit = still.matches;
+    recs.forEach(rec => rec.classList.toggle('off', !lit && r < .45));   // both off (r < .2) or record only (.2-.45)
+    mark.classList.toggle('off', !lit && (r < .2 || (r > .45 && r < .57)));   // both off, or TBA only (.45-.57)
+    setTimeout(tick, 400 + Math.random() * 1000);
+  })();
+})();
+// Info-cell tint: a calmer version of the channel colour. Mid and light colours mix toward white,
+// near-black ones lift only slightly, near-white ones (Strobe) darken a touch. A theme can set "box" to override.
+function boxOf(bg, ink) {
+  const lin = v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
+  const [R, G, B] = [1, 3, 5].map(i => lin(parseInt(bg.slice(i, i + 2), 16) / 255));
+  const L = .2126 * R + .7152 * G + .0722 * B;
+  return L > .8 ? `color-mix(in srgb, ${bg} 95%, ${ink})` : `color-mix(in srgb, ${bg} ${L < .03 ? 93 : 84}%, #fff)`;
+}
+function refit() {                            // size the logos to their rows (again once a logo font has loaded)
+  const top = document.querySelector('.top'), cs = getComputedStyle(top);
+  const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (inner > 0) fit($('logo'), DESK.matches ? Math.min(240, innerWidth * .16) : inner - 8);   // desktop: the cell hugs the logo, so cap the logo (240px leaves the tagline room)
+  fit($('iLogo'), innerWidth - 48);
+  if ($('chlist')) fitList();
+  frameTag(); placeMark();
+}
+// TBA sits in the middle of the page, over the picture's centre line; if the channel box reaches it, it moves to
+// the middle of the space between the channel box and the menu cell instead.
+function placeMark() {
+  const name = document.querySelector('.nb-name'); if (!name) return;
+  document.body.style.removeProperty('--tbaX');
+  if (!DESK.matches || document.documentElement.classList.contains('fs')) return;
+  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
+  const half = name.offsetWidth / 2, c = innerWidth / 2;
+  if (top.right + 24 > c - half) document.body.style.setProperty('--tbaX', ((top.right + net.left) / 2 + 1) + 'px');
+}
+// Draw the tagline's frame as an SVG behind the text, in the band's own pixels (so every outline is exactly 2px).
+function frameTag() {
+  const tag = $('tag'), band = tag && tag.querySelector('.band');
+  if (!tag) return; tag.querySelector('.frame')?.remove();
+  tag.style.left = tag.style.maxWidth = '';
+  if (!band || !DESK.matches || /\bf-box\b/.test(tag.className)) return;   // default: the bar in the channel box, no frame
+  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
+  tag.style.maxWidth = Math.max(200, Math.min(560, net.left - 40 - (top.right + 32))) + 'px';   // between the channel box and the right cell
+  tag.style.left = (top.right + scrollX + 32) + 'px';   // between TBA (+ room for frame ends) and the channel box
+  const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'box';
+  if (!w || !h) return;
+  const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
+  if (kind === 'box') {               // plain outlined box (the default)
+    o.push(P('fill', `M1 1H${w - 1}V${h - 1}H1Z`));
+  } else if (kind === 'ribbon') {     // band in front, notched tails dropped 8px behind it
+    o.push(P('shade', `M14 8H-30L-16 ${m + 8}L-30 ${h + 8}H14Z`), P('shade', `M${w - 14} 8H${w + 30}L${w + 16} ${m + 8}L${w + 30} ${h + 8}H${w - 14}Z`),
+           P('fill', `M1 1H${w - 1}V${h - 1}H1Z`));
+  } else if (kind === 'slant') {      // parallelogram leaning like the Feedback logo
+    o.push(P('fill', `M8 1H${w + 6}L${w - 8} ${h - 1}H-6Z`));
+  } else if (kind === 'plaque') {     // scooped-in corners, like an old engraved nameplate
+    const r = 9;
+    o.push(P('fill', `M${r} 1H${w - r}A${r - 1} ${r - 1} 0 0 0 ${w - 1} ${r}V${h - r}A${r - 1} ${r - 1} 0 0 0 ${w - r} ${h - 1}H${r}A${r - 1} ${r - 1} 0 0 0 1 ${h - r}V${r}A${r - 1} ${r - 1} 0 0 0 ${r} 1Z`));
+  } else if (kind === 'diamond') {    // stretched diamond: pointed ends
+    o.push(P('fill', `M-16 ${m}L4 1H${w - 4}L${w + 16} ${m}L${w - 4} ${h - 1}H4Z`));
+  } else if (kind === 'ticket') {     // rave ticket: bites out of both sides, perforated stub
+    const b = 7;
+    o.push(P('fill', `M1 1H${w - 1}V${m - b}A${b} ${b} 0 0 0 ${w - 1} ${m + b}V${h - 1}H1V${m + b}A${b} ${b} 0 0 0 1 ${m - b}Z`), P('dash', `M24 5V${h - 5}`));
+  } else if (kind === 'bubble') {     // comic speech bubble: an ellipse around the text with a tail down to the left
+    const cx = w / 2, cy = m, rx = w / 2 + 12, ry = m + 9, pt = a => [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
+    const a1 = 1.85, a2 = 2.25, [x1, y1] = pt(a1), [x2, y2] = pt(a2), tx = cx - rx * 0.62, ty = cy + ry + 16;
+    o.push(P('fill', `M${x1} ${y1}A${rx} ${ry} 0 1 0 ${x2} ${y2}L${tx} ${ty}Z`));
+  } else if (kind === 'hud') {        // sci-fi tab: cut corners and tick marks either side
+    const c = 10;
+    o.push(P('fill', `M${c} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}V${c}Z`), P('line', `M-12 ${m}H-4M${w + 4} ${m}H${w + 12}`),
+           P('line', `M${c + 4} -5H${c + 22}M${w - c - 22} ${h + 5}H${w - c - 4}`));
+  } else if (kind === 'pill') {       // capsule: a paler cap on the left, seamed off before the text starts.
+    const k = Math.min(m, 22), r = k - 1, seam = k + 8;   // ends round to at most 22px, so a tall (wrapped) pill keeps its seam clear of the text
+    const body = `M${k} 1H${w - k}A${r} ${r} 0 0 1 ${w - 1} ${k}V${h - k}A${r} ${r} 0 0 1 ${w - k} ${h - 1}H${k}A${r} ${r} 0 0 1 1 ${h - k}V${k}A${r} ${r} 0 0 1 ${k} 1Z`;
+    o.push(P('fill', body), P('tint', `M${seam} 2H${k}A${r - 1} ${r - 1} 0 0 0 2 ${k}V${h - k}A${r - 1} ${r - 1} 0 0 0 ${k} ${h - 2}H${seam}Z`),
+           P('line', `M${seam} 1V${h - 1}`), P('edge', body));
+  }
+  tag.insertAdjacentHTML('afterbegin', `<svg class="frame" width="${w + 80}" height="${h + 80}" viewBox="-40 -40 ${w + 80} ${h + 80}" aria-hidden="true">${o.join('')}</svg>`);
+}
+if (document.fonts) document.fonts.addEventListener('loadingdone', refit);
 function theme() {
   const c = CH[cur], r = document.documentElement.style;
   r.setProperty('--bg', c.theme.bg); r.setProperty('--ink', c.theme.ink); r.setProperty('--acc', c.theme.accent);
@@ -642,12 +993,19 @@ function theme() {
   r.setProperty('--bgimg', t.bgImage ? 'url(' + t.bgImage + ')' : 'none');
   r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
   r.setProperty('--bgfade', t.bgFade ?? .45);
+  r.setProperty('--box', t.box || boxOf(t.bg, t.ink));
+  const tex = t.logoTexture === true ? 'rough' : t.logoTexture === false ? '' : 'rough-soft';
+  r.setProperty('--logo-filter', tex ? 'url(#' + tex + ')' : ''); r.setProperty('--logo-filter-sm', tex ? 'url(#' + tex + '-sm)' : '');
+  r.setProperty('--logo-ink', t.logoInk || ''); r.setProperty('--logo-shadow', t.logoShadow || '');   // empty = use ink / accent
   document.querySelector('meta[name=theme-color]').content = c.theme.bg;
   chLabel();
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
-  fit($('logo'), document.querySelector('.top').clientWidth - 8); fit($('iLogo'), innerWidth - 48);
+  refit();
   $('iNo').textContent = 'CH ' + (cur + 1);
-  $('tag').textContent = c.tagline || '';
+  const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
+  if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
+  tag.className = 'tag f-' + (c.theme.tagFrame || 'box');   // plain box; a theme can still pick ribbon, slant, plaque, diamond, ticket, bubble, hud or pill
+  frameTag();
   renderList();
 }
 function chLabel() {                          // "CH 1" (+ curator). The programming block is shown in the admin tools only.
@@ -678,12 +1036,47 @@ function renderList() {
   CH.forEach((c, i) => {
     const s = slotAt(i), li = document.createElement('li'), b = document.createElement('button');
     b.setAttribute('aria-current', i === cur);
-    b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span>';
+    b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span><span class="lg logo" aria-hidden="true"></span>';
     b.querySelector('.n').textContent = String(i + 1).padStart(2, '0');
     b.querySelector('.nm').textContent = c.name;
     b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
+    setLogo(b.querySelector('.lg'), c);
+    b.style.setProperty('--hc', readable(signature(c.theme), CH[cur].theme.bg, 3));   // hover colour: this channel's, readable here
     b.onclick = () => { closeMenu(); tune(i); };
     li.append(b); $('chlist').append(li);
+  });
+  fitList();
+  const sc = $('sChans');                   // enter screen: the lineup, each name in its own logo style
+  if (sc && !sc.childElementCount) {
+    CH.forEach(c => { const l = document.createElement('span'); l.className = 'logo'; setLogo(l, c); sc.append(l); });
+    $('sCount').textContent = CH.length + ' channels on air';
+  }
+}
+// Contrast helpers (WCAG): luminance of a #rrggbb colour, and the colour nudged toward white or black in 4% steps
+// until it reads against the background at the given ratio (4.5:1 normal text, 3:1 large text).
+function lum(hex) { const lin = v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
+  const [r, g, b] = [1, 3, 5].map(i => lin(parseInt(hex.slice(i, i + 2), 16) / 255)); return .2126 * r + .7152 * g + .0722 * b; }
+const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+function readable(col, bg, min = 4.5) {
+  const to = lum(bg) < .18 ? 255 : 0, c = [1, 3, 5].map(i => parseInt(col.slice(i, i + 2), 16));
+  for (let t = 0; t <= 1.0001; t += .04) {
+    const hex = '#' + c.map(v => Math.round(v + (to - v) * t).toString(16).padStart(2, '0')).join('');
+    if (contrast(hex, bg) >= min) return hex;
+  }
+  return to ? '#ffffff' : '#000000';
+}
+// A channel's signature colour: its logo colour, background or accent, whichever comes first with real colour in it
+// (chroma >= 20%). Near-black or near-white channels (Leather, Feedback) then show their accent; all-grey ones stay grey.
+function signature(t) {
+  const chroma = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); return (Math.max(...c) - Math.min(...c)) / 255; };
+  return [t.logoInk, t.bg, t.accent].find(h => h && chroma(h) >= .2) || t.bg;
+}
+const LIST_LOGO = { pixel: 34, expanded: 18 };   // start sizes: Bytesized draws small, BBH Bartle very wide; others 26px
+function fitList() {
+  document.querySelectorAll('#chlist .lg').forEach(el => {
+    let s = LIST_LOGO[(el.className.match(/logo--(\w+)/) || [])[1]] || 26;
+    el.style.fontSize = s + 'px';
+    while (el.offsetWidth > 120 && s > 12) { s -= 1; el.style.fontSize = s + 'px'; }
   });
 }
 function showLower() { $('lower').classList.add('show'); clearTimeout(lowerT); lowerT = setTimeout(() => $('lower').classList.remove('show'), 7000); }
@@ -1008,6 +1401,7 @@ function renderBlocks() {                      // admin tools: what block each c
 setInterval(() => { if ($('sheet').classList.contains('open')) renderBlocks(); }, 30000);
 function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
+document.querySelectorAll('.seo a[href^="#"]').forEach(a => a.addEventListener('click', e => { if (a.hasAttribute('data-top')) e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); }));
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
 function toggleMute(quiet) {
   if (!ready) return;

@@ -7253,7 +7253,9 @@ window.CHANNELS = [
    "bg": "#f4f4f4",
    "ink": "#0a0a0a",
    "accent": "#0a0a0a",
-   "logo": "wide",
+   "logo": "expanded",
+   "logoInk": "#000000",
+   "logoTexture": true,
    "bgImage": "bg/strobe.gif",
    "bgFade": 0.45
   },
@@ -7617,7 +7619,7 @@ window.CHANNELS = [
    "bg": "#2130ff",
    "ink": "#f4f6ff",
    "accent": "#d8ff2e",
-   "logo": "wide",
+   "logo": "pixel",
    "bgImage": "bg/robots.gif",
    "bgFade": 0.35
   },
@@ -10973,7 +10975,9 @@ window.CHANNELS = [
    "bg": "#a9d6e5",
    "ink": "#0d2630",
    "accent": "#ffffff",
-   "logo": "bubble",
+   "logo": "bubbles",
+   "logoInk": "#15759e",
+   "logoShadow": "#80d9ff",
    "bgImage": "bg/paracetamol.gif",
    "bgTile": 320,
    "bgFade": 0.45
