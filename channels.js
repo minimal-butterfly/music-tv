@@ -3240,6 +3240,81 @@ window.CHANNELS = [
     "title": "Water Slide",
     "year": 2023,
     "director": "Janelle Monáe"
+   },
+   {
+    "id": "wZz5nBc2_Bw",
+    "artist": "Peaches",
+    "title": "Lovertits",
+    "year": 2000
+   },
+   {
+    "id": "-rnJAe3zuzQ",
+    "artist": "Peaches",
+    "title": "Close Up (feat. Kim Gordon)",
+    "year": 2015
+   },
+   {
+    "id": "Yh_57nQFSEg",
+    "artist": "Peaches",
+    "title": "Dick in the Air (feat. Margaret Cho)",
+    "year": 2015
+   },
+   {
+    "id": "QlwlDB5swdQ",
+    "artist": "Peaches",
+    "title": "Vaginoplasty (feat. Simonne Jones)",
+    "year": 2015
+   },
+   {
+    "id": "u3d6kwRgrU4",
+    "artist": "Peaches",
+    "title": "Dumb Fuck",
+    "year": 2015
+   },
+   {
+    "id": "3Vzq9Npz_7s",
+    "artist": "Peaches",
+    "title": "Fuck Your Face (Face Off Edition)",
+    "year": 2025
+   },
+   {
+    "id": "4z1hbMzt2hQ",
+    "artist": "Peaches",
+    "title": "No Lube So Rude",
+    "year": 2026,
+    "director": "Matt Lambert"
+   },
+   {
+    "id": "j3sfuidNVto",
+    "artist": "Peaches",
+    "title": "You're Alright",
+    "year": 2026,
+    "director": "Agniia Galdanova"
+   },
+   {
+    "id": "uciW--bjXg8",
+    "artist": "Angelyne",
+    "title": "Kiss Me L.A.",
+    "year": 1982,
+    "type": "Live performance"
+   },
+   {
+    "id": "IO8J11BYSiI",
+    "artist": "Angelyne",
+    "title": "Bimbo Baby",
+    "year": 2025
+   },
+   {
+    "id": "kRZFoXdx5A4",
+    "artist": "Angelyne",
+    "title": "Lucky California State",
+    "year": 2025
+   },
+   {
+    "id": "lBv05anP0pU",
+    "artist": "Angelyne",
+    "title": "Too Much to Touch",
+    "year": 2025
    }
   ]
  },
