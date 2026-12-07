@@ -409,7 +409,7 @@ body{overflow-x:hidden;overflow-y:auto}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top) - var(--F))}
 /* full screen and phone landscape: just the picture */
 html.fs :is(.site-foot,.seo){display:none}
-@media (orientation:landscape) and (max-height:540px){ :is(.site-foot,.seo){display:none} body{overflow:hidden} .app{height:100dvh} .stage{padding:0} }   /* the cell padding must not shrink the sideways picture */
+@media (orientation:landscape) and (max-height:540px){ :is(.site-foot,.seo){display:none} body{overflow:hidden} .app{height:100dvh} html .stage{padding:0} }   /* the cell padding must not shrink the sideways picture */
 html.fs body{overflow:hidden}
 /* CELLS (Dec 2026 redesign): every block is a ruled cell. Info cells are solid --box panels (a calmer tint of
    the channel colour); every other cell is a window onto the channel's animated GIF.
@@ -456,7 +456,7 @@ html.fs body{overflow:hidden}
   html:not(.fs) .bar .menu-btn{position:absolute;top:14px;right:10px;z-index:6;margin:0}   /* right end of the right cell, opposite TBA */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
   html:not(.fs) .chno{display:none}   /* the number now leads the tagline */
@@ -464,7 +464,8 @@ html.fs body{overflow:hidden}
   /* tagline: its own outlined box, centred over the picture in the top row */
   /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
      behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
-  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;left:calc(100% + 32px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
+  html:not(.fs) .tag{position:absolute;z-index:2;top:56px;left:0;transform:translateY(-50%);   /* left: set by frameTag, 32px right of the channel box */
+   margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
     line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
   html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
@@ -944,7 +945,8 @@ function frameTag() {
   if (!tag) return; tag.querySelector('.frame')?.remove();
   if (!band || !DESK.matches) return;
   const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
-  tag.style.maxWidth = Math.max(200, Math.min(560, net.left - 40 - (top.right + 32))) + 'px';   // between the channel box and the right cell   // between TBA (+ room for frame ends) and the channel box
+  tag.style.maxWidth = Math.max(200, Math.min(560, net.left - 40 - (top.right + 32))) + 'px';   // between the channel box and the right cell
+  tag.style.left = (top.right + scrollX + 32) + 'px';   // between TBA (+ room for frame ends) and the channel box
   const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'box';
   if (!w || !h) return;
   const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
