@@ -183,7 +183,7 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
 </style>
   <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div><div class="fill fill-cr" aria-hidden="true"></div>
-  <aside class="join join-side" aria-label="Volunteers wanted"><h2>Join the TBA&rsquo;s programming team!</h2><p>We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
+  <aside class="join join-side" aria-label="Support TBA"><div class="donate"><h2>Support TBA</h2><p>TBA is free and independent. If you enjoy it, a coffee helps keep it on air.</p><a class="pill bmc join-link" href="#">&#9749;&#xFE0E; Buy me a coffee</a></div><h2>Help co-create TBA!</h2><p class="jbody">We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
   <main class="stage">
     <div class="tv" id="tv">
       <div id="yt"></div>
@@ -543,6 +543,11 @@ html.fs body{overflow:hidden}
 .sheet .join-menu p{font-size:14px;opacity:1;margin:0 0 8px}
 .sheet .join-menu p:last-child{margin:0}
 .join a{color:inherit;font-weight:800;text-underline-offset:3px}
+/* donate on top of the volunteers note, split from it by a 2px rule */
+.join .donate{margin:0 0 14px;padding:0 0 16px;border-bottom:2px solid var(--ink)}
+.join .bmc{display:inline-block;margin-top:4px;padding:7px 12px;text-decoration:none;font-weight:700;text-align:center}
+.join-side .bmc{display:block;padding:7px 6px}
+.join-side.compact .jbody{display:none}   /* short screens: the longer paragraph gives way, the call to action stays */
 .sec-help p{font-size:13px!important;opacity:.75!important;margin:0!important}
 .chlist{list-style:none;margin:0 -12px;padding:0}
 .chlist button{width:100%;text-align:left;display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
@@ -620,7 +625,7 @@ html.fs body{overflow:hidden}
     <div class="row"><button class="pill" id="shareBtn">Copy channel link</button></div>
   </section>
   <section class="sec">
-    <aside class="join join-menu" aria-label="Volunteers wanted"><h2>Join the TBA&rsquo;s programming team!</h2><p>We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
+    <aside class="join join-menu" aria-label="Support TBA"><div class="donate"><h2>Support TBA</h2><p>TBA is free and independent. If you enjoy it, a coffee helps keep it on air.</p><a class="pill bmc join-link" href="#">&#9749;&#xFE0E; Buy me a coffee</a></div><h2>Help co-create TBA!</h2><p class="jbody">We are looking for volunteers to help us create the unique music programming of TBA: a mix on a wide spectrum of carefully selected mainstream hits and underground gems.</p><p>Curious? <a class="join-link" href="#">Click here</a> to fill in the application form.</p></aside>
   </section>
   <section class="sec">
     <h2>About</h2>
@@ -931,6 +936,8 @@ function refit() {                            // size the logos to their rows (a
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
   frameTag(); placeMark();
+  const side = document.querySelector('.join-side');
+  if (side) { side.classList.remove('compact'); if (side.scrollHeight > side.clientHeight + 1) side.classList.add('compact'); }
 }
 // TBA sits in the middle of the page, over the picture's centre line; if the channel box reaches it, it moves to
 // the middle of the space between the channel box and the menu cell instead.
