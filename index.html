@@ -292,47 +292,51 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .now{background:var(--box);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 @media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
 
-/* Desktop: 4 columns x 3 rows.  channel | channel | GIF | network
+/* Desktop: 4 columns x 3 rows.  channel | GIF (tagline box floats here) | network
                                   GIF   | picture | picture | GIF
                                   credits | credits | GIF | controls
-   --V is the picture width: as wide as the screen allows (keeping side columns at least 180px for the clock and
-   the controls) and as tall as the screen allows (top row 124px, credits row at least 140px). The picture row is
-   exactly 16:9 of that, so there are no black bars; any height left over goes to the credits row. */
+   --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
+   controls) and as tall as the screen allows (top row 112px, credits row at least 112px). The picture row is
+   exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
 @media (min-width:900px) and (min-height:541px){
   html:not(.fs){overflow:hidden}
-  html:not(.fs) body{--V:min(100vw - 360px, (100dvh - 264px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
-    grid-template-columns:var(--S) max(0px, 600px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:124px calc(var(--V) * 9 / 16 + 1px) minmax(140px,1fr);
+  html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
+    grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) minmax(112px,1fr);
     grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 ctl";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: TBA, live clock, menu */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 20px 0 22px;border:0;background:var(--box);flex-direction:column;align-items:flex-start;justify-content:center;gap:16px}
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 14px 0 16px;border:0;background:var(--box);flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;font-size:12px}
   html:not(.fs) .nb-logo{width:44px;height:20px}
   html:not(.fs) .live .from{display:none}
-  html:not(.fs) .bar .menu-btn{position:fixed;top:16px;right:14px;z-index:6;margin:0}
-  /* channel cell: number, logo, tagline stacked. The cell is as wide as the logo (at least 300px for the tagline);
-     the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;max-width:100%;z-index:1;border:0;padding:0 24px;display:grid;grid-template-columns:auto;grid-template-areas:"no" "logo" "tag";align-content:center;
+  html:not(.fs) .bar .menu-btn{position:fixed;top:12px;right:10px;z-index:6;margin:0}
+  /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
+     column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
-  html:not(.fs) .bar{grid-area:no;display:block}
-  html:not(.fs) .top .logo{grid-area:logo;margin:0}
-  html:not(.fs) .tag{grid-area:tag;margin:6px 0 0;max-width:none;font-size:15px;line-height:1.35;contain:inline-size;min-width:300px}   /* wraps to the logo's width instead of widening the cell */
+  html:not(.fs) .bar{display:block}
+  html:not(.fs) .top .logo{margin:0}
+  /* tagline: its own outlined box, centred over the picture in the top row */
+  html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(600px, 100vw - 800px));
+    padding:10px 20px;background:var(--box);border:2px solid var(--ink);font-size:16px;line-height:1.35;text-align:center;opacity:1}
+  html:not(.fs) .tag:empty{display:none}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;background:var(--box);display:flex;flex-direction:column;justify-content:center;padding:14px 24px;border:0}
-  html:not(.fs) .artist{font-size:36px}
-  html:not(.fs) .next{margin-top:14px;font-size:16px}
+  html:not(.fs) .cred{grid-area:cr;background:var(--box);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
+  html:not(.fs) .artist{font-size:28px}
+  html:not(.fs) .title{font-size:15px}
+  html:not(.fs) .next{margin-top:10px;font-size:14px}
   /* controls cell: a 2x2 console */
-  html:not(.fs) .flip{grid-area:ctl;position:relative;right:auto;bottom:auto;background:var(--box);display:grid;grid-template-columns:repeat(2,52px);grid-auto-rows:52px;gap:8px;place-content:center}
+  html:not(.fs) .flip{grid-area:ctl;position:relative;right:auto;bottom:auto;background:var(--box);display:grid;grid-template-columns:repeat(2,44px);grid-auto-rows:44px;gap:6px;place-content:center}
   html:not(.fs) .flip button,html:not(.fs) .flip .vol{position:static;margin:0}
-  html:not(.fs) .flip button{width:52px;height:52px}
+  html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
   /* hover labels and the volume slider roll out to the left of the cell, level with their row */
-  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 56px);bottom:auto;height:52px}
-  html:not(.fs) #up::before,html:not(.fs) #down::before{top:calc(50% + 4px)}
+  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 47px);bottom:auto;height:44px}
+  html:not(.fs) #up::before,html:not(.fs) #down::before{top:calc(50% + 3px)}
   html:not(.fs) .flip button:hover:not([aria-pressed="true"]),html:not(.fs) .flip button:focus-visible:not([aria-pressed="true"]){border-left-color:currentColor}
 }
 </style>
@@ -718,7 +722,7 @@ function theme() {
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
   const top = document.querySelector('.top'), cs = getComputedStyle(top);
   const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs logo + tagline, so cap the logo instead
+  if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
   fit($('iLogo'), innerWidth - 48);
   $('iNo').textContent = 'CH ' + (cur + 1);
   $('tag').textContent = c.tagline || '';
