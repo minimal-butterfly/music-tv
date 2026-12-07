@@ -11549,6 +11549,13 @@ window.CHANNELS = [
     "year": 2022,
     "director": "Simone Reifegerste (artwork animation)",
     "type": "Visualizer"
+   },
+   {
+    "id": "EWSZvhpYvOs",
+    "artist": "Iasos",
+    "title": "Crystal Vista (excerpts)",
+    "year": 1981,
+    "director": "Iasos"
    }
   ]
  }
