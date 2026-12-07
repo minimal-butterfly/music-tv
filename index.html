@@ -184,7 +184,7 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 .lower span{display:block;width:fit-content;background:var(--bg);color:var(--ink);padding:3px 10px;font-size:clamp(12px,1.6vw,16px)}
 .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
 </style>
-  <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div>
+  <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div><div class="fill fill-cr" aria-hidden="true"></div>
   <main class="stage">
     <div class="tv" id="tv">
       <div id="yt"></div>
@@ -385,7 +385,7 @@ html.fs body{overflow:hidden}
   --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
   --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
 .cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
-.gcell{display:none}
+.gcell,.fill{display:none}
 .netbar{border-bottom-width:2px}
 .app{gap:0;padding:0}
 .top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
@@ -401,21 +401,25 @@ html.fs body{overflow:hidden}
    exactly 16:9 of --V, so the frame never adds black bars; any height left over goes to the credits row. */
 @media (min-width:900px) and (min-height:541px){
   html:not(.fs){overflow:hidden}   /* everything fits the screen now that the bot info lives in the menu */
-  html:not(.fs) body{--H:108px;--B:100px;--V:min(100vw - 200px, (100dvh - var(--H) - var(--B) - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
+  html:not(.fs) body{--H:108px;--B:100px;--V:min(100vw - 280px, (100dvh - var(--H) - var(--B) - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((100vw - var(--V)) / 2);display:grid;
     grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(var(--B), calc(100dvh - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F);
     grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
   html:not(.fs) .site-foot{grid-area:ft;border-top:0;box-shadow:inset 0 0 0 1px var(--ink);padding:0 24px}
-  .g1{grid-row:1;grid-column:1/-1}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
+  .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
      Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:none;box-shadow:none!important;overflow:visible;pointer-events:none}
+  /* filler: thin diagonal hatching in the channel's ink, for cells that structure the grid without content */
+  html:not(.fs){--hatch:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--ink) 55%,transparent) 0 1.5px,transparent 1.5px 7px)}
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:var(--hatch),var(--box-grad);overflow:visible;pointer-events:none}
+  html:not(.fs) .fill{display:block;box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink);background:var(--hatch),var(--box-grad);z-index:1}
+  html:not(.fs) .fill-cr{grid-row:3;grid-column:3;justify-self:start;width:var(--B);margin-left:-1px}   /* a square of hatching right of the credits */
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
   html:not(.fs) .nb-logo{width:90px;height:56px}   /* 6 screen pixels per logo pixel */
-  html:not(.fs) .bar .menu-btn{position:absolute;top:0;right:0;z-index:6;margin:0;height:56px;padding:0 18px 0 20px;gap:12px;border:0;color:var(--ink);background:var(--box-grad);
-    box-shadow:inset 0 0 0 1px var(--ink),-1px 1px 0 0 var(--ink)}   /* +1px outside on the left and bottom: full 2px rules against the GIF window */
+  html:not(.fs) .bar .menu-btn{position:absolute;top:0;right:0;z-index:6;margin:0;width:calc(var(--S) + 1px);height:56px;padding:0 18px 0 20px;gap:12px;justify-content:space-between;border:0;color:var(--ink);background:var(--box-grad);
+    box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink)}   /* the top of the menu cell; hatching fills the rest */
   html:not(.fs) .menu-btn .ml{max-width:none;opacity:1;font-size:15px;font-weight:700;transition:none}
   html:not(.fs) .menu-btn:is(:hover,:focus-visible){background:var(--ink);color:var(--box);padding-left:20px;gap:12px}
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
@@ -886,7 +890,7 @@ function placeMark() {
   const name = document.querySelector('.nb-name'); if (!name) return;
   document.body.style.removeProperty('--tbaX');
   if (!DESK.matches || document.documentElement.classList.contains('fs')) return;
-  const top = document.querySelector('.top').getBoundingClientRect(), net = $('menuBtn').getBoundingClientRect();
+  const top = document.querySelector('.top').getBoundingClientRect(), net = document.querySelector('.netbar').getBoundingClientRect();
   const half = name.offsetWidth / 2, c = innerWidth / 2;
   if (top.right + 24 > c - half) document.body.style.setProperty('--tbaX', ((top.right + net.left) / 2 + 1) + 'px');
 }
