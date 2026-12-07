@@ -11642,11 +11642,11 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "O6fMmecg7Xk",
+    "id": "nlO60F14V2s",
     "artist": "GAS",
     "title": "Königsforst 1",
     "year": 1998,
-    "type": "Visualizer"
+    "director": "Sebastian Kökow"
    },
    {
     "id": "ZxKSFtgqAA4",
