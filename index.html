@@ -280,6 +280,10 @@ html.fs .vosd{font-size:clamp(14px,1.8vw,40px);font-size:clamp(14px,1.8cqw,40px)
 .ident.show .logo{animation:punch .5s cubic-bezier(.2,1.4,.4,1)}
 @keyframes punch{from{transform:scale(.6);opacity:0}}
 .ident .logo--stencil{transform:skewX(-8deg)}
+/* the channel-change screen: Bytesized's pixel letters sit small in their em box, so they get more size;
+   BBH Bartle is extra wide, so it gets less and no longer runs edge to edge */
+.ident .logo--pixel{font-size:clamp(96px,34vw,280px);-webkit-text-stroke-width:.02em}   /* outline grows with the letters */
+.ident .logo--expanded{font-size:clamp(44px,10vw,130px)}
 .ident p{margin:0;max-width:32ch;font-size:17px}
 .ident small{font-weight:800;font-size:13px;opacity:.75}
 /* tiny TBA mark: top left of the screen while a video plays, and on every ident */
@@ -290,6 +294,8 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .ident .imw{display:none;width:min(86vw,760px);height:auto;color:var(--ink);overflow:visible}
 .ident.im .imw{display:block}
 .ident.im .logo{font-size:clamp(40px,11vw,110px)}
+.ident.im .logo--pixel{font-size:clamp(56px,17vw,170px)}
+.ident.im .logo--expanded{font-size:clamp(30px,6vw,80px)}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
 @keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
@@ -356,6 +362,10 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
   /* hover labels and the volume slider roll out to the left of the cell, level with their row */
   html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 22px);bottom:auto;height:44px}
+  /* while the volume slider is out, an invisible bridge (part of .vol) covers the full screen button between the
+     sound button and the slider, so the pointer can travel left to the slider without the panel closing or the
+     full screen button grabbing the hover. The sound button is the second of four: its left edge is 47px left of centre. */
+  html:not(.fs) .vol:hover::after{content:"";position:absolute;z-index:3;left:0;width:calc(50% - 47px);top:calc(50% - 22px);height:44px}
   html:not(.fs) .flip button:hover:not([aria-pressed="true"]),html:not(.fs) .flip button:focus-visible:not([aria-pressed="true"]){border-left-color:currentColor}
 }
 </style>
