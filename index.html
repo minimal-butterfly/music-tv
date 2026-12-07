@@ -69,6 +69,8 @@ body{isolation:isolate}
 /* the channel name in the header breathes: a slow, slight fade out and back in (off with reduced motion) */
 .top .logo{animation:breathe 7s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}
+/* the same top-lit lift on the flat bordered buttons (controls, menu pills, exit full screen, [muted] tag) */
+.flip > button,.flip .mute,.pill,.fsx,.mtag{background-image:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 55%,rgba(0,0,0,.08) 100%)}
 /* the TBA mark in the network bar: slanted, and breathing even more gently, on its own slower beat */
 .nb-logo{transform:skewX(-8deg);animation:breathe-soft 9s ease-in-out infinite}
 @keyframes breathe-soft{0%,100%{opacity:1}50%{opacity:.82}}
@@ -419,7 +421,23 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 </div>
 
 <style>
-.splash{position:fixed;inset:0;z-index:30;background:#0c0c0c;color:#f3efe6;display:grid;place-items:center;align-content:center;gap:22px;padding:24px;text-align:center}
+.splash{position:fixed;inset:0;z-index:30;color:#f3efe6;display:grid;place-items:center;align-content:center;padding:24px;text-align:center;overflow:hidden;
+  /* test card behind the welcome: colour bars (top 67%), the reversed strip (8%), and the bottom row (25%) */
+  background:
+    linear-gradient(90deg,#c0c0c0 0 14.29%,#c0c000 0 28.57%,#00c0c0 0 42.86%,#00c000 0 57.14%,#c000c0 0 71.43%,#c00000 0 85.71%,#0000c0 0) 0 0/100% 67% no-repeat,
+    linear-gradient(90deg,#0000c0 0 14.29%,#131313 0 28.57%,#c000c0 0 42.86%,#131313 0 57.14%,#00c0c0 0 71.43%,#131313 0 85.71%,#c0c0c0 0) 0 72.8%/100% 8% no-repeat,
+    linear-gradient(90deg,#00214c 0 17.86%,#ffffff 0 35.71%,#32006a 0 53.57%,#131313 0 71.43%,#090909 0 76.19%,#131313 0 80.95%,#1d1d1d 0 85.71%,#131313 0) 0 100%/100% 25% no-repeat,
+    #0c0c0c}
+/* on top of the card: dimming, scanlines, a bright band that rolls slowly down the screen, and a faint flicker */
+.splash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0,rgba(255,255,255,.09) 6%,transparent 12%) 0 0/100% 200%,
+    repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 4px),rgba(0,0,0,.38);
+  animation:roll 7s linear infinite,flicker 3.2s steps(1,end) infinite}
+@keyframes roll{from{background-position:0 -100%,0 0,0 0}to{background-position:0 100%,0 0,0 0}}
+@keyframes flicker{0%,100%{opacity:1}12%{opacity:.9}14%{opacity:1}57%{opacity:.94}58%{opacity:1}}
+/* the welcome sits on a ruled panel, like the cells on the main screen */
+.splash .card{position:relative;z-index:1;display:grid;place-items:center;gap:22px;padding:36px clamp(24px,5vw,48px);max-width:100%;
+  background:linear-gradient(180deg,#1b1b1b 0%,#0c0c0c 45%,#060606 100%);border:2px solid #f3efe6}
 .splash h1{margin:0;display:flex;align-items:center;justify-content:center;gap:.22em;font:400 clamp(44px,12vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
 .splash h1 svg{width:clamp(176px,34vw,264px);height:auto;flex:none}   /* the logo is the title */
 .splash p{margin:0;max-width:34ch;opacity:.8}
@@ -431,12 +449,14 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
+  <div class="card">
   <h1><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
   <p>Taste before algorithm. Music television, programmed by people.</p>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
   </button>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
+  </div>
 </div>
 
 <style>
