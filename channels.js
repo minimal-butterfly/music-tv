@@ -11626,6 +11626,76 @@ window.CHANNELS = [
     "title": "Strange Air",
     "year": 2026,
     "type": "Visualizer"
+   },
+   {
+    "id": "Udf9ovoRir8",
+    "artist": "GAS",
+    "title": "Zauberberg 1",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "sTSo231IOhk",
+    "artist": "GAS",
+    "title": "Zauberberg 4",
+    "year": 1997,
+    "type": "Visualizer"
+   },
+   {
+    "id": "O6fMmecg7Xk",
+    "artist": "GAS",
+    "title": "Königsforst 1",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ZxKSFtgqAA4",
+    "artist": "GAS",
+    "title": "Königsforst 2",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "ESt3Ug_cq6Y",
+    "artist": "GAS",
+    "title": "Pop 6",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "r_O6EUyf6xs",
+    "artist": "GAS",
+    "title": "Pop 7",
+    "year": 2000,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Ofjh4wj7bZs",
+    "artist": "GAS",
+    "title": "Narkopop 1",
+    "year": 2017,
+    "type": "Visualizer"
+   },
+   {
+    "id": "AgtbF35jf-4",
+    "artist": "GAS",
+    "title": "Narkopop",
+    "year": 2017,
+    "type": "Visualizer"
+   },
+   {
+    "id": "O1WYvRe8DhU",
+    "artist": "GAS",
+    "title": "Der Lange Marsch 1",
+    "year": 2021,
+    "type": "Visualizer"
+   },
+   {
+    "id": "45KIlKUV5Ho",
+    "artist": "GAS",
+    "title": "Der Lange Marsch 4",
+    "year": 2021,
+    "type": "Visualizer"
    }
   ]
  }
