@@ -411,7 +411,7 @@ html.fs body{overflow:hidden}
   /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
      Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
   /* filler: thin diagonal hatching in the channel's ink, for cells that structure the grid without content */
-  html:not(.fs){--hatch:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--ink) 55%,transparent) 0 1.5px,transparent 1.5px 7px)}
+  html:not(.fs){--hatch:repeating-linear-gradient(-45deg,var(--ink) 0 2px,transparent 2px 11px)}   /* 2px lines, the same weight as the rules */
   html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:var(--hatch),var(--box-grad);overflow:visible;pointer-events:none}
   html:not(.fs) .fill{display:block;box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink);background:var(--hatch),var(--box-grad);z-index:1}
   html:not(.fs) .fill-cr{grid-area:cr}   /* hatching behind the credits box: whatever the text leaves free */
@@ -441,10 +441,10 @@ html.fs body{overflow:hidden}
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:8px 32px 8px 56px;border:0;position:relative;
+  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--ink);color:var(--box);display:flex;flex-direction:column;justify-content:center;padding:8px 32px 8px 56px;border:0;position:relative;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)!important}
   /* "Now playing" label: a white-on-black strip down the left edge of the credits box, read bottom to top */
-  html:not(.fs) .np-tag{display:flex;align-items:center;justify-content:center;position:absolute;left:1px;top:1px;bottom:1px;width:30px;background:#000;color:#fff;
+  html:not(.fs) .np-tag{display:flex;align-items:center;justify-content:center;position:absolute;left:0;top:0;bottom:0;width:30px;background:#000;color:#fff;box-shadow:2px 0 0 0 var(--box);
     writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}   /* hugs the credits; the hatching behind fills the rest of the area */
   html:not(.fs) .artist{font-size:24px}
   html:not(.fs) .title{font-size:15px;margin-top:6px}
@@ -497,8 +497,8 @@ html.fs body{overflow:hidden}
 /* power: a square console button filling its cell, like the controls on the main page */
 .power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 var(--px);min-height:84px;font-weight:800;font-size:22px;letter-spacing:.01em;color:#0c0c0c;background:#f3efe6!important;transition:background .15s,color .15s}
 .power svg{width:30px;height:30px;flex:none}
-.power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
-.power:active{background:#e0331a!important}
+.power:hover,.power:focus-visible{background:#0c0c0c!important;color:#f3efe6}
+.power:active{background:#000!important}
 .warn{background:#ff3b1f!important;color:#0c0c0c;padding:10px 14px;font-weight:600;display:none;grid-column:1/-1;text-align:left}
 .splash.gone{display:none}
 </style>
@@ -563,6 +563,14 @@ html.fs body{overflow:hidden}
 .sug .hp{position:absolute;left:-9999px}
 #sStatus{font-size:14px;min-height:1.4em}
 #probe{position:fixed;left:-9999px;top:0;width:320px;height:180px}
+/* hover and keyboard focus, everywhere: the button inverts to an ink fill with its icon or text in the panel colour.
+   Borders stay ink, so the shape doesn't change. Pressed buttons are already ink; they lift slightly instead. */
+@media (hover:hover){
+  :is(.flip button:not([aria-pressed="true"]),.pill:not([aria-pressed="true"]),#closeBtn,.menu-btn):hover{background:var(--ink)!important;color:var(--box);border-color:var(--ink)!important}
+  .flip button:not([aria-pressed="true"]):hover::before{background:var(--ink);color:var(--box);border-color:var(--ink)!important}
+}
+:is(.flip button:not([aria-pressed="true"]),.pill:not([aria-pressed="true"]),#closeBtn,.menu-btn):focus-visible{background:var(--ink)!important;color:var(--box);border-color:var(--ink)!important}
+.flip button:not([aria-pressed="true"]):focus-visible::before{background:var(--ink);color:var(--box);border-color:var(--ink)!important}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
   <header>
