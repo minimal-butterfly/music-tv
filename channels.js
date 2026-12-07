@@ -7255,6 +7255,7 @@ window.CHANNELS = [
    "accent": "#0a0a0a",
    "logo": "expanded",
    "logoInk": "#000000",
+   "logoTexture": true,
    "bgImage": "bg/strobe.gif",
    "bgFade": 0.45
   },
