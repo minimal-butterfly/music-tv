@@ -225,6 +225,7 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 </style>
   <footer class="now" id="now" aria-live="polite">
     <div class="cred">
+      <div class="np-tag" aria-hidden="true">Now playing</div>
       <div class="artist" id="artist">Off air</div>
       <div class="title" id="title"></div>
       <div class="more" id="more"></div>
@@ -383,7 +384,7 @@ html.fs body{overflow:hidden}
   --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
   --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
 .cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
-.gcell,.fill{display:none}
+.gcell,.fill,.np-tag{display:none}
 .netbar{border-bottom-width:2px}
 .app{gap:0;padding:0}
 .top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
@@ -440,8 +441,11 @@ html.fs body{overflow:hidden}
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:8px 32px 8px 24px;border:0;
-    box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)!important}   /* hugs the credits; the hatching behind fills the rest of the area */
+  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:8px 32px 8px 56px;border:0;position:relative;
+    box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)!important}
+  /* "Now playing" label: a white-on-black strip down the left edge of the credits box, read bottom to top */
+  html:not(.fs) .np-tag{display:flex;align-items:center;justify-content:center;position:absolute;left:1px;top:1px;bottom:1px;width:30px;background:#000;color:#fff;
+    writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}   /* hugs the credits; the hatching behind fills the rest of the area */
   html:not(.fs) .artist{font-size:24px}
   html:not(.fs) .title{font-size:15px;margin-top:6px}
   html:not(.fs) .next{margin-top:10px;font-size:14px}
