@@ -38,11 +38,9 @@ body{isolation:isolate}
 .netbar{margin:0;display:flex;align-items:center;justify-content:space-between;height:calc(30px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--ink);font-weight:800;font-size:14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .45s,border-color .45s;gap:18px}
 .nb-name{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .nb-name span{overflow:hidden;text-overflow:ellipsis}
-.nb-logo{width:33px;height:15px;flex:none}   /* 3 screen pixels per logo pixel */
-.menu-logo{width:33px;height:15px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
+.nb-logo{width:36px;height:22px;flex:none}
+.menu-logo{width:44px;height:27px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
-/* record light: white, with a thin ink ring so it still shows on pale channels. It and the TBA mark blink on an
-   irregular beat from JS (blinker), sometimes together, sometimes one at a time */
 .tag .pre{display:none}   /* 'CH1.Divas' lead-in: desktop only (phones show CH 1 above the logo) */
 .tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
 .tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
@@ -51,7 +49,6 @@ body{isolation:isolate}
 .tag .frame .line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
 .tag .frame .dash{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:3 4}
 .tag .frame .edge{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
-.nb-logo.off{opacity:.15}
 @media (max-width:420px){.netbar{gap:10px;font-size:12px}}
 .app{height:calc(100dvh - 30px - env(safe-area-inset-top));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
   padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
@@ -135,7 +132,7 @@ body{isolation:isolate}
     <feDisplacementMap in="d1" in2="n2" scale="1" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
 </svg>
-<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span></p>
+<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -341,9 +338,9 @@ html.fs .vosd{font-size:clamp(14px,1.8vw,40px);font-size:clamp(14px,1.8cqw,40px)
 .ident p{margin:0;max-width:32ch;font-size:17px}
 .ident small{font-weight:800;font-size:13px;opacity:.75}
 /* tiny TBA mark: top left of the screen while a video plays, and on every ident */
-.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(18px,2.3vw,32px);height:auto;color:#fff;opacity:.8;pointer-events:none;transform:skewX(-8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
-html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
-.ident .imark{transform:skewX(-8deg);position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(33px,4vw,55px);height:auto;color:var(--ink);opacity:.9}
+.tvmark{position:absolute;top:4%;left:3%;z-index:3;width:clamp(25px,3.1vw,44px);height:auto;color:#fff;opacity:.8;pointer-events:none;transform:skewX(-8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+html.fs .tvmark{width:clamp(33px,3.1vw,76px);width:clamp(33px,3.1cqw,76px)}
+.ident .imark{transform:skewX(-8deg);position:absolute;top:calc(18px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));width:clamp(45px,5.5vw,75px);height:auto;color:var(--ink);opacity:.9}
 /* intermission: the gap between two videos. Pixel lettering in the logo's style, drawn by JS */
 .ident .imw{display:none;width:min(86vw,760px);height:auto;color:var(--ink);overflow:visible}
 .ident.im .imw{display:block}
@@ -371,7 +368,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .bots li span{display:block}
 .sheet-yt{margin:34px 0 0!important;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:12.5px!important;opacity:.7!important}
 .sheet-yt a{color:inherit}
-.splash .s-foot{grid-column:1/-1;padding:14px 24px;font-size:11px;line-height:1.5;color:rgba(243,239,230,.5)}
+.splash .s-foot{grid-column:1/-1;padding:16px var(--px);font-size:11px;line-height:1.5;color:rgba(243,239,230,.5)}
 .splash .s-foot a{color:inherit}
 /* phones: the TV fills the screen above the footer; the page scrolls down to the SEO section */
 body{overflow-x:hidden;overflow-y:auto}
@@ -416,7 +413,7 @@ html.fs body{overflow:hidden}
      Nothing else lives here now, so the side columns can be narrower (140px) and the picture wider. */
   html:not(.fs) .netbar{grid-area:net;height:auto;padding:0;border:0;background:none;box-shadow:none!important;overflow:visible;pointer-events:none}
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
-  html:not(.fs) .nb-logo{width:66px;height:30px}   /* 6 screen pixels per logo pixel */
+  html:not(.fs) .nb-logo{width:90px;height:56px}   /* 6 screen pixels per logo pixel */
   html:not(.fs) .bar .menu-btn{position:absolute;top:0;right:0;z-index:6;margin:0;height:56px;padding:0 18px 0 20px;gap:12px;border:0;color:var(--ink);background:var(--box-grad);
     box-shadow:inset 0 0 0 1px var(--ink),-1px 1px 0 0 var(--ink)}   /* +1px outside on the left and bottom: full 2px rules against the GIF window */
   html:not(.fs) .menu-btn .ml{max-width:none;opacity:1;font-size:15px;font-weight:700;transition:none}
@@ -471,7 +468,7 @@ html.fs body{overflow:hidden}
 <style>
 .splash{position:fixed;inset:0;z-index:30;color:#f3efe6;display:grid;place-items:center;align-content:center;padding:24px;text-align:center;overflow:hidden;background:#0c0c0c}
 /* behind the welcome: black-and-white static, drawn on a half-resolution canvas (see static() in the script) */
-.splash .static{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.splash .static{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.45}
 /* on top of the static: dimming, scanlines, a bright band that rolls slowly down the screen, and a faint flicker */
 .splash::before{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,transparent 0,rgba(255,255,255,.09) 6%,transparent 12%) 0 0/100% 200%,
@@ -483,15 +480,15 @@ html.fs body{overflow:hidden}
 .splash h1{margin:0;font:inherit}
 /* the welcome is a little grid of ruled cells, like the main page: network mark, line, power, notice.
    Rules are the 2px gaps showing the ink behind the cells. */
-.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
+.splash .card{position:relative;z-index:1;width:min(540px,100%);--px:clamp(24px,8vw,48px);display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
   --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
 .splash .card > *{background:var(--cell);margin:0;min-width:0}
-.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:36px 24px 12px}
+.splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:44px var(--px) 16px}
 .splash .card > :is(.s-logo,.s-line){background:#181818}   /* one flat panel: logo and line read as a single cell */
-.splash .s-logo svg{width:clamp(150px,34vw,220px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
-.splash .s-line{grid-column:1/-1;margin-top:-2px!important;padding:6px 28px 30px;font-size:16px;line-height:1.45;color:rgba(243,239,230,.72);text-wrap:balance}   /* -2px: one cell with the logo, no rule between */
+.splash .s-logo svg{width:clamp(170px,40vw,250px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
+.splash .s-line{grid-column:1/-1;margin-top:-2px!important;padding:6px var(--px) 34px;font-size:16px;line-height:1.45;color:rgba(243,239,230,.72);text-wrap:balance}   /* -2px: one cell with the logo, no rule between */
 /* power: a square console button filling its cell, like the controls on the main page */
-.power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 24px;min-height:84px;font-weight:800;font-size:22px;letter-spacing:.01em;color:#0c0c0c;background:#f3efe6!important;transition:background .15s,color .15s}
+.power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 var(--px);min-height:84px;font-weight:800;font-size:22px;letter-spacing:.01em;color:#0c0c0c;background:#f3efe6!important;transition:background .15s,color .15s}
 .power svg{width:30px;height:30px;flex:none}
 .power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
 .power:active{background:#e0331a!important}
@@ -501,7 +498,7 @@ html.fs body{overflow:hidden}
 <div class="splash" id="splash">
   <canvas class="static" id="static" aria-hidden="true"></canvas>
   <div class="card">
-  <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
+  <h1 class="s-logo"><svg viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netName" class="vh">TBA</span></h1>
   <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
@@ -562,7 +559,7 @@ html.fs body{overflow:hidden}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
   <header>
-    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span><a class="contact" href="mailto:info@tbatv.live">Contact: info@tbatv.live</a></strong>
+    <strong><svg class="menu-logo" viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span><a class="contact" href="mailto:info@tbatv.live">Contact: info@tbatv.live</a></strong>
     <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
   <h2>Channels</h2>
@@ -867,15 +864,6 @@ function fit(el, max) {                       // shrink a logo until it fits its
 }
 addEventListener('resize', () => theme());
 const DESK = matchMedia('(min-width:900px) and (min-height:541px)');
-// TBA mark blink: every 0.4-1.4 s it is off about one time in four, at random. Off for reduced motion.
-(function blinker() {
-  const still = matchMedia('(prefers-reduced-motion: reduce)'), mark = document.querySelector('.nb-logo');
-  if (!mark) return;
-  (function tick() {
-    mark.classList.toggle('off', !still.matches && Math.random() < .25);
-    setTimeout(tick, 400 + Math.random() * 1000);
-  })();
-})();
 // Info-cell tint: a calmer version of the channel colour. Mid and light colours mix toward white,
 // near-black ones lift only slightly, near-white ones (Strobe) darken a touch. A theme can set "box" to override.
 function boxOf(bg, ink) {
