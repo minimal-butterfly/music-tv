@@ -11551,11 +11551,81 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "EWSZvhpYvOs",
+    "id": "LgwBNJGATrU",
     "artist": "Iasos",
-    "title": "Crystal Vista (excerpts)",
+    "title": "Crystal Vista",
     "year": 1981,
     "director": "Iasos"
+   },
+   {
+    "id": "1nsV7igv0Kc",
+    "artist": "Love Spirals Downwards",
+    "title": "Ladonna Dissima",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "wIKfYCr6DCk",
+    "artist": "Love Spirals Downwards",
+    "title": "Scatter January",
+    "year": 1992,
+    "type": "Visualizer"
+   },
+   {
+    "id": "M3-YJGFtyVc",
+    "artist": "Love Spirals Downwards",
+    "title": "Will You Fade",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "AdY7wW9e9t0",
+    "artist": "Love Spirals Downwards",
+    "title": "Kykeon",
+    "year": 1994,
+    "type": "Visualizer"
+   },
+   {
+    "id": "2BqVRGER68o",
+    "artist": "Love Spirals Downwards",
+    "title": "Ipomoea",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "kSIPBUyqF50",
+    "artist": "Love Spirals Downwards",
+    "title": "Delta",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "5eAlIILzw9I",
+    "artist": "Love Spirals Downwards",
+    "title": "City Moon",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "YICX-DOmYqo",
+    "artist": "Love Spirals Downwards",
+    "title": "Nova",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "H0V5oo7mqEA",
+    "artist": "Love Spirals Downwards",
+    "title": "Psyche",
+    "year": 1998,
+    "type": "Visualizer"
+   },
+   {
+    "id": "uWkXptyg95s",
+    "artist": "Love Spirals Downwards",
+    "title": "Strange Air",
+    "year": 2026,
+    "type": "Visualizer"
    }
   ]
  }
