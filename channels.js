@@ -10983,7 +10983,7 @@ window.CHANNELS = [
    "bg": "#a9d6e5",
    "ink": "#0d2630",
    "accent": "#ffffff",
-   "logo": "cal",
+   "logo": "bubbles",
    "logoInk": "#15759e",
    "logoShadow": "#80d9ff",
    "bgImage": "bg/paracetamol.gif",

@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&family=Rubik+Bubbles&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a TV set, not a website — one picture, nothing else competing.
    IDEA: flipping channels on an old set; every channel is its own station with its own ident.
@@ -46,7 +46,7 @@ body{isolation:isolate}
    irregular beat from JS (blinker), sometimes together, sometimes one at a time */
 .rec{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
 .rec.off{opacity:.12}
-.tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none}
+.tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
 .tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
 .tag .frame .shade{fill:color-mix(in srgb,var(--ink) 78%,var(--box));stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
 .tag .frame .tint{fill:color-mix(in srgb,var(--box) 70%,#fff)}
@@ -83,6 +83,8 @@ body{isolation:isolate}
 .flip > button,.flip .mute,.pill,.fsx,.mtag{background-image:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 55%,rgba(0,0,0,.08) 100%)}
 /* the TBA mark in the network bar: slanted, and breathing even more gently, on its own slower beat */
 .nb-logo{transform:skewX(-8deg)}
+/* bubbles: Rubik Bubbles, letters blown out of bubbles, lowercase, with a soft offset shadow */
+.logo--bubbles{font-family:'Rubik Bubbles',system-ui,sans-serif;text-transform:lowercase;letter-spacing:.01em;color:var(--logo-ink,var(--ink));text-shadow:.04em .05em 0 var(--logo-shadow,var(--acc))}
 .logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
 .top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
 .tag{margin:6px 0 0;max-width:20ch;font-size:12px;opacity:.85}
@@ -179,7 +181,7 @@ body{isolation:isolate}
 /* logo texture on the corner logo only when it is large: full screen and phone landscape (at 14-26px it would eat the letters) */
 html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}   /* full screen: the corner logo is big enough for the full header texture */
 @media (orientation:landscape) and (max-height:540px){ .bug{filter:var(--logo-filter-sm,) drop-shadow(0 1px 2px rgba(0,0,0,.5))} }
-.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh,.bug.logo--cal,.bug.logo--expanded{color:#fff;-webkit-text-stroke-color:#fff}
+.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh,.bug.logo--cal,.bug.logo--expanded,.bug.logo--bubbles{color:#fff;-webkit-text-stroke-color:#fff}
 .bug.logo--pixel{color:transparent;-webkit-text-stroke:1px #fff}   /* thinner outline at bug size, or the small letters fill in */
 .lower{position:absolute;left:3%;bottom:7%;z-index:3;max-width:70%;pointer-events:none;transform:translateX(-120%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .lower.show{transform:none}
@@ -489,6 +491,9 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg) var(--sheet-grad);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
 .sheet.open{transform:none}
 .sheet header{display:flex;justify-content:space-between;align-items:center}
+.sheet header strong{display:grid;gap:8px;justify-items:start}
+.sheet .contact{font-size:13px;font-weight:600;color:inherit;opacity:.75;text-underline-offset:3px}
+.sheet .contact:hover,.sheet .contact:focus-visible{opacity:1}
 .sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
 .chlist{list-style:none;margin:0;padding:0}
 .chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
@@ -533,7 +538,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 </style>
 <aside class="sheet" id="sheet" aria-label="Menu" aria-hidden="true">
   <header>
-    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span></strong>
+    <strong><svg class="menu-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="sheetName" class="vh">TBA</span><a class="contact" href="mailto:info@tbatv.live">Contact: info@tbatv.live</a></strong>
     <button id="closeBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
   <h2>Channels</h2>
