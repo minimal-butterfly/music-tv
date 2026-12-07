@@ -8318,14 +8318,11 @@ window.CHANNELS = [
     "pop": "Dungeon"
    },
    {
-    "id": "mIJcVBhtdDU",
+    "id": "pE-WdRD8IJ0",
     "artist": "Japanese Telecom",
-    "title": "Japanese Matrix",
+    "title": "Virtual Geisha (She Interacts) / Japanese Matrix",
     "year": 2001,
-    "dur": 15,
-    "type": "Visualizer",
-    "views": 1736,
-    "pop": "Dungeon"
+    "type": "Visualizer"
    },
    {
     "id": "CSQDOiyACCM",
