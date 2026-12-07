@@ -69,6 +69,9 @@ body{isolation:isolate}
 /* the channel name in the header breathes: a slow, slight fade out and back in (off with reduced motion) */
 .top .logo{animation:breathe 7s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}
+/* the TBA mark in the network bar: slanted, and breathing even more gently, on its own slower beat */
+.nb-logo{transform:skewX(-8deg);animation:breathe-soft 9s ease-in-out infinite}
+@keyframes breathe-soft{0%,100%{opacity:1}50%{opacity:.82}}
 .logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
 .top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
 .tag{margin:6px 0 0;max-width:20ch;font-size:12px;opacity:.85}
