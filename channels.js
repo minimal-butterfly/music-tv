@@ -11695,6 +11695,13 @@ window.CHANNELS = [
     "title": "Der Lange Marsch 4",
     "year": 2021,
     "type": "Visualizer"
+   },
+   {
+    "id": "K0eLGXinXrE",
+    "artist": "Iasos",
+    "title": "Crystal Love",
+    "year": 1979,
+    "type": "Visualizer"
    }
   ]
  }
