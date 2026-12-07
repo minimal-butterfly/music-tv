@@ -46,6 +46,7 @@ body{isolation:isolate}
    irregular beat from JS (blinker), sometimes together, sometimes one at a time */
 .rec{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
 .rec.off{opacity:.12}
+.tag .pre{display:none}   /* 'CH1.Divas' lead-in: desktop only (phones show CH 1 above the logo) */
 .tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
 .tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
 .tag .frame .shade{fill:color-mix(in srgb,var(--ink) 78%,var(--box));stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
@@ -366,7 +367,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .now{background:var(--box-grad);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 @media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
 
-/* Desktop: 4 columns x 3 rows.  channel | GIF (tagline box floats here) | network
+/* Desktop: 4 columns x 3 rows.  live + menu | GIF: TBA centred, framed tagline | channel logo
                                   GIF   | picture | picture | GIF
                                   credits | credits | GIF (controls float on its right end)
    --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
@@ -376,27 +377,30 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs){overflow:hidden}
   html:not(.fs) body{--V:min(100vw - 320px, (100dvh - 224px) * 16 / 9);--S:calc((100vw - var(--V)) / 2);display:grid;
     grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:112px calc(var(--V) * 9 / 16 + 2px) minmax(112px,1fr);
-    grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
+    grid-template-areas:"net hd hd hd" "gl tv tv gr" "cr cr g2 g2";width:calc(100% + 2px);height:calc(100dvh + 2px);margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: TBA, live clock, menu */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 14px 0 16px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;font-size:12px}
-  html:not(.fs) .nb-logo{width:44px;height:20px}
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:22px 14px 0 18px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:14px;font-size:12px}
+  /* the TBA mark leaves the cell and sits in the middle of the top row, over the centre of the picture */
+  html:not(.fs) .nb-name{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%)}
+  html:not(.fs) .nb-logo{width:66px;height:30px}
   html:not(.fs) .live .from{display:none}
-  html:not(.fs) .bar .menu-btn{position:fixed;top:12px;right:10px;z-index:6;margin:0}
+  html:not(.fs) .bar .menu-btn{position:fixed;top:50px;left:8px;z-index:6;margin:0}   /* under the live clock, in the left cell */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;
-    box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
+  html:not(.fs) .top{grid-area:hd;justify-self:end;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
+    box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
+  html:not(.fs) .chno{display:none}   /* the number now leads the tagline */
   html:not(.fs) .top .logo{margin:0}
   /* tagline: its own outlined box, centred over the picture in the top row */
   /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
      behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
-  html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(560px, 100vw - 840px));
-    font-size:16px;line-height:1.35;text-align:center;opacity:1}
+  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;right:calc(100% + 42px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
+    line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
   html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
   html:not(.fs) .tag.f-diamond .band,html:not(.fs) .tag.f-hud .band{padding:9px 28px}
@@ -404,6 +408,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .tag.f-bubble .band{padding:11px 30px}
   html:not(.fs) .tag.f-pill .band{padding:9px 26px 9px 44px}   /* text starts after the cap's seam */
   html:not(.fs) .tag .frame{display:block}
+  html:not(.fs) .tag .pre{display:inline;font-weight:800}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
@@ -861,7 +866,7 @@ function boxOf(bg, ink) {
 function refit() {                            // size the logos to their rows (again once a logo font has loaded)
   const top = document.querySelector('.top'), cs = getComputedStyle(top);
   const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
+  if (inner > 0) fit($('logo'), DESK.matches ? Math.min(240, innerWidth * .16) : inner - 8);   // desktop: the cell hugs the logo, so cap the logo (240px leaves the tagline room)
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
   frameTag();
@@ -871,6 +876,8 @@ function frameTag() {
   const tag = $('tag'), band = tag && tag.querySelector('.band');
   if (!tag) return; tag.querySelector('.frame')?.remove();
   if (!band || !DESK.matches) return;
+  const top = document.querySelector('.top').getBoundingClientRect(), mark = document.querySelector('.nb-name').getBoundingClientRect();
+  tag.style.maxWidth = Math.max(200, Math.min(560, top.left - 42 - (mark.right + 56))) + 'px';   // frame ends (ribbon tails, points) need ~30px each side   // between TBA (+ room for frame ends) and the channel box
   const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'ribbon';
   if (!w || !h) return;
   const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
@@ -895,11 +902,11 @@ function frameTag() {
     const c = 10;
     o.push(P('fill', `M${c} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}V${c}Z`), P('line', `M-12 ${m}H-4M${w + 4} ${m}H${w + 12}`),
            P('line', `M${c + 4} -5H${c + 22}M${w - c - 22} ${h + 5}H${w - c - 4}`));
-  } else if (kind === 'pill') {       // capsule: a paler cap on the left, seamed off before the text starts
-    const r = m - 1, seam = m + 6;
-    o.push(P('fill', `M${m} 1H${w - m}A${r} ${r} 0 0 1 ${w - m} ${h - 1}H${m}A${r} ${r} 0 0 1 ${m} 1Z`),
-           P('tint', `M${seam} 2H${m}A${r - 1} ${r - 1} 0 0 0 ${m} ${h - 2}H${seam}Z`), P('line', `M${seam} 1V${h - 1}`),
-           P('edge', `M${m} 1H${w - m}A${r} ${r} 0 0 1 ${w - m} ${h - 1}H${m}A${r} ${r} 0 0 1 ${m} 1Z`));
+  } else if (kind === 'pill') {       // capsule: a paler cap on the left, seamed off before the text starts.
+    const k = Math.min(m, 22), r = k - 1, seam = k + 8;   // ends round to at most 22px, so a tall (wrapped) pill keeps its seam clear of the text
+    const body = `M${k} 1H${w - k}A${r} ${r} 0 0 1 ${w - 1} ${k}V${h - k}A${r} ${r} 0 0 1 ${w - k} ${h - 1}H${k}A${r} ${r} 0 0 1 1 ${h - k}V${k}A${r} ${r} 0 0 1 ${k} 1Z`;
+    o.push(P('fill', body), P('tint', `M${seam} 2H${k}A${r - 1} ${r - 1} 0 0 0 2 ${k}V${h - k}A${r - 1} ${r - 1} 0 0 0 ${k} ${h - 2}H${seam}Z`),
+           P('line', `M${seam} 1V${h - 1}`), P('edge', body));
   }
   tag.insertAdjacentHTML('afterbegin', `<svg class="frame" width="${w + 80}" height="${h + 80}" viewBox="-40 -40 ${w + 80} ${h + 80}" aria-hidden="true">${o.join('')}</svg>`);
 }
@@ -921,7 +928,8 @@ function theme() {
   refit();
   $('iNo').textContent = 'CH ' + (cur + 1);
   const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
-  if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
+  if (c.tagline) { const band = document.createElement('span'), pre = document.createElement('b'); band.className = 'band';
+    pre.className = 'pre'; pre.textContent = 'CH' + (cur + 1) + '.' + c.name + ' '; band.append(pre, c.tagline); tag.append(band); }
   tag.className = 'tag f-' + (c.theme.tagFrame || 'ribbon');
   frameTag();
   renderList();
