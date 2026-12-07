@@ -23,7 +23,6 @@ window.CHANNELS = [
   "tagline": "Pop, rock and electronic divas: the icons next to the left-field.",
   "curator": "",
   "theme": {
-   "tagFrame": "ribbon",
    "bg": "#ff5aa5",
    "ink": "#140a10",
    "accent": "#fff23a",
@@ -3394,7 +3393,6 @@ window.CHANNELS = [
   "tagline": "Gritty, noisy, heavy, dreamy",
   "curator": "",
   "theme": {
-   "tagFrame": "slant",
    "bg": "#120f0c",
    "ink": "#f3efe6",
    "accent": "#ff6a1f",
@@ -4727,7 +4725,6 @@ window.CHANNELS = [
   "tagline": "Goths on the dancefloor",
   "curator": "",
   "theme": {
-   "tagFrame": "plaque",
    "bg": "#2a0a10",
    "ink": "#f2e6e8",
    "accent": "#c2183c",
@@ -5916,7 +5913,6 @@ window.CHANNELS = [
   "tagline": "The weird, the dark, and the eerie",
   "curator": "",
   "theme": {
-   "tagFrame": "diamond",
    "bg": "#0a0a0a",
    "ink": "#bdbdbd",
    "accent": "#e8e8e8",
@@ -7254,7 +7250,6 @@ window.CHANNELS = [
   "tagline": "Techno sets.",
   "curator": "",
   "theme": {
-   "tagFrame": "ticket",
    "bg": "#f4f4f4",
    "ink": "#0a0a0a",
    "accent": "#0a0a0a",
@@ -7621,7 +7616,6 @@ window.CHANNELS = [
   "tagline": "Electro.",
   "curator": "",
   "theme": {
-   "tagFrame": "bubble",
    "bg": "#2130ff",
    "ink": "#f4f6ff",
    "accent": "#d8ff2e",
@@ -8553,7 +8547,6 @@ window.CHANNELS = [
   "tagline": "Music of the future.",
   "curator": "",
   "theme": {
-   "tagFrame": "hud",
    "bg": "#00d1b2",
    "ink": "#041a16",
    "accent": "#ffffff",
@@ -10979,7 +10972,6 @@ window.CHANNELS = [
   "tagline": "Healing music: ambient, classical, slow and sweet.",
   "curator": "",
   "theme": {
-   "tagFrame": "pill",
    "bg": "#a9d6e5",
    "ink": "#0d2630",
    "accent": "#ffffff",

@@ -367,7 +367,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .now{background:var(--box-grad);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 @media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
 
-/* Desktop: 4 columns x 3 rows.  live + menu | GIF: TBA centred, framed tagline | channel logo
+/* Desktop: 4 columns x 3 rows.  TBA + menu, live below | GIF with the tagline box | channel logo
                                   GIF   | picture | picture | GIF
                                   credits | credits | GIF (controls float on its right end)
    --V is the picture width: as wide as the screen allows (side columns at least 160px for the clock and the
@@ -383,12 +383,13 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .gcell{display:block}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: TBA, live clock, menu */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:22px 14px 0 18px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:14px;font-size:12px}
-  /* the TBA mark leaves the cell and sits in the middle of the top row, over the centre of the picture */
-  html:not(.fs) .nb-name{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%)}
-  html:not(.fs) .nb-logo{width:66px;height:30px}
-  html:not(.fs) .live .from{display:none}
-  html:not(.fs) .bar .menu-btn{position:fixed;top:50px;left:8px;z-index:6;margin:0}   /* under the live clock, in the left cell */
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:14px 14px 0 18px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;font-size:12px}
+  html:not(.fs) .nb-name{height:44px;flex:none}   /* TBA on the menu button's row (14-58px); the button sits opposite it */
+  html:not(.fs) .nb-logo{width:44px;height:20px}
+  html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal}
+  html:not(.fs) .live time{white-space:nowrap}
+  html:not(.fs) .live > span{white-space:nowrap}
+  html:not(.fs) .bar .menu-btn{position:fixed;top:14px;left:calc(var(--S) - 60px);z-index:6;margin:0}   /* right end of the left cell, opposite TBA */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
   html:not(.fs) .top{grid-area:hd;justify-self:end;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;
@@ -399,7 +400,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   /* tagline: its own outlined box, centred over the picture in the top row */
   /* tagline: centred over the picture in the top row, in a frame drawn per channel (theme.tagFrame) as an SVG
      behind the text by frameTag(): ribbon, slant, plaque, diamond, ticket, bubble, hud or pill */
-  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;right:calc(100% + 42px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
+  html:not(.fs) .tag{position:absolute;z-index:2;top:50%;right:calc(100% + 32px);transform:translateY(-50%);margin:0;width:max-content;max-width:560px;font-size:15px;   /* max-width narrowed by frameTag so it clears TBA */
     line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
   html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px}
@@ -459,7 +460,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .splash h1{margin:0;font:inherit}
 /* the welcome is a little grid of ruled cells, like the main page: network mark, line, live clock + power, the
    channel lineup. Rules are the 2px gaps showing the ink behind the cells. */
-.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
+.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px;padding:2px;background:#f3efe6;
   --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
 .splash .card > *{background:var(--cell);margin:0;min-width:0}
 .splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
@@ -483,10 +484,10 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <div class="card">
   <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
   <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
+  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
-  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <div class="s-chans" id="sChans" aria-hidden="true"></div>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
   </div>
@@ -876,12 +877,14 @@ function frameTag() {
   const tag = $('tag'), band = tag && tag.querySelector('.band');
   if (!tag) return; tag.querySelector('.frame')?.remove();
   if (!band || !DESK.matches) return;
-  const top = document.querySelector('.top').getBoundingClientRect(), mark = document.querySelector('.nb-name').getBoundingClientRect();
-  tag.style.maxWidth = Math.max(200, Math.min(560, top.left - 42 - (mark.right + 56))) + 'px';   // frame ends (ribbon tails, points) need ~30px each side   // between TBA (+ room for frame ends) and the channel box
-  const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'ribbon';
+  const top = document.querySelector('.top').getBoundingClientRect(), left = document.querySelector('.netbar').getBoundingClientRect();
+  tag.style.maxWidth = Math.max(200, Math.min(560, top.left - 32 - (left.right + 40))) + 'px';   // between the left cell and the channel box   // between TBA (+ room for frame ends) and the channel box
+  const w = band.offsetWidth, h = band.offsetHeight, kind = (tag.className.match(/f-(\w+)/) || [])[1] || 'box';
   if (!w || !h) return;
   const P = (cls, d) => `<path class="${cls}" d="${d}"/>`, m = h / 2, o = [];
-  if (kind === 'ribbon') {            // band in front, notched tails dropped 8px behind it
+  if (kind === 'box') {               // plain outlined box (the default)
+    o.push(P('fill', `M1 1H${w - 1}V${h - 1}H1Z`));
+  } else if (kind === 'ribbon') {     // band in front, notched tails dropped 8px behind it
     o.push(P('shade', `M14 8H-30L-16 ${m + 8}L-30 ${h + 8}H14Z`), P('shade', `M${w - 14} 8H${w + 30}L${w + 16} ${m + 8}L${w + 30} ${h + 8}H${w - 14}Z`),
            P('fill', `M1 1H${w - 1}V${h - 1}H1Z`));
   } else if (kind === 'slant') {      // parallelogram leaning like the Feedback logo
@@ -930,7 +933,7 @@ function theme() {
   const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
   if (c.tagline) { const band = document.createElement('span'), pre = document.createElement('b'); band.className = 'band';
     pre.className = 'pre'; pre.textContent = 'CH' + (cur + 1) + '.' + c.name + ' '; band.append(pre, c.tagline); tag.append(band); }
-  tag.className = 'tag f-' + (c.theme.tagFrame || 'ribbon');
+  tag.className = 'tag f-' + (c.theme.tagFrame || 'box');   // plain box; a theme can still pick ribbon, slant, plaque, diamond, ticket, bubble, hud or pill
   frameTag();
   renderList();
 }
