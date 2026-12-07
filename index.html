@@ -41,11 +41,8 @@ body{isolation:isolate}
 .nb-logo{width:33px;height:15px;flex:none}   /* 3 screen pixels per logo pixel */
 .menu-logo{width:33px;height:15px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
-.live{display:inline-flex;align-items:center;gap:7px;flex:none;font-variant-numeric:tabular-nums}
 /* record light: white, with a thin ink ring so it still shows on pale channels. It and the TBA mark blink on an
    irregular beat from JS (blinker), sometimes together, sometimes one at a time */
-.rec{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
-.rec.off{opacity:.12}
 .tag .pre{display:none}   /* 'CH1.Divas' lead-in: desktop only (phones show CH 1 above the logo) */
 .tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
 .tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
@@ -138,7 +135,7 @@ body{isolation:isolate}
     <feDisplacementMap in="d1" in2="n2" scale="1" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
 </svg>
-<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span><span class="live" id="live"><i class="rec" aria-hidden="true"></i><span>Live<span class="from"> from Berlin</span></span><time id="liveTime"></time></span></p>
+<p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 11 5" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span></p>
 <div class="app" id="app">
   <header class="top">
     <div class="bar">
@@ -420,8 +417,6 @@ html.fs body{overflow:hidden}
   html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 10px 13px 18px;border:0;background:var(--box-grad);align-items:flex-end;justify-content:flex-start;font-size:12px;overflow:visible}
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;align-items:center;pointer-events:none}
   html:not(.fs) .nb-logo{width:66px;height:30px}   /* 6 screen pixels per logo pixel */
-  html:not(.fs) .live{flex-wrap:wrap;row-gap:3px;white-space:normal;min-width:0}
-  html:not(.fs) .live time{white-space:nowrap;flex-basis:100%;padding-left:16px}   /* the time under "Live", lined up with the word */
   html:not(.fs) .bar .menu-btn{position:absolute;top:8px;right:8px;z-index:6;margin:0}   /* top right corner of the right cell */
   /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
      column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
@@ -471,14 +466,10 @@ html.fs body{overflow:hidden}
 </div>
 
 <style>
-.splash{position:fixed;inset:0;z-index:30;color:#f3efe6;display:grid;place-items:center;align-content:center;padding:24px;text-align:center;overflow:hidden;
-  /* test card behind the welcome: colour bars (top 67%), the reversed strip (8%), and the bottom row (25%) */
-  background:
-    linear-gradient(90deg,#c0c0c0 0 14.29%,#c0c000 0 28.57%,#00c0c0 0 42.86%,#00c000 0 57.14%,#c000c0 0 71.43%,#c00000 0 85.71%,#0000c0 0) 0 0/100% 67% no-repeat,
-    linear-gradient(90deg,#0000c0 0 14.29%,#131313 0 28.57%,#c000c0 0 42.86%,#131313 0 57.14%,#00c0c0 0 71.43%,#131313 0 85.71%,#c0c0c0 0) 0 72.8%/100% 8% no-repeat,
-    linear-gradient(90deg,#00214c 0 17.86%,#ffffff 0 35.71%,#32006a 0 53.57%,#131313 0 71.43%,#090909 0 76.19%,#131313 0 80.95%,#1d1d1d 0 85.71%,#131313 0) 0 100%/100% 25% no-repeat,
-    #0c0c0c}
-/* on top of the card: dimming, scanlines, a bright band that rolls slowly down the screen, and a faint flicker */
+.splash{position:fixed;inset:0;z-index:30;color:#f3efe6;display:grid;place-items:center;align-content:center;padding:24px;text-align:center;overflow:hidden;background:#0c0c0c}
+/* behind the welcome: black-and-white static, drawn on a half-resolution canvas (see static() in the script) */
+.splash .static{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* on top of the static: dimming, scanlines, a bright band that rolls slowly down the screen, and a faint flicker */
 .splash::before{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,transparent 0,rgba(255,255,255,.09) 6%,transparent 12%) 0 0/100% 200%,
     repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 4px),rgba(0,0,0,.38);
@@ -487,22 +478,16 @@ html.fs body{overflow:hidden}
 @keyframes flicker{0%,100%{opacity:1}12%{opacity:.9}14%{opacity:1}57%{opacity:.94}58%{opacity:1}}
 /* the welcome sits on a ruled panel, like the cells on the main screen */
 .splash h1{margin:0;font:inherit}
-/* the welcome is a little grid of ruled cells, like the main page: network mark, line, live clock + power, the
-   channel lineup. Rules are the 2px gaps showing the ink behind the cells. */
-.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px;padding:2px;background:#f3efe6;
+/* the welcome is a little grid of ruled cells, like the main page: network mark, line, power, notice.
+   Rules are the 2px gaps showing the ink behind the cells. */
+.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
   --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
 .splash .card > *{background:var(--cell);margin:0;min-width:0}
 .splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
 .splash .s-logo svg{width:clamp(150px,34vw,220px);height:auto;transform:skewX(-8deg);filter:url(#rough-soft)}
 .splash .s-line{grid-column:1/-1;padding:14px 22px;font-size:15px;line-height:1.4;color:rgba(243,239,230,.85)}
-.splash .s-live{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:14px 20px;text-align:left;font-size:13px}
-.splash .s-live b{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;white-space:nowrap;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}
-.splash .s-live small{font-size:13px;opacity:.65}
-.splash .s-chans{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;padding:14px 16px;min-height:52px}
-.splash .s-chans .logo{font-size:17px;line-height:1;--ink:#f3efe6;--acc:#ff3b1f;--logo-ink:#f3efe6;filter:url(#rough-soft-sm);opacity:.9}
-.splash .s-chans .logo--wide,.splash .s-chans .logo--pixel{-webkit-text-stroke-width:1px}
 /* power: a square console button filling its cell, like the controls on the main page */
-.power{display:flex;align-items:center;gap:10px;padding:0 24px;min-height:72px;font-weight:700;font-size:15px;color:#f3efe6;transition:background .15s,color .15s}
+.power{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 24px;min-height:72px;font-weight:700;font-size:15px;color:#f3efe6;transition:background .15s,color .15s}
 .power svg{width:26px;height:26px;flex:none}
 .power:hover,.power:focus-visible{background:#ff3b1f!important;color:#0c0c0c}
 .power:active{background:#e0331a!important}
@@ -510,14 +495,13 @@ html.fs body{overflow:hidden}
 .splash.gone{display:none}
 </style>
 <div class="splash" id="splash">
+  <canvas class="static" id="static" aria-hidden="true"></canvas>
   <div class="card">
   <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
   <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
-  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
-  <div class="s-chans" id="sChans" aria-hidden="true"></div>
   <p class="s-foot">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.<br>&copy; 2026 TBA &middot; <a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
   </div>
@@ -681,20 +665,6 @@ try { const a = +localStorage.getItem('autoN'); if ([2, 5, 10].includes(a)) auto
 
 document.title = NAME + ' - ' + (window.NETWORK_MOTTO || 'Taste Before Algorithm');
 $('netbar').textContent = document.title;   // hidden: the top bar shows only the logo
-// "Live from Berlin": Berlin's time, written the way the viewer's own language and region write times
-// (14:05 in Germany, 2:05 PM in the US), with CET in winter and CEST in summer.
-function liveClock() {
-  const now = new Date(), tz = 'Europe/Berlin';
-  const loc = navigator.languages && navigator.languages[0] || undefined;
-  const h24 = /h2[34]/.test(new Intl.DateTimeFormat(loc, { hour: 'numeric' }).resolvedOptions().hourCycle || '');
-  const t = new Intl.DateTimeFormat(loc, { hour: h24 ? '2-digit' : 'numeric', minute: '2-digit', timeZone: tz }).format(now);
-  const local = new Date(now.toLocaleString('en-US', { timeZone: tz })), utc = new Date(now.toLocaleString('en-US', { timeZone: 'UTC' }));
-  const off = Math.round((local - utc) / 36e5);
-  $('liveTime').textContent = t + ' ' + (off === 2 ? 'CEST' : 'CET');
-  $('liveTime').dateTime = now.toISOString();
-  if ($('sTime')) $('sTime').textContent = $('liveTime').textContent;
-}
-liveClock(); setInterval(liveClock, 10000);
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
 if (location.protocol === 'file:') $('warn').style.display = 'block';
 
@@ -893,16 +863,12 @@ function fit(el, max) {                       // shrink a logo until it fits its
 }
 addEventListener('resize', () => theme());
 const DESK = matchMedia('(min-width:900px) and (min-height:541px)');
-// Network bar blink: every 0.4-1.4 s pick a state at random. Mostly both lit; sometimes both blink off together,
-// sometimes only the record light, now and then only the TBA mark. Off for reduced motion.
+// TBA mark blink: every 0.4-1.4 s it is off about one time in four, at random. Off for reduced motion.
 (function blinker() {
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  const recs = document.querySelectorAll('.rec'), mark = document.querySelector('.nb-logo');   // network bar + enter screen
-  if (!recs.length || !mark) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)'), mark = document.querySelector('.nb-logo');
+  if (!mark) return;
   (function tick() {
-    const r = Math.random(), lit = still.matches;
-    recs.forEach(rec => rec.classList.toggle('off', !lit && r < .45));   // both off (r < .2) or record only (.2-.45)
-    mark.classList.toggle('off', !lit && (r < .2 || (r > .45 && r < .57)));   // both off, or TBA only (.45-.57)
+    mark.classList.toggle('off', !still.matches && Math.random() < .25);
     setTimeout(tick, 400 + Math.random() * 1000);
   })();
 })();
@@ -1036,11 +1002,6 @@ function renderList() {
     li.append(b); $('chlist').append(li);
   });
   fitList();
-  const sc = $('sChans');                   // enter screen: the lineup, each name in its own logo style
-  if (sc && !sc.childElementCount) {
-    CH.forEach(c => { const l = document.createElement('span'); l.className = 'logo'; setLogo(l, c); sc.append(l); });
-    $('sCount').textContent = CH.length + ' channels on air';
-  }
 }
 // Contrast helpers (WCAG): luminance of a #rrggbb colour, and the colour nudged toward white or black in 4% steps
 // until it reads against the background at the given ratio (4.5:1 normal text, 3:1 large text).
@@ -1305,6 +1266,28 @@ $('fsBtn').onclick = toggleFs; $('fsExit').onclick = toggleFs;
 $('hit').addEventListener('dblclick', () => { if (canFs) toggleFs(); });
 
 /* ── controls ── */
+// Enter screen static: a few frames of random grey pixels with the odd brighter line, made once at half the
+// screen's resolution and cycled at about 20 fps. One still frame for reduced motion; stops once the TV is on.
+(function staticNoise() {
+  const cv = $('static'); if (!cv) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const w = Math.ceil(innerWidth / 2), h = Math.ceil(innerHeight / 2); cv.width = w; cv.height = h;
+  const ctx = cv.getContext('2d'), frames = [];
+  for (let f = 0; f < (still ? 1 : 6); f++) {
+    const img = ctx.createImageData(w, h), px = new Uint32Array(img.data.buffer);
+    for (let y = 0; y < h; y++) {
+      const lift = Math.random() < .03 ? 60 : 0;   // now and then a brighter scanline
+      for (let x = 0, o = y * w; x < w; x++) { const v = Math.min(255, (Math.random() * 230 | 0) + lift); px[o + x] = 0xff000000 | v << 16 | v << 8 | v; }
+    }
+    frames.push(img);
+  }
+  let k = 0;
+  (function draw() {
+    if ($('splash').classList.contains('gone')) return;
+    ctx.putImageData(frames[k = (k + 1) % frames.length], 0, 0);
+    if (!still) setTimeout(() => requestAnimationFrame(draw), 50);
+  })();
+})();
 $('power').onclick = () => {
   on = true; $('splash').classList.add('gone');
   if (ready) { if (!muted) player.unMute(); player.setVolume(vol); player.playVideo(); }
