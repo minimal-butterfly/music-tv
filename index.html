@@ -438,7 +438,10 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .sheet header{display:flex;justify-content:space-between;align-items:center}
 .sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
 .chlist{list-style:none;margin:0;padding:0}
-.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.chlist button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+/* each row: number | name over what's on now | that channel's logo, in the menu's ink, sized to fit 120px */
+.chlist .lg{grid-row:1/3;grid-column:3;align-self:center;justify-self:end;line-height:1;white-space:nowrap;--logo-ink:var(--ink);filter:url(#rough-soft-sm);pointer-events:none}
+.chlist .lg.logo--wide,.chlist .lg.logo--pixel{-webkit-text-stroke-width:1px}
 .chlist .n{grid-row:1/3;font-weight:800;opacity:.6;padding-top:4px}
 .chlist .nm{font-weight:800;font-size:20px}
 .chlist .np{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -777,6 +780,7 @@ function refit() {                            // size the logos to their rows (a
   const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
   if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
   fit($('iLogo'), innerWidth - 48);
+  if ($('chlist')) fitList();
 }
 if (document.fonts) document.fonts.addEventListener('loadingdone', refit);
 function theme() {
@@ -826,12 +830,22 @@ function renderList() {
   CH.forEach((c, i) => {
     const s = slotAt(i), li = document.createElement('li'), b = document.createElement('button');
     b.setAttribute('aria-current', i === cur);
-    b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span>';
+    b.innerHTML = '<span class="n"></span><span class="nm"></span><span class="np"></span><span class="lg logo" aria-hidden="true"></span>';
     b.querySelector('.n').textContent = String(i + 1).padStart(2, '0');
     b.querySelector('.nm').textContent = c.name;
     b.querySelector('.np').textContent = s ? 'Now: ' + s.v.artist + ', ' + s.v.title : 'Off air';
+    setLogo(b.querySelector('.lg'), c);
     b.onclick = () => { closeMenu(); tune(i); };
     li.append(b); $('chlist').append(li);
+  });
+  fitList();
+}
+const LIST_LOGO = { pixel: 34, expanded: 18 };   // start sizes: Bytesized draws small, BBH Bartle very wide; others 26px
+function fitList() {
+  document.querySelectorAll('#chlist .lg').forEach(el => {
+    let s = LIST_LOGO[(el.className.match(/logo--(\w+)/) || [])[1]] || 26;
+    el.style.fontSize = s + 'px';
+    while (el.offsetWidth > 120 && s > 12) { s -= 1; el.style.fontSize = s + 'px'; }
   });
 }
 function showLower() { $('lower').classList.add('show'); clearTimeout(lowerT); lowerT = setTimeout(() => $('lower').classList.remove('show'), 7000); }
