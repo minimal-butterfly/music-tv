@@ -6479,16 +6479,6 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
-    "id": "PTFwQP86BRs",
-    "artist": "Nine Inch Nails",
-    "title": "Closer (Director's Cut)",
-    "year": 1994,
-    "director": "Mark Romanek",
-    "dur": 282,
-    "views": 51734790,
-    "pop": "Mainstream"
-   },
-   {
     "id": "P6eYUoA9Di8",
     "artist": "Nine Inch Nails",
     "title": "Hurt",
