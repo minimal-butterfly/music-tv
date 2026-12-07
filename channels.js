@@ -11478,6 +11478,77 @@ window.CHANNELS = [
     "title": "blue_pool [1 Hour Loop]",
     "year": 2023,
     "type": "Visualizer"
+   },
+   {
+    "id": "T3RZrjS_8rQ",
+    "artist": "Klaus Schulze",
+    "title": "Wahnfried 1883",
+    "year": 1975,
+    "type": "Visualizer"
+   },
+   {
+    "id": "QoEsxQlXZAg",
+    "artist": "Klaus Schulze",
+    "title": "Bayreuth Return",
+    "year": 1975,
+    "type": "Visualizer"
+   },
+   {
+    "id": "Xp2xpfWV6IM",
+    "artist": "Klaus Schulze",
+    "title": "Floating",
+    "year": 1976,
+    "type": "Visualizer"
+   },
+   {
+    "id": "BA7WnfnzWzg",
+    "artist": "Klaus Schulze",
+    "title": "Crystal Lake",
+    "year": 1977,
+    "type": "Visualizer"
+   },
+   {
+    "id": "hl8PG6MOUKw",
+    "artist": "Klaus Schulze",
+    "title": "Ludwig II. von Bayern",
+    "year": 1978,
+    "type": "Visualizer"
+   },
+   {
+    "id": "XeGyDi9Gbbw",
+    "artist": "Klaus Schulze",
+    "title": "Dune",
+    "year": 1979,
+    "type": "Visualizer"
+   },
+   {
+    "id": "vbPmmtWyyI0",
+    "artist": "Klaus Schulze",
+    "title": "Mediterranean Pads",
+    "year": 1990,
+    "type": "Visualizer"
+   },
+   {
+    "id": "nEp8RU6BouE",
+    "artist": "Klaus Schulze",
+    "title": "Welcome to the Moog Brothers",
+    "year": 1996,
+    "type": "Visualizer"
+   },
+   {
+    "id": "1A0jxHaX6IE",
+    "artist": "Klaus Schulze",
+    "title": "Totemfeuer (Live)",
+    "year": 2015,
+    "type": "Visualizer"
+   },
+   {
+    "id": "E5dpZ_z1uQg",
+    "artist": "Klaus Schulze",
+    "title": "Osiris Pt. 1",
+    "year": 2022,
+    "director": "Simone Reifegerste (artwork animation)",
+    "type": "Visualizer"
    }
   ]
  }
