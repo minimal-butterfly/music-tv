@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&family=Cal+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a TV set, not a website — one picture, nothing else competing.
    IDEA: flipping channels on an old set; every channel is its own station with its own ident.
@@ -60,6 +60,10 @@ body{isolation:isolate}
 .logo--gothic{font-family:UnifrakturMaguntia,serif;color:var(--ink);text-shadow:0 0 .18em var(--acc)}
 /* cal: rounded geometric caps with a hard offset shadow. Its own ink/shadow colours can come from theme.logoInk / theme.logoShadow */
 .logo--cal{font-family:'Cal Sans',system-ui,sans-serif;text-transform:uppercase;color:var(--logo-ink,var(--ink));text-shadow:.06em .06em 0 var(--logo-shadow,var(--acc))}
+/* expanded: BBH Bartle, an extra-wide grotesque */
+.logo--expanded{font-family:'BBH Bartle',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--logo-ink,var(--ink))}
+/* pixel: Bytesized pixel letters, drawn as a 2px outline only */
+.logo--pixel{font-family:Bytesized,monospace;text-transform:uppercase;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px var(--logo-ink,var(--ink))}
 .logo--harsh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);text-shadow:.04em 0 0 rgba(255,255,255,.35),-.04em 0 0 rgba(255,255,255,.2)}
 .top .logo{font-size:clamp(34px,9vw,52px);display:inline-block;max-width:none}
 .tag{margin:6px 0 0;max-width:20ch;font-size:12px;opacity:.85}
@@ -119,7 +123,8 @@ body{isolation:isolate}
 .mtag:not([hidden]){animation:mtagIn .3s .25s ease-out both}
 @keyframes mtagIn{from{opacity:0;transform:translate(-50%,-50%) scale(.96)}}
 .bug{position:absolute;top:4%;right:3%;z-index:3;font-size:clamp(14px,3vw,26px);opacity:.88;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
-.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh,.bug.logo--cal{color:#fff;-webkit-text-stroke-color:#fff}
+.bug.logo--bubble,.bug.logo--wide,.bug.logo--gothic,.bug.logo--harsh,.bug.logo--cal,.bug.logo--expanded{color:#fff;-webkit-text-stroke-color:#fff}
+.bug.logo--pixel{color:transparent;-webkit-text-stroke:1px #fff}   /* thinner outline at bug size, or the small letters fill in */
 .lower{position:absolute;left:3%;bottom:7%;z-index:3;max-width:70%;pointer-events:none;transform:translateX(-120%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .lower.show{transform:none}
 .lower b{display:inline-block;background:var(--acc);color:var(--bg);padding:4px 10px;font-weight:800;font-size:clamp(14px,2.2vw,22px)}
@@ -712,6 +717,13 @@ function boxOf(bg, ink) {
   const L = .2126 * R + .7152 * G + .0722 * B;
   return L > .8 ? `color-mix(in srgb, ${bg} 95%, ${ink})` : `color-mix(in srgb, ${bg} ${L < .03 ? 93 : 84}%, #fff)`;
 }
+function refit() {                            // size the logos to their rows (again once a logo font has loaded)
+  const top = document.querySelector('.top'), cs = getComputedStyle(top);
+  const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
+  fit($('iLogo'), innerWidth - 48);
+}
+if (document.fonts) document.fonts.addEventListener('loadingdone', refit);
 function theme() {
   const c = CH[cur], r = document.documentElement.style;
   r.setProperty('--bg', c.theme.bg); r.setProperty('--ink', c.theme.ink); r.setProperty('--acc', c.theme.accent);
@@ -724,10 +736,7 @@ function theme() {
   document.querySelector('meta[name=theme-color]').content = c.theme.bg;
   chLabel();
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
-  const top = document.querySelector('.top'), cs = getComputedStyle(top);
-  const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  if (inner > 0) fit($('logo'), DESK.matches ? 360 : inner - 8);   // desktop: the cell hugs the logo, so cap the logo instead
-  fit($('iLogo'), innerWidth - 48);
+  refit();
   $('iNo').textContent = 'CH ' + (cur + 1);
   $('tag').textContent = c.tagline || '';
   renderList();
