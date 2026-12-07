@@ -377,9 +377,16 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .bar{display:block}
   html:not(.fs) .top .logo{margin:0}
   /* tagline: its own outlined box, centred over the picture in the top row */
-  html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(600px, 100vw - 800px));
-    padding:10px 20px;background:var(--box-grad);border:2px solid var(--ink);font-size:16px;line-height:1.35;text-align:center;opacity:1}
+  /* tagline: a ribbon centred over the picture in the top row. The band (.band) sits in front; the two
+     notched tails (::before/::after) hang behind it, dropped 8px, in a deeper shade, like ends folded back. */
+  html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(560px, 100vw - 840px));
+    font-size:16px;line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
+  html:not(.fs) .tag .band{display:block;position:relative;z-index:1;padding:9px 22px;background:var(--box-grad);border:2px solid var(--ink)}
+  html:not(.fs) .tag::before,html:not(.fs) .tag::after{content:"";position:absolute;z-index:0;top:8px;bottom:-8px;width:44px;
+    background:color-mix(in srgb,var(--ink) 78%,var(--box))}
+  html:not(.fs) .tag::before{left:-28px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,14px 50%)}
+  html:not(.fs) .tag::after{right:-28px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%)}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
@@ -799,7 +806,8 @@ function theme() {
   setLogo($('logo'), c); setLogo($('bug'), c); setLogo($('iLogo'), c);
   refit();
   $('iNo').textContent = 'CH ' + (cur + 1);
-  $('tag').textContent = c.tagline || '';
+  const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
+  if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
   renderList();
 }
 function chLabel() {                          // "CH 1" (+ curator). The programming block is shown in the admin tools only.
