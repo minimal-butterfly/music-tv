@@ -459,7 +459,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .splash h1{margin:0;font:inherit}
 /* the welcome is a little grid of ruled cells, like the main page: network mark, line, live clock + power, the
    channel lineup. Rules are the 2px gaps showing the ink behind the cells. */
-.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px;padding:2px;background:#f3efe6;
+.splash .card{position:relative;z-index:1;width:min(480px,100%);display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px;padding:2px;background:#f3efe6;
   --cell:linear-gradient(180deg,#1f1f1f 0%,#171717 45%,#121212 100%)}
 .splash .card > *{background:var(--cell);margin:0;min-width:0}
 .splash .s-logo{grid-column:1/-1;display:grid;place-items:center;padding:30px 24px 26px}
@@ -483,10 +483,10 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   <div class="card">
   <h1 class="s-logo"><svg viewBox="0 0 11 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="currentColor"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g><rect y="5.6" width="11" height=".4" fill="#ff3b1f"/></svg><span id="netName" class="vh">TBA</span></h1>
   <p class="s-line">Taste before algorithm. Music television, programmed by people.</p>
-  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <button class="power" id="power" aria-label="Turn on">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Turn on</span>
   </button>
+  <div class="s-live"><b><i class="rec" aria-hidden="true"></i><span>Live from Berlin</span><time id="sTime"></time></b><small id="sCount"></small></div>
   <div class="s-chans" id="sChans" aria-hidden="true"></div>
   <div class="warn" id="warn">YouTube won't play from a file opened directly. Run it through a local server or GitHub Pages; the README explains how.</div>
   </div>
