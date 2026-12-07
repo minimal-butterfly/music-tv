@@ -10973,7 +10973,9 @@ window.CHANNELS = [
    "bg": "#a9d6e5",
    "ink": "#0d2630",
    "accent": "#ffffff",
-   "logo": "bubble",
+   "logo": "cal",
+   "logoInk": "#15759e",
+   "logoShadow": "#80d9ff",
    "bgImage": "bg/paracetamol.gif",
    "bgTile": 320,
    "bgFade": 0.45
