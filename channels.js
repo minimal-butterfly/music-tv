@@ -5553,7 +5553,7 @@ window.CHANNELS = [
     "pop": "Dungeon"
    },
    {
-    "id": "AZrcsOQrhNE",
+    "id": "dG_9Vuu-egs",
     "artist": "Crash Course in Science",
     "title": "Cardboard Lamb",
     "year": 1981
@@ -5565,7 +5565,7 @@ window.CHANNELS = [
     "year": 1981
    },
    {
-    "id": "0icxXgGCDpI",
+    "id": "hAef9rxiuBo",
     "artist": "Staatseinde",
     "title": "Grauw",
     "year": 2023
@@ -11614,7 +11614,7 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "H0V5oo7mqEA",
+    "id": "1BSFv3Y3pgI",
     "artist": "Love Spirals Downwards",
     "title": "Psyche",
     "year": 1998,
@@ -11635,11 +11635,10 @@ window.CHANNELS = [
     "type": "Visualizer"
    },
    {
-    "id": "sTSo231IOhk",
+    "id": "FWiV6hQqpfw",
     "artist": "GAS",
     "title": "Zauberberg 4",
-    "year": 1997,
-    "type": "Visualizer"
+    "year": 1997
    },
    {
     "id": "nlO60F14V2s",
