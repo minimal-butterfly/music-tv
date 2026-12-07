@@ -337,14 +337,17 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 /* CELLS (Dec 2026 redesign): every block is a ruled cell. Info cells are solid --box panels (a calmer tint of
    the channel colour); every other cell is a window onto the channel's animated GIF.
    Phones keep their stacked layout, now as full-width cells; desktop becomes a broadcast grid. */
-:root{--box:color-mix(in srgb,var(--bg) 84%,#fff)}
+:root{--box:color-mix(in srgb,var(--bg) 84%,#fff);
+  /* a slight top-lit gradient lifts the panels off the GIF: a touch lighter at the top, a touch darker at the bottom */
+  --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 93%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 94%,#000) 100%);
+  --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
 .cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
 .gcell{display:none}
 .netbar{border-bottom-width:2px}
 .app{gap:0;padding:0}
-.top{background:var(--box);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
+.top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
 .stage{padding:14px max(16px,env(safe-area-inset-right)) 14px max(16px,env(safe-area-inset-left))}
-.now{background:var(--box);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.now{background:var(--box-grad);border-top:2px solid var(--ink);padding:14px max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 @media (min-width:900px){ .now{padding-right:80px} .flip{right:16px;bottom:14px} }
 
 /* Desktop: 4 columns x 3 rows.  channel | GIF (tagline box floats here) | network
@@ -363,7 +366,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .gcell{display:block}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: TBA, live clock, menu */
-  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 14px 0 16px;border:0;background:var(--box);flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;font-size:12px}
+  html:not(.fs) .netbar{grid-area:net;height:auto;padding:0 14px 0 16px;border:0;background:var(--box-grad);flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;font-size:12px}
   html:not(.fs) .nb-logo{width:44px;height:20px}
   html:not(.fs) .live .from{display:none}
   html:not(.fs) .bar .menu-btn{position:fixed;top:12px;right:10px;z-index:6;margin:0}
@@ -375,19 +378,19 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
   html:not(.fs) .top .logo{margin:0}
   /* tagline: its own outlined box, centred over the picture in the top row */
   html:not(.fs) .tag{position:fixed;z-index:2;top:56px;left:50%;transform:translate(-50%,-50%);margin:0;width:max-content;max-width:max(240px, min(600px, 100vw - 800px));
-    padding:10px 20px;background:var(--box);border:2px solid var(--ink);font-size:16px;line-height:1.35;text-align:center;opacity:1}
+    padding:10px 20px;background:var(--box-grad);border:2px solid var(--ink);font-size:16px;line-height:1.35;text-align:center;opacity:1}
   html:not(.fs) .tag:empty{display:none}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;background:var(--box);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
+  html:not(.fs) .cred{grid-area:cr;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
   html:not(.fs) .artist{font-size:24px}
   html:not(.fs) .title{font-size:15px}
   html:not(.fs) .next{margin-top:10px;font-size:14px}
   /* controls cell: four buttons in a row, on the right end of the bottom row. Like the channel cell it hugs its
      content (never narrower than the column above it) and the GIF window .g2 fills the rest behind it. */
-  html:not(.fs) .flip{grid-area:g2;justify-self:end;width:fit-content;min-width:var(--S);z-index:1;padding:0 20px;position:relative;right:auto;bottom:auto;background:var(--box);
+  html:not(.fs) .flip{grid-area:g2;justify-self:end;width:fit-content;min-width:var(--S);z-index:1;padding:0 20px;position:relative;right:auto;bottom:auto;background:var(--box-grad);
     display:grid;grid-template-columns:repeat(4,44px);grid-auto-rows:44px;gap:6px;place-content:center;box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}
   html:not(.fs) .flip button,html:not(.fs) .flip .vol{position:static;margin:0}
   html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
@@ -430,7 +433,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 </div>
 
 <style>
-.sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
+.sheet{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);z-index:25;background:var(--bg) var(--sheet-grad);color:var(--ink);border-left:2px solid var(--ink);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 20px 32px}
 .sheet.open{transform:none}
 .sheet header{display:flex;justify-content:space-between;align-items:center}
 .sheet h2{font-size:13px;font-weight:800;opacity:.7;margin:26px 0 8px}
