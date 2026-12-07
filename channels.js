@@ -4706,6 +4706,16 @@ window.CHANNELS = [
     "dur": 218,
     "views": 14291995,
     "pop": "Mainstream"
+   },
+   {
+    "id": "NAytqCrMHv0",
+    "artist": "Machine Girl",
+    "title": "Motherfather",
+    "year": 2024,
+    "director": "John Lee",
+    "dur": 217,
+    "views": 258869,
+    "pop": "Underground"
    }
   ]
  },
@@ -6499,16 +6509,6 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
-    "id": "omWQzYycyJk",
-    "artist": "Nine Inch Nails",
-    "title": "Starsuckers, Inc.",
-    "year": 2000,
-    "director": "Robert Hales",
-    "dur": 253,
-    "views": 2670506,
-    "pop": "Indie"
-   },
-   {
     "id": "GBFwXoyjU2E",
     "artist": "Nine Inch Nails",
     "title": "Deep",
@@ -6516,36 +6516,6 @@ window.CHANNELS = [
     "director": "Enda McCallion",
     "dur": 241,
     "views": 5398049,
-    "pop": "Indie"
-   },
-   {
-    "id": "xwhBRJStz7w",
-    "artist": "Nine Inch Nails",
-    "title": "The Hand That Feeds",
-    "year": 2005,
-    "director": "Rob Sheridan",
-    "dur": 223,
-    "views": 40514902,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "qSsRt_1l740",
-    "artist": "Nine Inch Nails",
-    "title": "Survivalism",
-    "year": 2007,
-    "director": "Rob Sheridan, Alex Lieu & Trent Reznor",
-    "dur": 228,
-    "views": 4019386,
-    "pop": "Indie"
-   },
-   {
-    "id": "1RN6pT3zL44",
-    "artist": "Nine Inch Nails",
-    "title": "Came Back Haunted",
-    "year": 2013,
-    "director": "David Lynch",
-    "dur": 257,
-    "views": 7385562,
     "pop": "Indie"
    },
    {
@@ -10927,16 +10897,6 @@ window.CHANNELS = [
     "director": "Bryan M. Ferguson",
     "dur": 249,
     "views": 896524,
-    "pop": "Underground"
-   },
-   {
-    "id": "NAytqCrMHv0",
-    "artist": "Machine Girl",
-    "title": "Motherfather",
-    "year": 2024,
-    "director": "John Lee",
-    "dur": 217,
-    "views": 258869,
     "pop": "Underground"
    },
    {
