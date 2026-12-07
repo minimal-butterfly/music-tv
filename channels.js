@@ -2257,7 +2257,10 @@ window.CHANNELS = [
     "id": "lsiq8JfDifU",
     "artist": "Grace Jones",
     "title": "Corporate Cannibal",
-    "year": 2008
+    "year": 2008,
+    "dur": 356,
+    "views": 74003,
+    "pop": "Dungeon"
    },
    {
     "id": "sfIRPpIvv2M",
@@ -3180,141 +3183,207 @@ window.CHANNELS = [
     "id": "pwnefUaKCbc",
     "artist": "Janelle Monáe",
     "title": "Tightrope (feat. Big Boi)",
-    "year": 2010
+    "year": 2010,
+    "dur": 313,
+    "views": 31439272,
+    "pop": "Mainstream"
    },
    {
     "id": "lqmORiHNtN4",
     "artist": "Janelle Monáe",
     "title": "Cold War",
-    "year": 2010
+    "year": 2010,
+    "dur": 224,
+    "views": 8652545,
+    "pop": "Indie"
    },
    {
     "id": "tEddixS-UoU",
     "artist": "Janelle Monáe",
     "title": "Q.U.E.E.N. (feat. Erykah Badu)",
     "year": 2013,
-    "director": "Alan Ferguson"
+    "director": "Alan Ferguson",
+    "dur": 364,
+    "views": 29172001,
+    "pop": "Mainstream"
    },
    {
     "id": "LPFgBCUBMYk",
     "artist": "Janelle Monáe",
     "title": "Electric Lady",
     "year": 2013,
-    "director": "Alan Ferguson"
+    "director": "Alan Ferguson",
+    "dur": 373,
+    "views": 9774798,
+    "pop": "Indie"
    },
    {
     "id": "tGRzz0oqgUE",
     "artist": "Janelle Monáe",
     "title": "Make Me Feel",
     "year": 2018,
-    "director": "Alan Ferguson"
+    "director": "Alan Ferguson",
+    "dur": 231,
+    "views": 37815556,
+    "pop": "Mainstream"
    },
    {
     "id": "mTjQq5rMlEY",
     "artist": "Janelle Monáe",
     "title": "Django Jane",
-    "year": 2018
+    "year": 2018,
+    "dur": 197,
+    "views": 10635977,
+    "pop": "Mainstream"
    },
    {
     "id": "PaYvlVR_BEc",
     "artist": "Janelle Monáe",
     "title": "PYNK",
-    "year": 2018
+    "year": 2018,
+    "dur": 269,
+    "views": 16668710,
+    "pop": "Mainstream"
    },
    {
     "id": "uovntV3ZMDc",
     "artist": "Janelle Monáe",
     "title": "I Like That",
-    "year": 2018
+    "year": 2018,
+    "dur": 214,
+    "views": 60758713,
+    "pop": "Mainstream"
    },
    {
     "id": "Y7S6wLP_vsY",
     "artist": "Janelle Monáe",
     "title": "Lipstick Lover",
     "year": 2023,
-    "director": "Janelle Monáe"
+    "director": "Janelle Monáe",
+    "dur": 207,
+    "views": 27609470,
+    "pop": "Mainstream"
    },
    {
     "id": "hfwRjf675Ak",
     "artist": "Janelle Monáe",
     "title": "Water Slide",
     "year": 2023,
-    "director": "Janelle Monáe"
+    "director": "Janelle Monáe",
+    "dur": 166,
+    "views": 5680890,
+    "pop": "Indie"
    },
    {
     "id": "wZz5nBc2_Bw",
     "artist": "Peaches",
     "title": "Lovertits",
-    "year": 2000
+    "year": 2000,
+    "dur": 221,
+    "views": 210753,
+    "pop": "Underground"
    },
    {
     "id": "-rnJAe3zuzQ",
     "artist": "Peaches",
     "title": "Close Up (feat. Kim Gordon)",
-    "year": 2015
+    "year": 2015,
+    "dur": 211,
+    "views": 634306,
+    "pop": "Underground"
    },
    {
     "id": "Yh_57nQFSEg",
     "artist": "Peaches",
     "title": "Dick in the Air (feat. Margaret Cho)",
-    "year": 2015
+    "year": 2015,
+    "dur": 207,
+    "views": 1025326,
+    "pop": "Indie"
    },
    {
     "id": "QlwlDB5swdQ",
     "artist": "Peaches",
     "title": "Vaginoplasty (feat. Simonne Jones)",
-    "year": 2015
+    "year": 2015,
+    "dur": 279,
+    "views": 1738041,
+    "pop": "Indie"
    },
    {
     "id": "u3d6kwRgrU4",
     "artist": "Peaches",
     "title": "Dumb Fuck",
-    "year": 2015
+    "year": 2015,
+    "dur": 263,
+    "views": 419363,
+    "pop": "Underground"
    },
    {
     "id": "3Vzq9Npz_7s",
     "artist": "Peaches",
     "title": "Fuck Your Face (Face Off Edition)",
-    "year": 2025
+    "year": 2025,
+    "dur": 170,
+    "views": 39946,
+    "pop": "Dungeon"
    },
    {
     "id": "4z1hbMzt2hQ",
     "artist": "Peaches",
     "title": "No Lube So Rude",
     "year": 2026,
-    "director": "Matt Lambert"
+    "director": "Matt Lambert",
+    "dur": 286,
+    "views": 573039,
+    "pop": "Underground"
    },
    {
     "id": "j3sfuidNVto",
     "artist": "Peaches",
     "title": "You're Alright",
     "year": 2026,
-    "director": "Agniia Galdanova"
+    "director": "Agniia Galdanova",
+    "dur": 265,
+    "views": 135387,
+    "pop": "Underground"
    },
    {
     "id": "uciW--bjXg8",
     "artist": "Angelyne",
     "title": "Kiss Me L.A.",
     "year": 1982,
-    "type": "Live performance"
+    "dur": 146,
+    "type": "Live performance",
+    "views": 5868,
+    "pop": "Dungeon"
    },
    {
     "id": "IO8J11BYSiI",
     "artist": "Angelyne",
     "title": "Bimbo Baby",
-    "year": 2025
+    "year": 2025,
+    "dur": 135,
+    "views": 449,
+    "pop": "Dungeon"
    },
    {
     "id": "kRZFoXdx5A4",
     "artist": "Angelyne",
     "title": "Lucky California State",
-    "year": 2025
+    "year": 2025,
+    "dur": 208,
+    "views": 108,
+    "pop": "Dungeon"
    },
    {
     "id": "lBv05anP0pU",
     "artist": "Angelyne",
     "title": "Too Much to Touch",
-    "year": 2025
+    "year": 2025,
+    "dur": 230,
+    "views": 462,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -5631,134 +5700,200 @@ window.CHANNELS = [
     "id": "dG_9Vuu-egs",
     "artist": "Crash Course in Science",
     "title": "Cardboard Lamb",
-    "year": 1981
+    "year": 1981,
+    "dur": 151,
+    "views": 18464,
+    "pop": "Dungeon"
    },
    {
     "id": "w6BxtJxM2yk",
     "artist": "Crash Course in Science",
     "title": "Flying Turns",
-    "year": 1981
+    "year": 1981,
+    "dur": 182,
+    "views": 1508,
+    "pop": "Dungeon"
    },
    {
     "id": "hAef9rxiuBo",
     "artist": "Staatseinde",
     "title": "Grauw",
-    "year": 2023
+    "year": 2023,
+    "dur": 251,
+    "views": 2570,
+    "pop": "Dungeon"
    },
    {
     "id": "cnvUQBXN1vQ",
     "artist": "Staatseinde",
     "title": "Playmobil",
-    "year": 2012
+    "year": 2012,
+    "dur": 232,
+    "views": 372,
+    "pop": "Dungeon"
    },
    {
     "id": "H9Ft8Ivfg0A",
     "artist": "Staatseinde",
     "title": "Midtsommernatt",
-    "year": 2024
+    "year": 2024,
+    "dur": 282,
+    "views": 2375,
+    "pop": "Dungeon"
    },
    {
     "id": "83Io5fWI_eQ",
     "artist": "Staatseinde",
     "title": "Ruimtevaart Vooruit (2022 Refix)",
-    "year": 2022
+    "year": 2022,
+    "dur": 359,
+    "views": 1318,
+    "pop": "Dungeon"
    },
    {
     "id": "bIIGKV27FaY",
     "artist": "Grauzone",
     "title": "Eisbär",
-    "year": 1981
+    "year": 1981,
+    "dur": 299,
+    "views": 4396385,
+    "pop": "Indie"
    },
    {
     "id": "4-TMBz2e7-I",
     "artist": "The Vanishing",
     "title": "Lovesick",
     "year": 2004,
-    "director": "Michele Armstrong & Scott F. Moffett"
+    "director": "Michele Armstrong & Scott F. Moffett",
+    "dur": 258,
+    "views": 315681,
+    "pop": "Underground"
    },
    {
     "id": "Q48xx5NZg18",
     "artist": "Absolute Body Control",
     "title": "Figures",
-    "year": 1983
+    "year": 1983,
+    "dur": 237,
+    "views": 25329,
+    "pop": "Dungeon"
    },
    {
     "id": "LmW9JzYW8I8",
     "artist": "Linear Movement",
     "title": "Night in June",
-    "year": 2010
+    "year": 2010,
+    "dur": 280,
+    "views": 190548,
+    "pop": "Underground"
    },
    {
     "id": "Giy_tSmnaZI",
     "artist": "Opera Multi Steel",
     "title": "Ils s'éloignent",
-    "year": 2010
+    "year": 2010,
+    "dur": 203,
+    "views": 1609,
+    "pop": "Dungeon"
    },
    {
     "id": "nbdKcjCi2N4",
     "artist": "Bal Paré",
     "title": "Palais d'Amour",
-    "year": 1985
+    "year": 1985,
+    "dur": 216,
+    "views": 331,
+    "pop": "Dungeon"
    },
    {
     "id": "wlQ759valHM",
     "artist": "Eleven Pond",
     "title": "Watching Trees",
-    "year": 1986
+    "year": 1986,
+    "dur": 316,
+    "views": 23191,
+    "pop": "Dungeon"
    },
    {
     "id": "hqADlwtIM_U",
     "artist": "End of Data",
     "title": "Dans votre monde",
-    "year": 2010
+    "year": 2010,
+    "dur": 264,
+    "views": 17202,
+    "pop": "Dungeon"
    },
    {
     "id": "gxr2Y2G0HKI",
     "artist": "The Actor",
     "title": "Lights",
-    "year": 1982
+    "year": 1982,
+    "dur": 274,
+    "views": 4302,
+    "pop": "Dungeon"
    },
    {
     "id": "r58GHxePCac",
     "artist": "oto",
     "title": "Anyway",
-    "year": 2010
+    "year": 2010,
+    "dur": 302,
+    "views": 403568,
+    "pop": "Underground"
    },
    {
     "id": "cvjcn2OQDM0",
     "artist": "Ruth",
     "title": "Polaroïd/Roman/Photo",
-    "year": 1985
+    "year": 1985,
+    "dur": 303,
+    "views": 678,
+    "pop": "Dungeon"
    },
    {
     "id": "h5U0v5aZ1rI",
     "artist": "Stereo",
     "title": "Somewhere in the Night",
-    "year": 1982
+    "year": 1982,
+    "dur": 301,
+    "views": 8328,
+    "pop": "Dungeon"
    },
    {
     "id": "lVYl32t9uNE",
     "artist": "The Neon Judgement",
     "title": "The Fashion Party",
-    "year": 1983
+    "year": 1983,
+    "dur": 315,
+    "views": 192930,
+    "pop": "Underground"
    },
    {
     "id": "-bfykw4KnX8",
     "artist": "Land of Giants",
     "title": "Cannibal Dolls",
-    "year": 2010
+    "year": 2010,
+    "dur": 210,
+    "views": 3018,
+    "pop": "Dungeon"
    },
    {
     "id": "QoQ1eIuggwI",
     "artist": "Days of Sorrow",
     "title": "Travel",
-    "year": 1984
+    "year": 1984,
+    "dur": 311,
+    "views": 23787,
+    "pop": "Dungeon"
    },
    {
     "id": "ryqQfzQxqyA",
     "artist": "Twilight Ritual",
     "title": "Closed Circuit",
-    "year": 2010
+    "year": 2010,
+    "dur": 342,
+    "views": 2218,
+    "pop": "Dungeon"
    }
   ]
  },
@@ -11552,70 +11687,100 @@ window.CHANNELS = [
     "artist": "Willix",
     "title": "blue_pool [1 Hour Loop]",
     "year": 2023,
-    "type": "Visualizer"
+    "dur": 3602,
+    "type": "Visualizer",
+    "views": 7917,
+    "pop": "Dungeon"
    },
    {
     "id": "T3RZrjS_8rQ",
     "artist": "Klaus Schulze",
     "title": "Wahnfried 1883",
     "year": 1975,
-    "type": "Visualizer"
+    "dur": 1725,
+    "type": "Visualizer",
+    "views": 46250,
+    "pop": "Dungeon"
    },
    {
     "id": "QoEsxQlXZAg",
     "artist": "Klaus Schulze",
     "title": "Bayreuth Return",
     "year": 1975,
-    "type": "Visualizer"
+    "dur": 1831,
+    "type": "Visualizer",
+    "views": 34924,
+    "pop": "Dungeon"
    },
    {
     "id": "Xp2xpfWV6IM",
     "artist": "Klaus Schulze",
     "title": "Floating",
     "year": 1976,
-    "type": "Visualizer"
+    "dur": 1607,
+    "type": "Visualizer",
+    "views": 57519,
+    "pop": "Dungeon"
    },
    {
     "id": "BA7WnfnzWzg",
     "artist": "Klaus Schulze",
     "title": "Crystal Lake",
     "year": 1977,
-    "type": "Visualizer"
+    "dur": 1751,
+    "type": "Visualizer",
+    "views": 78834,
+    "pop": "Dungeon"
    },
    {
     "id": "hl8PG6MOUKw",
     "artist": "Klaus Schulze",
     "title": "Ludwig II. von Bayern",
     "year": 1978,
-    "type": "Visualizer"
+    "dur": 1724,
+    "type": "Visualizer",
+    "views": 8523,
+    "pop": "Dungeon"
    },
    {
     "id": "XeGyDi9Gbbw",
     "artist": "Klaus Schulze",
     "title": "Dune",
     "year": 1979,
-    "type": "Visualizer"
+    "dur": 1808,
+    "type": "Visualizer",
+    "views": 15233,
+    "pop": "Dungeon"
    },
    {
     "id": "vbPmmtWyyI0",
     "artist": "Klaus Schulze",
     "title": "Mediterranean Pads",
     "year": 1990,
-    "type": "Visualizer"
+    "dur": 856,
+    "type": "Visualizer",
+    "views": 15,
+    "pop": "Dungeon"
    },
    {
     "id": "nEp8RU6BouE",
     "artist": "Klaus Schulze",
     "title": "Welcome to the Moog Brothers",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 388,
+    "type": "Visualizer",
+    "views": 66,
+    "pop": "Dungeon"
    },
    {
     "id": "1A0jxHaX6IE",
     "artist": "Klaus Schulze",
     "title": "Totemfeuer (Live)",
     "year": 2015,
-    "type": "Visualizer"
+    "dur": 219,
+    "type": "Visualizer",
+    "views": 856,
+    "pop": "Dungeon"
    },
    {
     "id": "E5dpZ_z1uQg",
@@ -11623,160 +11788,229 @@ window.CHANNELS = [
     "title": "Osiris Pt. 1",
     "year": 2022,
     "director": "Simone Reifegerste (artwork animation)",
-    "type": "Visualizer"
+    "dur": 388,
+    "type": "Visualizer",
+    "views": 247764,
+    "pop": "Underground"
    },
    {
     "id": "LgwBNJGATrU",
     "artist": "Iasos",
     "title": "Crystal Vista",
     "year": 1981,
-    "director": "Iasos"
+    "director": "Iasos",
+    "dur": 1788,
+    "views": 410064,
+    "pop": "Underground"
    },
    {
     "id": "1nsV7igv0Kc",
     "artist": "Love Spirals Downwards",
     "title": "Ladonna Dissima",
     "year": 1992,
-    "type": "Visualizer"
+    "dur": 273,
+    "type": "Visualizer",
+    "views": 9705,
+    "pop": "Dungeon"
    },
    {
     "id": "wIKfYCr6DCk",
     "artist": "Love Spirals Downwards",
     "title": "Scatter January",
     "year": 1992,
-    "type": "Visualizer"
+    "dur": 252,
+    "type": "Visualizer",
+    "views": 9147,
+    "pop": "Dungeon"
    },
    {
     "id": "M3-YJGFtyVc",
     "artist": "Love Spirals Downwards",
     "title": "Will You Fade",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 266,
+    "type": "Visualizer",
+    "views": 42626,
+    "pop": "Dungeon"
    },
    {
     "id": "AdY7wW9e9t0",
     "artist": "Love Spirals Downwards",
     "title": "Kykeon",
     "year": 1994,
-    "type": "Visualizer"
+    "dur": 287,
+    "type": "Visualizer",
+    "views": 3321,
+    "pop": "Dungeon"
    },
    {
     "id": "2BqVRGER68o",
     "artist": "Love Spirals Downwards",
     "title": "Ipomoea",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 63,
+    "type": "Visualizer",
+    "views": 1936,
+    "pop": "Dungeon"
    },
    {
     "id": "kSIPBUyqF50",
     "artist": "Love Spirals Downwards",
     "title": "Delta",
     "year": 1996,
-    "type": "Visualizer"
+    "dur": 245,
+    "type": "Visualizer",
+    "views": 5957,
+    "pop": "Dungeon"
    },
    {
     "id": "5eAlIILzw9I",
     "artist": "Love Spirals Downwards",
     "title": "City Moon",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 255,
+    "type": "Visualizer",
+    "views": 370975,
+    "pop": "Underground"
    },
    {
     "id": "YICX-DOmYqo",
     "artist": "Love Spirals Downwards",
     "title": "Nova",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 348,
+    "type": "Visualizer",
+    "views": 47744,
+    "pop": "Dungeon"
    },
    {
     "id": "1BSFv3Y3pgI",
     "artist": "Love Spirals Downwards",
     "title": "Psyche",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 259,
+    "type": "Visualizer",
+    "views": 2867,
+    "pop": "Dungeon"
    },
    {
     "id": "uWkXptyg95s",
     "artist": "Love Spirals Downwards",
     "title": "Strange Air",
     "year": 2026,
-    "type": "Visualizer"
+    "dur": 206,
+    "type": "Visualizer",
+    "views": 3443,
+    "pop": "Dungeon"
    },
    {
     "id": "Udf9ovoRir8",
     "artist": "GAS",
     "title": "Zauberberg 1",
     "year": 1997,
-    "type": "Visualizer"
+    "dur": 703,
+    "type": "Visualizer",
+    "views": 42974,
+    "pop": "Dungeon"
    },
    {
     "id": "FWiV6hQqpfw",
     "artist": "GAS",
     "title": "Zauberberg 4",
-    "year": 1997
+    "year": 1997,
+    "dur": 371,
+    "views": 2480,
+    "pop": "Dungeon"
    },
    {
     "id": "nlO60F14V2s",
     "artist": "GAS",
     "title": "Königsforst 1",
     "year": 1998,
-    "director": "Sebastian Kökow"
+    "director": "Sebastian Kökow",
+    "dur": 582,
+    "views": 912,
+    "pop": "Dungeon"
    },
    {
     "id": "ZxKSFtgqAA4",
     "artist": "GAS",
     "title": "Königsforst 2",
     "year": 1998,
-    "type": "Visualizer"
+    "dur": 837,
+    "type": "Visualizer",
+    "views": 4754,
+    "pop": "Dungeon"
    },
    {
     "id": "ESt3Ug_cq6Y",
     "artist": "GAS",
     "title": "Pop 6",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 559,
+    "type": "Visualizer",
+    "views": 29757,
+    "pop": "Dungeon"
    },
    {
     "id": "r_O6EUyf6xs",
     "artist": "GAS",
     "title": "Pop 7",
     "year": 2000,
-    "type": "Visualizer"
+    "dur": 876,
+    "type": "Visualizer",
+    "views": 33147,
+    "pop": "Dungeon"
    },
    {
     "id": "Ofjh4wj7bZs",
     "artist": "GAS",
     "title": "Narkopop 1",
     "year": 2017,
-    "type": "Visualizer"
+    "dur": 293,
+    "type": "Visualizer",
+    "views": 20266,
+    "pop": "Dungeon"
    },
    {
     "id": "AgtbF35jf-4",
     "artist": "GAS",
     "title": "Narkopop",
     "year": 2017,
-    "type": "Visualizer"
+    "dur": 4278,
+    "type": "Visualizer",
+    "views": 56818,
+    "pop": "Dungeon"
    },
    {
     "id": "O1WYvRe8DhU",
     "artist": "GAS",
     "title": "Der Lange Marsch 1",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 367,
+    "type": "Visualizer",
+    "views": 33121,
+    "pop": "Dungeon"
    },
    {
     "id": "45KIlKUV5Ho",
     "artist": "GAS",
     "title": "Der Lange Marsch 4",
     "year": 2021,
-    "type": "Visualizer"
+    "dur": 294,
+    "type": "Visualizer",
+    "views": 10373,
+    "pop": "Dungeon"
    },
    {
     "id": "K0eLGXinXrE",
     "artist": "Iasos",
     "title": "Crystal Love",
     "year": 1979,
-    "type": "Visualizer"
+    "dur": 1735,
+    "type": "Visualizer",
+    "views": 20555,
+    "pop": "Dungeon"
    }
   ]
  }
