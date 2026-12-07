@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;600;800&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&family=Rubik+Bubbles&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Unbounded:wght@800;900&family=Inter+Tight:wght@400;500;600;800;900&family=UnifrakturMaguntia&family=Cal+Sans&family=BBH+Bartle&family=Bytesized&family=Rubik+Bubbles&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a TV set, not a website — one picture, nothing else competing.
    IDEA: flipping channels on an old set; every channel is its own station with its own ident.
@@ -205,14 +205,16 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
   </main>
 
 <style>
-.now{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:end}
-.artist{font-weight:800;font-size:clamp(22px,5.5vw,30px);line-height:1.05;text-wrap:balance}
-.title{font-size:17px;opacity:.9}
-.more{grid-column:1/-1;font-size:14px;opacity:.75;display:none}
+.now{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto auto auto auto;gap:4px 16px;align-items:end}
+/* the credits sit together at the bottom; the empty first row takes the height of the button column */
+.artist,.title,.more,.next{grid-column:1}.artist{grid-row:2}.title{grid-row:3}.more{grid-row:4}.next{grid-row:5}
+.artist{font-weight:900;font-size:clamp(22px,5.5vw,30px);line-height:1.05;text-wrap:balance}
+.title{font-size:17px;font-weight:500;opacity:.9;margin-top:4px}
+.more{font-size:14px;opacity:.75;display:none}
 .now.open .more{display:block}
 .more a{color:inherit}
-.next{grid-column:1/-1;font-size:14px;opacity:.7;margin-top:6px}
-.flip{display:flex;flex-direction:column;gap:2px;grid-row:1/3;grid-column:2}
+.next{font-size:14px;opacity:.7;margin-top:6px}
+.flip{display:flex;flex-direction:column;gap:2px;grid-row:1/-1;grid-column:2}
 /* Wide screens: the button column rises into the empty margin beside the player, so it doesn't make the bottom row
    (and with it the player) give up height. The stage keeps a gutter on both sides so the player never reaches it. */
 @media (min-width:900px){
@@ -250,9 +252,8 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 
 <!-- footer: always visible at the bottom of the screen -->
 <footer class="site-foot">
-  <span>&copy; 2026 TBA</span>
   <a href="mailto:contact@tbatv.live">contact@tbatv.live</a>
-  <span class="yt-long">Videos play through YouTube&rsquo;s embedded player. TBA hosts none of them; every video stays on YouTube and belongs to its owner.</span><span class="yt-short">Videos via YouTube</span>
+  <span class="copy">&copy; 2026 TBA</span>
 </footer>
 
 <!-- below the fold: plain links and words for search engines (and anyone who scrolls) -->
@@ -387,8 +388,7 @@ html.fs .tvmark{width:clamp(24px,2.3vw,56px);width:clamp(24px,2.3cqw,56px)}
 .site-foot{display:flex;align-items:center;gap:8px 18px;height:var(--F);padding:0 max(16px,env(safe-area-inset-left));font-size:12px;white-space:nowrap;overflow:hidden;
   background:var(--box-grad);border-top:2px solid var(--ink)}
 .site-foot a{color:inherit;font-weight:600}
-.site-foot .yt-long{display:none;opacity:.75;overflow:hidden;text-overflow:ellipsis}
-.site-foot .yt-short{opacity:.75}
+.site-foot .copy{margin-left:auto}
 .seo{background:var(--box-grad);border-top:2px solid var(--ink);padding:36px max(16px,env(safe-area-inset-left)) 48px}
 .seo-in{max-width:1100px}
 .seo h2{margin:0 0 10px;font-size:22px;font-weight:800}
@@ -442,8 +442,6 @@ html.fs body{overflow:hidden}
   html:not(.fs) :is(.netbar,.top,.stage,.cred,.flip,.gcell){box-shadow:inset 0 0 0 1px var(--ink);min-height:0;min-width:0}   /* two neighbouring 1px insets = one 2px rule */
   html:not(.fs) .gcell{display:block}
   html:not(.fs) .site-foot{grid-area:ft;border-top:0;box-shadow:inset 0 0 0 1px var(--ink);padding:0 24px}
-  html:not(.fs) .site-foot .yt-long{display:block}
-  html:not(.fs) .site-foot .yt-short{display:none}
   html:not(.fs) .seo{grid-area:seo;border-top:0;box-shadow:inset 0 1px 0 0 var(--ink);padding:44px 24px 64px}
   .g1{grid-area:hd}.g2{grid-area:g2}.gl{grid-area:gl}.gr{grid-area:gr}
   /* network cell: menu top right, live clock bottom left (level with the tagline bar). TBA sits in the middle of the header row.
@@ -476,7 +474,7 @@ html.fs body{overflow:hidden}
   /* credits cell */
   html:not(.fs) .cred{grid-area:cr;background:var(--box-grad);display:flex;flex-direction:column;justify-content:center;padding:12px 24px;border:0}
   html:not(.fs) .artist{font-size:24px}
-  html:not(.fs) .title{font-size:15px}
+  html:not(.fs) .title{font-size:15px;margin-top:6px}
   html:not(.fs) .next{margin-top:10px;font-size:14px}
   /* controls cell: four buttons in a row, on the right end of the bottom row. Like the channel cell it hugs its
      content (never narrower than the column above it) and the GIF window .g2 fills the rest behind it. */
