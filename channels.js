@@ -2114,7 +2114,8 @@ window.CHANNELS = [
     "title": "Everything Is Everything",
     "year": 2022,
     "dur": 215,
-    "from": "2026-12-08T03:38:00Z"
+    "from": "2026-12-08T03:38:00Z",
+    "until": "2026-12-08T14:21:00Z"
    },
    {
     "id": "JAe2faaZ3sY",
