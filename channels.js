@@ -4082,6 +4082,16 @@ window.CHANNELS = [
     "type": "Live performance",
     "dur": 1321,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "kuoFiIFkdAA",
+    "artist": "Nine Inch Nails",
+    "title": "Wish",
+    "year": 1992,
+    "director": "Peter Christopherson",
+    "dur": 225,
+    "views": 11572440,
+    "from": "2026-12-08T17:24:00Z"
    }
   ]
  },
@@ -4409,7 +4419,8 @@ window.CHANNELS = [
     "director": "Peter Christopherson",
     "dur": 225,
     "views": 11572440,
-    "pop": "Mainstream"
+    "pop": "Mainstream",
+    "until": "2026-12-08T17:24:00Z"
    },
    {
     "id": "GHPkJkBS1vE",
@@ -6223,7 +6234,8 @@ window.CHANNELS = [
     "director": "Peter Christopherson",
     "dur": 225,
     "views": 11572440,
-    "pop": "Mainstream"
+    "pop": "Mainstream",
+    "until": "2026-12-08T17:24:00Z"
    },
    {
     "id": "GHPkJkBS1vE",
