@@ -7693,7 +7693,8 @@ window.CHANNELS = [
     "dur": 3354,
     "type": "Live set",
     "views": 257048,
-    "pop": "Underground"
+    "pop": "Underground",
+    "until": "2026-12-08T21:04:00Z"
    },
    {
     "id": "biC8Ril1sNE",
