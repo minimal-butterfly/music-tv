@@ -1850,6 +1850,323 @@ window.CHANNELS = [
     "title": "boombox",
     "year": 2024,
     "director": "Claryn Chong"
+   },
+   {
+    "id": "r1JfQ_rthvI",
+    "artist": "Allie X",
+    "title": "All the Rage",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "M-R4BMBJCKw",
+    "artist": "Allie X",
+    "title": "Regulars",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "19aPQJ2HYc8",
+    "artist": "Allie X",
+    "title": "Black Eye",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "qBENrOIv5t8",
+    "artist": "Allie X",
+    "title": "Sanctuary",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "yndYl6c5_zY",
+    "artist": "Allie X",
+    "title": "Fresh Laundry",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "DDo967cxYA0",
+    "artist": "Empress Of",
+    "title": "Wild Storm",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "ZDGJXX6idP0",
+    "artist": "Empress Of",
+    "title": "Blasting Through the Speakers",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "GUlHwoPSHPo",
+    "artist": "Empress Of",
+    "title": "Save Me",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "D4dtT-Pvrkk",
+    "artist": "Empress Of",
+    "title": "When I'm With Him",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "vxN5kbsWhWo",
+    "artist": "Empress Of",
+    "title": "Icon",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "z99LpHPVUGU",
+    "artist": "Erika de Casier",
+    "title": "Whispers (with Eurohead)",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "6vwhsZ4I1X4",
+    "artist": "Erika de Casier",
+    "title": "Ex-Girlfriend (feat. Shygirl)",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "xHnqo1t0zV0",
+    "artist": "Erika de Casier",
+    "title": "Polite",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "dJcYFziwNac",
+    "artist": "Erika de Casier",
+    "title": "Someone to Chill With",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "F8Lr_Ra8fqI",
+    "artist": "Erika de Casier",
+    "title": "Little Bit",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "e8EwHTqeQKU",
+    "artist": "Sevdaliza",
+    "title": "Messiah",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "qVqFuokjRMc",
+    "artist": "Sevdaliza",
+    "title": "Alibi (feat. Pabllo Vittar & Yseult)",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "DpA5UA8d3hI",
+    "artist": "Sevdaliza",
+    "title": "Everything Is Everything",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "JAe2faaZ3sY",
+    "artist": "Magdalena Bay",
+    "title": "Second Sleep",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "bd1i6CYVE6c",
+    "artist": "Magdalena Bay",
+    "title": "That's My Floor",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "DfcWOPpmw14",
+    "artist": "Magdalena Bay",
+    "title": "Image",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "_8gfVTnbBi8",
+    "artist": "Magdalena Bay",
+    "title": "Death & Romance",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "ekxNdBZizNQ",
+    "artist": "Magdalena Bay",
+    "title": "Top Dog",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "TO2c06p6m5w",
+    "artist": "Rina Sawayama",
+    "title": "XS",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "hP7ttJ4UAFc",
+    "artist": "Rina Sawayama",
+    "title": "Frankenstein",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "LbB1Qtq3FHY",
+    "artist": "Rina Sawayama",
+    "title": "Hurricanes",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "XojM2D3F-Dc",
+    "artist": "Rina Sawayama",
+    "title": "STFU!",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "uv5i5yg-zNc",
+    "artist": "Rina Sawayama",
+    "title": "Comme Des Garçons (Like the Boys)",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "nIxjvYOTMPY",
+    "artist": "Lolo Zouaï",
+    "title": "Holding On",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "qPNMijPVGaQ",
+    "artist": "Lolo Zouaï",
+    "title": "VHS",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "j_vrDBjAQbw",
+    "artist": "Lolo Zouaï",
+    "title": "Crazy Sexy Dream Girl",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "0QXftpulPF4",
+    "artist": "Lolo Zouaï",
+    "title": "Ride",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "nZG5SOkvIEM",
+    "artist": "Lolo Zouaï",
+    "title": "High Highs to Low Lows",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "_1bd5LGP6TY",
+    "artist": "Smerz",
+    "title": "Feisty",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "b8KeFqjKB8c",
+    "artist": "Smerz",
+    "title": "Believer",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "bICuMf3UCzA",
+    "artist": "Smerz",
+    "title": "No harm",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "IxIikDbSUtY",
+    "artist": "Smerz",
+    "title": "You got time and I got money (live at Outline Festival)",
+    "year": 2025,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "x_atlUT9TBI",
+    "artist": "Hannah Diamond",
+    "title": "Perfect Picture",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "Qaekt5O-rXw",
+    "artist": "Hannah Diamond",
+    "title": "Invisible",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "x47E39N4h8U",
+    "artist": "Hannah Diamond",
+    "title": "Love Goes On",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "mKztreA6e7Y",
+    "artist": "Hannah Diamond",
+    "title": "Hi",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "w-uJZUjuLmA",
+    "artist": "Jessy Lanza",
+    "title": "Over and Over",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "QxrXD4Fz0hc",
+    "artist": "Jessy Lanza",
+    "title": "I Talk BB",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "kaNZbUENKjk",
+    "artist": "Jessy Lanza",
+    "title": "Oh No",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "UpLbvSB8GkY",
+    "artist": "Jessy Lanza",
+    "title": "Live on KEXP (full performance)",
+    "year": 2022,
+    "type": "Live performance",
+    "hold": true
    }
   ]
  },
@@ -3172,6 +3489,372 @@ window.CHANNELS = [
     "dur": 217,
     "views": 258869,
     "pop": "Underground"
+   },
+   {
+    "id": "crFw5vEBnAI",
+    "artist": "Spirit of the Beehive",
+    "title": "Let the Virgin Drive",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "1dAOYjzDFvw",
+    "artist": "Spirit of the Beehive",
+    "title": "tapeworm / natural devotion 2",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "XF1hP2lEaVM",
+    "artist": "Spirit of the Beehive",
+    "title": "Death",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "BKSky6rbx50",
+    "artist": "Spirit of the Beehive",
+    "title": "The Server Is Immersed",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "UbcThup3lgA",
+    "artist": "Spirit of the Beehive",
+    "title": "There's Nothing You Can't Do",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "-ADhXCpanNg",
+    "artist": "Spirit of the Beehive",
+    "title": "Hypnic Jerks",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "qkpPHIRTb4I",
+    "artist": "bdrmm",
+    "title": "AMUSE YOURSELF",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "mueBE7d_R9U",
+    "artist": "bdrmm",
+    "title": "Lake Disappointment",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "wr5-ZUS4u9s",
+    "artist": "bdrmm",
+    "title": "Pulling Stitches",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "QGS0J-llR8o",
+    "artist": "bdrmm",
+    "title": "Be Careful",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "5rH4hXuAX1g",
+    "artist": "bdrmm",
+    "title": "Port",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "WjM0SRPXSUo",
+    "artist": "Nothing",
+    "title": "Vertigo Flowers",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "rFjcYwU69r8",
+    "artist": "Nothing",
+    "title": "Eaten by Worms",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "QOexw4cXfoY",
+    "artist": "Nothing",
+    "title": "Bent Nail",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "DN1qM4f8_J0",
+    "artist": "HEALTH",
+    "title": "Don't Try",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "bkintfXvEAY",
+    "artist": "HEALTH",
+    "title": "Unloved",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "PZL1_sImzKY",
+    "artist": "HEALTH",
+    "title": "Ashamed (Of Being Born)",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "rZ31xb1NVy8",
+    "artist": "HEALTH",
+    "title": "Sicko (feat. Godflesh)",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "XDbiTGafqrQ",
+    "artist": "HEALTH",
+    "title": "Euphoria",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "G-PQDF39sr8",
+    "artist": "HEALTH",
+    "title": "We Are Water",
+    "year": 2009,
+    "hold": true
+   },
+   {
+    "id": "EWZxThGh5wQ",
+    "artist": "HEALTH",
+    "title": "Die Slow",
+    "year": 2009,
+    "hold": true
+   },
+   {
+    "id": "KbNjkexjl9E",
+    "artist": "Chat Pile",
+    "title": "Same Rules",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "kIfoN_Q1TIY",
+    "artist": "Chat Pile",
+    "title": "PEN I S MALL",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "t_GT9qOLFrg",
+    "artist": "Chat Pile",
+    "title": "Demon Time (with Hayden Pedigo)",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "YnDWVWZrZrE",
+    "artist": "Chat Pile",
+    "title": "Funny Man",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "h8YoyzosPDw",
+    "artist": "Chat Pile",
+    "title": "Masc",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "JiXmIxfnu2U",
+    "artist": "Chat Pile",
+    "title": "Cut",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "fgI71v_G-mc",
+    "artist": "Gilla Band",
+    "title": "Alogia",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "Qukks60Vwfs",
+    "artist": "Gilla Band",
+    "title": "Placeholder",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "Xtjauo-6jfY",
+    "artist": "Gilla Band",
+    "title": "Giraffe",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "q07rF2E-0Hw",
+    "artist": "Gilla Band",
+    "title": "Backwash",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "xdnA7qQCF0k",
+    "artist": "Gilla Band",
+    "title": "Shoulderblades",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "nqxe3NZKYL0",
+    "artist": "Gilla Band",
+    "title": "Lawman",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "37ptdYkJ1d0",
+    "artist": "Model/Actriz",
+    "title": "Cinderella",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "HZIk24O7Bsg",
+    "artist": "Model/Actriz",
+    "title": "Mosquito",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "iQbv0IawyiY",
+    "artist": "Model/Actriz",
+    "title": "New Face",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "Lan73LkbnnM",
+    "artist": "Model/Actriz",
+    "title": "Live on KEXP (full performance)",
+    "year": 2025,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "EvgYIXc4JDA",
+    "artist": "Mannequin Pussy",
+    "title": "I Got Heaven",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "A4OYERIEpYA",
+    "artist": "Mannequin Pussy",
+    "title": "I Don't Know You",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "_qnvvya2Qhk",
+    "artist": "Mannequin Pussy",
+    "title": "Perfect",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "9C_tFlCkWVM",
+    "artist": "Mannequin Pussy",
+    "title": "Control",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "IZ0Xjl5KusI",
+    "artist": "Mannequin Pussy",
+    "title": "Drunk II",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "Xu45yZBsyrI",
+    "artist": "Show Me the Body",
+    "title": "No God",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "LjJuRAR-Ik4",
+    "artist": "Show Me the Body",
+    "title": "Dance in the USA",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "fwh-SKn1HrE",
+    "artist": "Show Me the Body",
+    "title": "WW4",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "oZ8mbopkG-g",
+    "artist": "Show Me the Body",
+    "title": "Loose Talk",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "ueOAsIJu5YQ",
+    "artist": "Show Me the Body",
+    "title": "USA Lullaby",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "bbnzj6WQRG4",
+    "artist": "Show Me the Body",
+    "title": "Talk",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "2eJ6j53LJ2s",
+    "artist": "Hotline TNT",
+    "title": "The Scene",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "KY5g8aWdkB8",
+    "artist": "Hotline TNT",
+    "title": "Where U Been?",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "amxyQcigSoE",
+    "artist": "Hotline TNT",
+    "title": "Candle",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "rMx8rdSuMbc",
+    "artist": "Hotline TNT",
+    "title": "Live on KEXP (full performance)",
+    "year": 2025,
+    "type": "Live performance",
+    "hold": true
    }
   ]
  },
@@ -4360,6 +5043,353 @@ window.CHANNELS = [
     "dur": 342,
     "views": 2218,
     "pop": "Dungeon"
+   },
+   {
+    "id": "7_ep5Wob2OI",
+    "artist": "Ultra Sunn",
+    "title": "Keep Your Eyes Peeled (live at Elysée Montmartre)",
+    "year": 2026,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Hrtp9ZKC5Bs",
+    "artist": "Ultra Sunn",
+    "title": "The Beast in You",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "XluyXH-evFE",
+    "artist": "Ultra Sunn",
+    "title": "Can You Believe It",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "cW_d8cwsx2Y",
+    "artist": "Ultra Sunn",
+    "title": "Silver Smile",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "xWCzpqSDwWg",
+    "artist": "Ultra Sunn",
+    "title": "Distress",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "VHU6-jqEowo",
+    "artist": "Kontravoid",
+    "title": "Losing Game (feat. Chelsey Crowley)",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "IVbw_r2ocQg",
+    "artist": "Kontravoid",
+    "title": "For What It Is",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "nXeUAN457s8",
+    "artist": "Kontravoid",
+    "title": "Maskerade",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "oSb5rWR_IWA",
+    "artist": "Kontravoid",
+    "title": "Cost of Life",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "exD-oGci-9M",
+    "artist": "Kontravoid",
+    "title": "Too Deep",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "KtJsA8CyRmM",
+    "artist": "Kontravoid",
+    "title": "Turn Away",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "l7WsWrVdLds",
+    "artist": "Kontravoid",
+    "title": "Native State",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "63i5Sbr7_tc",
+    "artist": "KANGA",
+    "title": "Magnolia",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "MGhOfAengqM",
+    "artist": "KANGA",
+    "title": "Home",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "G5qEt9NGnFY",
+    "artist": "KANGA",
+    "title": "Moscow",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "FRt_oECmyX8",
+    "artist": "KANGA",
+    "title": "Godless",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "EiPeIMfdf_w",
+    "artist": "Lebanon Hanover",
+    "title": "Torture Rack",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "mkR4wjPC_0c",
+    "artist": "Lebanon Hanover",
+    "title": "Hard Drug",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "Db1FMuEHQbs",
+    "artist": "Lebanon Hanover",
+    "title": "Come Kali Come",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "7UKOE7FaHL4",
+    "artist": "Lebanon Hanover",
+    "title": "Digital Ocean",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "ahJGWww1jNc",
+    "artist": "Lebanon Hanover",
+    "title": "The Last Thing",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "RsZLD3Hycw8",
+    "artist": "Lebanon Hanover",
+    "title": "Gallowdance",
+    "year": 2013,
+    "hold": true
+   },
+   {
+    "id": "_c0KJdWgRNQ",
+    "artist": "Sextile",
+    "title": "Crash",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "hSu495tKzAA",
+    "artist": "Sextile",
+    "title": "Modern Weekend / Contortion",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "MfqupIIP_DM",
+    "artist": "Sextile",
+    "title": "Hazing",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "4PR_9beuFDk",
+    "artist": "Sextile",
+    "title": "Disco",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "P1fAhTcHEds",
+    "artist": "Sextile",
+    "title": "One Of These",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "lFPN_YyBhrQ",
+    "artist": "Sextile",
+    "title": "Visions of You",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "YPhoE9yz-nI",
+    "artist": "Light Asylum",
+    "title": "Heart of Dust",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "TTk3R--Heug",
+    "artist": "Light Asylum",
+    "title": "Skull Fuct",
+    "year": 2011,
+    "hold": true
+   },
+   {
+    "id": "cUyv3HTjNRU",
+    "artist": "Light Asylum",
+    "title": "Dark Allies",
+    "year": 2011,
+    "hold": true
+   },
+   {
+    "id": "yJ6uoSm4XQU",
+    "artist": "Light Asylum",
+    "title": "A Certain Person",
+    "year": 2011,
+    "hold": true
+   },
+   {
+    "id": "su8Zl6rHryU",
+    "artist": "Minuit Machine",
+    "title": "Lion in a Cage",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "50mx7YLrRWU",
+    "artist": "Minuit Machine",
+    "title": "So Hard (live in Berlin)",
+    "year": 2023,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "fDYEN0UdyZU",
+    "artist": "Minuit Machine",
+    "title": "Prey/Hunter",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "YjcNLgArGXA",
+    "artist": "Minuit Machine",
+    "title": "Battles",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "3qcYOoprSoo",
+    "artist": "Minuit Machine",
+    "title": "Love Is God",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "8HMJs_khxfo",
+    "artist": "Selofan",
+    "title": "Nichts",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "5eAfFFhj2QM",
+    "artist": "Selofan",
+    "title": "Auf Deiner Haut",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "1l2kfp6CuuQ",
+    "artist": "Selofan",
+    "title": "I Am Addicted",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "U9GNqQEwc7w",
+    "artist": "Selofan",
+    "title": "Give Me A Reason",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "eHXaWAglXX4",
+    "artist": "Selofan",
+    "title": "Sto Skotadi",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "B54XuMrcFpg",
+    "artist": "Nuovo Testamento",
+    "title": "Dream On",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "k0UHIX0LzT0",
+    "artist": "Nuovo Testamento",
+    "title": "Picture Perfect",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "WARsRgYa8Go",
+    "artist": "Nuovo Testamento",
+    "title": "Heartbeat (live at Fabric)",
+    "year": 2024,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "ldZPLUhXEXw",
+    "artist": "Nuovo Testamento",
+    "title": "The Searcher",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "7UB04TajbiY",
+    "artist": "Nuovo Testamento",
+    "title": "Gold",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "-XEavwcHU78",
+    "artist": "Twin Tribes",
+    "title": "Monolith",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "Lu0RQF0xQUI",
+    "artist": "Twin Tribes",
+    "title": "Shadows (Audiotree Live)",
+    "year": 2025,
+    "type": "Live performance",
+    "hold": true
    }
   ]
  },
@@ -5707,6 +6737,365 @@ window.CHANNELS = [
     "dur": 510,
     "views": 233577,
     "pop": "Underground"
+   },
+   {
+    "id": "HpMHH_W8G9s",
+    "artist": "Anna von Hausswolff",
+    "title": "Stardust",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "UKqqRhscRIQ",
+    "artist": "Anna von Hausswolff",
+    "title": "Struggle with the Beast (live at Way Out West)",
+    "year": 2026,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Nre0hcDz5TI",
+    "artist": "Anna von Hausswolff",
+    "title": "The Mysterious Vanishing of Electra",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "dMcrDG-De8c",
+    "artist": "Anna von Hausswolff",
+    "title": "Ugly and Vengeful (official live video)",
+    "year": 2018,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Rzzx_6ivTB0",
+    "artist": "Anna von Hausswolff",
+    "title": "Mountains Crave",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "Fr9_3vHuoBA",
+    "artist": "Anna von Hausswolff",
+    "title": "Epitaph of Theodor",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "jTfCvMEG8e4",
+    "artist": "Emma Ruth Rundle",
+    "title": "Enough",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "6vtnNt9TTMA",
+    "artist": "Emma Ruth Rundle",
+    "title": "In My Afterlife",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "OPZNE0_gnH0",
+    "artist": "Emma Ruth Rundle",
+    "title": "The Company",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "Pn12FvaaRMI",
+    "artist": "Emma Ruth Rundle",
+    "title": "Blooms of Oblivion",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "GtMi0c7ka5s",
+    "artist": "Emma Ruth Rundle",
+    "title": "You Don't Have to Cry",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "wDlJ7BBPJw0",
+    "artist": "Emma Ruth Rundle",
+    "title": "Real Big Sky",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "RVtwUxQ1TeA",
+    "artist": "Zola Jesus",
+    "title": "Siphon",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "S4s-kGT5bFo",
+    "artist": "Zola Jesus",
+    "title": "Exhumed",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "KHX1dU3f8qU",
+    "artist": "Zola Jesus",
+    "title": "Nail",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "As-issfZ2-Q",
+    "artist": "Zola Jesus",
+    "title": "Dangerous Days",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "qHRFqjGCUvU",
+    "artist": "Zola Jesus",
+    "title": "Seekir",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "HY9WUZZrTpw",
+    "artist": "Zola Jesus",
+    "title": "Vessel",
+    "year": 2011,
+    "hold": true
+   },
+   {
+    "id": "ah8QWamNXWk",
+    "artist": "Zola Jesus",
+    "title": "Night",
+    "year": 2010,
+    "hold": true
+   },
+   {
+    "id": "v1dJ14oOous",
+    "artist": "Gazelle Twin",
+    "title": "Glory",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "anM7ZcNBoFw",
+    "artist": "Gazelle Twin",
+    "title": "Hobby Horse",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "opfewQ2eab8",
+    "artist": "Gazelle Twin",
+    "title": "Exorcise",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "NMiPD6EqbyQ",
+    "artist": "Gazelle Twin",
+    "title": "Anti Body",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "O-MYIR407r0",
+    "artist": "Gazelle Twin",
+    "title": "GUTS",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "t01dYTecfS8",
+    "artist": "Gazelle Twin",
+    "title": "I Am Shell I Am Bone",
+    "year": 2011,
+    "hold": true
+   },
+   {
+    "id": "534uNzGoR1s",
+    "artist": "Daughters",
+    "title": "Less Sex",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "tSl4w6PXVbY",
+    "artist": "Daughters",
+    "title": "Satan in the Wait",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "yIgp8XglX3s",
+    "artist": "Divide and Dissolve",
+    "title": "Withholding",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "8QNy4Gq-B7E",
+    "artist": "Divide and Dissolve",
+    "title": "Grief",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "35RyOQhTqzI",
+    "artist": "Divide and Dissolve",
+    "title": "Provenance",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "XjoPfrzqdos",
+    "artist": "Divide and Dissolve",
+    "title": "Want",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "Eht6ylrIuJQ",
+    "artist": "Divide and Dissolve",
+    "title": "Indignation",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "VmnyHU5NwH0",
+    "artist": "Divide and Dissolve",
+    "title": "Blood Quantum",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "H9U5v4Y8fYI",
+    "artist": "King Dude",
+    "title": "Forty Fives Say Six Six Six",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "O4Piq0sEqUg",
+    "artist": "King Dude",
+    "title": "Deal With the Devil",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "5kiOQHwqqZQ",
+    "artist": "King Dude",
+    "title": "Death Won't Take Me",
+    "year": 2015,
+    "hold": true
+   },
+   {
+    "id": "MpXoQTsIE1s",
+    "artist": "King Dude",
+    "title": "Fear Is All You Know",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "6vIoQA0tIh0",
+    "artist": "King Dude",
+    "title": "I Know You're Mine",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "J28EsJOYIjc",
+    "artist": "King Dude",
+    "title": "Holy Land",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "PdkcZlmwrYw",
+    "artist": "Boris",
+    "title": "She Is Burning",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "x-LM2XaU1LE",
+    "artist": "Boris",
+    "title": "Beyond Good and Evil",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "LplwOft0d44",
+    "artist": "Boris",
+    "title": "Drowning by Numbers",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "SPUtiYRGy9Q",
+    "artist": "Boris",
+    "title": "Not Surprised (with Uniform)",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "uaupeaPVavs",
+    "artist": "Backxwash",
+    "title": "Only Dust Remains",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "ay22L0-8xxc",
+    "artist": "Backxwash",
+    "title": "Wake Up",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "tMZeCnJNTWY",
+    "artist": "Esben and the Witch",
+    "title": "A Kaleidoscope",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "Sj_pyCMvX4s",
+    "artist": "Esben and the Witch",
+    "title": "True Mirror",
+    "year": 2023,
+    "hold": true
+   },
+   {
+    "id": "HRBlcefrWbs",
+    "artist": "Esben and the Witch",
+    "title": "The Wolf's Sun",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "cnfx0cij2rw",
+    "artist": "Esben and the Witch",
+    "title": "When That Head Splits",
+    "year": 2013,
+    "hold": true
+   },
+   {
+    "id": "w61LU6AvvPo",
+    "artist": "Esben and the Witch",
+    "title": "Deathwaltz",
+    "year": 2013,
+    "hold": true
+   },
+   {
+    "id": "VP0Nv_ivTaw",
+    "artist": "Esben and the Witch",
+    "title": "Marching Song",
+    "year": 2010,
+    "hold": true
    }
   ]
  },
@@ -9552,6 +10941,311 @@ window.CHANNELS = [
     "title": "Petroleum",
     "year": 2022,
     "director": "Passive Kneeling"
+   },
+   {
+    "id": "GxpyBH2y-ms",
+    "artist": "yeule",
+    "title": "Click",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "UH00kvJE87s",
+    "artist": "yeule",
+    "title": "VV",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "eeBZ3d8Sc6g",
+    "artist": "yeule",
+    "title": "What3vr",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "XjUKQSmGw-U",
+    "artist": "yeule",
+    "title": "Evangelic Girl is a Gun",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "mjjMoG4-s28",
+    "artist": "yeule",
+    "title": "Poison Arrow",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "IYky8WReM10",
+    "artist": "yeule",
+    "title": "Pretty Bones",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "53kRp2XJ-PI",
+    "artist": "Sega Bodega",
+    "title": "Set Me Free, I'm an Animal",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "Wditpd0AvjI",
+    "artist": "Sega Bodega",
+    "title": "I Need Nothing From You",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "lWCXhmr9C9s",
+    "artist": "Sega Bodega",
+    "title": "Make U Stay (with Låpsley)",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "FxJMDnF4MGM",
+    "artist": "Sega Bodega",
+    "title": "Raising Hell",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "5U-3Hh7Zky8",
+    "artist": "Sega Bodega",
+    "title": "Salv Goes to Hollywood",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "IF3Yvb7-jWM",
+    "artist": "Sega Bodega",
+    "title": "U Suck",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "3hPjbc6wRfA",
+    "artist": "Iglooghost",
+    "title": "Big Protector",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "TP0FX9GDoiU",
+    "artist": "Iglooghost",
+    "title": "Clear Tamei",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "-Drym71SeOY",
+    "artist": "Iglooghost",
+    "title": "Amu",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "TzF1h6h2OtQ",
+    "artist": "Iglooghost",
+    "title": "Yellowfours",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "zVvxbZWD32c",
+    "artist": "Iglooghost",
+    "title": "Peanut.smoker",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "JqtcsYgn9s4",
+    "artist": "Kelly Lee Owens",
+    "title": "Higher",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "_EpmtYUfphI",
+    "artist": "Kelly Lee Owens",
+    "title": "Love You Got",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "bfLZOgjFsHc",
+    "artist": "Kelly Lee Owens",
+    "title": "One (live in Sydney)",
+    "year": 2022,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "53EWchMsij8",
+    "artist": "Kelly Lee Owens",
+    "title": "On",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "4kW0vbVEIXE",
+    "artist": "Kelly Lee Owens",
+    "title": "Melt!",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "FdDf2Ib4B64",
+    "artist": "Kelly Lee Owens",
+    "title": "Anxi",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "Ad8UKVPIKI4",
+    "artist": "Danny L Harle",
+    "title": "Laa",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "8cvrx8SLO7g",
+    "artist": "Danny L Harle",
+    "title": "≋C≋",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "u6dW0g4WgY0",
+    "artist": "Danny L Harle",
+    "title": "Ashes of Love (feat. Caroline Polachek)",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "CrFcxR4Y6C0",
+    "artist": "Danny L Harle",
+    "title": "Super Natural (feat. Carly Rae Jepsen)",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "GZZOeOnXm20",
+    "artist": "Coucou Chloe",
+    "title": "WIZZ",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "XP8Hp3j01io",
+    "artist": "Coucou Chloe",
+    "title": "GECKO",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "Ah9dtVqji_s",
+    "artist": "Lyra Pramuk",
+    "title": "Oracle",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "Kp5Wp1hiw_c",
+    "artist": "Lyra Pramuk",
+    "title": "Meridian",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "xIn0HhZ7_94",
+    "artist": "Lyra Pramuk",
+    "title": "New Moon (live in MAGMA SLIT)",
+    "year": 2022,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Uc6sREBaGa4",
+    "artist": "Amnesia Scanner",
+    "title": "AS Disco",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "cNpPs0gn5Mc",
+    "artist": "Amnesia Scanner",
+    "title": "AS Over",
+    "year": 2024,
+    "hold": true
+   },
+   {
+    "id": "N8mT3-YvmxE",
+    "artist": "Amnesia Scanner",
+    "title": "AS Going (feat. LYZZA)",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "5CEmVTzmzpw",
+    "artist": "Amnesia Scanner",
+    "title": "AS A.W.O.L",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "qFLwScpaR-o",
+    "artist": "Ecco2k",
+    "title": "Echo",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "25A5Y0_qHCc",
+    "artist": "Ecco2k",
+    "title": "Aldehydes and Ketones",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "4An4oR035j8",
+    "artist": "Ecco2k",
+    "title": "Amygdala (with bladee)",
+    "year": 2022,
+    "hold": true
+   },
+   {
+    "id": "xPTh0Ndk-UY",
+    "artist": "Ecco2k",
+    "title": "Security!",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "Rs_kavGKeHI",
+    "artist": "Ecco2k",
+    "title": "Peroxide",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "TAFekxeTAwE",
+    "artist": "Marina Herlop",
+    "title": "miu (live)",
+    "year": 2021,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "0mpB8wuBJhI",
+    "artist": "Marina Herlop",
+    "title": "La Alhambra (live)",
+    "year": 2024,
+    "type": "Live performance",
+    "hold": true
    }
   ]
  },
@@ -10551,6 +12245,238 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 20555,
     "pop": "Dungeon"
+   },
+   {
+    "id": "TFhaphpvaWE",
+    "artist": "Hammock",
+    "title": "Unspoken",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "7VjdYyT-DRk",
+    "artist": "Hammock",
+    "title": "Everything and Nothing",
+    "year": 2016,
+    "hold": true
+   },
+   {
+    "id": "dh7WPfmlzBA",
+    "artist": "Hammock",
+    "title": "One Another",
+    "year": 2012,
+    "hold": true
+   },
+   {
+    "id": "c4bfmXe7r9s",
+    "artist": "Hania Rani",
+    "title": "Home",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "E_5vYiLLh8k",
+    "artist": "Hania Rani",
+    "title": "Leaving",
+    "year": 2020,
+    "hold": true
+   },
+   {
+    "id": "_071NQKAxjs",
+    "artist": "Hania Rani",
+    "title": "Sun",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "9R1vOdO0Gwk",
+    "artist": "Hania Rani",
+    "title": "Eden",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "l0yRNQj2_tc",
+    "artist": "Hania Rani",
+    "title": "Glass",
+    "year": 2019,
+    "hold": true
+   },
+   {
+    "id": "J5oZ80Daduc",
+    "artist": "Hania Rani",
+    "title": "Live at Les Invalides, Paris (Cercle)",
+    "year": 2022,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "hs1yXpaDgiE",
+    "artist": "Nils Frahm",
+    "title": "Says",
+    "year": 2013,
+    "hold": true
+   },
+   {
+    "id": "LNyJ96w7A7U",
+    "artist": "Nils Frahm",
+    "title": "Hammers",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "xLNeZogTsK8",
+    "artist": "Nils Frahm",
+    "title": "Says (live on KEXP)",
+    "year": 2013,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "izhGLGPmvIU",
+    "artist": "Nils Frahm",
+    "title": "Live at Montreux Jazz Festival 2015",
+    "year": 2015,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "eAbUH3v1Sz8",
+    "artist": "Kelly Moran",
+    "title": "Echo in the Field",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "-RkSl3a0OWA",
+    "artist": "Kelly Moran",
+    "title": "Don't Trust Mirrors (in-studio)",
+    "year": 2025,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "w7J72eGze6Q",
+    "artist": "Kelly Moran",
+    "title": "Limonium",
+    "year": 2017,
+    "hold": true
+   },
+   {
+    "id": "FH_OCqcGm8Q",
+    "artist": "A Winged Victory for the Sullen",
+    "title": "Retour au Champs de Mars (live in London 2020)",
+    "year": 2020,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Z-FgWIBJTkE",
+    "artist": "A Winged Victory for the Sullen",
+    "title": "Atomos VI",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "6XgKlkGGZJk",
+    "artist": "Sarah Davachi",
+    "title": "Interlude V: Harmonic, for Woodwinds",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "gKwZuYA7Lfk",
+    "artist": "Sarah Davachi",
+    "title": "Songs of the Smile's Fig: III. Follies",
+    "year": 2026,
+    "hold": true
+   },
+   {
+    "id": "AF3uKyGv86M",
+    "artist": "Sarah Davachi",
+    "title": "Instrumental I (Stingray Classical session)",
+    "year": 2021,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "TWvDLd2ZcTU",
+    "artist": "Ana Roxanne",
+    "title": "Consolación",
+    "year": 2023,
+    "type": "Visualizer",
+    "hold": true
+   },
+   {
+    "id": "ddIGkAtdLYc",
+    "artist": "Ana Roxanne",
+    "title": "Ooh Baby Baby (live at Union Station)",
+    "year": 2019,
+    "type": "Live performance",
+    "hold": true
+   },
+   {
+    "id": "Tnf1Bu_JlG8",
+    "artist": "Loscil",
+    "title": "candling",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "ZS6KgmzVMrk",
+    "artist": "Loscil",
+    "title": "In Threes",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "X4Usv_D8oj0",
+    "artist": "Loscil",
+    "title": "Sea Island Murders",
+    "year": 2014,
+    "hold": true
+   },
+   {
+    "id": "Gr1Tp4ZkDQ8",
+    "artist": "Rachika Nayar",
+    "title": "memory as miniatures",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "RJfW3xsWXWw",
+    "artist": "Rachika Nayar",
+    "title": "clarity",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "ahnjVFvVHGI",
+    "artist": "Rachika Nayar",
+    "title": "Losing Too Is Still Ours",
+    "year": 2021,
+    "hold": true
+   },
+   {
+    "id": "M_V-XFfShOg",
+    "artist": "Rachika Nayar",
+    "title": "Behold",
+    "year": 2018,
+    "hold": true
+   },
+   {
+    "id": "H1Um2O9Vsr4",
+    "artist": "Kara-Lis Coverdale",
+    "title": "Daze",
+    "year": 2025,
+    "hold": true
+   },
+   {
+    "id": "pZ6viB_htwE",
+    "artist": "Kara-Lis Coverdale",
+    "title": "Touch Me & Die",
+    "year": 2015,
+    "hold": true
    }
   ]
  }
