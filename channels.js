@@ -5035,7 +5035,8 @@ window.CHANNELS = [
     "dur": 276,
     "type": "Visualizer",
     "views": 2627,
-    "pop": "Dungeon"
+    "pop": "Dungeon",
+    "until": "2026-12-08T14:22:00Z"
    },
    {
     "id": "s4prQ11orEM",
@@ -8837,6 +8838,15 @@ window.CHANNELS = [
     "type": "Live set",
     "dur": 3637,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "TdRUzT6Eci0",
+    "artist": "Silent Servant",
+    "title": "M-90",
+    "dur": 276,
+    "type": "Visualizer",
+    "views": 2627,
+    "from": "2026-12-08T14:22:00Z"
    }
   ]
  },
