@@ -1,0 +1,11 @@
+# Videos to add. One per line: the channel, then the YouTube link. Save (commit) and the lineup bot files
+# them within a few minutes: it looks up the length, views and year, checks the video plays on other sites,
+# and puts it on air. Lines it adds disappear from here; lines it can't add stay, starting "# skipped (reason)".
+#
+#   strobe https://www.youtube.com/watch?v=xxxxxxxxxxx
+#   leather https://youtu.be/xxxxxxxxxxx | Artist | Title | Music video | 2024
+#
+# After the link, | Artist | Title | Type | Year are optional. Without them the bot reads the name from the
+# YouTube title ("Artist - Title" works best). Types: Music video, Live performance, Live set, Visualizer.
+# Channels: divas, feedback, leather, dungeon, strobe, robots, hyper, paracetamol.
+

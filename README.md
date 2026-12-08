@@ -94,3 +94,18 @@ Measuring also drops videos that won't embed, or are blocked where you are.
 - Voting. Shared votes need a small backend (e.g. Supabase).
 - Submissions.
 - Scheduled live sets.
+
+## Lineup bot (adds videos, keeps the lineup healthy)
+
+A GitHub Action (`.github/workflows/lineup.yml` runs `tools/lineup-bot.mjs`) runs every night, whenever
+`inbox.txt` or `channels.js` is pushed, and on demand from the Actions tab ("Lineup bot" → "Run workflow").
+
+- **Add a video:** put `channel link` on a new line in `inbox.txt` and commit it (the GitHub app works).
+  The bot looks up the length, views and year, tries the video in a real YouTube player, and puts it on air.
+- **Held videos** (`"hold": true`) go on air once YouTube confirms they play.
+- **Videos on air** that get deleted, made private or blocked from other sites come off air.
+- **Each new month** it drops entries that ended last month, which changes nothing on screen.
+
+Every change starts 10 minutes after the run with a `from`/`until` date, so what already aired never reshuffles.
+It needs the YouTube API key as the repo secret `YT_API_KEY` (Settings → Secrets and variables → Actions).
+The run summary on the Actions tab lists what changed.

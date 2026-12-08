@@ -6,7 +6,8 @@
 //   removed:  add  "until": "<ISO time of the change>"  to the video (keep it in the list until the next month starts)
 //   added:    add  "from":  "<ISO time of the change>"  to the new video
 //   moved:    "until" on the old channel + a copy with "from" on the new one
-//   held:     "hold": true keeps a video off air until it's measured (menu -> Measure); then swap it for "from"
+//   held:     "hold": true keeps a video off air until it's measured; the lineup bot then swaps it for "from"
+// Easiest: put the link in inbox.txt and let the lineup bot (tools/lineup-bot.mjs, runs on GitHub) do the dating.
 // The schedule replays the month with each video only inside its window, so the past stays as it was and cooldowns
 // carry on from what really played. Deleting or adding without dates reshuffles the whole month (repeats right after).
 //
