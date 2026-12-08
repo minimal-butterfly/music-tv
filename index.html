@@ -771,15 +771,25 @@ html.fs body{overflow:hidden}
 <script>
 {
 const DEF = window.DEFAULT_DUR || 240;
-const CH = [];
+const CH = [], eraCache = new Map(), changeCache = new Map();   // caches are per lineup: cleared on every reload
 function loadLineup() {                       // (re)build the playable lineup from window.CHANNELS
   const DUR = window.DURATIONS || {};
-  for (const c of window.CHANNELS || []) for (const v of c.videos) {
-    if (v.raw === undefined) v.raw = v.dur || 0;                        // length from the Sheet, before any fallback
-    v.measured = DUR[v.id] > 0 || v.raw > 0;
-    v.dur = DUR[v.id] || v.raw || DEF;
+  const now = Date.now();
+  for (const c of window.CHANNELS || []) {
+    // A video can carry "from" (added) and "until" (removed) times. The schedule replays the month with each video only
+    // inside its own window, so a change to the lineup never rewrites what has already aired: everything before the
+    // change comes out exactly as before, and cooldowns carry on from what really played.
+    if (!c.all) c.all = c.videos;
+    for (const v of c.all) {
+      if (v.raw === undefined) v.raw = v.dur || 0;                      // length from the Sheet, before any fallback
+      v.measured = DUR[v.id] > 0 || v.raw > 0;
+      v.dur = DUR[v.id] || v.raw || DEF;
+      v.t0 = v.from ? Date.parse(v.from) : -Infinity; v.t1 = v.until ? Date.parse(v.until) : Infinity;
+    }
+    c.videos = c.all.filter(v => v.t0 <= now && now < v.t1);          // on air now: lists, counts and the menu use these
   }
   CH.length = 0; CH.push(...(window.CHANNELS || []).filter(c => c.videos.length));   // empty channels stay hidden
+  eraCache.clear(); changeCache.clear();
 }
 loadLineup();
 const NAME = window.NETWORK_NAME || 'TBA';
@@ -851,11 +861,16 @@ const ERAS = window.ERAS ?? [
 ];
 const ERA_LEAN = window.ERA_LEAN ?? 1.5, ERA_MIN = window.ERA_MIN ?? 3;
 const inEra = (v, e) => v.year != null && v.year >= e.from && v.year <= e.to;
-const eraCache = new Map();
-function erasOf(c) {                             // the decades this channel has enough videos in, with how many
-  const key = c + ':' + bad.size;
+const liveAt = (c, t) => CH[c].all.filter(v => v.t0 <= t && t < v.t1);      // the channel's lineup at time t
+function changesOf(c) {                          // every moment this channel's lineup changed, in order
+  if (!changeCache.has(c)) changeCache.set(c, [...new Set(CH[c].all.flatMap(v => [v.t0, v.t1]).filter(isFinite))].sort((a, b) => a - b));
+  return changeCache.get(c);
+}
+function segOf(c, t) { const ch = changesOf(c); let k = 0; while (k < ch.length && ch[k] <= t) k++; return k; }
+function erasOf(c, t) {                          // the decades this channel has enough videos in, with how many
+  const k = segOf(c, t), key = c + ':' + k;
   if (!eraCache.has(key)) {
-    const vids = CH[c].videos.filter(v => !bad.has(v.id));
+    const vids = liveAt(c, t);
     const list = ERAS.map(e => ({ ...e, count: vids.filter(v => inEra(v, e)).length })).filter(e => e.count >= ERA_MIN);
     eraCache.set(key, list.length >= 2 ? list : []);
   }
@@ -865,12 +880,25 @@ function blockAt(c, t) {
   if (!BLOCKS.length) return null;
   const e = monthStart(t), i = Math.floor((t - e) / BLOCK_MS), n = BLOCKS.length;
   const b = { ...BLOCKS[((i + c) % n + n) % n], start: e + i * BLOCK_MS, end: e + (i + 1) * BLOCK_MS, era: null };
-  const er = erasOf(c), m = er.length;
+  const er = erasOf(c, t), m = er.length;
   if (m) { b.era = er[((i + Math.floor(i / n) + c) % m + m) % m]; b.label = b.name + ' · ' + b.era.name; } else b.label = b.name;
   return b;
 }
 function makeState(c, epoch) {
-  const ch = CH[c], vids = ch.videos.filter(v => !bad.has(v.id));
+  const s = { c, last: new Map(), recent: [], items: [], credit: new Map(), r: rng(hash(CH[c].id + ':' + epoch)), epoch };
+  const p = params(c, liveAt(c, epoch));
+  const warm = p ? Math.max(2 * p.cool, ...p.wait.values(), 864e5) : 864e5;   // start early so the first hours of the month already have a history
+  s.end = epoch - warm;
+  setParams(s);
+  return s;
+}
+function setParams(s) {                          // (re)load the rules for the lineup in force at s.end; history carries over
+  const c = s.c, ch = changesOf(c), t = s.end;
+  Object.assign(s, params(c, liveAt(c, t)) || { arts: [], none: true });
+  s.next = ch.find(x => x > t) ?? Infinity;
+}
+function params(c, vids) {
+  const ch = CH[c];
   if (!vids.length) return null;
   const total = vids.reduce((s, v) => s + v.dur, 0) * 1000;
   const gap = Math.min(ch.artistGap ?? GAP, new Set(vids.map(who)).size - 1);
@@ -915,16 +943,17 @@ function makeState(c, epoch) {
   }
   const ranked = vids.filter(v => v.views != null).sort((x, y) => y.views - x.views), quarter = new Map();
   ranked.forEach((v, k) => quarter.set(v.id, Math.min(3, Math.floor(4 * k / ranked.length))));
-  const warm = Math.max(2 * cool, ...wait.values(), 864e5);   // start early so the first hours of the month already have a history
-  return { c, quarter, arts: A, cool, wait, soft, weight, gap, last: new Map(), recent: [], r: rng(hash(ch.id + ':' + epoch)), items: [], end: epoch - warm, epoch };
+  return { quarter, arts: A, cool, wait, soft, weight, gap, none: false };
 }
 function pick(s) {
+  if (s.end >= s.next) setParams(s);
+  if (s.none) { s.end = s.next; return; }         // nothing on this channel for a while: skip to the next change
   const t = s.end, recent = s.recent.slice(-s.gap), r = s.r;
   const blk = blockAt(s.c, t), tilt = blk ? blk.tilt : null;
   const tb = v => { if (!tilt) return 0; const q = s.quarter.get(v.id); return q === undefined ? (tilt[1] + tilt[2]) / 2 : tilt[q]; };
   const era = blk && blk.era, eb = v => era && inEra(v, era) ? ERA_LEAN : 0;
   const lean = v => tb(v) + eb(v);
-  for (const [, a] of s.arts) a.credit = Math.min(a.credit + a.share, 3);
+  for (const [n, a] of s.arts) s.credit.set(n, Math.min((s.credit.get(n) || 0) + a.share, 3));
   const setLately = s.items.slice(-SHORTS).some(x => isLong(x.v));   // a DJ set within the last SHORT_BETWEEN videos
   const scores = {};
   // relax 0: every rest applies; 1: the per-video limit gives way; 2: long videos may also come back at the normal cooldown.
@@ -936,7 +965,7 @@ function pick(s) {
     let best = null, bs = -Infinity, fb = null, fs = -Infinity, any = null;
     for (const [name, a] of s.arts) {
       const ok = a.vids.filter(free); if (!ok.length) continue;
-      const score = (scores[name] ?? (scores[name] = a.credit + r() * 0.5)) + Math.max(...ok.map(lean));
+      const score = (scores[name] ?? (scores[name] = s.credit.get(name) + r() * 0.5)) + Math.max(...ok.map(lean));
       if (!recent.includes(name) && score > bs) { bs = score; best = [name, a, ok]; }
       if (name !== justPlayed && score > fs) { fs = score; fb = [name, a, ok]; }
       if (!any) any = [name, a, ok];
@@ -963,24 +992,40 @@ function pick(s) {
   }
   let v = ok[0], vs = Infinity;
   for (const x of ok) { const sc = (s.last.get(x.id) ?? (t - 4 * s.cool)) - r() * s.cool - (tb(x) * 0.2 + eb(x) * 0.5) * s.cool; if (sc < vs) { vs = sc; v = x; } }
-  a.credit -= 1; s.last.set(v.id, t); s.recent.push(name); if (s.recent.length > 20) s.recent.shift();
+  s.credit.set(name, s.credit.get(name) - 1); s.last.set(v.id, t); s.recent.push(name); if (s.recent.length > 20) s.recent.shift();
   s.items.push({ v, start: t, blk: blk && blk.name, era: era && era.name }); s.end += v.dur * 1000;
 }
 const sched = {};
 function schedule(c, now) {
-  const epoch = monthStart(now), key = c + ':' + epoch + ':' + [...bad].join(',');
+  const epoch = monthStart(now), key = c + ':' + epoch;
   let s = sched[key];
   if (s === undefined) s = sched[key] = makeState(c, epoch);
   if (!s) return null;
-  while (s.end <= now + 36e5) pick(s);              // always an hour ahead, so "next" is known
+  while (s.end <= now + 36e5) pick(s);
+  if (!s.items.length) return null;              // always an hour ahead, so "next" is known
   if (s.items.length > 400) { const cut = s.items.findIndex(x => x.start + x.v.dur * 1000 > now - 36e5); if (cut > 50) s.items.splice(0, cut - 50); }
   return s;
 }
 function slotAt(c, now = Date.now()) {
   const s = schedule(c, now); if (!s) return null;
   let i = s.items.length - 1; while (i > 0 && s.items[i].start > now) i--;
-  const it = s.items[i], nx = s.items[i + 1];
-  return { v: it.v, off: (now - it.start) / 1000, end: it.start + it.v.dur * 1000, next: nx && nx.v };
+  const it = s.items[i], nx = s.items[i + 1], end = it.start + it.v.dur * 1000;
+  const v = bad.has(it.v.id) ? standIn(s, i) : it.v;
+  if (!v) return null;
+  return { v, off: (now - it.start) / 1000, end, next: nx && nx.v, standIn: v !== it.v };
+}
+// A video that fails here (blocked in this country, removed) is skipped without touching the schedule, so the history
+// and everyone else's channel stay as they are. Its slot is covered by a stand-in: one that hasn't aired within the
+// cooldown and isn't coming up in the next hour, by an artist not just played, long enough to fill the slot if possible.
+function standIn(s, i) {
+  const it = s.items[i], len = it.v.dur, near = new Set(), arts = new Set();
+  for (const x of s.items) if (x.start > it.start - s.cool && x.start < it.start + 36e5) near.add(x.v.id);
+  for (let k = Math.max(0, i - s.gap); k <= Math.min(s.items.length - 1, i + 1); k++) arts.add(who(s.items[k].v));
+  const all = liveAt(s.c, it.start).filter(v => !bad.has(v.id) && !isLong(v));
+  const tiers = [all.filter(v => !near.has(v.id) && !arts.has(who(v))), all.filter(v => !near.has(v.id)), all];
+  const pool = tiers.find(t => t.length); if (!pool) return null;
+  const fits = pool.filter(v => v.dur >= len), from = fits.length ? fits : pool;
+  return from.slice().sort((a, b) => hash(a.id + it.start) - hash(b.id + it.start))[0];
 }
 
 /* ── theme + text ── */

@@ -2,6 +2,13 @@
 // Every row with a YouTube link is included unless its status is "Removed".
 // A channel with no videos stays hidden until it gets some.
 //
+// Changing the lineup without reshuffling what already aired: don't delete or move a video, date it instead.
+//   removed:  add  "until": "<ISO time of the change>"  to the video (keep it in the list until the next month starts)
+//   added:    add  "from":  "<ISO time of the change>"  to the new video
+//   moved:    "until" on the old channel + a copy with "from" on the new one
+// The schedule replays the month with each video only inside its window, so the past stays as it was and cooldowns
+// carry on from what really played. Deleting or adding without dates reshuffles the whole month (repeats right after).
+//
 // dur = length in seconds. Unknown lengths fall back to DEFAULT_DUR until you run
 // menu -> "Measure all channels" once and save the result as durations.js.
 
