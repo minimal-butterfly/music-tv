@@ -478,10 +478,10 @@ html.fs body{overflow:hidden}
     box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink)}   /* the top of the menu cell; hatching fills the rest */
   html:not(.fs) .menu-btn .ml{max-width:none;opacity:1;font-size:15px;font-weight:700;transition:none}
   html:not(.fs) .menu-btn:is(:hover,:focus-visible){background:var(--ink);color:var(--box);padding-left:20px;gap:12px}
-  /* channel cell: number over logo, tagline bar along the bottom. The same width on every channel: the first two
-     columns, so its right edge is the grid line the credits area below ends on. The GIF window (.g1, same grid
-     area, drawn behind) fills the rest of the row. Padding: 16px top, 24px sides, 16px between logo and tagline. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:max(var(--S),560px);max-width:100%;z-index:1;border:0;padding:16px 24px 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
+  /* channel cell: number over logo, tagline bar along the bottom. The same width on every channel: the left
+     column, so its right edge meets the picture's left edge. The logo shrinks to fit (refit). The GIF window
+     (.g1, same grid area, drawn behind) fills the rest of the row. Padding: 16px all round, 16px between logo and tagline. */
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:calc(var(--S) + 1px);max-width:100%;z-index:1;border:0;padding:16px 16px 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
   html:not(.fs) .chno{display:block;padding-top:0;line-height:1}   /* CH number over the logo */
@@ -490,13 +490,13 @@ html.fs body{overflow:hidden}
   html:not(.fs) .top .tag{margin-top:auto}
   /* tagline: a contrasting bar along the bottom of the channel box, edge to edge, in the channel's ink.
      One line. Longer than the box, it scrolls like the ticker in the footer (tagTicker), and pauses on hover. */
-  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -24px;max-width:none;font-size:13px;line-height:1.35;text-align:left;opacity:1;white-space:nowrap;
+  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -16px;max-width:none;font-size:13px;line-height:1.35;text-align:left;opacity:1;white-space:nowrap;
     background:var(--ink);color:var(--box)}
   html:not(.fs) .tag:empty{display:none}
-  html:not(.fs) .tag .band{display:block;padding:9px 24px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-  html:not(.fs) .tag.run .band{padding:9px 0;text-overflow:clip;mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+  html:not(.fs) .tag .band{display:block;padding:9px 16px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  html:not(.fs) .tag.run .band{padding:9px 0;text-overflow:clip;mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
   html:not(.fs) .tg-track{display:flex;align-items:center;width:max-content;animation:tk var(--tkd,30s) linear infinite}
-  html:not(.fs) .tg-item{flex:none;padding:0 24px}
+  html:not(.fs) .tg-item{flex:none;padding:0 16px}
   html:not(.fs) .tag .tg-track > *{display:block}
   html:not(.fs) .tag.run:hover .tg-track{animation-play-state:paused}
   html:not(.fs) .tag.f-box .frame{display:none}
@@ -1065,7 +1065,7 @@ function boxOf(bg, ink) {
 function refit() {                            // size the logos to their rows (again once a logo font has loaded)
   const top = document.querySelector('.top'), cs = getComputedStyle(top);
   const inner = top.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  if (inner > 0) fit($('logo'), DESK.matches ? Math.min(240, innerWidth * .16) : inner - 8);   // desktop: the cell hugs the logo, so cap the logo (240px leaves the tagline room)
+  if (inner > 0) fit($('logo'), DESK.matches ? inner : inner - 8);   // desktop: the cell is the left column's width; the logo fits inside it
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
   frameTag(); placeMark();
