@@ -293,15 +293,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "i3Jv9fNPjgk",
-    "artist": "Azealia Banks",
-    "title": "'212",
-    "year": 2011,
-    "dur": 206,
-    "views": 262887686,
-    "pop": "Mainstream"
-   },
-   {
     "id": "HG7I4oniOyA",
     "artist": "Annie Lennox",
     "title": "Why",
@@ -1781,6 +1772,76 @@ window.CHANNELS = [
     "dur": 230,
     "views": 462,
     "pop": "Dungeon"
+   },
+   {
+    "id": "B6BbTfGy_rc",
+    "artist": "Natanya",
+    "title": "FANTASISE",
+    "year": 2026,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "KY05ZtXODNY",
+    "artist": "Natanya",
+    "title": "FREAKSHOW",
+    "year": 2026,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "CpNypwe69TE",
+    "artist": "Natanya",
+    "title": "PLAY WITH A KISS!",
+    "year": 2026,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "wTbUCZknPkg",
+    "artist": "Natanya",
+    "title": "CANDYLAND!",
+    "year": 2026,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "ULKU0_OAAF0",
+    "artist": "Natanya",
+    "title": "Jezebel",
+    "year": 2025,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "OnzPKc8Laig",
+    "artist": "Natanya",
+    "title": "Say The Word",
+    "year": 2025,
+    "director": "Claryn Chong"
+   },
+   {
+    "id": "A8LBQF0B0js",
+    "artist": "Natanya",
+    "title": "Guitar",
+    "year": 2025,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "bQHf85YBhws",
+    "artist": "Natanya",
+    "title": "Dangerous",
+    "year": 2025,
+    "director": "Tally Francis"
+   },
+   {
+    "id": "4O7EKrtlNww",
+    "artist": "Natanya",
+    "title": "Daydream",
+    "year": 2025,
+    "director": "Claryn Chong"
+   },
+   {
+    "id": "lLCXuSfXgow",
+    "artist": "Natanya",
+    "title": "boombox",
+    "year": 2024,
+    "director": "Claryn Chong"
    }
   ]
  },
