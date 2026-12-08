@@ -2671,16 +2671,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "1EdUjlawLJM",
-    "artist": "Joy Division",
-    "title": "Atmosphere",
-    "year": 1988,
-    "director": "Anton Corbijn",
-    "dur": 273,
-    "views": 20652744,
-    "pop": "Mainstream"
-   },
-   {
     "id": "s-5Xgw6d3h0",
     "artist": "Cocteau Twins",
     "title": "Pearly-Dewdrops' Drops",
@@ -4997,6 +4987,16 @@ window.CHANNELS = [
     "dur": 325,
     "views": 5372805,
     "pop": "Indie"
+   },
+   {
+    "id": "1EdUjlawLJM",
+    "artist": "Joy Division",
+    "title": "Atmosphere",
+    "year": 1988,
+    "director": "Anton Corbijn",
+    "dur": 273,
+    "views": 20652744,
+    "pop": "Mainstream"
    },
    {
     "id": "GDhNyE6GC2U",
