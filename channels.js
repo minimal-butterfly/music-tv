@@ -1786,70 +1786,190 @@ window.CHANNELS = [
     "artist": "Natanya",
     "title": "FANTASISE",
     "year": 2026,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "B6BbTfGy_rc",
+    "artist": "Natanya",
+    "title": "FANTASISE",
+    "year": 2026,
+    "director": "Tally Francis",
+    "dur": 231,
+    "views": 74137,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "KY05ZtXODNY",
     "artist": "Natanya",
     "title": "FREAKSHOW",
     "year": 2026,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "KY05ZtXODNY",
+    "artist": "Natanya",
+    "title": "FREAKSHOW",
+    "year": 2026,
+    "director": "Tally Francis",
+    "dur": 214,
+    "views": 108223,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "CpNypwe69TE",
     "artist": "Natanya",
     "title": "PLAY WITH A KISS!",
     "year": 2026,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "CpNypwe69TE",
+    "artist": "Natanya",
+    "title": "PLAY WITH A KISS!",
+    "year": 2026,
+    "director": "Tally Francis",
+    "dur": 274,
+    "views": 98463,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "wTbUCZknPkg",
     "artist": "Natanya",
     "title": "CANDYLAND!",
     "year": 2026,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "wTbUCZknPkg",
+    "artist": "Natanya",
+    "title": "CANDYLAND!",
+    "year": 2026,
+    "director": "Tally Francis",
+    "dur": 228,
+    "views": 204286,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "ULKU0_OAAF0",
     "artist": "Natanya",
     "title": "Jezebel",
     "year": 2025,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "ULKU0_OAAF0",
+    "artist": "Natanya",
+    "title": "Jezebel",
+    "year": 2025,
+    "director": "Tally Francis",
+    "dur": 202,
+    "views": 186039,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "OnzPKc8Laig",
     "artist": "Natanya",
     "title": "Say The Word",
     "year": 2025,
-    "director": "Claryn Chong"
+    "director": "Claryn Chong",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "OnzPKc8Laig",
+    "artist": "Natanya",
+    "title": "Say The Word",
+    "year": 2025,
+    "director": "Claryn Chong",
+    "dur": 159,
+    "views": 86187,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "A8LBQF0B0js",
     "artist": "Natanya",
     "title": "Guitar",
     "year": 2025,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "A8LBQF0B0js",
+    "artist": "Natanya",
+    "title": "Guitar",
+    "year": 2025,
+    "director": "Tally Francis",
+    "dur": 180,
+    "views": 179780,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "bQHf85YBhws",
     "artist": "Natanya",
     "title": "Dangerous",
     "year": 2025,
-    "director": "Tally Francis"
+    "director": "Tally Francis",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "bQHf85YBhws",
+    "artist": "Natanya",
+    "title": "Dangerous",
+    "year": 2025,
+    "director": "Tally Francis",
+    "dur": 176,
+    "views": 98114,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "4O7EKrtlNww",
     "artist": "Natanya",
     "title": "Daydream",
     "year": 2025,
-    "director": "Claryn Chong"
+    "director": "Claryn Chong",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "4O7EKrtlNww",
+    "artist": "Natanya",
+    "title": "Daydream",
+    "year": 2025,
+    "director": "Claryn Chong",
+    "dur": 142,
+    "views": 98563,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "lLCXuSfXgow",
     "artist": "Natanya",
     "title": "boombox",
     "year": 2024,
-    "director": "Claryn Chong"
+    "director": "Claryn Chong",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "lLCXuSfXgow",
+    "artist": "Natanya",
+    "title": "boombox",
+    "year": 2024,
+    "director": "Claryn Chong",
+    "dur": 210,
+    "views": 42880,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "r1JfQ_rthvI",
@@ -8227,7 +8347,19 @@ window.CHANNELS = [
     "artist": "Japanese Telecom",
     "title": "Virtual Geisha (She Interacts) / Japanese Matrix",
     "year": 2001,
-    "type": "Visualizer"
+    "type": "Visualizer",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "pE-WdRD8IJ0",
+    "artist": "Japanese Telecom",
+    "title": "Virtual Geisha (She Interacts) / Japanese Matrix",
+    "year": 2001,
+    "type": "Visualizer",
+    "dur": 285,
+    "views": 4071,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "CSQDOiyACCM",
@@ -10970,65 +11102,180 @@ window.CHANNELS = [
     "artist": "Ninajirachi",
     "title": "It's You (feat. daine)",
     "year": 2026,
-    "director": "Aria Z"
+    "director": "Aria Z",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "r6DU15rWnJs",
+    "artist": "Ninajirachi",
+    "title": "It's You (feat. daine)",
+    "year": 2026,
+    "director": "Aria Z",
+    "dur": 173,
+    "views": 542549,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "p2ZdeIKJA8c",
     "artist": "Ninajirachi",
     "title": "Infohazard",
-    "year": 2025
+    "year": 2025,
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "p2ZdeIKJA8c",
+    "artist": "Ninajirachi",
+    "title": "Infohazard",
+    "year": 2025,
+    "dur": 274,
+    "views": 2326839,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "MxekyGtqcNE",
     "artist": "Ninajirachi",
     "title": "iPod Touch",
-    "year": 2025
+    "year": 2025,
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "MxekyGtqcNE",
+    "artist": "Ninajirachi",
+    "title": "iPod Touch",
+    "year": 2025,
+    "dur": 241,
+    "views": 2238926,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "HWl1Tu9oZmY",
     "artist": "Ninajirachi",
     "title": "Fuck My Computer",
     "year": 2025,
-    "director": "Ball Bass John"
+    "director": "Ball Bass John",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "HWl1Tu9oZmY",
+    "artist": "Ninajirachi",
+    "title": "Fuck My Computer",
+    "year": 2025,
+    "director": "Ball Bass John",
+    "dur": 193,
+    "views": 525179,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "K9AJIlVE0YA",
     "artist": "Ninajirachi",
     "title": "All I Am",
     "year": 2025,
-    "director": "Passive Kneeling"
+    "director": "Passive Kneeling",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "K9AJIlVE0YA",
+    "artist": "Ninajirachi",
+    "title": "All I Am",
+    "year": 2025,
+    "director": "Passive Kneeling",
+    "dur": 193,
+    "views": 786261,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "KmnBVtosVik",
     "artist": "Ninajirachi",
     "title": "Ice u out (feat. Kota Banks)",
-    "year": 2025
+    "year": 2025,
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "KmnBVtosVik",
+    "artist": "Ninajirachi",
+    "title": "Ice u out (feat. Kota Banks)",
+    "year": 2025,
+    "dur": 205,
+    "views": 263370,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "bmjouiS2lQs",
     "artist": "Ninajirachi",
     "title": "girl EDM",
-    "year": 2024
+    "year": 2024,
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "bmjouiS2lQs",
+    "artist": "Ninajirachi",
+    "title": "girl EDM",
+    "year": 2024,
+    "dur": 192,
+    "views": 235973,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "MTN6TPORuaM",
     "artist": "Ninajirachi",
     "title": "Wayside",
     "year": 2023,
-    "director": "Passive Kneeling"
+    "director": "Passive Kneeling",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "MTN6TPORuaM",
+    "artist": "Ninajirachi",
+    "title": "Wayside",
+    "year": 2023,
+    "director": "Passive Kneeling",
+    "dur": 149,
+    "views": 425003,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "Mdg9mmkoTOM",
     "artist": "Ninajirachi",
     "title": "Things I Never Nu",
-    "year": 2022
+    "year": 2022,
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "Mdg9mmkoTOM",
+    "artist": "Ninajirachi",
+    "title": "Things I Never Nu",
+    "year": 2022,
+    "dur": 229,
+    "views": 25031,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "Y-rlbZpyaQM",
     "artist": "Ninajirachi",
     "title": "Petroleum",
     "year": 2022,
-    "director": "Passive Kneeling"
+    "director": "Passive Kneeling",
+    "dur": 240,
+    "until": "2026-12-08T03:27:00Z"
+   },
+   {
+    "id": "Y-rlbZpyaQM",
+    "artist": "Ninajirachi",
+    "title": "Petroleum",
+    "year": 2022,
+    "director": "Passive Kneeling",
+    "dur": 203,
+    "views": 54933,
+    "from": "2026-12-08T03:27:00Z"
    },
    {
     "id": "GxpyBH2y-ms",

@@ -1701,7 +1701,7 @@ $('vGo').onclick = async () => {
   const key = $('vKey').value.trim();
   if (!key) { $('mStatus').textContent = 'Paste your YouTube API key first.'; return; }
   try { localStorage.setItem(KEYK, key); } catch (e) {}
-  const ids = [...new Set((window.CHANNELS || []).flatMap(c => c.videos.map(v => v.id)))];
+  const ids = [...new Set((window.CHANNELS || []).flatMap(c => (c.all || c.videos).map(v => v.id)))];   // held videos too
   const out = {}, gone = [], noEmbed = [];
   for (let i = 0; i < ids.length; i += 50) {
     const batch = ids.slice(i, i + 50);
