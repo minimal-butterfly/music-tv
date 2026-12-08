@@ -1053,16 +1053,6 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
-    "id": "L43gRv9Et2w",
-    "artist": "Slayyyter",
-    "title": "crank 2",
-    "year": 2026,
-    "director": "Slayyyter",
-    "dur": 252,
-    "views": 2850790,
-    "pop": "Indie"
-   },
-   {
     "id": "CY_mohRjzqM",
     "artist": "Slayyyter",
     "title": "hey boyyy",
