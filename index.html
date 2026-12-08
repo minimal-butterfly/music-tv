@@ -590,7 +590,11 @@ html.fs body{overflow:hidden}
 .sheet .sh-head + .sec{margin-top:16px}
 .sheet .sec > h2{margin:0 0 12px;padding:0;border:0;font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1.15}
 .sheet .chlist{margin:0 -16px -16px}   /* the channel list runs edge to edge inside its box */
-.sheet .chlist li:last-child button{border-bottom:0}
+/* except the channels: no frame, the full width of the menu; the title and numbers line up with the boxes' left edge */
+.sheet .sec:has(> .chlist){margin-left:-20px;margin-right:-20px;padding:14px 0 0;border:0;background:none}
+.sheet .sec:has(> .chlist) > h2{padding:0 20px}
+.sheet .sec > .chlist{margin:0}
+.sheet .chlist button{padding-left:20px;padding-right:20px}
 .sheet .sec:has(> .join-menu){padding:0;border:0;background:none}   /* the volunteers note is its own box already */
 #tools h2{margin:0 0 12px;padding-top:10px;border-top:2px solid var(--ink);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .sheet h2{font-size:13px;font-weight:800;margin:26px 0 8px}
