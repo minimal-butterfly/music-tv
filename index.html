@@ -104,31 +104,31 @@ body{isolation:isolate}
     <stop offset="0" style="stop-color:color-mix(in srgb,var(--box) 96.5%,#fff)"/><stop offset=".45" style="stop-color:var(--box)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--box) 97%,#000)"/>
   </linearGradient>
   <filter id="rough" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
-    <feDisplacementMap in="SourceGraphic" in2="n1" scale="5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="3" xChannelSelector="R" yChannelSelector="G" result="d1"/>
     <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n2"/>
-    <feDisplacementMap in="d1" in2="n2" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
   <!-- the same texture, gentler, for the smaller corner logo on the picture -->
   <filter id="rough-sm" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="3" result="n1"/>
-    <feDisplacementMap in="SourceGraphic" in2="n1" scale="3" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="1.8" xChannelSelector="R" yChannelSelector="G" result="d1"/>
     <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
-    <feDisplacementMap in="d1" in2="n2" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    <feDisplacementMap in="d1" in2="n2" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
   <!-- every other channel: the same edges, more subtle -->
   <filter id="rough-soft" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
-    <feDisplacementMap in="SourceGraphic" in2="n1" scale="2.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
     <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n2"/>
-    <feDisplacementMap in="d1" in2="n2" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+    <feDisplacementMap in="d1" in2="n2" scale="0.9" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
   <!--   ...and for their corner logo -->
   <filter id="rough-soft-sm" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="3" result="n1"/>
-    <feDisplacementMap in="SourceGraphic" in2="n1" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n1"/>
+    <feDisplacementMap in="SourceGraphic" in2="n1" scale="0.9" xChannelSelector="R" yChannelSelector="G" result="d1"/>
     <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="4" result="n2"/>
-    <feDisplacementMap in="d1" in2="n2" scale="1" xChannelSelector="R" yChannelSelector="G"/>
+    <feDisplacementMap in="d1" in2="n2" scale="0.6" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
 </svg>
 <p class="netbar"><span class="nb-name"><svg class="nb-logo" viewBox="0 0 15 9.3" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0H15V9.3H0ZM.5 .5V8.8H14.5V.5Z" fill="currentColor" fill-rule="evenodd"/><rect x="2" y="7.2" width="11" height=".5" fill="currentColor"/><g fill="currentColor" transform="translate(2 1.6)"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/></g></svg><span class="nb-line">Music television, programmed by people</span><span id="netbar" class="vh">TBA - Taste Before Algorithm</span></span></p>

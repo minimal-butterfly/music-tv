@@ -2181,15 +2181,6 @@ window.CHANNELS = [
     "pop": "Underground"
    },
    {
-    "id": "GDiYXYgYraY",
-    "artist": "Shygirl",
-    "title": "Alyse",
-    "year": 2026,
-    "dur": 348,
-    "views": 212861,
-    "pop": "Underground"
-   },
-   {
     "id": "oyLe3EyJutk",
     "artist": "Shygirl",
     "title": "Lucky[Hymn]",
@@ -8555,6 +8546,15 @@ window.CHANNELS = [
    "bgFade": 0.35
   },
   "videos": [
+   {
+    "id": "GDiYXYgYraY",
+    "artist": "Shygirl",
+    "title": "Alyse",
+    "year": 2026,
+    "dur": 348,
+    "views": 212861,
+    "pop": "Underground"
+   },
    {
     "id": "h-9UvrLyj3k",
     "artist": "Aphex Twin",
