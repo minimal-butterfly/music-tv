@@ -7462,6 +7462,86 @@ window.CHANNELS = [
     "type": "Live set",
     "views": 5549444,
     "pop": "Indie"
+   },
+   {
+    "id": "bC9_OKu6nBQ",
+    "artist": "Function",
+    "title": "Boiler Room Berlin live set",
+    "year": 2014,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "LkY8BZMOHrI",
+    "artist": "Etapp Kyle",
+    "title": "HÖR Berlin, October 2021",
+    "year": 2021,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "aq49MJa_J50",
+    "artist": "Nastya Muravyova",
+    "title": "Boiler Room Kyiv x Cxema",
+    "year": 2018,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "x9VYKrtziSg",
+    "artist": "Sama' Abdulhadi",
+    "title": "Boiler Room: Palestine",
+    "year": 2018,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "JB_ak949TgE",
+    "artist": "Dasha Rush",
+    "title": "Paral·lel Festival 2026",
+    "year": 2026,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "SFe1gfRb8xo",
+    "artist": "CLTX b2b Sara Landry",
+    "title": "BCCO Tower Invites #4",
+    "year": 2022,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "x_tsFiDw9Kg",
+    "artist": "Nastia",
+    "title": "Boiler Room x Eristoff \"Into the Dark\" Liège",
+    "year": 2018,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "yf0k7kquvmw",
+    "artist": "Rrose",
+    "title": "Technokunst 001 release event, Kassa Budapest",
+    "year": 2025,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "t4lr-wDisS0",
+    "artist": "Phase Fatale",
+    "title": "SECTION., September 2025",
+    "year": 2025,
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "_UYEOeyRm4E",
+    "artist": "SNTS",
+    "title": "Boiler Room Berlin live set",
+    "year": 2015,
+    "type": "Live set",
+    "hold": true
    }
   ]
  },
