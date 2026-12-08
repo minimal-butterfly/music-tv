@@ -184,13 +184,16 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);z-index:3;width:0}
 </style>
   <div class="gcell g1" aria-hidden="true"></div><div class="gcell g2" aria-hidden="true"></div><div class="gcell gl" aria-hidden="true"></div><div class="gcell gr" aria-hidden="true"></div><div class="fill fill-cr" aria-hidden="true"></div>
-  <aside class="join join-side" aria-labelledby="join-side-h">
-    <p class="j-tag">Volunteers<span class="j-wide"> wanted</span></p>
-    <h2 id="join-side-h">Help co-create TBA!</h2>
-    <p class="j-lead">Pick what goes on air. We&rsquo;re looking for volunteers to shape TBA&rsquo;s programming.</p>
-    <ul class="j-list jbody"><li>Carefully selected mainstream hits</li><li>Underground gems</li><li>Eight channels, from pop divas to noise</li></ul>
-    <a class="pill j-cta join-link" href="#">Apply<span class="j-wide"> to join</span><span aria-hidden="true"> &rarr;</span></a>
-  </aside>
+  <div class="join-tip" id="joinWrap">
+    <button class="jt-trigger" id="joinBtn" aria-describedby="joinTip" aria-expanded="false"><span class="j-tag">Volunteers</span><span class="jt-h">Help co-create TBA!</span><span class="jt-more">More <span aria-hidden="true">&larr;</span></span></button>
+    <aside class="join join-side" id="joinTip" role="tooltip" aria-labelledby="join-side-h">
+      <p class="j-tag">Volunteers wanted</p>
+      <h2 id="join-side-h">Help co-create TBA!</h2>
+      <p class="j-lead">Pick what goes on air. We&rsquo;re looking for volunteers to shape TBA&rsquo;s programming.</p>
+      <ul class="j-list"><li>Carefully selected mainstream hits</li><li>Underground gems</li><li>Eight channels, from pop divas to noise</li></ul>
+      <a class="pill j-cta join-link" href="#">Apply to join<span aria-hidden="true"> &rarr;</span></a>
+    </aside>
+  </div>
   <main class="stage">
     <div class="tv" id="tv">
       <div id="yt"></div>
@@ -393,7 +396,7 @@ html.fs body{overflow:hidden}
   --box-grad:linear-gradient(180deg,color-mix(in srgb,var(--box) 96.5%,#fff) 0%,var(--box) 45%,color-mix(in srgb,var(--box) 97%,#000) 100%);
   --sheet-grad:linear-gradient(180deg,color-mix(in srgb,var(--bg) 94%,#fff) 0%,var(--bg) 35%,color-mix(in srgb,var(--bg) 93%,#000) 100%)}
 .cred{display:contents}                 /* phones: artist/title sit in the .now grid exactly as before */
-.gcell,.fill,.np-tag,.join-side{display:none}
+.gcell,.fill,.np-tag,.join-tip{display:none}
 .netbar{border-bottom-width:2px}
 .app{gap:0;padding:0}
 .top{background:var(--box-grad);padding:12px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));border-bottom:2px solid var(--ink)}
@@ -431,13 +434,19 @@ html.fs body{overflow:hidden}
   html:not(.fs) .fill{display:block;box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink);background:var(--hatch),var(--box-grad);z-index:1}
   html:not(.fs) .fill-cr{grid-area:cr}
   /* volunteers note: a panel at the top of the right column, under the menu cell */
-  html:not(.fs) .join-side{display:block;grid-area:gr;align-self:start;max-height:100%;overflow:auto;z-index:2;margin:0;padding:14px 14px 16px;background:var(--box-grad);color:var(--ink);
-    box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink);overflow-wrap:break-word}
-  html:not(.fs) .join-side h2{font-size:15px!important}
-  html:not(.fs) .join-side .j-lead{font-size:13px!important}
-  html:not(.fs) .join-side .j-list{font-size:12.5px}
-  @container (min-width:200px){ .join-side h2{font-size:17px!important} .join-side .j-lead{font-size:14px!important} .join-side .j-list{font-size:13px} }
-  @container (min-width:280px){ .join-side h2{font-size:20px!important} }
+  /* volunteers: a compact trigger at the top of the right column; the full note opens beside it on hover,
+     keyboard focus or tap, over the edge of the picture */
+  html:not(.fs) .join-tip{display:block;grid-area:gr;align-self:start;position:relative;z-index:6}
+  html:not(.fs) .jt-trigger{display:grid;gap:6px;justify-items:start;width:100%;padding:12px 14px 14px;text-align:left;color:var(--ink);background:var(--box-grad);
+    box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink);cursor:help}
+  html:not(.fs) .jt-trigger .j-tag{display:inline-block;margin:0;padding:3px 7px;background:#000;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.3}
+  html:not(.fs) .jt-h{font-size:15px;font-weight:800;line-height:1.2}
+  html:not(.fs) .jt-more{font-size:12px;font-weight:700;opacity:.75}
+  html:not(.fs) .join-tip:is(:hover,:focus-within,.open) .jt-trigger{background:var(--ink);color:var(--box)}
+  html:not(.fs) .join-tip:is(:hover,:focus-within,.open) .jt-trigger .j-tag{background:var(--box);color:var(--ink)}
+  html:not(.fs) .join-side{display:none;position:absolute;top:0;right:100%;width:300px;margin:0;padding:16px 18px 18px;background:var(--box);color:var(--ink);
+    border:2px solid var(--ink);box-shadow:6px 6px 0 0 color-mix(in srgb,var(--ink) 35%,transparent)}
+  html:not(.fs) .join-tip:is(:hover,:focus-within,.open) .join-side{display:block}
   html:not(.fs) .nb-name{position:absolute;top:0;left:var(--tbaX,50%);height:var(--H);transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;pointer-events:none}
   html:not(.fs) .nb-line{font-size:13px;line-height:1.3;opacity:1;white-space:normal;text-align:center;width:max-content;max-width:min(640px,46vw);padding:3px 10px;background:var(--box)}   /* on a panel, so it reads over any background */
   html:not(.fs) .nb-logo{width:90px;height:56px}   /* 6 screen pixels per logo pixel */
@@ -573,8 +582,6 @@ html.fs body{overflow:hidden}
 @container (max-width:170px){ .join .j-wide{display:none} .join .j-cta{padding:9px 6px} }   /* narrow column: "Volunteers", "Apply →" */
 .join-menu .j-cta{width:auto;display:inline-flex}
 /* donate on top of the volunteers note, split from it by a 2px rule */
-.join-side.compact .jbody{display:none}
-.join-side.compact.tight .j-lead{display:none}   /* short screens: the longer paragraph gives way, the call to action stays */
 .sec-support p{margin:0 0 10px!important}
 .sheet .bmc{color:inherit;text-decoration:none;font-weight:700}
 .sec-help p{font-size:13px!important;opacity:.75!important;margin:0!important}
@@ -976,12 +983,6 @@ function refit() {                            // size the logos to their rows (a
   fit($('iLogo'), innerWidth - 48);
   if ($('chlist')) fitList();
   frameTag(); placeMark();
-  const side = document.querySelector('.join-side');
-  if (side) {   // short screens: first the list gives way, then the pitch; the heading and the action always stay
-    side.classList.remove('compact', 'tight');
-    if (side.scrollHeight > side.clientHeight + 1) side.classList.add('compact');
-    if (side.scrollHeight > side.clientHeight + 1) side.classList.add('tight');
-  }
 }
 // TBA sits in the middle of the page, over the picture's centre line; if the channel box reaches it, it moves to
 // the middle of the space between the channel box and the menu cell instead.
@@ -1513,6 +1514,12 @@ function copy(text, btn) {
   const done = () => { const t = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = t, 1400); };
   navigator.clipboard.writeText(text).then(done).catch(() => { $('mOut').value = text; $('mOut').select(); });
 }
+(() => { const w = $('joinWrap'), b = $('joinBtn'); if (!w) return;
+  const set = on => { w.classList.toggle('open', on); b.setAttribute('aria-expanded', on); };
+  b.addEventListener('click', () => set(!w.classList.contains('open')));
+  document.addEventListener('click', e => { if (!w.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && w.classList.contains('open')) { set(false); b.focus(); } });
+})();
 document.querySelectorAll('.join-link').forEach(a => a.addEventListener('click', e => e.preventDefault()));   // placeholder until the form exists
 $('shareBtn').onclick = e => copy(location.href.split('#')[0] + '#' + CH[cur].id, e.currentTarget);
 
