@@ -7542,6 +7542,14 @@ window.CHANNELS = [
     "year": 2015,
     "type": "Live set",
     "hold": true
+   },
+   {
+    "id": "cvwbwu-hXyY",
+    "artist": "She's Hearing Voices",
+    "title": "HÖR Berlin: aufnahme + wiedergabe 15 years, February 2026",
+    "year": 2026,
+    "type": "Live set",
+    "hold": true
    }
   ]
  },
