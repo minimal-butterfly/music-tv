@@ -240,13 +240,13 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
       <div class="next" id="next"></div>
     </div>
     <div class="flip">
-      <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="fsb" id="fsBtn" aria-label="Full screen (F)" data-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span class="lb">Full screen</span></button>
       <div class="vol" id="volWrap">
-        <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+        <button class="mute" id="muteKey" aria-pressed="false" aria-label="Mute (space bar)" data-label="Mute (Space)"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span class="lb lb-off">Mute</span><span class="lb lb-on">Unmute</span></button>
         <div class="vpanel"><button type="button" class="vlab" id="volLab" tabindex="-1">Mute (Space)</button><input class="vrange" id="volRange" type="range" min="0" max="100" step="1" value="100" aria-label="Volume (+ and − keys)"><span class="vnum" id="volNum">Vol 100</span></div>
       </div>
-      <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg></button>
-      <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg></button>
+      <button id="up" aria-label="Previous channel" data-label="Previous channel (↑)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 15l7-7 7 7"/></svg><span class="lb">Previous</span></button>
+      <button id="down" aria-label="Next channel" data-label="Next channel (↓)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 9l7 7 7-7"/></svg><span class="lb">Next</span></button>
     </div>
   </footer>
 </div>
@@ -287,6 +287,7 @@ html.fs .lower b{font-size:clamp(20px,3vw,72px);font-size:clamp(20px,3.4cqw,80px
 html.fs .lower span{font-size:clamp(16px,2.1vw,52px);font-size:clamp(16px,2.4cqw,56px);padding:.15em .5em}
 html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
 .fsx svg,.flip svg{width:20px;height:20px}
+.flip .lb{display:none}
 /* hover labels: the label rolls out of the left side of its button, like the menu button,
    so button and label read as one bordered button of the same height */
 .flip button{position:relative}
@@ -475,15 +476,20 @@ html.fs body{overflow:hidden}
   /* controls cell: four buttons in a row, on the right end of the bottom row. Like the channel cell it hugs its
      content (never narrower than the column above it) and the GIF window .g2 fills the rest behind it. */
   html:not(.fs) .flip{grid-area:g2;justify-self:end;width:fit-content;min-width:var(--S);z-index:1;padding:0 20px;position:relative;right:auto;bottom:auto;background:var(--box-grad);
-    display:grid;grid-template-columns:repeat(4,44px);grid-auto-rows:44px;gap:6px;place-content:center;box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}
+    display:grid;grid-template-columns:repeat(4,78px);grid-auto-rows:60px;gap:6px;place-content:center;box-shadow:inset 0 0 0 1px var(--ink),-1px 0 0 0 var(--ink)}
   html:not(.fs) .flip button,html:not(.fs) .flip .vol{position:static;margin:0}
-  html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:44px;height:44px}   /* not the label button inside the volume panel */
+  html:not(.fs) .flip > button,html:not(.fs) .flip .mute{width:78px;height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}   /* not the label button inside the volume panel */
+  /* text labels under the icons */
+  html:not(.fs) .flip .lb{display:block;font-size:11.5px;font-weight:700;line-height:1;letter-spacing:.01em;white-space:nowrap}
+  html:not(.fs) .flip .mute .lb-on,html:not(.fs) .flip .mute[aria-pressed="true"] .lb-off{display:none}
+  html:not(.fs) .flip .mute[aria-pressed="true"] .lb-on{display:block;color:var(--bg)}
+  html:not(.fs) .flip > button::before{display:none!important}   /* the label is on the button now */
   /* hover labels and the volume slider roll out to the left of the cell, level with their row */
-  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 22px);bottom:auto;height:44px}
+  html:not(.fs) .flip button::before,html:not(.fs) .vpanel{top:calc(50% - 30px);bottom:auto;height:60px}
   /* while the volume slider is out, an invisible bridge (part of .vol) covers the full screen button between the
      sound button and the slider, so the pointer can travel left to the slider without the panel closing or the
-     full screen button grabbing the hover. The sound button is the second of four: its left edge is 47px left of centre. */
-  html:not(.fs) .vol:hover::after{content:"";position:absolute;z-index:3;left:0;width:calc(50% - 47px);top:calc(50% - 22px);height:44px}
+     full screen button grabbing the hover. The sound button is the second of four: its left edge is 81px left of centre. */
+  html:not(.fs) .vol:hover::after{content:"";position:absolute;z-index:3;left:0;width:calc(50% - 81px);top:calc(50% - 30px);height:60px}
   html:not(.fs) .flip button:hover:not([aria-pressed="true"]),html:not(.fs) .flip button:focus-visible:not([aria-pressed="true"]){border-left-color:currentColor}
 }
 </style>
