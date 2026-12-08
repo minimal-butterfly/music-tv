@@ -6,6 +6,7 @@
 //   removed:  add  "until": "<ISO time of the change>"  to the video (keep it in the list until the next month starts)
 //   added:    add  "from":  "<ISO time of the change>"  to the new video
 //   moved:    "until" on the old channel + a copy with "from" on the new one
+//   held:     "hold": true keeps a video off air until it's measured (menu -> Measure); then swap it for "from"
 // The schedule replays the month with each video only inside its window, so the past stays as it was and cooldowns
 // carry on from what really played. Deleting or adding without dates reshuffles the whole month (repeats right after).
 //
@@ -7003,6 +7004,55 @@ window.CHANNELS = [
     "type": "Visualizer",
     "views": 16658,
     "pop": "Dungeon"
+   },
+   {
+    "id": "Pb_697GBaxE",
+    "artist": "Objekt",
+    "title": "Boiler Room x Dekmantel Festival DJ Set",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "FJ64aHHzSEg",
+    "artist": "DJ Godfather",
+    "title": "Boiler Room St Petersburg x Present Perfect Festival DJ Set",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "-a0Gaz84ITI",
+    "artist": "Jensen Interceptor",
+    "title": "Boiler Room x Glitch Festival Day 2",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "lc92F5O8HZc",
+    "artist": "Umwelt",
+    "title": "Boiler Room Berlin DJ Set",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "SRmTv45Wteo",
+    "artist": "Volvox b2b UMFANG",
+    "title": "Boiler Room x Dekmantel Festival DJ Set",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "AL0SmOVGyV4",
+    "artist": "DMX Krew",
+    "title": "Boiler Room Collections",
+    "type": "Live set",
+    "hold": true
+   },
+   {
+    "id": "QJSbISx8dCU",
+    "artist": "DJ Hell",
+    "title": "Boiler Room Berlin DJ Set",
+    "type": "Live set",
+    "hold": true
    }
   ]
  },

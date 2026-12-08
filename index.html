@@ -784,7 +784,8 @@ function loadLineup() {                       // (re)build the playable lineup f
       if (v.raw === undefined) v.raw = v.dur || 0;                      // length from the Sheet, before any fallback
       v.measured = DUR[v.id] > 0 || v.raw > 0;
       v.dur = DUR[v.id] || v.raw || DEF;
-      v.t0 = v.from ? Date.parse(v.from) : -Infinity; v.t1 = v.until ? Date.parse(v.until) : Infinity;
+      // "hold": waiting to be measured (a set with no known length would be cut after DEFAULT_DUR): measured, never aired
+      v.t0 = v.hold ? Infinity : v.from ? Date.parse(v.from) : -Infinity; v.t1 = v.until ? Date.parse(v.until) : Infinity;
     }
     c.videos = c.all.filter(v => v.t0 <= now && now < v.t1);          // on air now: lists, counts and the menu use these
   }
@@ -1742,7 +1743,7 @@ const MKEY = 'mtv-measured';                                            // resul
 const mSaved = () => { try { return JSON.parse(localStorage.getItem(MKEY)) || {}; } catch (e) { return {}; } };
 function toMeasure() {
   const have = Object.assign({}, mSaved()), ids = new Set(), seen = new Set();
-  for (const c of window.CHANNELS || []) for (const v of c.videos) {
+  for (const c of window.CHANNELS || []) for (const v of c.all || c.videos) {      // held videos too: they wait for this
     if (seen.has(v.id)) continue; seen.add(v.id);
     if (!v.measured && !(have[v.id] > 0)) ids.add(v.id);
   }
