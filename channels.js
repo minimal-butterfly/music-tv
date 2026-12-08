@@ -2334,6 +2334,22 @@ window.CHANNELS = [
     "type": "Live performance",
     "dur": 1339,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "afhy9n3e-uQ",
+    "artist": "Tiffany Day",
+    "title": "Everything I've Ever Wanted",
+    "dur": 317,
+    "views": 907145,
+    "from": "2026-12-08T17:16:00Z"
+   },
+   {
+    "id": "TbJE-KVZvTA",
+    "artist": "Charli xcx",
+    "title": "Forever",
+    "dur": 243,
+    "views": 6575764,
+    "from": "2026-12-08T17:16:00Z"
    }
   ]
  },
@@ -8958,7 +8974,8 @@ window.CHANNELS = [
     "title": "Forever",
     "dur": 243,
     "views": 6575764,
-    "pop": "Indie"
+    "pop": "Indie",
+    "until": "2026-12-08T17:16:00Z"
    },
    {
     "id": "afhy9n3e-uQ",
@@ -8966,7 +8983,8 @@ window.CHANNELS = [
     "title": "Everything I've Ever Wanted",
     "dur": 317,
     "views": 907145,
-    "pop": "Underground"
+    "pop": "Underground",
+    "until": "2026-12-08T17:16:00Z"
    },
    {
     "id": "gfGz4MTQ28I",
