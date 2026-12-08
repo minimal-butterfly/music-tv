@@ -42,6 +42,7 @@ body{isolation:isolate}
 .nb-logo{width:36px;height:22px;flex:none}
 .menu-logo{width:44px;height:27px;display:block;transform:skewX(-8deg)}   /* the TBA mark leans the same way everywhere */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}   /* read by screen readers, not shown */
+.tag .tg-track > [aria-hidden],.tag .tg-track > .tk-sep{display:none}   /* the scrolling tagline's loop copy: desktop only */
 .tag .pre{display:none}   /* 'CH1.Divas' lead-in: desktop only (phones show CH 1 above the logo) */
 .tag .frame{display:none;position:absolute;z-index:0;left:-40px;top:-40px;overflow:visible;pointer-events:none;filter:url(#rough-soft)}   /* fuzzy edges, like the logos */
 .tag .frame .fill{fill:url(#tagfill);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
@@ -441,7 +442,7 @@ html.fs body{overflow:hidden}
 @media (min-width:900px) and (min-height:541px){
   html:not(.fs){overflow:hidden}
   html:not(.fs){--z:1}   /* everything fits the screen now that the bot info lives in the menu */
-  html:not(.fs) body{--vw:calc(100vw / var(--z));--vh:calc(100dvh / var(--z));--H:108px;--B:100px;--V:min(var(--vw) - 280px, (var(--vh) - var(--H) - var(--B) - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((var(--vw) - var(--V)) / 2);display:grid;
+  html:not(.fs) body{--vw:calc(100vw / var(--z));--vh:calc(100dvh / var(--z));--H:134px;--B:116px;--V:min(var(--vw) - 280px, (var(--vh) - var(--H) - var(--B) - var(--F)) * 16 / 9);overflow:visible;position:relative;--S:calc((var(--vw) - var(--V)) / 2);display:grid;
     grid-template-columns:var(--S) max(0px, 560px - var(--S)) minmax(0,1fr) var(--S);grid-template-rows:var(--H) calc(var(--V) * 9 / 16 + 2px) max(var(--B), calc(var(--vh) - var(--H) - 2px - var(--V) * 9 / 16 - var(--F))) var(--F);
     grid-template-areas:"hd hd hd net" "gl tv tv gr" "cr cr g2 g2" "ft ft ft ft";width:calc(100% + 2px);height:auto;margin:-1px}  /* -1px: no half rules at the screen edge */
   html:not(.fs) .app,html:not(.fs) .now{display:contents}
@@ -477,27 +478,34 @@ html.fs body{overflow:hidden}
     box-shadow:inset 0 0 0 1px var(--ink),0 1px 0 0 var(--ink)}   /* the top of the menu cell; hatching fills the rest */
   html:not(.fs) .menu-btn .ml{max-width:none;opacity:1;font-size:15px;font-weight:700;transition:none}
   html:not(.fs) .menu-btn:is(:hover,:focus-visible){background:var(--ink);color:var(--box);padding-left:20px;gap:12px}
-  /* channel cell: number over logo, logo on the left edge. As wide as the logo, but never narrower than the
-     column below it; the GIF window (.g1, same grid area, drawn behind) fills the rest of the row. */
-  html:not(.fs) .top{grid-area:hd;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:1;border:0;padding:0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  /* channel cell: number over logo, tagline bar along the bottom. The same width on every channel: the first two
+     columns, so its right edge is the grid line the credits area below ends on. The GIF window (.g1, same grid
+     area, drawn behind) fills the rest of the row. Padding: 16px top, 24px sides, 16px between logo and tagline. */
+  html:not(.fs) .top{grid-area:hd;justify-self:start;width:max(var(--S),560px);max-width:100%;z-index:1;border:0;padding:16px 24px 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)}   /* +1px outside on the right: a full 2px rule against the GIF window */
   html:not(.fs) .bar{display:block}
-  html:not(.fs) .chno{display:block;padding-top:10px;line-height:1}   /* CH number over the logo */
-  /* logo centred in the space above the tagline bar */
-  html:not(.fs) .top .logo{margin:auto 0}
+  html:not(.fs) .chno{display:block;padding-top:0;line-height:1}   /* CH number over the logo */
+  /* logo 6px under the CH number; the tagline bar keeps to the bottom, at least 16px below the logo */
+  html:not(.fs) .top .logo{margin:6px 0 16px}
+  html:not(.fs) .top .tag{margin-top:auto}
   /* tagline: a contrasting bar along the bottom of the channel box, edge to edge, in the channel's ink.
-     It sets the box width up to 520px; past that it wraps. */
-  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -24px;max-width:520px;font-size:13px;line-height:1.35;text-align:left;opacity:1;
+     One line. Longer than the box, it scrolls like the ticker in the footer (tagTicker), and pauses on hover. */
+  html:not(.fs) .tag{position:static;align-self:stretch;margin:0 -24px;max-width:none;font-size:13px;line-height:1.35;text-align:left;opacity:1;white-space:nowrap;
     background:var(--ink);color:var(--box)}
   html:not(.fs) .tag:empty{display:none}
-  html:not(.fs) .tag .band{display:block;padding:7px 24px 8px}
+  html:not(.fs) .tag .band{display:block;padding:9px 24px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  html:not(.fs) .tag.run .band{padding:9px 0;text-overflow:clip;mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+  html:not(.fs) .tg-track{display:flex;align-items:center;width:max-content;animation:tk var(--tkd,30s) linear infinite}
+  html:not(.fs) .tg-item{flex:none;padding:0 24px}
+  html:not(.fs) .tag .tg-track > *{display:block}
+  html:not(.fs) .tag.run:hover .tg-track{animation-play-state:paused}
   html:not(.fs) .tag.f-box .frame{display:none}
   html:not(.fs) .tag .pre{display:inline;font-weight:800}
   /* picture cell */
   html:not(.fs) .stage{grid-area:tv;padding:1px;background:#000}
   html:not(.fs) .tv{box-shadow:none}
   /* credits cell */
-  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--ink);color:var(--box);display:flex;flex-direction:column;justify-content:center;padding:8px 32px 8px 56px;border:0;position:relative;
+  html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--ink);color:var(--box);display:flex;flex-direction:column;justify-content:center;padding:16px 24px 16px 54px;border:0;position:relative;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)!important}
   /* "Now playing" label: a white-on-black strip down the left edge of the credits box, read bottom to top */
   html:not(.fs) .np-tag{display:flex;align-items:center;justify-content:center;position:absolute;left:0;top:0;bottom:0;width:30px;background:#000;color:#fff;box-shadow:2px 0 0 0 var(--box);
@@ -1073,6 +1081,21 @@ function placeMark() {
   if (top.right + 24 > c - half) document.body.style.setProperty('--tbaX', ((top.right + net.left) / 2 + 1) + 'px');
 }
 // Draw the tagline's frame as an SVG behind the text, in the band's own pixels (so every outline is exactly 2px).
+// Desktop: a tagline longer than the channel box scrolls like the footer ticker, two copies on a loop.
+// With reduced motion it stays still and ends in an ellipsis instead (the full text is the tooltip).
+function tagTicker() {
+  const tag = $('tag'), band = tag && tag.querySelector('.band'), text = CH[cur] && CH[cur].tagline;
+  if (!band || !text) return;
+  tag.classList.remove('run'); tag.title = ''; band.textContent = text;
+  if (!DESK.matches || document.documentElement.classList.contains('fs') || band.scrollWidth <= band.clientWidth) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { tag.title = text; return; }
+  const tr = document.createElement('span'); tr.className = 'tg-track';
+  const item = () => { const s = document.createElement('span'); s.className = 'tg-item'; s.textContent = text; return s; };
+  const sep = () => { const i = document.createElement('i'); i.className = 'tk-sep'; return i; };
+  tr.append(item(), sep(), item(), sep()); tr.children[2].setAttribute('aria-hidden', 'true');
+  band.replaceChildren(tr); tag.classList.add('run');
+  requestAnimationFrame(() => tr.style.setProperty('--tkd', Math.max(10, tr.scrollWidth / 2 / 45) + 's'));   // about 45 px a second, like the footer
+}
 function frameTag() {
   const tag = $('tag'), band = tag && tag.querySelector('.band');
   if (!tag) return; tag.querySelector('.frame')?.remove();
@@ -1135,7 +1158,7 @@ function theme() {
   const tag = $('tag'); tag.textContent = '';          // the text sits in a span: on desktop it is the ribbon's band
   if (c.tagline) { const band = document.createElement('span'); band.className = 'band'; band.textContent = c.tagline; tag.append(band); }
   tag.className = 'tag f-' + (c.theme.tagFrame || 'box');   // plain box; a theme can still pick ribbon, slant, plaque, diamond, ticket, bubble, hud or pill
-  frameTag();
+  frameTag(); tagTicker();
   renderList();
 }
 function chLabel() {                          // "CH 1" (+ curator). The programming block is shown in the admin tools only.
