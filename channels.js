@@ -9430,6 +9430,71 @@ window.CHANNELS = [
     "dur": 205,
     "views": 152949,
     "pop": "Underground"
+   },
+   {
+    "id": "r6DU15rWnJs",
+    "artist": "Ninajirachi",
+    "title": "It's You (feat. daine)",
+    "year": 2026,
+    "director": "Aria Z"
+   },
+   {
+    "id": "p2ZdeIKJA8c",
+    "artist": "Ninajirachi",
+    "title": "Infohazard",
+    "year": 2025
+   },
+   {
+    "id": "MxekyGtqcNE",
+    "artist": "Ninajirachi",
+    "title": "iPod Touch",
+    "year": 2025
+   },
+   {
+    "id": "HWl1Tu9oZmY",
+    "artist": "Ninajirachi",
+    "title": "Fuck My Computer",
+    "year": 2025,
+    "director": "Ball Bass John"
+   },
+   {
+    "id": "K9AJIlVE0YA",
+    "artist": "Ninajirachi",
+    "title": "All I Am",
+    "year": 2025,
+    "director": "Passive Kneeling"
+   },
+   {
+    "id": "KmnBVtosVik",
+    "artist": "Ninajirachi",
+    "title": "Ice u out (feat. Kota Banks)",
+    "year": 2025
+   },
+   {
+    "id": "bmjouiS2lQs",
+    "artist": "Ninajirachi",
+    "title": "girl EDM",
+    "year": 2024
+   },
+   {
+    "id": "MTN6TPORuaM",
+    "artist": "Ninajirachi",
+    "title": "Wayside",
+    "year": 2023,
+    "director": "Passive Kneeling"
+   },
+   {
+    "id": "Mdg9mmkoTOM",
+    "artist": "Ninajirachi",
+    "title": "Things I Never Nu",
+    "year": 2022
+   },
+   {
+    "id": "Y-rlbZpyaQM",
+    "artist": "Ninajirachi",
+    "title": "Petroleum",
+    "year": 2022,
+    "director": "Passive Kneeling"
    }
   ]
  },
