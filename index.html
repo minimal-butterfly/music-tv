@@ -602,6 +602,17 @@ html.fs body{overflow:hidden}
 .join .j-list li::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;background:currentColor}
 .join .j-cta{display:flex;justify-content:center;align-items:center;gap:4px;width:100%;padding:10px 12px;font-weight:800;text-decoration:none;color:inherit;text-align:center}
 .join-menu{border:2px solid var(--ink);padding:16px 18px 18px}
+/* PREVIEW, off unless the address has ?menu=boxed or ?menu=tabs: every menu section in its own box.
+   boxed: a 22px title inside the box (above the 20px channel names). tabs: the title in an ink strip across the top. */
+.sheet.boxed .sec{margin-top:14px;padding:14px 16px 16px;border:2px solid var(--ink);background:var(--box-grad)}
+.sheet.boxed .sh-head + .sec{margin-top:16px}
+.sheet.boxed .sec > h2{margin:0 0 12px;padding:0;border:0;font-size:22px;font-weight:800;letter-spacing:-.01em;text-transform:none;line-height:1.15}
+.sheet.boxed .chlist{margin:0 -16px -16px}
+.sheet.boxed .chlist li:last-child button{border-bottom:0}
+.sheet.boxed .sec:has(> .join-menu){padding:0;border:0;background:none}   /* the volunteers note is already a box */
+.sheet.boxed .join-menu{background:var(--box-grad)}
+.sheet.tabs .sec > h2:has(+ .chlist){margin-bottom:3px}   /* a thin gap, so the strip and the highlighted channel (both ink) stay apart */
+.sheet.tabs .sec > h2{margin:-14px -16px 14px;padding:9px 16px 8px;background:var(--ink);color:var(--bg);font-size:15px;letter-spacing:.08em;text-transform:uppercase}
 @container (max-width:170px){ .join .j-wide{display:none} .join .j-cta{padding:9px 6px} }   /* narrow column: "Volunteers", "Apply →" */
 .join-menu .j-cta{width:auto;display:inline-flex}
 /* donate on top of the volunteers note, split from it by a 2px rule */
@@ -1581,6 +1592,8 @@ function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
 document.querySelectorAll('.bots a[href^="#"]').forEach(a => a.addEventListener('click', () => closeMenu()));   // a channel link tunes in (hashchange) and closes the menu
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
+{ const m = new URLSearchParams(location.search).get('menu');            // menu layout preview: ?menu=boxed or ?menu=tabs
+  if (m === 'boxed' || m === 'tabs') $('sheet').classList.add('boxed', m); }
 function toggleMute(quiet) {
   if (!ready) return;
   muted = !muted; muted ? player.mute() : player.unMute();
