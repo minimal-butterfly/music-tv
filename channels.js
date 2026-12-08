@@ -91,15 +91,6 @@ window.CHANNELS = [
     "pop": "Indie"
    },
    {
-    "id": "dGR65RWwzg8",
-    "artist": "Avril Lavigne",
-    "title": "I'm With You",
-    "year": 2002,
-    "dur": 225,
-    "views": 339837597,
-    "pop": "Mainstream"
-   },
-   {
     "id": "KKSz4NE6PwY",
     "artist": "Aaliyah",
     "title": "One in a Million",
@@ -139,22 +130,6 @@ window.CHANNELS = [
     "dur": 203,
     "views": 609649,
     "pop": "Underground"
-   },
-   {
-    "id": "f5qICl3Fr3w",
-    "artist": "Gwen Stefani",
-    "title": "What You Waiting For?",
-    "dur": 319,
-    "views": 88742998,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "hsm4poTWjMs",
-    "artist": "Cardi B",
-    "title": "WAP (feat. Megan Thee Stallion)",
-    "dur": 253,
-    "views": 595588579,
-    "pop": "Mainstream"
    },
    {
     "id": "loB0kmz_0MM",
@@ -221,14 +196,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "_KztNIg4cvE",
-    "artist": "Crystal Waters",
-    "title": "Gypsy Woman (She's Homeless)",
-    "dur": 225,
-    "views": 187244714,
-    "pop": "Mainstream"
-   },
-   {
     "id": "hxgcz_6GKX0",
     "artist": "Caroline Polachek",
     "title": "Welcome To My Island",
@@ -266,14 +233,6 @@ window.CHANNELS = [
     "title": "All The Things She Said",
     "dur": 227,
     "views": 566909288,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "TGwZ7MNtBFU",
-    "artist": "Gwen Stefani",
-    "title": "Cool",
-    "dur": 248,
-    "views": 216646846,
     "pop": "Mainstream"
    },
    {
@@ -343,16 +302,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "FPoKiGQzbSQ",
-    "artist": "Missy Elliott",
-    "title": "Get Ur Freak On",
-    "year": 2001,
-    "director": "Dave Meyers",
-    "dur": 245,
-    "views": 100441689,
-    "pop": "Mainstream"
-   },
-   {
     "id": "HG7I4oniOyA",
     "artist": "Annie Lennox",
     "title": "Why",
@@ -369,16 +318,6 @@ window.CHANNELS = [
     "year": 2018,
     "dur": 169,
     "views": 171565159,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "4Rg3sAb8Id8",
-    "artist": "Christina Aguilera",
-    "title": "Dirrty (feat. Redman)",
-    "year": 2002,
-    "director": "David LaChapelle",
-    "dur": 283,
-    "views": 230724849,
     "pop": "Mainstream"
    },
    {
@@ -419,15 +358,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "6E-_ArdP4uM",
-    "artist": "CupcakKe",
-    "title": "UFO",
-    "year": 2025,
-    "dur": 163,
-    "views": 1422427,
-    "pop": "Indie"
-   },
-   {
     "id": "-GY9DWIfpwc",
     "artist": "Moloko",
     "title": "The Time Is Now",
@@ -462,24 +392,6 @@ window.CHANNELS = [
     "dur": 191,
     "views": 5296,
     "pop": "Dungeon"
-   },
-   {
-    "id": "7InTkBxPtK4",
-    "artist": "Tate McRae",
-    "title": "Sports car",
-    "year": 2025,
-    "dur": 188,
-    "views": 50346173,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "VCLxJd1d84s",
-    "artist": "The Pussycat Dolls",
-    "title": "Buttons (feat. Snoop Dogg)",
-    "year": 2006,
-    "dur": 236,
-    "views": 1102596573,
-    "pop": "Mainstream"
    },
    {
     "id": "TGmM2l39LEs",
@@ -809,33 +721,6 @@ window.CHANNELS = [
     "director": "Austen Taylor Pease",
     "dur": 300,
     "views": 161884,
-    "pop": "Underground"
-   },
-   {
-    "id": "hu_XwnAiMXg",
-    "artist": "CupcakKe",
-    "title": "LGBT",
-    "year": 2016,
-    "dur": 161,
-    "views": 9007138,
-    "pop": "Indie"
-   },
-   {
-    "id": "8Xiam-_n8G4",
-    "artist": "CupcakKe",
-    "title": "Ballerina Coupe",
-    "year": 2025,
-    "dur": 155,
-    "views": 981136,
-    "pop": "Underground"
-   },
-   {
-    "id": "AAtRwomhsZQ",
-    "artist": "CupcakKe",
-    "title": "Alcoholic",
-    "year": 2026,
-    "dur": 214,
-    "views": 584071,
     "pop": "Underground"
    },
    {
@@ -1372,42 +1257,6 @@ window.CHANNELS = [
     "pop": "Mainstream"
    },
    {
-    "id": "5NPBIwQyPWE",
-    "artist": "Avril Lavigne",
-    "title": "Complicated",
-    "year": 2002,
-    "dur": 254,
-    "views": 948412288,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "TIy3n2b7V9k",
-    "artist": "Avril Lavigne",
-    "title": "Sk8er Boi",
-    "year": 2002,
-    "dur": 219,
-    "views": 321043288,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "LOcKckBLouM",
-    "artist": "Avril Lavigne",
-    "title": "Losing Grip",
-    "year": 2003,
-    "dur": 236,
-    "views": 83412648,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "Bg59q4puhmg",
-    "artist": "Avril Lavigne",
-    "title": "Girlfriend",
-    "year": 2007,
-    "dur": 228,
-    "views": 731632738,
-    "pop": "Mainstream"
-   },
-   {
     "id": "WGU_4-5RaxU",
     "artist": "Blondie",
     "title": "Heart Of Glass",
@@ -1432,51 +1281,6 @@ window.CHANNELS = [
     "year": 1999,
     "dur": 249,
     "views": 19220077,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "kIDWgqDBNXA",
-    "artist": "Christina Aguilera",
-    "title": "Genie In A Bottle",
-    "year": 1999,
-    "dur": 217,
-    "views": 399562078,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "eAfyFTzZDMM",
-    "artist": "Christina Aguilera",
-    "title": "Beautiful",
-    "year": 2002,
-    "dur": 240,
-    "views": 159257094,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "PstrAfoMKlc",
-    "artist": "Christina Aguilera",
-    "title": "Fighter",
-    "year": 2003,
-    "dur": 245,
-    "views": 138493398,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "8x7Ta89QLo4",
-    "artist": "Christina Aguilera",
-    "title": "Ain't No Other Man",
-    "year": 2006,
-    "dur": 293,
-    "views": 100486845,
-    "pop": "Mainstream"
-   },
-   {
-    "id": "wt-tHcQR67Y",
-    "artist": "Christina Aguilera",
-    "title": "Not Myself Tonight",
-    "year": 2010,
-    "dur": 187,
-    "views": 46926526,
     "pop": "Mainstream"
    },
    {
