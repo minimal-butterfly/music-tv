@@ -146,7 +146,8 @@ window.CHANNELS = [
     "title": "Jóga",
     "dur": 194,
     "views": 6129739,
-    "pop": "Indie"
+    "pop": "Indie",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "wZ2njttY3BA",
@@ -854,7 +855,8 @@ window.CHANNELS = [
     "director": "Michel Gondry",
     "dur": 267,
     "views": 16274427,
-    "pop": "Mainstream"
+    "pop": "Mainstream",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "htobTBlCvUU",
@@ -874,7 +876,8 @@ window.CHANNELS = [
     "director": "Michel Gondry",
     "dur": 240,
     "views": 4923264,
-    "pop": "Indie"
+    "pop": "Indie",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "JNJv-Ebi67I",
@@ -884,7 +887,8 @@ window.CHANNELS = [
     "director": "Michel Gondry",
     "dur": 319,
     "views": 4348697,
-    "pop": "Indie"
+    "pop": "Indie",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "u0cS1FaKPWY",
@@ -894,7 +898,8 @@ window.CHANNELS = [
     "director": "Chris Cunningham",
     "dur": 250,
     "views": 5303904,
-    "pop": "Indie"
+    "pop": "Indie",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "onPUVEAcxLs",
@@ -8929,7 +8934,8 @@ window.CHANNELS = [
     "director": "Chris Cunningham",
     "dur": 257,
     "views": 598582,
-    "pop": "Underground"
+    "pop": "Underground",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "pcHI5d5ZK7w",
@@ -9462,7 +9468,8 @@ window.CHANNELS = [
     "director": "Michel Gondry",
     "dur": 274,
     "views": 32173,
-    "pop": "Dungeon"
+    "pop": "Dungeon",
+    "until": "2026-12-08T20:04:00Z"
    },
    {
     "id": "-TS6tWNG6bA",
@@ -11832,6 +11839,44 @@ window.CHANNELS = [
     "type": "Live performance",
     "dur": 316,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "loB0kmz_0MM",
+    "artist": "Björk",
+    "title": "Jóga",
+    "dur": 194,
+    "views": 6129739,
+    "from": "2026-12-08T20:04:00Z"
+   },
+   {
+    "id": "jPeheoBa2_Y",
+    "artist": "Björk",
+    "title": "Army of Me",
+    "year": 1995,
+    "director": "Michel Gondry",
+    "dur": 267,
+    "views": 16274427,
+    "from": "2026-12-08T20:04:00Z"
+   },
+   {
+    "id": "6CSiU0j_lFA",
+    "artist": "Björk",
+    "title": "Hyperballad",
+    "year": 1996,
+    "director": "Michel Gondry",
+    "dur": 240,
+    "views": 4923264,
+    "from": "2026-12-08T20:04:00Z"
+   },
+   {
+    "id": "u0cS1FaKPWY",
+    "artist": "Björk",
+    "title": "All Is Full of Love",
+    "year": 1999,
+    "director": "Chris Cunningham",
+    "dur": 250,
+    "views": 5303904,
+    "from": "2026-12-08T20:04:00Z"
    }
   ]
  },
