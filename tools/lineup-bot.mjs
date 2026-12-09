@@ -31,7 +31,11 @@ const SB_URL = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, ''), SB_K
 const SB = SB_URL && SB_KEY ? { url: SB_URL + '/rest/v1/', key: SB_KEY } : null;
 // What kind of key was given (never the key itself), to tell a wrong copy-paste apart from a real problem.
 function keyKind(k) {
-  if (k.startsWith('sb_secret_')) return 'a secret key (sb_secret_…), which is right';
+  if (k.startsWith('sb_secret_')) {
+    const odd = k.replace(/[A-Za-z0-9_-]/g, '');
+    return `a secret key (sb_secret_…), ${k.length} characters` + (odd ? `, with ${odd.length} characters that can't be in a key (copied while hidden as dots?)` : '')
+      + (k.length < 36 ? ': looks cut short' : '');
+  }
   if (k.startsWith('sb_publishable_')) return 'the publishable key (sb_publishable_…): use the secret key instead';
   if (k.startsWith('eyJ')) try {
     const p = JSON.parse(Buffer.from(k.split('.')[1], 'base64url').toString());
