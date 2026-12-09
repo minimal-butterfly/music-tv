@@ -27,14 +27,25 @@ const LIVE_SET = 20 * 60;                         // anything this long is filed
 const log = [], warn = [];
 
 /* ── lineup: the database, or channels.js ── */
-const SB = process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_KEY
-  ? { url: process.env.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/', key: process.env.SUPABASE_SERVICE_KEY } : null;
+const SB_URL = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, ''), SB_KEY = (process.env.SUPABASE_SERVICE_KEY || '').trim();
+const SB = SB_URL && SB_KEY ? { url: SB_URL + '/rest/v1/', key: SB_KEY } : null;
+// What kind of key was given (never the key itself), to tell a wrong copy-paste apart from a real problem.
+function keyKind(k) {
+  if (k.startsWith('sb_secret_')) return 'a secret key (sb_secret_…), which is right';
+  if (k.startsWith('sb_publishable_')) return 'the publishable key (sb_publishable_…): use the secret key instead';
+  if (k.startsWith('eyJ')) try {
+    const p = JSON.parse(Buffer.from(k.split('.')[1], 'base64url').toString());
+    return `a legacy JWT key, role "${p.role}", project "${p.ref}"` + (p.role !== 'service_role' ? ': use the secret or service_role key instead' : '');
+  } catch { return 'a JWT-style key that could not be read'; }
+  return `an unrecognised key (${k.length} characters, starting "${k.slice(0, 3)}…")`;
+}
 async function sb(path, opt = {}) {
   const h = { apikey: SB.key, 'content-type': 'application/json', ...(opt.headers || {}) };
   if (SB.key.startsWith('eyJ')) h.authorization = 'Bearer ' + SB.key;          // older JWT-style keys
   const r = await fetch(SB.url + path, { ...opt, headers: h });
   const t = await r.text();
-  if (!r.ok) throw new Error(`Database: ${opt.method || 'GET'} ${path.split('?')[0]} → ${r.status} ${t.slice(0, 300)}`);
+  if (!r.ok) throw new Error(`Database: ${opt.method || 'GET'} ${path.split('?')[0]} → ${r.status} ${t.slice(0, 300)}`
+    + (r.status === 401 ? `\nSUPABASE_SERVICE_KEY is ${keyKind(SB.key)}; SUPABASE_URL is ${SB_URL.replace(/^https:\/\/([a-z]{4})[a-z]*/, 'https://$1…')}` : ''));
   return t ? JSON.parse(t) : null;
 }
 const iso = t => t ? new Date(t).toISOString().replace('.000Z', 'Z') : undefined;
