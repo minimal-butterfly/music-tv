@@ -8,6 +8,9 @@
 #   SUPABASE_URL + SUPABASE_SERVICE_KEY   the lineup database
 #     (the key: Supabase → project tba → Project Settings → API Keys; the legacy service_role key works too)
 #   YT_API_KEY                            YouTube Data API key (lengths, views, gone videos)
+#
+# It also publishes the accounts branch at /preview/, on the test database (tba-test). Changes to that branch show up
+# there on the next publish (any push to main, e.g. changing .github/run-lineup-bot).
 name: Lineup bot and site
 
 on:
@@ -82,6 +85,17 @@ jobs:
           SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           mkdir _site
           cp -r index.html settings.js .nojekyll favicon.ico favicon.svg favicon-32.png apple-touch-icon.png bg _site/
+          # preview of the accounts branch at /preview/, on the test database (Supabase project tba-test), accounts on
+          if git fetch -q --depth 1 origin accounts 2>/dev/null; then
+            mkdir -p _site/preview
+            git archive FETCH_HEAD index.html settings.js favicon.ico favicon.svg favicon-32.png apple-touch-icon.png bg | tar -x -C _site/preview
+            printf '%s\n' '' '// Preview of the accounts branch: the test database, accounts on.' \
+              "window.SUPABASE_URL = 'https://ssjfqdyhtowakmfxljqn.supabase.co';" \
+              "window.SUPABASE_KEY = 'sb_publishable_ghO6hNZxBer-cxCZd35dqA_fmcNTa4x';" \
+              'window.ACCOUNTS = true;' >> _site/preview/settings.js
+            sed -i 's#^<head>#<head><meta name="robots" content="noindex">#' _site/preview/index.html
+            echo "Preview: accounts branch at $(git rev-parse --short FETCH_HEAD)."
+          fi
           URL="${SUPABASE_URL%/}"; KEY="$(echo -n "$SUPABASE_SERVICE_KEY" | tr -d '[:space:]')"
           AUTH=(); [[ "$KEY" == eyJ* ]] && AUTH=(-H "Authorization: Bearer $KEY")
           # the lineup, straight from the database
