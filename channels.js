@@ -11708,7 +11708,8 @@ window.CHANNELS = [
     "title": "Super Natural (feat. Carly Rae Jepsen)",
     "year": 2016,
     "dur": 228,
-    "from": "2026-12-08T03:38:00Z"
+    "from": "2026-12-08T03:38:00Z",
+    "until": "2026-12-09T12:52:00Z"
    },
    {
     "id": "GZZOeOnXm20",
