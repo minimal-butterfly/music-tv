@@ -2,6 +2,7 @@
 # Repo secrets (Settings → Secrets and variables → Actions → New repository secret):
 #   YT_API_KEY                                  YouTube Data API key (lengths, views, gone videos)
 #   SUPABASE_URL + SUPABASE_SERVICE_KEY         the lineup database; without them the bot edits channels.js instead
+#     (the key: Supabase → project tba → Project Settings → API Keys → Secret keys; the legacy service_role key works too)
 name: Lineup bot
 
 on:
