@@ -176,6 +176,10 @@ async function embedCheck(ids) {
   const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' });
   let unknownRun = 0;
+  // Control: videos that are on air and play on the site. If YouTube refuses even these here (it can block or
+  // challenge GitHub's servers), the check says nothing about the new videos, so it is skipped for this run.
+  const control = (process.env.EMBED_CONTROL || 'wp43OdtAAkM,9bZkp7q19f0').split(',');
+  ids = [...control, ...ids];
   try {
     for (const id of ids) {
       const p = await ctx.newPage();
@@ -187,10 +191,19 @@ async function embedCheck(ids) {
       } catch { r = 'unknown'; }
       await p.close();
       res.set(id, r);
+      if (control.includes(id)) {
+        if (r !== 'ok') { warn.push(`Player check skipped: YouTube's player refused a known good video here (${r}), so it went by the API alone.`); res.clear(); break; }
+        res.delete(id); continue;
+      }
       unknownRun = r === 'unknown' ? unknownRun + 1 : 0;
       if (unknownRun >= 3) { warn.push("Player check stopped: YouTube's player didn't respond on this run, so the rest went by the API alone."); break; }
     }
   } finally { await browser.close(); srv.close(); }
+  const errs = [...res.values()].filter(r => r.startsWith('error'));
+  if (res.size >= 5 && errs.length / res.size > 0.5) {
+    warn.push(`Player check ignored: ${errs.length} of ${res.size} videos failed, which points to the check rather than the videos. Went by the API alone.`);
+    res.clear();
+  }
   return res;
 }
 
