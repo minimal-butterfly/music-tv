@@ -34,7 +34,7 @@ function keyKind(k) {
   if (k.startsWith('sb_secret_')) {
     const odd = k.replace(/[A-Za-z0-9_-]/g, '');
     return `a secret key (sb_secret_…), ${k.length} characters` + (odd ? `, with ${odd.length} characters that can't be in a key (copied while hidden as dots?)` : '')
-      + (k.length < 36 ? ': looks cut short' : '');
+      + (k.length < 36 ? ': looks cut short' : ': check it is the key of this project and not another one');
   }
   if (k.startsWith('sb_publishable_')) return 'the publishable key (sb_publishable_…): use the secret key instead';
   if (k.startsWith('eyJ')) try {
