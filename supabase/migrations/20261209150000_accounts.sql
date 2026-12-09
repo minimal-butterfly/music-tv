@@ -71,3 +71,6 @@ begin
   return new;
 end $$;
 revoke execute on function public.handle_new_user() from public, anon, authenticated;
+
+-- The access rules call is_editor() as the signed-in person; say so explicitly rather than rely on defaults.
+grant execute on function public.is_editor() to authenticated;

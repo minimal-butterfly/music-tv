@@ -218,6 +218,19 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
 .now.open .more{display:block}
 .more a{color:inherit}
 .next{font-size:14px;opacity:.7;margin-top:6px}
+.acts{grid-column:1;grid-row:6;display:flex;gap:6px;margin-top:10px}
+.acts[hidden]{display:none}
+.act{display:inline-flex;align-items:center;gap:6px;border:2px solid currentColor;padding:5px 10px;font:700 13px/1 inherit;font-family:inherit;color:inherit;background:transparent;cursor:pointer}
+.act svg{width:15px;height:15px;fill:none}
+.act[aria-pressed="true"] svg{fill:currentColor}
+.act span:empty{display:none}
+html.fs .acts{display:none}
+.favs{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.favs li{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid currentColor;padding-top:6px}
+.favs a,.favs button.go{color:inherit;text-align:left;font:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+.favs .x{border:0;background:none;color:inherit;font:700 18px/1 inherit;cursor:pointer;padding:2px 6px}
+.sheet h3{font-size:15px;margin:16px 0 0}
+.acct-status:empty{display:none}
 .flip{display:flex;flex-direction:column;gap:2px;grid-row:1/-1;grid-column:2}
 /* Wide screens: the button column rises into the empty margin beside the player, so it doesn't make the bottom row
    (and with it the player) give up height. The stage keeps a gutter on both sides so the player never reaches it. */
@@ -240,6 +253,11 @@ html.fs .bug{filter:var(--logo-filter,) drop-shadow(0 1px 2px rgba(0,0,0,.5))}  
       <div class="np-tag" aria-hidden="true">Now playing</div>
       <div class="artist" id="artist">Off air</div>
       <div class="title" id="title"></div>
+      <div class="acts" id="acts" hidden>
+        <button class="act" id="favBtn" aria-pressed="false" title="Save to your favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 3.6 12.3A5 5 0 0 1 12 6a5 5 0 0 1 8.4 6.3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Save</span></button>
+        <button class="act" id="upBtn" aria-pressed="false" title="More like this" aria-label="Vote up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v10H3V10Zm2 10h8.4a2 2 0 0 0 2-1.6l1.3-6A2 2 0 0 0 18.7 10H14l.7-4a2 2 0 0 0-3.6-1.4L9 9.6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span id="upN"></span></button>
+        <button class="act" id="downBtn" aria-pressed="false" title="Less like this" aria-label="Vote down"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v10H3V10Zm2 10h8.4a2 2 0 0 0 2-1.6l1.3-6A2 2 0 0 0 18.7 10H14l.7-4a2 2 0 0 0-3.6-1.4L9 9.6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span id="downN"></span></button>
+      </div>
       <div class="more" id="more"></div>
       <div class="next" id="next"></div>
     </div>
@@ -510,6 +528,10 @@ html.fs body{overflow:hidden}
   /* credits cell */
   html:not(.fs) .cred{grid-area:cr;justify-self:start;width:fit-content;min-width:var(--S);max-width:100%;z-index:2;background:var(--ink);color:var(--box);display:flex;flex-direction:column;justify-content:center;padding:16px 24px 16px 54px;border:0;position:relative;
     box-shadow:inset 0 0 0 1px var(--ink),1px 0 0 0 var(--ink)!important}
+  /* with accounts on, Save and the votes sit to the right of the credits, so the box keeps its height */
+  html:not(.fs) .cred:has(> .acts:not([hidden])){display:grid;grid-template-columns:auto auto;align-content:center;column-gap:24px}
+  html:not(.fs) .cred:has(> .acts:not([hidden])) > :is(.artist,.title,.more,.next){grid-column:1;grid-row:auto}
+  html:not(.fs) .cred:has(> .acts:not([hidden])) > .acts{grid-column:2;grid-row:1 / span 4;align-self:center;margin:0}
   /* "Now playing" label: a white-on-black strip down the left edge of the credits box, read bottom to top */
   html:not(.fs) .np-tag{display:flex;align-items:center;justify-content:center;position:absolute;left:0;top:0;bottom:0;width:30px;background:#000;color:#fff;box-shadow:2px 0 0 0 var(--box);
     writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}   /* hugs the credits; the hatching behind fills the rest of the area */
@@ -686,6 +708,24 @@ html.fs body{overflow:hidden}
   <section class="sec">
     <h2>Channels</h2>
     <ul class="chlist" id="chlist"></ul>
+  </section>
+  <section class="sec" id="acctSec" hidden>
+    <h2>Your account</h2>
+    <div id="acctOut">
+      <p>Sign in to save favourites and vote on videos.</p>
+      <form id="acctForm" class="sug">
+        <label>Email<input id="acctEmail" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <div class="row"><button class="pill" type="submit">Email me a sign-in link</button><button class="pill" type="button" id="discordBtn">Sign in with Discord</button></div>
+      </form>
+    </div>
+    <div id="acctIn" hidden>
+      <p>Signed in as <b id="acctName"></b>.</p>
+      <div class="row"><button class="pill" id="favChBtn" aria-pressed="false"></button></div>
+      <h3>Favourites</h3>
+      <ul class="favs" id="favList"></ul>
+      <div class="row"><button class="pill" id="signOutBtn">Sign out</button><button class="pill" id="deleteAcctBtn">Delete account</button></div>
+    </div>
+    <p id="acctStatus" class="acct-status" role="status"></p>
   </section>
   <section class="sec">
     <h2>Sound</h2>
@@ -1208,7 +1248,7 @@ function chLabel() {                          // "CH 1" (+ curator). The program
 }
 function credits() {
   chLabel();
-  if (!slot) { $('artist').textContent = 'Off air'; $('title').textContent = 'No playable videos on this channel'; return; }
+  if (!slot) { $('artist').textContent = 'Off air'; $('title').textContent = 'No playable videos on this channel'; acctNow(); return; }
   const v = slot.v;
   $('artist').textContent = v.artist; $('title').textContent = v.title;
   $('lArtist').textContent = v.artist; $('lTitle').textContent = v.title + (v.year ? ' (' + v.year + ')' : '');
@@ -1220,6 +1260,7 @@ function credits() {
   const hop = on && autoN && watched >= autoN - 1 ? nextLive(cur) : cur;
   $('next').textContent = hop !== cur ? 'Next: switching to CH ' + (hop + 1) + ', ' + CH[hop].name
     : slot.next && slot.next.id !== v.id ? 'Next: ' + slot.next.artist + ', ' + slot.next.title : '';
+  acctNow();
 }
 function nextLive(from) {                       // the next channel (in order) with something on air
   for (let k = 1; k < CH.length; k++) { const i = (from + k) % CH.length; if (slotAt(i)) return i; }
@@ -1658,7 +1699,7 @@ function renderBlocks() {                      // admin tools: what block each c
   });
 }
 setInterval(() => { if ($('sheet').classList.contains('open')) renderBlocks(); }, 30000);
-function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
+function openMenu() { renderList(); renderBlocks(); if (acct && acct.sb) renderAcct(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
 document.querySelectorAll('.bots a[href^="#"]').forEach(a => a.addEventListener('click', () => closeMenu()));   // a channel link tunes in (hashchange) and closes the menu
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
@@ -1719,6 +1760,148 @@ let saved = -1; try { saved = CH.findIndex(c => c.id === localStorage.getItem('c
 cur = fromHash >= 0 ? fromHash : Math.max(0, saved);
 theme(); slot = slotAt(cur); credits();
 window.addEventListener('hashchange', () => { if (location.hash === '#admin') { try { localStorage.setItem('admin', '1'); } catch (e) {} $('tools').hidden = false; return; } const i = CH.findIndex(c => '#' + c.id === location.hash); if (i >= 0 && i !== cur) tune(i); });
+
+/* ── accounts (ACCOUNTS in settings.js): sign in with an email link or Discord, keep favourites, vote ──
+   Supabase Auth keeps the session in this browser. Favourites and votes are rows only their owner can see or change;
+   vote totals are public counts. */
+var acct = { sb: null, user: null, favs: [], votes: new Map(), totals: null, shown: null };   // var: the credits ask for it before this line runs
+function acctNow() {                            // the credits changed: show this video's saved / vote state
+  if (!acct || !acct.sb) return;
+  const v = slot && slot.v;
+  $('acts').hidden = !v;
+  if (!v) return;
+  $('favBtn').setAttribute('aria-pressed', acct.favs.some(f => f.kind === 'video' && f.youtube_id === v.id));
+  $('favBtn').querySelector('span').textContent = acct.favs.some(f => f.kind === 'video' && f.youtube_id === v.id) ? 'Saved' : 'Save';
+  const my = acct.votes.get(v.id) || 0;
+  $('upBtn').setAttribute('aria-pressed', my === 1); $('downBtn').setAttribute('aria-pressed', my === -1);
+  if (acct.shown !== v.id) {                    // totals for a new video: fetch once
+    acct.shown = v.id; acct.totals = null; $('upN').textContent = $('downN').textContent = '';
+    acct.sb.rpc('vote_totals', { p_youtube_id: v.id }).then(({ data }) => {
+      if (data && slot && slot.v.id === v.id) { acct.totals = data; showTotals(); }
+    });
+  } else showTotals();
+}
+function showTotals() { const t = acct.totals; $('upN').textContent = t && t.up ? t.up : ''; $('downN').textContent = t && t.down ? t.down : ''; }
+function acctSay(msg) { $('acctStatus').textContent = msg || ''; }
+function askToSignIn(why) {
+  openMenu(); acctSay(why);
+  $('acctSec').scrollIntoView({ block: 'start', behavior: 'smooth' }); setTimeout(() => $('acctEmail').focus({ preventScroll: true }), 300);
+}
+function renderAcct() {
+  const u = acct.user;
+  $('acctOut').hidden = !!u; $('acctIn').hidden = !u;
+  if (!u) return;
+  const ch = CH[cur], saved = ch && acct.favs.some(f => f.kind === 'channel' && f.channel_id === ch.id);
+  $('favChBtn').textContent = ch ? (saved ? '♥ ' + ch.name + ' is saved' : '♡ Save ' + ch.name) : '';
+  $('favChBtn').setAttribute('aria-pressed', !!saved);
+  const list = $('favList'); list.innerHTML = '';
+  if (!acct.favs.length) { const li = document.createElement('li'); li.textContent = 'Nothing saved yet. Use Save under a video, or save a channel above.'; list.append(li); }
+  for (const f of acct.favs) {
+    const li = document.createElement('li'), x = document.createElement('button');
+    let go;
+    if (f.kind === 'channel') {
+      const i = CH.findIndex(c => c.id === f.channel_id);
+      go = document.createElement('button'); go.className = 'go';
+      go.textContent = 'CH ' + (i + 1) + ' · ' + (i >= 0 ? CH[i].name : f.channel_id);
+      go.onclick = () => { if (i >= 0) { closeMenu(); tune(i); } };
+    } else {
+      go = document.createElement('a'); go.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(f.youtube_id);
+      go.target = '_blank'; go.rel = 'noopener'; go.textContent = (f.artist ? f.artist + ', ' : '') + (f.title || f.youtube_id);
+    }
+    x.className = 'x'; x.textContent = '×'; x.setAttribute('aria-label', 'Remove from favourites'); x.onclick = () => unsave(f);
+    li.append(go, x); list.append(li);
+  }
+}
+async function loadMine() {
+  const u = acct.user;
+  if (!u) { acct.favs = []; acct.votes = new Map(); renderAcct(); acctNow(); return; }
+  const [p, f, v] = await Promise.all([
+    acct.sb.from('profiles').select('display_name').eq('id', u.id).maybeSingle(),
+    acct.sb.from('favourites').select('*').order('saved_at', { ascending: false }),
+    acct.sb.from('votes').select('youtube_id,value')]);
+  $('acctName').textContent = (p.data && p.data.display_name) || u.email || 'you';
+  acct.favs = f.data || []; acct.votes = new Map((v.data || []).map(r => [r.youtube_id, r.value]));
+  renderAcct(); acctNow();
+}
+async function save(row) {
+  const { data, error } = await acct.sb.from('favourites').insert(row).select().single();
+  if (error) { acctSay("Couldn't save that: " + error.message); return; }
+  acct.favs.unshift(data); renderAcct(); acctNow();
+}
+async function unsave(f) {
+  const { error } = await acct.sb.from('favourites').delete().eq('id', f.id);
+  if (error) { acctSay("Couldn't remove that: " + error.message); return; }
+  acct.favs = acct.favs.filter(x => x.id !== f.id); renderAcct(); acctNow();
+}
+async function vote(value) {
+  const v = slot && slot.v; if (!v) return;
+  if (!acct.user) { askToSignIn('Sign in to vote. It takes one email or your Discord account.'); return; }
+  const before = acct.votes.get(v.id) || 0, now = before === value ? 0 : value;
+  const r = now ? await acct.sb.from('votes').upsert({ user_id: acct.user.id, youtube_id: v.id, value: now, voted_at: new Date().toISOString() })
+                : await acct.sb.from('votes').delete().eq('youtube_id', v.id);
+  if (r.error) { acctSay("Couldn't vote: " + r.error.message); return; }
+  if (now) acct.votes.set(v.id, now); else acct.votes.delete(v.id);
+  if (acct.totals) {                            // keep the counts in step without asking again
+    if (before === 1) acct.totals.up--; if (before === -1) acct.totals.down--;
+    if (now === 1) acct.totals.up++; if (now === -1) acct.totals.down++;
+  }
+  acctNow();
+}
+function startAccounts() {
+  const url = window.SUPABASE_URL.replace(/\/$/, '');
+  acct.sb = window.supabase.createClient(url, window.SUPABASE_KEY, { auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true } });
+  $('acctSec').hidden = false;
+  acct.sb.auth.onAuthStateChange((ev, session) => {
+    const was = acct.user && acct.user.id;
+    acct.user = session ? session.user : null;
+    if ((acct.user && acct.user.id) !== was) setTimeout(loadMine);   // outside the auth callback, as Supabase advises
+    if (ev === 'SIGNED_IN' && !was) acctSay('');
+  });
+  // back from an email link or Discord: drop the one-time code from the address
+  const q = new URLSearchParams(location.search);
+  if (q.has('code') || q.has('error_description')) {
+    if (q.has('error_description')) setTimeout(() => askToSignIn('Sign-in didn\'t work: ' + q.get('error_description')), 500);
+    q.delete('code'); q.delete('error'); q.delete('error_code'); q.delete('error_description');
+    setTimeout(() => history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash), 1500);
+  }
+  const back = location.origin + location.pathname;   // where the email link and Discord send people back to
+  $('acctForm').onsubmit = async e => {
+    e.preventDefault();
+    const email = $('acctEmail').value.trim(); if (!email) return;
+    acctSay('Sending…');
+    const { error } = await acct.sb.auth.signInWithOtp({ email, options: { emailRedirectTo: back } });
+    acctSay(error ? "Couldn't send the link: " + error.message : 'Check your email for a sign-in link, and open it in this browser.');
+  };
+  $('discordBtn').onclick = async () => {
+    const { error } = await acct.sb.auth.signInWithOAuth({ provider: 'discord', options: { redirectTo: back } });
+    if (error) acctSay("Couldn't reach Discord: " + error.message);
+  };
+  $('signOutBtn').onclick = async () => { await acct.sb.auth.signOut(); acctSay('Signed out.'); };
+  $('deleteAcctBtn').onclick = async () => {
+    if (!confirm('Delete your TBA account? Your favourites and votes go with it. This can\'t be undone.')) return;
+    const { error } = await acct.sb.rpc('delete_my_account');
+    if (error) { acctSay("Couldn't delete the account: " + error.message); return; }
+    await acct.sb.auth.signOut(); acctSay('Your account is deleted.');
+  };
+  $('favChBtn').onclick = () => {
+    const ch = CH[cur], f = acct.favs.find(f => f.kind === 'channel' && f.channel_id === ch.id);
+    f ? unsave(f) : save({ kind: 'channel', channel_id: ch.id });
+  };
+  $('favBtn').onclick = () => {
+    const v = slot && slot.v; if (!v) return;
+    if (!acct.user) { askToSignIn('Sign in to save favourites. It takes one email or your Discord account.'); return; }
+    const f = acct.favs.find(f => f.kind === 'video' && f.youtube_id === v.id);
+    f ? unsave(f) : save({ kind: 'video', youtube_id: v.id, channel_id: CH[cur].id, artist: v.artist, title: v.title });
+  };
+  $('upBtn').onclick = () => vote(1); $('downBtn').onclick = () => vote(-1);
+  acctNow(); renderAcct();
+}
+if (window.ACCOUNTS && window.SUPABASE_URL && window.SUPABASE_KEY) {
+  const s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js';
+  s.onload = startAccounts; s.onerror = () => console.log('[TBA] accounts unavailable: the sign-in library did not load');
+  document.head.append(s);
+}
 
 window.onYouTubeIframeAPIReady = () => {
   const vars = { autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, iv_load_policy: 3, disablekb: 1, fs: 0 };

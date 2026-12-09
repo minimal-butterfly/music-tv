@@ -13,7 +13,8 @@ window.ARTIST_GAP = 3;       // same artist never within this many videos
 window.DAY_START_UTC = 5;    // the schedule starts on the 1st of each month at this hour (5 = 6:00 Berlin, winter)
 window.DEFAULT_DUR = 240;    // used for videos whose length isn't measured yet
 
-// The lineup database (Supabase). When both are set, the site reads the lineup from there and this file is only the
-// saved copy it starts from (and falls back to). The key is the public, read-only one: fine to publish.
+// The lineup database (Supabase). The key is the public one: it can read the lineup and vote counts, and lets people
+// sign in; it can't change the lineup. Fine to publish.
 window.SUPABASE_URL = 'https://gcltllfdvocwnxfuaxkk.supabase.co';
 window.SUPABASE_KEY = 'sb_publishable_DhPoQ82o-D1vRADvGiiclw_p3TjSkDm';
+window.ACCOUNTS = false;     // sign-in, favourites and votes (being tested on the accounts branch: /preview/)
