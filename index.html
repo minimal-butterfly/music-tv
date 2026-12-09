@@ -789,6 +789,33 @@ html.fs body{overflow:hidden}
 <script src="channels.js"></script>
 <script src="durations.js" onerror="window.DURATIONS=window.DURATIONS||{}"></script>
 <script>
+// Test mode, ?db in the address: ignore the saved copy in channels.js and play only what the database sends.
+// (The settings at the top of channels.js still apply.) A label in the corner says where the lineup came from.
+window.DB_ONLY = new URLSearchParams(location.search).has('db');
+if (window.DB_ONLY) {
+  let label;
+  try {
+    const x = new XMLHttpRequest();
+    x.open('GET', window.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/lineup?apikey=' + encodeURIComponent(window.SUPABASE_KEY), false);
+    x.send();
+    if (x.status !== 200) throw new Error('HTTP ' + x.status);
+    const L = JSON.parse(x.responseText);
+    window.CHANNELS = L.channels; window.DURATIONS = {}; window.LINEUP_VERSION = L.version;
+    const n = L.channels.reduce((k, c) => k + c.videos.length, 0);
+    label = 'Lineup from the database: ' + L.channels.length + ' channels, ' + n + ' videos · ' + L.version;
+  } catch (e) {
+    window.CHANNELS = []; label = 'Database not reachable (' + e.message + '): nothing to play, the saved copy is switched off in this test';
+  }
+  console.log('[TBA] ' + label);
+  addEventListener('DOMContentLoaded', () => {
+    const d = document.createElement('div'); d.id = 'dbOnly'; d.textContent = label;
+    d.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:9999;padding:6px 10px;font:12px/1.3 monospace;background:#000;color:#0f0;border:1px solid #0f0;pointer-events:none;max-width:90vw';
+    if (!window.CHANNELS.length) d.style.color = d.style.borderColor = '#f44';
+    document.body.append(d);
+  });
+}
+</script>
+<script>
 {
 const DEF = window.DEFAULT_DUR || 240;
 const CH = [], eraCache = new Map(), changeCache = new Map();   // caches are per lineup: cleared on every reload
@@ -1459,6 +1486,7 @@ async function checkLineup() {
     }
     return;
   } catch (e) {}                                // database unreachable or paused: watch the saved copy instead
+  if (window.DB_ONLY) return;                   // test mode: never fall back to the saved copy
   try {
     const [c, d] = await Promise.all(['channels.js', 'durations.js'].map(f =>
       fetch(f + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : '')));
