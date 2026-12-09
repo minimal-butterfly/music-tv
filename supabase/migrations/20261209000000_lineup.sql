@@ -260,3 +260,8 @@ revoke all on function public.add_video(text, text, text, text, int, text, text,
 grant execute on function public.add_video(text, text, text, text, int, text, text, int, text), public.remove_video(text, text),
   public.move_video(text, text, text) to authenticated, service_role;
 grant execute on function public.lineup(), public.lineup_version(), public.month_start(timestamptz) to anon, authenticated;
+
+-- Helpers are used inside the database only (triggers, the editing functions, the access rules), not over the API.
+revoke execute on function public.can_edit(), public.change_time(), public.handle_new_user(), public.touch(), public.guard_videos()
+  from public, anon, authenticated;
+revoke execute on function public.is_editor() from public, anon;   -- signed-in users keep it: the access rules call it

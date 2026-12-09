@@ -39,6 +39,11 @@ async function sb(path, opt = {}) {
 }
 const iso = t => t ? new Date(t).toISOString().replace('.000Z', 'Z') : undefined;
 const src = fs.readFileSync(FILE, 'utf8');
+if (!SB && /window\.SUPABASE_URL = '[^']+'/.test(src)) {          // the site reads the database: editing the saved copy would be lost
+  const msg = 'Lineup bot: the lineup lives in the database, but the SUPABASE_URL / SUPABASE_SERVICE_KEY secrets are not set, so nothing was checked or changed.';
+  console.log(msg); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, msg + '\n');
+  process.exit(0);
+}
 const MARK = 'window.CHANNELS = ', at = src.indexOf(MARK), end = src.lastIndexOf(']');
 if (at < 0) throw new Error("channels.js: can't find window.CHANNELS");
 const head = src.slice(0, at + MARK.length), tail = src.slice(end + 1);
