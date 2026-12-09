@@ -4092,6 +4092,446 @@ window.CHANNELS = [
     "dur": 225,
     "views": 11572440,
     "from": "2026-12-08T17:24:00Z"
+   },
+   {
+    "id": "uE0waEdE2Pw",
+    "artist": "Wednesday",
+    "title": "Elderberry Wine",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 262,
+    "views": 662961,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "E8cKoQqdtwA",
+    "artist": "Wednesday",
+    "title": "Townies",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 255,
+    "views": 434304,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "B24si8B9C-g",
+    "artist": "Wednesday",
+    "title": "Wound Up Here (By Holdin On)",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 209,
+    "views": 232001,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "SjKU1qVhJl4",
+    "artist": "Wednesday",
+    "title": "Quarry",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 248,
+    "views": 353595,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "a25WDsNftVU",
+    "artist": "Wednesday",
+    "title": "TV in the Gas Pump",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 141,
+    "views": 82342,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "CTi7e9gEpN4",
+    "artist": "Wednesday",
+    "title": "Chosen to Deserve",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 366,
+    "views": 338357,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "SIYSf9-eA8c",
+    "artist": "Wisp",
+    "title": "Sword",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 153,
+    "views": 1505448,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "S-pLWwIaN48",
+    "artist": "Wisp",
+    "title": "Black swan",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 266,
+    "views": 587890,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "hbwyCQo2xDc",
+    "artist": "Wisp",
+    "title": "Your face",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 236,
+    "views": 15553737,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "hfrnipyNcu0",
+    "artist": "Turnstile",
+    "title": "Look Out for Me",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 432,
+    "views": 2078444,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "Nfk1Su1Q8SI",
+    "artist": "Turnstile",
+    "title": "Never Enough",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 293,
+    "views": 4654399,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "C5_QkWHzOa0",
+    "artist": "Turnstile",
+    "title": "Mystery",
+    "year": 2021,
+    "type": "Music video",
+    "dur": 166,
+    "views": 2769164,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "LH4DMwJAugA",
+    "artist": "Turnstile",
+    "title": "Underwater Boi",
+    "year": 2021,
+    "type": "Music video",
+    "dur": 220,
+    "views": 1925265,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "HYzzmGjsWoE",
+    "artist": "Turnstile",
+    "title": "Bomb / I Don't Wanna Be Blind",
+    "year": 2018,
+    "type": "Music video",
+    "dur": 193,
+    "views": 3827762,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "N0OXhm5iYhk",
+    "artist": "Softcult",
+    "title": "9 Circles",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 254,
+    "views": 73008,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "tACxosbnFIk",
+    "artist": "Softcult",
+    "title": "Spiralling Out",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 239,
+    "views": 184230,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "6HOomg0YAvo",
+    "artist": "Softcult",
+    "title": "Heaven",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 249,
+    "views": 51283,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "gkqRy50hICs",
+    "artist": "Softcult",
+    "title": "Spoiled",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 198,
+    "views": 141493,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "k2NB2Q9aMU4",
+    "artist": "Softcult",
+    "title": "Drain",
+    "year": 2022,
+    "type": "Music video",
+    "dur": 203,
+    "views": 620357,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "4uVuPMPbqLI",
+    "artist": "julie",
+    "title": "feminine adornments",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 254,
+    "views": 6045,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "RVW0uhCHuFM",
+    "artist": "julie",
+    "title": "flutter (live at Gothard Studios)",
+    "year": 2020,
+    "type": "Live performance",
+    "dur": 301,
+    "views": 95542,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "Cne81F3fxDo",
+    "artist": "bar italia",
+    "title": "my little tony",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 243,
+    "views": 100656,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "21Lir0X2WbQ",
+    "artist": "bar italia",
+    "title": "Live at Rally Festival (NTS stage)",
+    "year": 2024,
+    "type": "Live set",
+    "dur": 906,
+    "views": 50067,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "hO_6ZMFEQuo",
+    "artist": "feeble little horse",
+    "title": "Guts",
+    "year": 2026,
+    "type": "Music video",
+    "dur": 186,
+    "views": 12504,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "yEBGxdvW3Uk",
+    "artist": "feeble little horse",
+    "title": "Doorway",
+    "year": 2026,
+    "type": "Music video",
+    "dur": 176,
+    "views": 31147,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "1MhPXVDZoVo",
+    "artist": "feeble little horse",
+    "title": "Poison",
+    "year": 2026,
+    "type": "Music video",
+    "dur": 101,
+    "views": 10637,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "K8czw_eChTE",
+    "artist": "feeble little horse",
+    "title": "Sweet",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 158,
+    "views": 97520,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "7N-rOK8hTYs",
+    "artist": "feeble little horse",
+    "title": "Tin Man",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 159,
+    "views": 74839,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "X8nI97FLqBM",
+    "artist": "Fleshwater",
+    "title": "Last Escape",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 262,
+    "views": 480391,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "4ED3DmH5u6Y",
+    "artist": "Fleshwater",
+    "title": "Jetpack",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 249,
+    "views": 547210,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "bLKa9jl7yYw",
+    "artist": "Fleshwater",
+    "title": "Standalone",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 277,
+    "views": 63089,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "Omul2aBWWKs",
+    "artist": "Fleshwater",
+    "title": "The Razor's Apple",
+    "year": 2022,
+    "type": "Music video",
+    "dur": 192,
+    "views": 1033472,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "L4qp5lRBVgc",
+    "artist": "Fleshwater",
+    "title": "Kiss the Ladder",
+    "year": 2022,
+    "type": "Music video",
+    "dur": 89,
+    "views": 1605794,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "LCo7FMN-GfU",
+    "artist": "SPRINTS",
+    "title": "Need",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 175,
+    "views": 37905,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "MoSdVXTq3Rw",
+    "artist": "SPRINTS",
+    "title": "Better",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 220,
+    "views": 78227,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "GgEwtp17RPM",
+    "artist": "SPRINTS",
+    "title": "Descartes",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 197,
+    "views": 200988,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "M1R7hcVwlQE",
+    "artist": "SPRINTS",
+    "title": "Heavy",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 229,
+    "views": 333786,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "7VYmPOLSaWE",
+    "artist": "SPRINTS",
+    "title": "Adore Adore Adore",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 199,
+    "views": 93616,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "dIvEbRZcDtA",
+    "artist": "SPRINTS",
+    "title": "Live on KEXP (full performance)",
+    "year": 2026,
+    "type": "Live performance",
+    "dur": 1792,
+    "views": 34809,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "B6QUT0Re_8Q",
+    "artist": "Water From Your Eyes",
+    "title": "Playing Classics",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 355,
+    "views": 146492,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "1reSpJWbuYE",
+    "artist": "Water From Your Eyes",
+    "title": "Life Signs",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 273,
+    "views": 266428,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "3W9bkYU25bI",
+    "artist": "Water From Your Eyes",
+    "title": "Nights in Armor",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 130,
+    "views": 4163,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "FHtto5xHI0c",
+    "artist": "Water From Your Eyes",
+    "title": "True Life",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 227,
+    "views": 85875,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "nox9idSMuU4",
+    "artist": "Water From Your Eyes",
+    "title": "14",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 354,
+    "views": 35619,
+    "from": "2026-12-09T13:50:00Z"
    }
   ]
  },
@@ -5662,6 +6102,86 @@ window.CHANNELS = [
     "type": "Live performance",
     "dur": 205,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "aGSKrC7dGcY",
+    "artist": "Depeche Mode",
+    "title": "Enjoy the Silence",
+    "year": 1990,
+    "type": "Music video",
+    "dur": 280,
+    "views": 585679001,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "u1xrNaTO1bI",
+    "artist": "Depeche Mode",
+    "title": "Personal Jesus",
+    "year": 1989,
+    "type": "Music video",
+    "dur": 226,
+    "views": 223348156,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "snILjFUkk_A",
+    "artist": "Depeche Mode",
+    "title": "Never Let Me Down Again",
+    "year": 1987,
+    "type": "Music video",
+    "dur": 266,
+    "views": 134912763,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "M2VBmHOYpV8",
+    "artist": "Depeche Mode",
+    "title": "Policy of Truth",
+    "year": 1990,
+    "type": "Music video",
+    "dur": 249,
+    "views": 128800665,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "MHRabky4Ajc",
+    "artist": "Depeche Mode",
+    "title": "Strangelove",
+    "year": 1987,
+    "type": "Music video",
+    "dur": 290,
+    "views": 81321215,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "IsvfofcIE1Q",
+    "artist": "Depeche Mode",
+    "title": "Master and Servant",
+    "year": 1984,
+    "type": "Music video",
+    "dur": 230,
+    "views": 21952658,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "GrC_yuzO-Ss",
+    "artist": "Depeche Mode",
+    "title": "Walking in My Shoes",
+    "year": 1993,
+    "type": "Music video",
+    "dur": 318,
+    "views": 43585407,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "iIyrLRixMs8",
+    "artist": "Depeche Mode",
+    "title": "Ghosts Again",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 237,
+    "views": 42840181,
+    "from": "2026-12-09T13:50:00Z"
    }
   ]
  },
@@ -7412,6 +7932,56 @@ window.CHANNELS = [
     "year": 2010,
     "dur": 240,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "WvgixsYAUvE",
+    "artist": "Witch Club Satan",
+    "title": "You Wildflower",
+    "year": 2025,
+    "type": "Music video",
+    "dur": 216,
+    "views": 331011,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "4Ls7yOBaEp0",
+    "artist": "Witch Club Satan",
+    "title": "Fresh Blood, Fresh Pussy",
+    "year": 2024,
+    "type": "Music video",
+    "dur": 247,
+    "views": 186835,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "__H6LvwmZ4M",
+    "artist": "Witch Club Satan",
+    "title": "Blod",
+    "year": 2023,
+    "type": "Music video",
+    "dur": 161,
+    "views": 206916,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "HhY98JxFxOA",
+    "artist": "Witch Club Satan",
+    "title": "Hysteria",
+    "year": 2022,
+    "type": "Music video",
+    "dur": 217,
+    "views": 69640,
+    "from": "2026-12-09T13:50:00Z"
+   },
+   {
+    "id": "8j6ITxbzktE",
+    "artist": "Witch Club Satan",
+    "title": "Live in St. Paul, Minnesota (Hi8 tour film)",
+    "year": 2026,
+    "type": "Live performance",
+    "dur": 2328,
+    "views": 75272,
+    "from": "2026-12-09T13:50:00Z"
    }
   ]
  },
@@ -7860,6 +8430,16 @@ window.CHANNELS = [
     "type": "Live set",
     "dur": 3795,
     "from": "2026-12-08T03:38:00Z"
+   },
+   {
+    "id": "cvwbwu-hXyY",
+    "artist": "She's Hearing Voices",
+    "title": "HÖR Berlin: aufnahme + wiedergabe 15 years, February 2026",
+    "year": 2026,
+    "type": "Live set",
+    "dur": 3167,
+    "views": 10215,
+    "from": "2026-12-09T13:50:00Z"
    }
   ]
  },
@@ -13133,4 +13713,4 @@ window.CHANNELS = [
   ]
  }
 ];
-window.LINEUP_VERSION = "20261209130817852567-1409";
+window.LINEUP_VERSION = "20261209133937877782-1467";
