@@ -109,7 +109,7 @@ async function lookup(ids) {
   const out = new Map();
   if (process.env.MOCK_YT) { const m = JSON.parse(fs.readFileSync(process.env.MOCK_YT, 'utf8')); for (const id of ids) if (m[id]) out.set(id, m[id]); return out; }
   const key = process.env.YT_API_KEY;
-  if (!key) throw new Error('YT_API_KEY is not set (repo Settings → Secrets and variables → Actions)');
+  if (!key) { warn.push('YouTube not checked: the YT_API_KEY secret is not set yet (repo Settings → Secrets and variables → Actions). Held videos and inbox lines wait.'); return null; }
   for (let i = 0; i < ids.length; i += 50) {
     const r = await fetch('https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,status,statistics&maxResults=50&id='
       + ids.slice(i, i + 50).join(',') + '&key=' + encodeURIComponent(key));
@@ -195,10 +195,11 @@ for (const c of CH) for (const v of c.videos) {
   else if (onAirAt(v, NOW) || t0(v) > NOW) live.push({ c, v });     // on air now or starting soon
 }
 const ids = [...new Set([...inbox.map(e => e.id), ...held.map(h => h.v.id), ...live.map(l => l.v.id)])];
-const api = ids.length ? await lookup(ids) : new Map();
+const looked = ids.length ? await lookup(ids) : new Map(), noYT = looked === null, api = looked || new Map();
+if (noYT) { held.length = 0; live.length = 0; }                      // nothing to go on: change nothing, inbox lines wait
 
 // player check only for videos that would go on air now and passed the API
-const toTry = [...new Set([...inbox.map(e => e.id), ...held.map(h => h.v.id)])].filter(id => !apiProblem(api.get(id)));
+const toTry = noYT ? [] : [...new Set([...inbox.map(e => e.id), ...held.map(h => h.v.id)])].filter(id => !apiProblem(api.get(id)));
 const player = await embedCheck(toTry);
 const playerProblem = id => { const r = player.get(id); return r && r.startsWith('error') ? `won't play on other sites, YouTube ${r}` : ''; };
 const views = it => it && it.statistics && it.statistics.viewCount != null ? +it.statistics.viewCount : undefined;
@@ -232,7 +233,7 @@ if (offed.size > 25) {
 let k = 0;
 for (let i = 0; i < inboxOut.length; i++) {
   if (inboxOut[i] !== null) continue;
-  const e = inbox[k++], it = api.get(e.id), why = apiProblem(it) || playerProblem(e.id);
+  const e = inbox[k++], it = api.get(e.id), why = noYT ? 'wait' : apiProblem(it) || playerProblem(e.id);
   if (why === 'wait') { inboxOut[i] = e.line; continue; }                       // try again next run
   if (why) { inboxOut[i] = `# skipped (${why}): ${e.line}`; continue; }
   if (e.c.videos.some(v => v.id === e.id && (onAirAt(v, NOW) || t0(v) > NOW || v.hold))) { inboxOut[i] = `# skipped (already on ${e.c.name}): ${e.line}`; continue; }
@@ -283,7 +284,7 @@ if (!DRY) {
   if (inboxNew !== inboxText) fs.writeFileSync(INBOX, inboxNew);
 }
 const summary = [`Lineup bot, ${new Date(NOW).toISOString().slice(0, 16).replace('T', ' ')} UTC. Changes start ${T.slice(11, 16)} UTC.`,
-  `Checked ${ids.length} videos with YouTube, ${player.size} in the player.`, '', ...(log.length ? log : ['Nothing to change.']),
+  `Checked ${noYT ? 0 : ids.length} videos with YouTube, ${player.size} in the player.`, '', ...(log.length ? log : ['Nothing to change.']),
   ...(warn.length ? ['', ...warn] : [])].join('\n');
 console.log(summary);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.split('\n').map(l => l + '  ').join('\n') + '\n');
