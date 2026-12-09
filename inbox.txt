@@ -1,6 +1,7 @@
 # Videos to add. One per line: the channel, then the YouTube link. Save (commit) and the lineup bot files
 # them within a few minutes: it looks up the length, views and year, checks the video plays on other sites,
 # and puts it on air. Lines it adds disappear from here; lines it can't add stay, starting "# skipped (reason)".
+# The videos go into the lineup database (Supabase); asking Claude to add a video does the same without this file.
 #
 #   strobe https://www.youtube.com/watch?v=xxxxxxxxxxx
 #   leather https://youtu.be/xxxxxxxxxxx | Artist | Title | Music video | 2024
