@@ -95,17 +95,32 @@ Measuring also drops videos that won't embed, or are blocked where you are.
 - Submissions.
 - Scheduled live sets.
 
-## Lineup bot (adds videos, keeps the lineup healthy)
+## The lineup database
 
-A GitHub Action (`.github/workflows/lineup.yml` runs `tools/lineup-bot.mjs`) runs every night, whenever
+The lineup lives in a Supabase (Postgres) database: `supabase/migrations/` has the tables and rules, `supabase/seed.sql`
+the lineup as it was when it moved in (made by `tools/seed-from-snapshot.mjs`).
+
+- **The site** reads it through two public, read-only functions: `lineup()` (the whole lineup, in the shape `channels.js`
+  has always had) and `lineup_version()` (polled every minute). The URL and public key are at the top of `channels.js`.
+  `channels.js` itself is now the saved copy the page starts from and falls back to when the database can't be reached.
+- **Changing it.** `add_video(channel, youtube_id, artist, title, year, type)` adds a video on hold; the lineup bot then
+  measures it and puts it on air. `remove_video(youtube_id[, channel])` and `move_video(youtube_id, from, to)` take a
+  video off or move it, 10 minutes ahead. A guard on the table refuses anything that would rewrite what already aired
+  this month (deleting it, changing its length, back-dating), so a mistake can't reshuffle the schedule.
+- **Accounts** are planned in, not switched on: every sign-up gets a `profiles` row as a viewer; `editor` and `admin`
+  can change the lineup with their own sign-in. The public key can only read the lineup.
+
+## Lineup bot (puts videos on air, keeps the lineup healthy)
+
+A GitHub Action (`.github/workflows/lineup.yml` runs `tools/lineup-bot.mjs`) runs every hour, whenever
 `inbox.txt` or `channels.js` is pushed, and on demand from the Actions tab ("Lineup bot" → "Run workflow").
 
-- **Add a video:** put `channel link` on a new line in `inbox.txt` and commit it (the GitHub app works).
-  The bot looks up the length, views and year, tries the video in a real YouTube player, and puts it on air.
-- **Held videos** (`"hold": true`) go on air once YouTube confirms they play.
+- **Held videos** (added with `add_video`) go on air once YouTube confirms their length and that they play.
+- **inbox.txt** still works: put `channel link` on a new line and commit it.
 - **Videos on air** that get deleted, made private or blocked from other sites come off air.
-- **Each new month** it drops entries that ended last month, which changes nothing on screen.
+- Afterwards it rewrites `channels.js` from the database, so the saved copy stays current.
 
-Every change starts 10 minutes after the run with a `from`/`until` date, so what already aired never reshuffles.
-It needs the YouTube API key as the repo secret `YT_API_KEY` (Settings → Secrets and variables → Actions).
+Every change starts 10 minutes after the run, so what already aired never reshuffles.
+Secrets: `YT_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (Settings → Secrets and variables → Actions).
+Without the two Supabase secrets it works on `channels.js` directly, as before.
 The run summary on the Actions tab lists what changed.

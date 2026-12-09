@@ -1444,10 +1444,21 @@ setInterval(() => {
 }, 500);
 setInterval(renderList, 15000);
 
-/* ── live lineup: check for a new channels.js every minute ── */
-let lastSrc = null, pending = null;
+/* ── live lineup: from the lineup database when it's set up (SUPABASE_URL in channels.js), checked every minute ──
+   channels.js is the saved copy the page starts from, and what it falls back to if the database can't be reached. */
+const DB = window.SUPABASE_URL && window.SUPABASE_KEY
+  ? window.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/{f}?apikey=' + encodeURIComponent(window.SUPABASE_KEY) : '';
+let lastSrc = null, pending = null, dbVer = window.LINEUP_VERSION || null;
+const rpc = f => fetch(DB.replace('{f}', f), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 async function checkLineup() {
   if (!location.protocol.startsWith('http')) return;
+  if (DB) try {
+    if (await rpc('lineup_version') !== dbVer) {
+      const L = await rpc('lineup');
+      if (L && L.channels && L.channels.some(c => c.videos.length)) { dbVer = L.version; pending = { db: L.channels }; }
+    }
+    return;
+  } catch (e) {}                                // database unreachable or paused: watch the saved copy instead
   try {
     const [c, d] = await Promise.all(['channels.js', 'durations.js'].map(f =>
       fetch(f + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : '')));
@@ -1458,13 +1469,18 @@ async function checkLineup() {
 }
 function applyLineup() {
   const keep = CH[cur] && CH[cur].id;
-  try { new Function(pending.c)(); if (pending.d) new Function(pending.d)(); } catch (e) { pending = null; return; }
+  try {
+    if (pending.db) { window.CHANNELS = pending.db; window.DURATIONS = {}; }   // the database has the played lengths in it
+    else { new Function(pending.c)(); if (pending.d) new Function(pending.d)(); }
+  } catch (e) { pending = null; return; }
   pending = null; loadLineup();
   for (const k in sched) delete sched[k];
   cur = Math.max(0, CH.findIndex(c => c.id === keep));
   theme(); renderList();
 }
-checkLineup(); setInterval(checkLineup, 60000);
+// First check straight away: if the database is newer than the saved copy and the player hasn't started, use it now.
+checkLineup().then(() => { if (pending && !ready) { applyLineup(); play(); renderTicker(); } });
+setInterval(checkLineup, 60000);
 
 // Refresh now: load the newest lineup straight away and restart playback from the schedule,
 // without waiting for the current video to end. Also gives skipped (failed) videos another chance.

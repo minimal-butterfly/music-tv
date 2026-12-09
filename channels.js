@@ -25,6 +25,11 @@ window.ARTIST_GAP = 3;       // same artist never within this many videos
 window.DAY_START_UTC = 5;    // the schedule starts on the 1st of each month at this hour (5 = 6:00 Berlin, winter)
 window.DEFAULT_DUR = 240;    // used for videos whose length isn't measured yet
 
+// The lineup database (Supabase). When both are set, the site reads the lineup from there and this file is only the
+// saved copy it starts from (and falls back to). The key is the public, read-only one: fine to publish.
+window.SUPABASE_URL = '';
+window.SUPABASE_KEY = '';
+
 window.CHANNELS = [
  {
   "id": "divas",
