@@ -10,7 +10,7 @@ on:
     - cron: '37 * * * *'        # every hour: picks up videos added to the database and puts them on air
   push:
     branches: [main]
-    paths: [inbox.txt, channels.js, tools/lineup-bot.mjs, .github/workflows/lineup.yml]
+    paths: [inbox.txt, channels.js, tools/lineup-bot.mjs, .github/workflows/lineup.yml, .github/run-lineup-bot]
   workflow_dispatch:            # "Run workflow" button on the Actions tab
 
 permissions:
