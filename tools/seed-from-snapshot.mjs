@@ -30,4 +30,8 @@ win.CHANNELS.forEach((c, ci) => {
 out.push('alter table public.videos enable trigger videos_guard;', 'commit;', '');
 fs.mkdirSync('supabase', { recursive: true });
 fs.writeFileSync('supabase/seed.sql', out.join('\n'));
+// The same as JSON, for loading from inside the database (supabase/load-seed.sql fetches it from GitHub).
+fs.writeFileSync('supabase/seed.json', JSON.stringify(win.CHANNELS.map((c, ci) => ({
+  id: c.id, position: ci, name: c.name, tagline: c.tagline || '', curator: c.curator ?? null, theme: c.theme || {},
+  videos: c.videos.map(v => ({ ...v, dur: v.hold ? (DUR[v.id] || v.dur || null) : (DUR[v.id] || v.dur || DEF) })) }))));
 console.log(`supabase/seed.sql: ${win.CHANNELS.length} channels, ${n} videos`);

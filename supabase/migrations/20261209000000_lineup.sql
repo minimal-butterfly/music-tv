@@ -70,13 +70,13 @@ create trigger on_auth_user_created after insert on auth.users for each row exec
 
 -- Start of the month the site is replaying (the schedule restarts at 05:00 UTC on the 1st, like DAY_START_UTC in index.html).
 create or replace function public.month_start(t timestamptz default now()) returns timestamptz
-language sql stable as $$
+language sql stable set search_path = '' as $$
   select date_trunc('month', (t - interval '5 hours') at time zone 'UTC') at time zone 'UTC' + interval '5 hours'
 $$;
 
 -- A safe moment for a change: 10 minutes from now, on the minute (gives open pages time to pick it up first).
 create or replace function public.change_time() returns timestamptz
-language sql volatile as $$ select date_trunc('minute', now()) + interval '11 minutes' $$;
+language sql volatile set search_path = '' as $$ select date_trunc('minute', now()) + interval '11 minutes' $$;
 
 create or replace function public.is_editor() returns boolean
 language sql stable security definer set search_path = public as $$
@@ -91,14 +91,14 @@ language sql stable security definer set search_path = public as $$
       or coalesce(nullif(current_setting('request.jwt.claims', true), '')::json ->> 'role', 'direct') in ('service_role', 'direct')
 $$;
 
-create or replace function public.touch() returns trigger language plpgsql as $$
+create or replace function public.touch() returns trigger language plpgsql set search_path = '' as $$
 begin new.updated_at := now(); return new; end $$;
 create trigger channels_touch before update on public.channels for each row execute function public.touch();
 create trigger videos_touch   before update on public.videos   for each row execute function public.touch();
 
 -- ───────────── the guard: nothing that already aired gets rewritten ─────────────
 
-create or replace function public.guard_videos() returns trigger language plpgsql as $$
+create or replace function public.guard_videos() returns trigger language plpgsql set search_path = '' as $$
 declare
   aired boolean;
 begin
