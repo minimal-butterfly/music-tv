@@ -746,7 +746,7 @@ html.fs body{overflow:hidden}
   <p>Reads the exact length of every video that doesn't have one yet. Videos already measured are skipped, and progress is saved, so you can stop and continue later. Copy the result and paste it to Claude.</p>
   <div class="row"><button class="pill" id="aGo">Measure all channels</button></div>
   <h2>Measure a playlist</h2>
-  <p>Paste a YouTube playlist link, or video links one per line. You get a list with exact durations to paste into channels.js. Videos that won't embed are left out.</p>
+  <p>Paste a YouTube playlist link, or video links one per line. You get a list with exact durations to paste to Claude. Videos that won't embed are left out.</p>
   <input id="mIn" placeholder="https://www.youtube.com/playlist?list=…" autocomplete="off">
   <div class="row" style="margin-top:10px"><button class="pill" id="mGo">Measure</button><button class="pill" id="mCopy">Copy result</button></div>
   <div id="mStatus"></div>
@@ -786,36 +786,47 @@ html.fs body{overflow:hidden}
 </aside>
 <div id="probe"><div id="probeEl"></div></div>
 
-<script src="channels.js"></script>
-<script src="durations.js" onerror="window.DURATIONS=window.DURATIONS||{}"></script>
+<script src="settings.js"></script>
 <script>
-// Test mode, ?db in the address: ignore the saved copy in channels.js and play only what the database sends.
-// (The settings at the top of channels.js still apply.) A label in the corner says where the lineup came from.
-window.DB_ONLY = new URLSearchParams(location.search).has('db');
-if (window.DB_ONLY) {
-  let label;
-  try {
-    const x = new XMLHttpRequest();
-    x.open('GET', window.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/lineup?apikey=' + encodeURIComponent(window.SUPABASE_KEY), false);
-    x.send();
-    if (x.status !== 200) throw new Error('HTTP ' + x.status);
-    const L = JSON.parse(x.responseText);
-    window.CHANNELS = L.channels; window.DURATIONS = {}; window.LINEUP_VERSION = L.version;
-    const n = L.channels.reduce((k, c) => k + c.videos.length, 0);
-    label = 'Lineup from the database: ' + L.channels.length + ' channels, ' + n + ' videos · ' + L.version;
-  } catch (e) {
-    window.CHANNELS = []; label = 'Database not reachable (' + e.message + '): nothing to play, the saved copy is switched off in this test';
+// The lineup is not part of the site's files. It comes from the lineup database; if that can't be reached, from the
+// backup published with the site (lineup-backup.json) or the last lineup this browser got, whichever is newer.
+// Then the player starts (the script below, kept as text until there is a lineup to play).
+// Test mode, ?db in the address: the database only, never a backup, with a label saying where the lineup came from.
+(async () => {
+  const DB_ONLY = window.DB_ONLY = new URLSearchParams(location.search).has('db'), KEY = 'tba-lineup';
+  const get = (url, ms) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
+    return fetch(url, { cache: 'no-store', signal: c.signal }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .finally(() => clearTimeout(t)); };
+  let L = null, from = '', why = 'not set up';
+  if (window.SUPABASE_URL && window.SUPABASE_KEY) try {
+    L = await get(window.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/lineup?apikey=' + encodeURIComponent(window.SUPABASE_KEY), 6000);
+    from = 'the database';
+    try { localStorage.setItem(KEY, JSON.stringify(L)); } catch (e) {}
+  } catch (e) { L = null; why = e.name === 'AbortError' ? 'no answer' : e.message; }
+  if (!L && !DB_ONLY) {
+    const got = [];
+    try { got.push([await get('lineup-backup.json?t=' + Date.now(), 8000), 'the published backup']); } catch (e) {}
+    try { const c = JSON.parse(localStorage.getItem(KEY)); if (c && c.channels) got.push([c, "this browser's last copy"]); } catch (e) {}
+    got.sort((a, b) => String(b[0].version).localeCompare(String(a[0].version)));     // newest first
+    if (got.length) [L, from] = got[0];
   }
+  const n = L ? L.channels.reduce((k, c) => k + c.videos.length, 0) : 0;
+  const label = L ? `Lineup from ${from}: ${L.channels.length} channels, ${n} videos · ${L.version}`
+                  : `No lineup: the database didn't answer (${why})` + (DB_ONLY ? ' and backups are off in this test' : ' and there is no backup');
   console.log('[TBA] ' + label);
-  addEventListener('DOMContentLoaded', () => {
-    const d = document.createElement('div'); d.id = 'dbOnly'; d.textContent = label;
-    d.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:9999;padding:6px 10px;font:12px/1.3 monospace;background:#000;color:#0f0;border:1px solid #0f0;pointer-events:none;max-width:90vw';
-    if (!window.CHANNELS.length) d.style.color = d.style.borderColor = '#f44';
+  if (DB_ONLY || !L) {
+    const d = document.createElement('div'); d.id = 'dbOnly'; d.textContent = DB_ONLY ? label : 'TBA is off air for a moment. Try again in a few minutes.';
+    d.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:9999;padding:6px 10px;font:12px/1.3 monospace;background:#000;'
+      + `color:${L ? '#0f0' : '#f44'};border:1px solid currentColor;pointer-events:none;max-width:90vw`;
     document.body.append(d);
-  });
-}
+  }
+  if (!L) return;
+  window.CHANNELS = L.channels; window.DURATIONS = {}; window.LINEUP_VERSION = L.version; window.LINEUP_FROM = from;
+  const m = document.getElementById('player-main'), s = document.createElement('script');
+  s.textContent = m.textContent; m.after(s);
+})();
 </script>
-<script>
+<script type="text/plain" id="player-main">
 {
 const DEF = window.DEFAULT_DUR || 240;
 const CH = [], eraCache = new Map(), changeCache = new Map();   // caches are per lineup: cleared on every reload
@@ -1471,36 +1482,27 @@ setInterval(() => {
 }, 500);
 setInterval(renderList, 15000);
 
-/* ── live lineup: from the lineup database when it's set up (SUPABASE_URL in channels.js), checked every minute ──
-   channels.js is the saved copy the page starts from, and what it falls back to if the database can't be reached. */
+/* ── live lineup: the lineup database is checked every minute; a newer lineup lands between videos ──
+   (If the page started from a backup, this is also how it moves back to the database once that answers again.) */
 const DB = window.SUPABASE_URL && window.SUPABASE_KEY
   ? window.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/{f}?apikey=' + encodeURIComponent(window.SUPABASE_KEY) : '';
-let lastSrc = null, pending = null, dbVer = window.LINEUP_VERSION || null;
+let pending = null, dbVer = window.LINEUP_VERSION || null;
 const rpc = f => fetch(DB.replace('{f}', f), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 async function checkLineup() {
-  if (!location.protocol.startsWith('http')) return;
-  if (DB) try {
+  if (!DB) return;
+  try {
     if (await rpc('lineup_version') !== dbVer) {
       const L = await rpc('lineup');
-      if (L && L.channels && L.channels.some(c => c.videos.length)) { dbVer = L.version; pending = { db: L.channels }; }
+      if (L && L.channels && L.channels.some(c => c.videos.length)) {
+        dbVer = L.version; pending = { db: L.channels };
+        try { localStorage.setItem('tba-lineup', JSON.stringify(L)); } catch (e) {}
+      }
     }
-    return;
-  } catch (e) {}                                // database unreachable or paused: watch the saved copy instead
-  if (window.DB_ONLY) return;                   // test mode: never fall back to the saved copy
-  try {
-    const [c, d] = await Promise.all(['channels.js', 'durations.js'].map(f =>
-      fetch(f + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : '')));
-    const src = c + '\n' + d;
-    if (lastSrc === null) { lastSrc = src; return; }
-    if (src !== lastSrc && c) { lastSrc = src; pending = { c, d }; }
-  } catch (e) {}
+  } catch (e) {}                                // no answer: keep playing what we have
 }
 function applyLineup() {
   const keep = CH[cur] && CH[cur].id;
-  try {
-    if (pending.db) { window.CHANNELS = pending.db; window.DURATIONS = {}; }   // the database has the played lengths in it
-    else { new Function(pending.c)(); if (pending.d) new Function(pending.d)(); }
-  } catch (e) { pending = null; return; }
+  window.CHANNELS = pending.db; window.DURATIONS = {};       // the database has the played lengths in it
   pending = null; loadLineup();
   for (const k in sched) delete sched[k];
   cur = Math.max(0, CH.findIndex(c => c.id === keep));
@@ -1842,7 +1844,7 @@ $('aGo').onclick = async () => {
   const p = await getProbe(), known = Object.assign({}, window.DURATIONS || {}), out = mSaved(), failed = [];
   const write = done => {
     $('mOut').value = '// Exact lengths in seconds, measured ' + new Date().toLocaleDateString() + (done ? '' : ' (partial)') +
-      '. Paste to Claude or save as durations.js next to index.html.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
+      '. Paste to Claude.\n' + 'window.DURATIONS = ' + JSON.stringify(Object.assign({}, known, out), null, 1) + ';\n' +
       (failed.length ? '// Not measured this time (will be tried again next run): ' + failed.join(', ') + '\n' : '');
   };
   measuring = true; try { player.pauseVideo(); } catch (e) {}

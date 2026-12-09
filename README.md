@@ -22,65 +22,21 @@ The site is served free from GitHub Pages at https://minimal-butterfly.github.io
 a minute or two, with no deploy limit. The suggestion form is hidden there, because GitHub
 Pages can't receive form posts; it shows up again automatically on a `*.netlify.app` address.
 
-## Put it online for friends (on Netlify)
+## Where it runs
 
-Netlify's free plan allows about 20 production deploys a month (15 of its 300 credits each),
-so batch lineup changes before pushing if you host it there.
-
-Netlify hosts the site and collects video suggestions. No server or database needed.
-
-1. **Put the folder on GitHub.** Create a new repository (e.g. `music-tv`) on github.com and upload
-   `index.html`, `channels.js`, `README.md` (and `durations.js` once you have it).
-2. **Connect it to Netlify.** Sign up at netlify.com with your GitHub account → Add new project →
-   Import an existing project → GitHub → pick the repository → Deploy. No build settings needed.
-3. **Turn on form handling.** In your Netlify project: Forms → Enable form detection.
-   Then Deploys → Trigger deploy → Deploy project, so Netlify finds the suggestion form.
-4. **Get an email for each suggestion (optional).** Forms → Form notifications → Add notification → Email.
-5. **Send friends the link** Netlify gives you (you can rename it under Domain management),
-   or a channel link like `…netlify.app/#leather`.
-
-From then on, every change you push to GitHub (new videos, new durations) goes live by itself in about a minute.
-
-Suggestions only work on the Netlify site. Run locally, the form says it couldn't send.
-
-### Reviewing suggestions
-
-Suggestions land in Netlify under Forms → suggest-video, with channel, link, artist, title,
-name and note. Approve one by adding it to the programming Sheet and to `channels.js`.
-Anyone with the link can watch and suggest. Real invites come with the backend later.
-
-### Your tools
-
-The measuring tools are hidden from friends. Open the site once with `#admin` at the end
-of the address (e.g. `…netlify.app/#admin`) and they appear in the menu on that device.
-
-## First thing to do: measure the lengths
-
-The lineup came from your programming Sheet, but most videos don't have an exact length yet,
-so they use a 4-minute placeholder. Until they're measured, some videos get cut off and others
-end early and hold on the channel ident.
-
-1. Run the site (see above) and press "Turn on".
-2. Open it with `#admin` at the end of the address, then Menu → Measure all channels. It takes a few minutes.
-3. Copy the result into a new file called `durations.js` next to `index.html`, then reload.
-
-It also lists any video that won't play here (blocked in Germany, removed, or age-restricted).
-Run it again whenever you add videos.
+GitHub Pages: https://minimal-butterfly.github.io/music-tv/ (published by `.github/workflows/lineup.yml`, see below).
+Files: `index.html` (the player), `settings.js` (network name, schedule rules, database address), `bg/` and icons.
 
 ## Program it
 
-Everything lives in `channels.js`:
+Ask Claude: it adds, removes and moves videos in the lineup database, and changes channel names, taglines and
+looks there too (table `channels`). Each channel has `name`, `tagline`, `curator` and `theme` (bg / ink / accent +
+logo style: `stencil`, `bubble`, `wide`). Channels with no videos stay hidden.
 
-- `NETWORK_NAME`: the working title.
-- Each channel has `name`, `tagline`, `curator`, `theme` (bg / ink / accent + logo style: `stencil`, `bubble`, `wide`) and `videos`.
+### Your tools
 
-Channels with no videos yet stay hidden. To add videos:
-
-1. Make a YouTube playlist for the channel.
-2. In the site, open the menu → Measure a playlist → paste the link.
-3. Copy the result into that channel's `videos` in `channels.js`. Check the artist and title split, then add year and director.
-
-Measuring also drops videos that won't embed, or are blocked where you are.
+The admin tools are hidden from friends. Open the site once with `#admin` at the end of the address and they
+appear in the menu on that device (measuring lengths, counting views, the programming blocks).
 
 ## Controls
 
@@ -91,18 +47,20 @@ Measuring also drops videos that won't embed, or are blocked where you are.
 
 ## Not built yet
 
-- Voting. Shared votes need a small backend (e.g. Supabase).
+- Voting. Shared votes can go in the lineup database, with accounts.
 - Submissions.
 - Scheduled live sets.
 
 ## The lineup database
 
-The lineup lives in a Supabase (Postgres) database: `supabase/migrations/` has the tables and rules, `supabase/seed.sql`
-the lineup as it was when it moved in (made by `tools/seed-from-snapshot.mjs`).
+The lineup lives only in a Supabase (Postgres) database, project **tba**; it is kept out of this public repo.
+`supabase/migrations/` has the tables and rules (not the lineup).
 
-- **The site** reads it through two public, read-only functions: `lineup()` (the whole lineup, in the shape `channels.js`
-  has always had) and `lineup_version()` (polled every minute). The URL and public key are at the top of `channels.js`.
-  `channels.js` itself is now the saved copy the page starts from and falls back to when the database can't be reached.
+- **The site** loads the lineup from the database's public, read-only `lineup()` and checks `lineup_version()` every
+  minute. The URL and public key are in `settings.js`, with the other settings.
+- **If the database can't be reached** the page plays the backup published with the site (`lineup-backup.json`), or the
+  last lineup that browser got, whichever is newer. The backup is made by the workflow from the database on every
+  publish and is never committed. `?db` in the address turns the backups off, to test the database on its own.
 - **Changing it.** `add_video(channel, youtube_id, artist, title, year, type)` adds a video on hold; the lineup bot then
   measures it and puts it on air. `remove_video(youtube_id[, channel])` and `move_video(youtube_id, from, to)` take a
   video off or move it, 10 minutes ahead. A guard on the table refuses anything that would rewrite what already aired
@@ -110,17 +68,20 @@ the lineup as it was when it moved in (made by `tools/seed-from-snapshot.mjs`).
 - **Accounts** are planned in, not switched on: every sign-up gets a `profiles` row as a viewer; `editor` and `admin`
   can change the lineup with their own sign-in. The public key can only read the lineup.
 
-## Lineup bot (puts videos on air, keeps the lineup healthy)
+Not secret from viewers: a browser has to receive the lineup to play it, so anyone who looks at the page's network
+traffic can see it. What stays out of view is the repo: no lineup file, no history of additions and removals.
 
-A GitHub Action (`.github/workflows/lineup.yml` runs `tools/lineup-bot.mjs`) runs every hour, whenever
-`inbox.txt` or `channels.js` is pushed, and on demand from the Actions tab ("Lineup bot" → "Run workflow").
+## Lineup bot and publishing
 
-- **Held videos** (added with `add_video`) go on air once YouTube confirms their length and that they play.
-- **inbox.txt** still works: put `channel link` on a new line and commit it.
+`.github/workflows/lineup.yml` runs every hour, on every push, and on demand ("Run workflow" on the Actions tab, or
+change `.github/run-lineup-bot`). First the bot (`tools/lineup-bot.mjs`):
+
+- **Held videos** (added with `add_video`) go on air once YouTube confirms their length and that they're public.
+- **inbox.txt** still works (`channel link` per line), but it's public: asking Claude keeps additions private.
 - **Videos on air** that get deleted, made private or blocked from other sites come off air.
-- Afterwards it rewrites `channels.js` from the database, so the saved copy stays current.
 
-Every change starts 10 minutes after the run, so what already aired never reshuffles.
-Secrets: `YT_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (Settings → Secrets and variables → Actions).
-Without the two Supabase secrets it works on `channels.js` directly, as before.
-The run summary on the Actions tab lists what changed.
+Every change starts 10 minutes after the run, so what already aired never reshuffles. The public run log only gives
+counts; the full report goes to the database (table `bot_runs`).
+
+Then it publishes the site with a fresh `lineup-backup.json` (on the hourly run only when the lineup changed).
+Needs Settings → Pages → Source: **GitHub Actions**, and the secrets `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `YT_API_KEY`.

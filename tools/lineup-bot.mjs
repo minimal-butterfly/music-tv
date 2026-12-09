@@ -1,24 +1,19 @@
-// TBA lineup bot. GitHub runs it nightly and whenever inbox.txt or channels.js changes
-// (.github/workflows/lineup.yml). It needs the YouTube API key as the repo secret YT_API_KEY.
+// TBA lineup bot. GitHub runs it every hour, when inbox.txt or the bot changes, and when .github/run-lineup-bot
+// changes (.github/workflows/lineup.yml). Secrets: SUPABASE_URL, SUPABASE_SERVICE_KEY, YT_API_KEY.
 //
-// What it does, in this order:
-//   1. New month: drops videos whose "until" is before this month and "from" dates before it (the schedule restarts
-//      every month, so they no longer matter). Nothing that airs changes.
-//   2. inbox.txt: files each line as a new video, with its length, views and year from YouTube.
-//   3. "hold": true videos: looks them up and puts them on air.
-//   4. Every video on air: if YouTube says it's gone, private or not allowed on other sites, it comes off air.
-//   5. New and held videos are also tried in a real (headless) YouTube player first, because some videos are blocked
-//      from other sites without the API saying so (error 150). Ones that fail are left out.
-// Changes start 10 minutes after the run ("from"/"until"), so nothing that already aired is reshuffled.
+// The lineup lives in the database only (it is kept out of this public repo). What the bot does there:
+//   1. inbox.txt: files each line as a new video, with its length, views and year from YouTube.
+//   2. Held videos (added with add_video): looks them up and puts them on air.
+//   3. Every video on air: if YouTube says it's gone, private or not allowed on other sites, it comes off air.
+//   4. New and held videos are also tried in a headless YouTube player when that works (it checks itself first).
+// Changes start 10 minutes after the run, so nothing that already aired is reshuffled.
+// The run's public log only gives counts; the full report goes into the database (table bot_runs).
 //
-// With the lineup database (secrets SUPABASE_URL + SUPABASE_SERVICE_KEY) it reads and changes the lineup there, and
-// then rewrites channels.js as the saved copy the site starts from. Without them it works on channels.js directly.
-//
-// Local dry run without YouTube: MOCK_YT=path/to/mock.json node tools/lineup-bot.mjs --dry
+// Local dry run without YouTube: MOCK_YT=path/to/mock.json SUPABASE_URL=… SUPABASE_SERVICE_KEY=… node tools/lineup-bot.mjs --dry
 import fs from 'node:fs';
 import http from 'node:http';
 
-const FILE = 'channels.js', INBOX = 'inbox.txt';
+const INBOX = 'inbox.txt';
 const DRY = process.argv.includes('--dry');
 const NOW = Number(process.env.BOT_NOW) || Date.now();
 const T = new Date(Math.ceil((NOW + 10 * 60e3) / 60e3) * 60e3).toISOString().replace('.000Z', 'Z');
@@ -26,7 +21,7 @@ const DAY_START = 5 * 36e5;                       // keep in step with DAY_START
 const LIVE_SET = 20 * 60;                         // anything this long is filed as a "Live set"
 const log = [], warn = [];
 
-/* ── lineup: the database, or channels.js ── */
+/* ── lineup: the database ── */
 const SB_URL = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, ''), SB_KEY = (process.env.SUPABASE_SERVICE_KEY || '').trim();
 const SB = SB_URL && SB_KEY ? { url: SB_URL + '/rest/v1/', key: SB_KEY } : null;
 // What kind of key was given (never the key itself), to tell a wrong copy-paste apart from a real problem.
@@ -53,29 +48,22 @@ async function sb(path, opt = {}) {
   return t ? JSON.parse(t) : null;
 }
 const iso = t => t ? new Date(t).toISOString().replace('.000Z', 'Z') : undefined;
-const src = fs.readFileSync(FILE, 'utf8');
-if (!SB && /window\.SUPABASE_URL = '[^']+'/.test(src)) {          // the site reads the database: editing the saved copy would be lost
-  const msg = 'Lineup bot: the lineup lives in the database, but the SUPABASE_URL / SUPABASE_SERVICE_KEY secrets are not set, so nothing was checked or changed.';
+if (!SB) {
+  const msg = 'Lineup bot: the SUPABASE_URL / SUPABASE_SERVICE_KEY secrets are not set, so nothing was checked or changed.';
   console.log(msg); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, msg + '\n');
   process.exit(0);
 }
-const MARK = 'window.CHANNELS = ', at = src.indexOf(MARK), end = src.lastIndexOf(']');
-if (at < 0) throw new Error("channels.js: can't find window.CHANNELS");
-const head = src.slice(0, at + MARK.length), tail = src.slice(end + 1);
-const CH = JSON.parse(src.slice(at + MARK.length, end + 1));
-const save = () => head + JSON.stringify(CH, null, 1) + tail;
-if (save() !== src) throw new Error('channels.js is not in the expected format; refusing to rewrite it');
+const CH = [];
 const MONTH = (() => { const d = new Date(NOW - DAY_START); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) + DAY_START; })();
 const before = new Map();      // database rows as loaded: row id → the fields the bot may change
 const FIELDS = v => JSON.stringify([v.hold || false, v.dur ?? null, v.views ?? null, v.from ?? null, v.until ?? null]);
-if (SB) {                      // replace the file's lineup with the database's (everything that can still matter)
+{                              // everything in the database that can still matter this month
   const chans = await sb('channels?select=id,name,position&order=position');
   const rows = [];
   for (let off = 0; ; off += 1000) {
     const page = await sb(`videos?select=*&or=(ends_at.is.null,ends_at.gt.${new Date(MONTH).toISOString()})&order=channel_id,position&limit=1000&offset=${off}`);
     rows.push(...page); if (page.length < 1000) break;
   }
-  CH.length = 0;
   for (const c of chans) CH.push({ id: c.id, name: c.name, videos: [] });
   for (const r of rows) {
     const v = { id: r.youtube_id, artist: r.artist, title: r.title };
@@ -94,18 +82,7 @@ const t1 = v => v.until ? Date.parse(v.until) : Infinity;
 const onAirAt = (v, t) => t0(v) <= t && t < t1(v);
 const label = v => `${v.artist} – ${v.title}`;
 
-/* ── 1. new month: tidy what can no longer matter (the database leaves ended videos out of the lineup itself) ── */
-if (!SB) {
-  const month = MONTH;
-  let gone = 0, undated = 0;
-  for (const c of CH) {
-    c.videos = c.videos.filter(v => { if (v.until && Date.parse(v.until) <= month) { gone++; return false; } return true; });
-    for (const v of c.videos) if (v.from && Date.parse(v.from) <= month) { delete v.from; undated++; }
-  }
-  if (gone || undated) log.push(`New month tidy-up: removed ${gone} videos that ended last month, cleared ${undated} old start dates.`);
-}
-
-/* ── 2. inbox ── */
+/* ── inbox ── */
 const idOf = s => {
   const m = /(?:v=|youtu\.be\/|\/live\/|\/embed\/|\/shorts\/)([\w-]{11})/.exec(s) || /^([\w-]{11})$/.exec(s.trim());
   return m && m[1];
@@ -277,51 +254,42 @@ for (let i = 0; i < inboxOut.length; i++) {
   v.from = T;
   e.c.videos.push(v);
   inboxOut[i] = undefined;
-  log.push(`Added to ${e.c.name}: ${label(v)}${g.guessed ? ' (name read from the YouTube title; edit channels.js if it is off)' : ''}.`);
+  log.push(`Added to ${e.c.name}: ${label(v)}${g.guessed ? ' (name read from the YouTube title; ask Claude to fix it if it is off)' : ''}.`);
 }
 
 /* ── write ── */
-if (SB) {
-  // 1. send the changes: rows that went, rows that changed, new rows at the end of their channel
-  const kept = new Set(), ops = [];
-  for (const c of CH) {
-    let next = Math.max(-1, ...c.videos.filter(v => v.row).map(v => v.pos)) + 1;
-    for (const v of c.videos) {
-      if (!v.row) {
-        ops.push(['POST', 'videos', { channel_id: c.id, position: next++, youtube_id: v.id, artist: v.artist, title: v.title, year: v.year ?? null,
-          type: v.type ?? null, dur: v.dur ?? null, views: v.views ?? null, hold: !!v.hold, starts_at: v.from ?? null, notes: 'added by the lineup bot from inbox.txt' }]);
-        continue;
-      }
-      kept.add(v.row);
-      if (FIELDS(v) !== before.get(v.row))
-        ops.push(['PATCH', 'videos?id=eq.' + v.row, { hold: !!v.hold, dur: v.dur ?? null, views: v.views ?? null, starts_at: v.from ?? null, ends_at: v.until ?? null }]);
+// 1. send the changes: rows that went, rows that changed, new rows at the end of their channel
+const kept = new Set(), ops = [];
+for (const c of CH) {
+  let next = Math.max(-1, ...c.videos.filter(v => v.row).map(v => v.pos)) + 1;
+  for (const v of c.videos) {
+    if (!v.row) {
+      ops.push(['POST', 'videos', { channel_id: c.id, position: next++, youtube_id: v.id, artist: v.artist, title: v.title, year: v.year ?? null,
+        type: v.type ?? null, dur: v.dur ?? null, views: v.views ?? null, hold: !!v.hold, starts_at: v.from ?? null, notes: 'added by the lineup bot from inbox.txt' }]);
+      continue;
     }
-  }
-  for (const id of before.keys()) if (!kept.has(id)) ops.unshift(['DELETE', 'videos?id=eq.' + id]);
-  if (!DRY) for (const [method, path, body] of ops) await sb(path, { method, body: body && JSON.stringify(body) });
-  // 2. the saved copy: what the site starts from (and falls back to), straight from the database
-  const L = DRY ? null : await sb('rpc/lineup', { method: 'POST', body: '{}' });
-  if (L) {
-    let h = head.replace(/\nwindow\.LINEUP_VERSION = .*\n/, '\n');
-    CH.length = 0; CH.push(...L.channels);
-    const out = h + JSON.stringify(CH, null, 1) + ';\nwindow.LINEUP_VERSION = ' + JSON.stringify(L.version) + ';\n';
-    if (out !== src) fs.writeFileSync(FILE, out);
-    const durs = '// Lengths now live in the lineup database (and in channels.js, its saved copy). Kept empty so old pages still load.\nwindow.DURATIONS = {};\n';
-    if (!fs.existsSync('durations.js') || fs.readFileSync('durations.js', 'utf8') !== durs) fs.writeFileSync('durations.js', durs);
+    kept.add(v.row);
+    if (FIELDS(v) !== before.get(v.row))
+      ops.push(['PATCH', 'videos?id=eq.' + v.row, { hold: !!v.hold, dur: v.dur ?? null, views: v.views ?? null, starts_at: v.from ?? null, ends_at: v.until ?? null }]);
   }
 }
-const out = SB ? (fs.readFileSync(FILE, 'utf8')) : save(), inboxNew = inboxOut.filter(l => l !== undefined).join('\n');
-const changed = out !== src || inboxNew !== inboxText;
-if (!DRY) {
-  if (out !== src && !SB) fs.writeFileSync(FILE, out);
-  if (inboxNew !== inboxText) fs.writeFileSync(INBOX, inboxNew);
-}
-const summary = [`Lineup bot, ${new Date(NOW).toISOString().slice(0, 16).replace('T', ' ')} UTC. Changes start ${T.slice(11, 16)} UTC.`,
-  `Checked ${noYT ? 0 : ids.length} videos with YouTube, ${player.size} in the player.`, '', ...(log.length ? log : ['Nothing to change.']),
-  ...(warn.length ? ['', ...warn] : [])].join('\n');
-console.log(summary);
-if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.split('\n').map(l => l + '  ').join('\n') + '\n');
-if (process.env.RUNNER_TEMP && changed) {
-  const n = log.length, title = n === 1 ? log[0].replace(/\.$/, '') : n ? `Lineup bot: ${n} changes` : 'Lineup bot: saved copy updated from the database';
-  fs.writeFileSync(process.env.RUNNER_TEMP + '/commit-msg.txt', (title.length > 72 ? title.slice(0, 69) + '...' : title) + '\n\n' + log.join('\n') + '\n');
-}
+for (const id of before.keys()) if (!kept.has(id)) ops.unshift(['DELETE', 'videos?id=eq.' + id]);
+if (!DRY) for (const [method, path, body] of ops) await sb(path, { method, body: body && JSON.stringify(body) });
+
+// 2. inbox.txt
+const inboxNew = inboxOut.filter(l => l !== undefined).join('\n'), inboxChanged = inboxNew !== inboxText;
+if (!DRY && inboxChanged) fs.writeFileSync(INBOX, inboxNew);
+
+// 3. report: in full to the database; counts only in public (this repo and its Actions logs can be read by anyone)
+const top = [`Lineup bot, ${new Date(NOW).toISOString().slice(0, 16).replace('T', ' ')} UTC. Changes start ${T.slice(11, 16)} UTC.`,
+  `Checked ${noYT ? 0 : ids.length} videos with YouTube, ${player.size} in the player.`, ''];
+const report = [...top, ...(log.length ? log : ['Nothing to change.']), ...(warn.length ? ['', ...warn] : [])].join('\n');
+const counts = new Map(); for (const l of log) { const k = l.split(':')[0]; counts.set(k, (counts.get(k) || 0) + 1); }
+const pub = [...top, ...(log.length ? [...counts].map(([k, n]) => `${k}: ${n}`) : ['Nothing to change.']),
+  ...(warn.length ? ['', ...warn] : []), ...(log.length ? ['', 'The full list is in the database (table bot_runs).'] : [])].join('\n');
+if (!DRY) try { await sb('bot_runs', { method: 'POST', body: JSON.stringify({ changes: log.length, report }) }); }
+  catch (e) { console.log('(The full report could not be saved in the database: ' + e.message.split('\n')[0] + ')'); }
+console.log(process.env.GITHUB_ACTIONS ? pub : report);
+if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, pub.split('\n').map(l => l + '  ').join('\n') + '\n');
+if (process.env.RUNNER_TEMP && inboxChanged)
+  fs.writeFileSync(process.env.RUNNER_TEMP + '/commit-msg.txt', 'Lineup bot: inbox.txt processed\n\n' + [...counts].map(([k, n]) => `${k}: ${n}`).join('\n') + '\n');

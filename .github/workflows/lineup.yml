@@ -1,21 +1,26 @@
-# Keeps the lineup in shape without anyone measuring by hand. See tools/lineup-bot.mjs for what it does.
+# Runs the lineup bot, then publishes the site with a fresh backup of the lineup. See tools/lineup-bot.mjs.
+#
+# The lineup is kept out of this public repo. The backup the site falls back to (lineup-backup.json) is made here from
+# the database and published with the site, never committed.
+# Needs: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+#
 # Repo secrets (Settings → Secrets and variables → Actions → New repository secret):
-#   YT_API_KEY                                  YouTube Data API key (lengths, views, gone videos)
-#   SUPABASE_URL + SUPABASE_SERVICE_KEY         the lineup database; without them the bot edits channels.js instead
-#     (the key: Supabase → project tba → Project Settings → API Keys → Secret keys; the legacy service_role key works too)
-name: Lineup bot
+#   SUPABASE_URL + SUPABASE_SERVICE_KEY   the lineup database
+#     (the key: Supabase → project tba → Project Settings → API Keys; the legacy service_role key works too)
+#   YT_API_KEY                            YouTube Data API key (lengths, views, gone videos)
+name: Lineup bot and site
 
 on:
   schedule:
-    - cron: '37 * * * *'        # every hour: picks up videos added to the database and puts them on air
+    - cron: '37 * * * *'        # every hour: puts held videos on air, refreshes the backup if the lineup changed
   push:
-    branches: [main]
-    paths: [inbox.txt, channels.js, tools/lineup-bot.mjs, .github/workflows/lineup.yml, .github/run-lineup-bot]
+    branches: [main]            # any change to the site publishes it; changing .github/run-lineup-bot just runs the bot
   workflow_dispatch:            # "Run workflow" button on the Actions tab
 
 permissions:
-  contents: write               # commit the updated lineup
-  pages: write                  # ask GitHub Pages to republish afterwards
+  contents: write               # commit inbox.txt after filing its lines
+  pages: write                  # publish the site
+  id-token: write
 
 concurrency:
   group: lineup-bot
@@ -45,16 +50,65 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: node tools/lineup-bot.mjs
 
-      - name: Save changes and republish the site
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Save inbox.txt
         run: |
           git config user.name "TBA lineup bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add channels.js durations.js inbox.txt
+          git add inbox.txt
           if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
           git commit -F "$RUNNER_TEMP/commit-msg.txt"
           git pull --rebase
           git push
-          # pushes made by this workflow don't start a Pages build on their own, so request one
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Couldn't request a Pages build; the change goes live with the next push."
+
+  site:
+    needs: lineup
+    if: always()                     # publish even when the bot had trouble (the site and backup don't depend on it)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Build the site with a fresh lineup backup
+        id: build
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          mkdir _site
+          cp -r index.html settings.js .nojekyll favicon.ico favicon.svg favicon-32.png apple-touch-icon.png bg _site/
+          URL="${SUPABASE_URL%/}"; KEY="$(echo -n "$SUPABASE_SERVICE_KEY" | tr -d '[:space:]')"
+          AUTH=(); [[ "$KEY" == eyJ* ]] && AUTH=(-H "Authorization: Bearer $KEY")
+          # the lineup, straight from the database
+          if curl -sSf -m 60 -X POST "$URL/rest/v1/rpc/lineup" -H "apikey: $KEY" "${AUTH[@]}" -H 'content-type: application/json' -d '{}' -o fresh.json \
+             && node -e 'const L=require("./fresh.json"); if(!(L.channels||[]).some(c=>c.videos.length)) process.exit(1)'; then
+            mv fresh.json _site/lineup-backup.json
+            echo "Backup: fresh from the database, version $(node -p 'require("./_site/lineup-backup.json").version')."
+          # the database didn't answer: keep the backup that's published now
+          elif curl -sSf -m 60 "$SITE/lineup-backup.json" -o _site/lineup-backup.json; then
+            echo "::warning::The database didn't answer, so the site keeps its current backup."
+          else
+            echo "::warning::No backup this time: the database didn't answer and none is published yet."
+          fi
+          # on the hourly run, only republish when the lineup changed (keeps the deployment list short)
+          NEW=$(node -p 'try{require("./_site/lineup-backup.json").version}catch(e){""}')
+          OLD=$(curl -sf -m 30 "$SITE/lineup-backup.json" | node -p 'try{JSON.parse(require("fs").readFileSync(0,"utf8")).version}catch(e){""}' || true)
+          if [[ "${{ github.event_name }}" == schedule && -n "$NEW" && "$NEW" == "$OLD" ]]; then
+            echo "publish=no" >> "$GITHUB_OUTPUT"; echo "Lineup unchanged since the last publish."
+          else
+            echo "publish=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outputs.publish == 'yes'
+        with:
+          path: _site
+
+      - uses: actions/deploy-pages@v4
+        id: deploy
+        if: steps.build.outputs.publish == 'yes'
