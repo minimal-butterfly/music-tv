@@ -369,6 +369,10 @@ html.fs .tvmark{width:clamp(33px,3.1vw,76px);width:clamp(33px,3.1cqw,76px)}
 .ident{background:var(--bgimg,none) center/var(--bgsize,cover),var(--bg);image-rendering:pixelated}
 .ident::after{display:none}
 .ident small{display:inline-block;padding:.25em .6em;background:#000;color:#fff;letter-spacing:.08em;text-transform:uppercase;line-height:1.3;opacity:1}
+/* fades: in quickly, out a little slower, so the picture comes up softly underneath */
+.ident{transition:opacity .4s ease-in,visibility 0s linear .4s}
+.ident.show{transition:opacity .22s ease-out,visibility 0s}
+.ident.show .logo{animation-duration:.38s}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
 @keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
@@ -1284,7 +1288,7 @@ function ident(line, hold, im) {
   $('iLine').textContent = line || CH[cur].tagline || '';
   el.classList.add('show');
   clearTimeout(identT);
-  if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1500);
+  if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1150);
 }
 
 /* ── playback ── */
