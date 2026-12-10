@@ -314,11 +314,6 @@ html.fs .bug{font-size:clamp(18px,3vw,60px);font-size:clamp(18px,3.4cqw,64px)}
 html.fs .ident p{max-width:36ch;font-size:clamp(17px,1.9vw,36px)}   /* the tagline under the channel name: 27px on a laptop, 36px on a TV */
 html.fs .ident small{font-size:clamp(13px,1.25vw,24px)}   /* CH number: 18px on a laptop, 24px on a TV */
 html.fs .ident{gap:clamp(18px,2.4vw,46px)}   /* more air between CH number, channel name and tagline as they grow */
-/* changing channel in full screen: the channel's own background GIF at full strength instead of the TV scanlines,
-   and the CH number in a black label box, like "Volunteers" */
-html.fs .ident{background:var(--bgimg,none) center/var(--bgsize,cover),var(--bg);image-rendering:pixelated}
-html.fs .ident::after{display:none}
-html.fs .ident small{display:inline-block;padding:.25em .6em;background:#000;color:#fff;letter-spacing:.08em;text-transform:uppercase;line-height:1.3;opacity:1}
 .fsx svg,.flip svg{width:20px;height:20px}
 .flip .lb{display:none}
 /* hover labels: the label rolls out of the left side of its button, like the menu button,
@@ -388,6 +383,11 @@ html.fs .tvmark{width:clamp(33px,3.1vw,76px);width:clamp(33px,3.1cqw,76px)}
 .ident.im .logo{font-size:clamp(40px,11vw,110px)}
 .ident.im .logo--pixel{font-size:clamp(56px,17vw,170px)}
 .ident.im .logo--expanded{font-size:clamp(30px,6vw,80px)}
+/* the channel-change screen: the channel's own background GIF at full strength instead of the TV static and scanlines,
+   and the CH number in a black label box, like "Volunteers" */
+.ident{background:var(--bgimg,none) center/var(--bgsize,cover),var(--bg);image-rendering:pixelated}
+.ident::after{display:none}
+.ident small{display:inline-block;padding:.25em .6em;background:#000;color:#fff;letter-spacing:.08em;text-transform:uppercase;line-height:1.3;opacity:1}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
 @keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
@@ -1381,7 +1381,7 @@ function tune(i) {
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
   history.replaceState(null, '', '#' + CH[cur].id);
-  endGap(); theme(); if (on) { flipStatic(); ident(); } play(); renderTicker();
+  endGap(); theme(); if (on) ident(); play(); renderTicker();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
   let t = '?', d = '?'; try { t = Math.round(player.getCurrentTime()); d = Math.round(player.getDuration()); } catch (x) {}
