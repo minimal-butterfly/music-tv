@@ -375,6 +375,31 @@ html.fs .ident{gap:clamp(30px,3.6vw,72px)}
 .ident{transition:opacity .4s ease-in,visibility 0s linear .4s}
 .ident.show{transition:opacity .22s ease-out,visibility 0s}
 .ident.show .logo{animation-duration:.38s}
+/* Per-channel motion on the channel-change screen, for the GIFs that sit flat on their own.
+   The GIF moves on a layer of its own (::before) and a light plays over it (::after), both behind the logo. */
+.ident{isolation:isolate}
+.ident::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:inherit;image-rendering:pixelated}
+.ident:is([data-ch=divas],[data-ch=leather],[data-ch=dungeon])::after{display:block;content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;animation:none;opacity:0}
+/* Divas: the sparkles rush out towards you, with a burst of gold light behind the name */
+.ident[data-ch=divas]::before{transform-origin:50% 50%}
+.ident[data-ch=divas].kick::before{animation:fxRush 1.6s cubic-bezier(.3,.2,.7,.8) both}
+.ident[data-ch=divas]::after{background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 70%,transparent),color-mix(in srgb,var(--acc) 22%,transparent) 45%,transparent)}
+.ident[data-ch=divas].kick::after{animation:fxBurst 1.5s cubic-bezier(.2,.7,.3,1) both}
+@keyframes fxRush{from{transform:scale(1) rotate(0)}to{transform:scale(1.9) rotate(4deg)}}
+@keyframes fxBurst{0%{opacity:0;transform:scale(.35)}18%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
+/* Leather: crosses and roses rise past, and the name glows red to a heartbeat */
+.ident[data-ch=leather].kick::before{animation:fxRise 1.7s cubic-bezier(.3,0,.6,1) both}
+.ident[data-ch=leather]::after{background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 85%,transparent),color-mix(in srgb,var(--acc) 30%,transparent) 50%,transparent);transform:scale(.9)}
+.ident[data-ch=leather].kick::after{animation:fxBeat .85s ease-out 2 both}
+@keyframes fxRise{from{background-position:50% 0}to{background-position:50% calc(var(--tile) * -4)}}
+@keyframes fxBeat{0%{opacity:0;transform:scale(.8)}12%{opacity:.95;transform:scale(1)}26%{opacity:.35}40%{opacity:.8;transform:scale(1.04)}100%{opacity:0;transform:scale(.9)}}
+/* Dungeon: you sink slowly into the dark while a torch flickers behind the name */
+.ident[data-ch=dungeon].kick::before{animation:fxSink 1.8s ease-out both}
+.ident[data-ch=dungeon]::after{background:radial-gradient(ellipse 42% 50% at 50% 52%,rgba(255,236,214,.3),rgba(255,236,214,.08) 55%,transparent 75%),radial-gradient(closest-corner,transparent 35%,rgba(0,0,0,.85))}
+.ident[data-ch=dungeon].kick::after{animation:fxTorch 1.8s steps(1) both}
+@keyframes fxSink{from{transform:scale(1.35);filter:brightness(1.8)}to{transform:scale(1);filter:brightness(1)}}
+@keyframes fxTorch{0%{opacity:0}6%{opacity:.6}12%{opacity:.3}18%{opacity:1}30%{opacity:.75}38%{opacity:1}52%{opacity:.85}58%{opacity:.55}64%{opacity:.95}78%{opacity:.8}86%{opacity:1}100%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.ident.kick::before,.ident.kick::after{animation:none}}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
 @keyframes imWave{0%,60%,100%{transform:none}20%{transform:translateY(-18%) scaleY(1.08)}40%{transform:translateY(4%) scaleY(.94)}}
@@ -1198,6 +1223,7 @@ function theme() {
   r.setProperty('--bgimg', t.bgImage ? 'url(' + t.bgImage + ')' : 'none');
   r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
   r.setProperty('--bgfade', t.bgFade ?? .45);
+  r.setProperty('--tile', (t.bgTile || 0) + 'px'); $('ident').dataset.ch = c.id;   // the ident's per-channel motion (Divas, Leather, Dungeon)
   r.setProperty('--box', t.box || boxOf(t.bg, t.ink));
   const tex = t.logoTexture === true ? 'rough' : t.logoTexture === false ? '' : 'rough-soft';
   r.setProperty('--logo-filter', tex ? 'url(#' + tex + ')' : ''); r.setProperty('--logo-filter-sm', tex ? 'url(#' + tex + '-sm)' : '');
@@ -1300,6 +1326,7 @@ function ident(line, hold, im) {
   $('iNo').textContent = 'CH ' + (cur + 1);
   $('iLine').textContent = line || CH[cur].tagline || '';
   placeMark();
+  el.classList.remove('kick'); void el.offsetWidth; el.classList.add('kick');   // restart the channel's motion on every change
   el.classList.add('show');
   clearTimeout(identT);
   if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1150);
