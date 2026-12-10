@@ -398,7 +398,7 @@ html.fs .ident{gap:clamp(30px,3.6vw,72px)}
    The GIF moves on a layer of its own (::before) and a light plays over it (::after), both behind the logo. */
 .ident{isolation:isolate}
 .ident::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:inherit;image-rendering:pixelated}
-.ident:is([data-ch=divas],[data-ch=leather],[data-ch=dungeon])::after{display:block;content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;animation:none;opacity:0}
+.ident:is([data-ch=divas],[data-ch=leather],[data-ch=dungeon],[data-ch=paracetamol])::after{display:block;content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;animation:none;opacity:0}
 /* Divas: the sparkles rush out towards you, with a burst of gold light behind the name */
 .ident[data-ch=divas]::before{transform-origin:50% 50%}
 .ident[data-ch=divas].kick::before{animation:fxRush 1.6s cubic-bezier(.3,.2,.7,.8) both}
@@ -406,18 +406,26 @@ html.fs .ident{gap:clamp(30px,3.6vw,72px)}
 .ident[data-ch=divas].kick::after{animation:fxBurst 1.5s cubic-bezier(.2,.7,.3,1) both}
 @keyframes fxRush{from{transform:scale(1) rotate(0)}to{transform:scale(1.9) rotate(4deg)}}
 @keyframes fxBurst{0%{opacity:0;transform:scale(.35)}18%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
-/* Leather: crosses and roses rise past, and the name glows red to a heartbeat */
-.ident[data-ch=leather].kick::before{animation:fxRise 1.7s cubic-bezier(.3,0,.6,1) both}
+/* Leather: crosses and roses drift up slowly, and the name glows red to one slow heartbeat */
+.ident[data-ch=leather]::before{bottom:calc(var(--tile) * -1)}   /* one tile taller, so it can slide up a tile without a gap */
+.ident[data-ch=leather].kick::before{animation:fxRise 1.8s cubic-bezier(.25,.1,.4,1) both}
 .ident[data-ch=leather]::after{background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 85%,transparent),color-mix(in srgb,var(--acc) 30%,transparent) 50%,transparent);transform:scale(.9)}
-.ident[data-ch=leather].kick::after{animation:fxBeat .85s ease-out 2 both}
-@keyframes fxRise{from{background-position:50% 0}to{background-position:50% calc(var(--tile) * -4)}}
-@keyframes fxBeat{0%{opacity:0;transform:scale(.8)}12%{opacity:.95;transform:scale(1)}26%{opacity:.35}40%{opacity:.8;transform:scale(1.04)}100%{opacity:0;transform:scale(.9)}}
+.ident[data-ch=leather].kick::after{animation:fxBeat 1.6s ease-in-out both}
+@keyframes fxRise{from{transform:translateY(0)}to{transform:translateY(calc(var(--tile) * -1))}}
+@keyframes fxBeat{0%{opacity:0}22%{opacity:.85}38%{opacity:.5}52%{opacity:.75}100%{opacity:0}}
 /* Dungeon: you sink slowly into the dark while a torch flickers behind the name */
 .ident[data-ch=dungeon].kick::before{animation:fxSink 1.8s ease-out both}
 .ident[data-ch=dungeon]::after{background:radial-gradient(ellipse 42% 50% at 50% 52%,rgba(255,236,214,.3),rgba(255,236,214,.08) 55%,transparent 75%),radial-gradient(closest-corner,transparent 35%,rgba(0,0,0,.85))}
 .ident[data-ch=dungeon].kick::after{animation:fxTorch 1.8s steps(1) both}
 @keyframes fxSink{from{transform:scale(1.35);filter:brightness(1.8)}to{transform:scale(1);filter:brightness(1)}}
 @keyframes fxTorch{0%{opacity:0}6%{opacity:.6}12%{opacity:.3}18%{opacity:1}30%{opacity:.75}38%{opacity:1}52%{opacity:.85}58%{opacity:.55}64%{opacity:.95}78%{opacity:.8}86%{opacity:1}100%{opacity:.9}}
+/* Paracetamol: the bubbles float gently upward and come into focus, under a soft breathing light */
+.ident[data-ch=paracetamol]::before{bottom:-60px}
+.ident[data-ch=paracetamol].kick::before{animation:fxFloat 1.9s cubic-bezier(.2,.6,.35,1) both}
+.ident[data-ch=paracetamol]::after{background:radial-gradient(ellipse 48% 55% at 50% 50%,rgba(255,255,255,.55),rgba(255,255,255,.18) 50%,transparent 78%)}
+.ident[data-ch=paracetamol].kick::after{animation:fxBreathe 1.9s ease-in-out both}
+@keyframes fxFloat{from{transform:translateY(0) scale(1.08);filter:blur(3px) brightness(1.08)}to{transform:translateY(-60px) scale(1);filter:blur(0) brightness(1)}}
+@keyframes fxBreathe{0%{opacity:0;transform:scale(.85)}45%{opacity:1;transform:scale(1.05)}100%{opacity:.4;transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.ident.kick::before,.ident.kick::after{animation:none}}
 .imw g{animation:imWave 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .11s);transform-box:fill-box;transform-origin:50% 100%}
 .imw rect{fill:currentColor;animation:imIn .6s steps(3) both,imSweep 2.4s linear infinite;animation-delay:var(--r),calc(var(--c) * .025s)}
