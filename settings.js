@@ -20,4 +20,4 @@ window.SUPABASE_KEY = 'sb_publishable_DhPoQ82o-D1vRADvGiiclw_p3TjSkDm';
 
 // Visitor statistics (GoatCounter, no cookies): the code is the first part of your address, CODE.goatcounter.com.
 // Empty = no statistics.
-window.GOATCOUNTER = '';
+window.GOATCOUNTER = 'tba';
