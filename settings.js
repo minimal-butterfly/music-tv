@@ -17,3 +17,7 @@ window.DEFAULT_DUR = 240;    // used for videos whose length isn't measured yet
 // saved copy it starts from (and falls back to). The key is the public, read-only one: fine to publish.
 window.SUPABASE_URL = 'https://gcltllfdvocwnxfuaxkk.supabase.co';
 window.SUPABASE_KEY = 'sb_publishable_DhPoQ82o-D1vRADvGiiclw_p3TjSkDm';
+
+// Visitor statistics (GoatCounter, no cookies): the code is the first part of your address, CODE.goatcounter.com.
+// Empty = no statistics.
+window.GOATCOUNTER = '';

@@ -15,17 +15,24 @@ npx serve .          # or: python3 -m http.server 8000
 
 Then open the address it prints. To try it on your phone, open the same address using your computer's local network IP.
 
-## Where it's live now: GitHub Pages
-
-The site is served free from GitHub Pages at https://minimal-butterfly.github.io/music-tv/
-(Settings → Pages → Deploy from a branch → `main` / root). Every push to `main` goes live in
-a minute or two, with no deploy limit. The suggestion form is hidden there, because GitHub
-Pages can't receive form posts; it shows up again automatically on a `*.netlify.app` address.
-
 ## Where it runs
 
-GitHub Pages: https://minimal-butterfly.github.io/music-tv/ (published by `.github/workflows/lineup.yml`, see below).
-Files: `index.html` (the player), `settings.js` (network name, schedule rules, database address), `bg/` and icons.
+https://tbatv.live, on GitHub Pages, published by `.github/workflows/lineup.yml` on every push to `main` (see below).
+Files: `index.html` (the player), `settings.js` (network name, schedule rules, database address, statistics), `bg/`,
+`og/` (link-preview pictures) and icons.
+The suggestion form is hidden there, because GitHub Pages can't receive form posts; it shows on a `*.netlify.app` address.
+
+## Search engines and link previews
+
+On every publish `tools/build-pages.mjs` makes a page per channel (`/divas/`, `/leather/` …), `sitemap.xml` and
+`robots.txt`. The channels and their descriptions come from the "Info for bots" list in `index.html`: a new channel
+needs a line there and a 1200 × 630 picture in `og/` (without one it uses `og/tba.png`). Old `/#divas` links still work.
+
+## Visitor statistics
+
+GoatCounter, without cookies. Put the site code in `GOATCOUNTER` in `settings.js`; empty means off. It counts pages
+opened, `turn-on`, `channel/…` (watched 10 seconds or more) and `watched/…-min` (minutes of actual playing).
+Browsers where `#admin` was opened are not counted.
 
 ## Program it
 

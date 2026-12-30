@@ -5,8 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c0c0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>TBA - Taste Before Algorithm</title>
-<meta name="description" content="TBA - Taste Before Algorithm. Music television, programmed by people.">
+<title>TBA - Taste Before Algorithm | Music TV programmed by people</title>
+<meta name="description" content="Free music television from Berlin, picked by people instead of an algorithm. Eight channels of music videos and live sets, from pop divas and techno to goth and noise.">
+<!-- search and link previews; tools/build-pages.mjs swaps these for each channel's own page (/divas/ …) -->
+<link rel="canonical" href="https://tbatv.live/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TBA - Taste Before Algorithm">
+<meta property="og:title" content="TBA - Taste Before Algorithm">
+<meta property="og:description" content="Music television, programmed by people. Eight hand-picked channels, and everyone tuned in sees the same video at the same moment.">
+<meta property="og:url" content="https://tbatv.live/">
+<meta property="og:image" content="https://tbatv.live/og/tba.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TBA - Taste Before Algorithm">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tbatv.live/#website","url":"https://tbatv.live/","name":"TBA","alternateName":["Taste Before Algorithm","TBA - Taste Before Algorithm","tbatv.live"],"inLanguage":"en","publisher":{"@id":"https://tbatv.live/#org"}},{"@type":"Organization","@id":"https://tbatv.live/#org","name":"TBA - Taste Before Algorithm","url":"https://tbatv.live/","logo":"https://tbatv.live/apple-touch-icon.png","email":"contact@tbatv.live","description":"Music television from Berlin, programmed by people instead of an algorithm."}]}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -815,14 +828,14 @@ html.fs body{overflow:hidden}
     <p>TBA is music television from Berlin, programmed by people instead of an algorithm. Each channel is a hand-picked lineup of music videos and live sets running on a shared clock, so everyone tuned in watches the same video at the same moment, like TV.</p>
     <h3>Channels</h3>
     <ul>
-      <li><a href="#divas">Divas</a> <span>Pop, rock and electronic divas: the icons next to the left-field.</span></li>
-      <li><a href="#feedback">Feedback</a> <span>Gritty, noisy, heavy, dreamy</span></li>
-      <li><a href="#leather">Leather</a> <span>Goths on the dancefloor</span></li>
-      <li><a href="#dungeon">Dungeon</a> <span>The weird, the dark, and the eerie</span></li>
-      <li><a href="#strobe">Strobe</a> <span>Techno sets.</span></li>
-      <li><a href="#robots">Robots</a> <span>Electro.</span></li>
-      <li><a href="#hyper">Hyper</a> <span>Music of the future.</span></li>
-      <li><a href="#paracetamol">Paracetamol</a> <span>Healing music: ambient, classical, slow and sweet.</span></li>
+      <li><a href="#divas" data-ch="divas">Divas</a> <span>Pop, rock and electronic divas: the icons next to the left-field.</span></li>
+      <li><a href="#feedback" data-ch="feedback">Feedback</a> <span>Gritty, noisy, heavy, dreamy</span></li>
+      <li><a href="#leather" data-ch="leather">Leather</a> <span>Goths on the dancefloor</span></li>
+      <li><a href="#dungeon" data-ch="dungeon">Dungeon</a> <span>The weird, the dark, and the eerie</span></li>
+      <li><a href="#strobe" data-ch="strobe">Strobe</a> <span>Techno sets.</span></li>
+      <li><a href="#robots" data-ch="robots">Robots</a> <span>Electro.</span></li>
+      <li><a href="#hyper" data-ch="hyper">Hyper</a> <span>Music of the future.</span></li>
+      <li><a href="#paracetamol" data-ch="paracetamol">Paracetamol</a> <span>Healing music: ambient, classical, slow and sweet.</span></li>
     </ul>
     <h3>Contact</h3>
     <p><a href="mailto:contact@tbatv.live">contact@tbatv.live</a></p>
@@ -849,7 +862,7 @@ html.fs body{overflow:hidden}
   } catch (e) { L = null; why = e.name === 'AbortError' ? 'no answer' : e.message; }
   if (!L && !DB_ONLY) {
     const got = [];
-    try { got.push([await get('lineup-backup.json?t=' + Date.now(), 8000), 'the published backup']); } catch (e) {}
+    try { got.push([await get((document.documentElement.dataset.root || '') + 'lineup-backup.json?t=' + Date.now(), 8000), 'the published backup']); } catch (e) {}
     try { const c = JSON.parse(localStorage.getItem(KEY)); if (c && c.channels) got.push([c, "this browser's last copy"]); } catch (e) {}
     got.sort((a, b) => String(b[0].version).localeCompare(String(a[0].version)));     // newest first
     if (got.length) [L, from] = got[0];
@@ -904,8 +917,12 @@ let cur = 0, player = null, ready = false, on = false, slot = null, lowerT = 0, 
 let autoN = 0, watched = 0;
 try { const a = +localStorage.getItem('autoN'); if ([2, 5, 10].includes(a)) autoN = a; } catch (e) {}
 
-document.title = NAME + ' - ' + (window.NETWORK_MOTTO || 'Taste Before Algorithm');
-$('netbar').textContent = document.title;   // hidden: the top bar shows only the logo
+// On tbatv.live every channel has its own address (/divas/ …), made by tools/build-pages.mjs, which sets data-root.
+// Run locally or from /preview/, there are no such pages and a channel is /#divas, as before.
+const ROOT = document.documentElement.dataset.root || '';
+const chUrl = c => ROOT ? ROOT + c.id + '/' : location.pathname + location.search + '#' + c.id;
+const MOTTO = NAME + ' - ' + (window.NETWORK_MOTTO || 'Taste Before Algorithm');
+$('netbar').textContent = MOTTO;   // hidden: the top bar shows only the logo
 $('netName').textContent = NAME; $('sheetName').textContent = NAME;
 if (location.protocol === 'file:') $('warn').style.display = 'block';
 
@@ -1228,7 +1245,7 @@ function theme() {
   const c = CH[cur], r = document.documentElement.style;
   r.setProperty('--bg', c.theme.bg); r.setProperty('--ink', c.theme.ink); r.setProperty('--acc', c.theme.accent);
   const t = c.theme;
-  r.setProperty('--bgimg', t.bgImage ? 'url(' + t.bgImage + ')' : 'none');
+  r.setProperty('--bgimg', t.bgImage ? 'url(' + (/^bg\//.test(t.bgImage) ? ROOT : '') + t.bgImage + ')' : 'none');
   r.setProperty('--bgsize', t.bgTile ? t.bgTile + 'px ' + t.bgTile + 'px' : 'cover');
   r.setProperty('--bgfade', t.bgFade ?? .45);
   r.setProperty('--tile', (t.bgTile || 0) + 'px'); $('ident').dataset.ch = c.id;   // the ident's per-channel motion (Divas, Leather, Dungeon)
@@ -1340,6 +1357,37 @@ function ident(line, hold, im) {
   if (!hold) identT = setTimeout(() => $('ident').classList.remove('show'), 1150);
 }
 
+/* ── analytics ── */
+// GoatCounter: no cookies, nothing stored in the browser. Off until settings.js has a GOATCOUNTER code, and only ever
+// on the real site, never on /preview/ or in a browser where #admin was opened (so Anna's own visits don't count).
+// Counts: the page opened, "turn-on", channels watched for 10 s or more, and minutes of actual playing.
+const STATS = (() => {
+  if (!/^[a-z0-9-]+$/.test(window.GOATCOUNTER || '') || location.hostname !== 'tbatv.live' || location.pathname.startsWith('/preview')) return false;
+  try { if (location.hash === '#admin' || localStorage.getItem('admin') === '1') return false; } catch (e) {}
+  return true;
+})();
+let statQ = [], chanT = 0, playedMin = 0;
+function count(path, title, event = true) {
+  if (!STATS) return;
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path, title, event }); else if (statQ) statQ.push([path, title, event]);
+}
+function countChannel() {                      // called on turning on and on every change of channel; zapping past doesn't count
+  clearTimeout(chanT);
+  chanT = setTimeout(() => { if (on) count('channel/' + CH[cur].id, 'Watched ' + CH[cur].name); }, 10000);
+}
+if (STATS) {
+  window.goatcounter = { no_onload: true, endpoint: 'https://' + window.GOATCOUNTER + '.goatcounter.com/count' };
+  count(location.pathname, document.title, false);
+  const g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js';
+  g.onload = () => { const q = statQ; statQ = []; q.forEach(a => count(...a)); };
+  g.onerror = () => { statQ = null; };         // blocked: carry on without it
+  document.head.append(g);
+  setInterval(() => {
+    try { if (!on || player.getPlayerState() !== YT.PlayerState.PLAYING) return; } catch (e) { return; }
+    if ([1, 5, 15, 30, 60, 120].includes(++playedMin)) count('watched/' + playedMin + '-min', 'Watched ' + playedMin + ' min');
+  }, 60000);
+}
+
 /* ── playback ── */
 function play() {
   over = false;
@@ -1391,7 +1439,9 @@ function tune(i) {
   cur = (i + CH.length) % CH.length; watched = 0;
   if (retryT) { clearTimeout(retryT); retryT = 0; }
   try { localStorage.setItem('ch', CH[cur].id); } catch (e) {}
-  history.replaceState(null, '', '#' + CH[cur].id);
+  history.replaceState(null, '', chUrl(CH[cur]));
+  document.title = CH[cur].name + ' | ' + MOTTO;
+  countChannel();
   endGap(); theme(); if (on) ident(); play(); renderTicker();
 }
 function holdNext() {                          // video is over but its slot isn't: hold on the ident
@@ -1633,6 +1683,7 @@ $('hit').addEventListener('dblclick', () => { if (canFs) toggleFs(); });
 })();
 $('power').addEventListener('click', () => setTimeout(renderTicker, 500));
 $('power').onclick = () => {
+  if (!on) { count('turn-on', 'Turned on'); countChannel(); }
   on = true; $('splash').classList.add('gone');
   if (ready) { if (!muted) player.unMute(); player.setVolume(vol); player.playVideo(); }
   ident();
@@ -1718,7 +1769,11 @@ function renderBlocks() {                      // admin tools: what block each c
 setInterval(() => { if ($('sheet').classList.contains('open')) renderBlocks(); }, 30000);
 function openMenu() { renderList(); renderBlocks(); $('sChannel').value = CH[cur].name; $('sheet').classList.add('open'); $('sheet').setAttribute('aria-hidden', 'false'); $('menuBtn').setAttribute('aria-expanded', 'true'); }
 function closeMenu() { $('sheet').classList.remove('open'); $('sheet').setAttribute('aria-hidden', 'true'); $('menuBtn').setAttribute('aria-expanded', 'false'); }
-document.querySelectorAll('.bots a[href^="#"]').forEach(a => a.addEventListener('click', () => closeMenu()));   // a channel link tunes in (hashchange) and closes the menu
+document.querySelectorAll('.bots a[data-ch]').forEach(a => a.addEventListener('click', e => {   // a channel link tunes in and closes the menu
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const i = CH.findIndex(c => c.id === a.dataset.ch); if (i < 0) return;
+  e.preventDefault(); closeMenu(); if (i !== cur) tune(i);
+}));
 $('menuBtn').onclick = openMenu; $('closeBtn').onclick = closeMenu;
 function toggleMute(quiet) {
   if (!ready) return;
@@ -1769,10 +1824,11 @@ function copy(text, btn) {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && w.classList.contains('open')) { set(false); b.focus(); } });
 })();
 document.querySelectorAll('.join-link').forEach(a => a.addEventListener('click', e => e.preventDefault()));   // placeholder until the form exists
-$('shareBtn').onclick = e => copy(location.href.split('#')[0] + '#' + CH[cur].id, e.currentTarget);
+$('shareBtn').onclick = e => copy(new URL(chUrl(CH[cur]), location.href).href, e.currentTarget);
 
 /* ── start ── */
-const fromHash = CH.findIndex(c => '#' + c.id === location.hash);
+let fromHash = CH.findIndex(c => '#' + c.id === location.hash);
+if (fromHash < 0 && ROOT) fromHash = CH.findIndex(c => location.pathname === ROOT + c.id + '/');
 let saved = -1; try { saved = CH.findIndex(c => c.id === localStorage.getItem('ch')); } catch (e) {}
 cur = fromHash >= 0 ? fromHash : Math.max(0, saved);
 theme(); slot = slotAt(cur); credits();

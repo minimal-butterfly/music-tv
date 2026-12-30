@@ -82,9 +82,10 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |
-          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          SITE="https://$(tr -d '[:space:]' < CNAME)"     # the github.io address only redirects here
           mkdir _site
-          cp -r index.html settings.js .nojekyll favicon.ico favicon.svg favicon-32.png apple-touch-icon.png bg _site/
+          cp -r index.html settings.js .nojekyll favicon.ico favicon.svg favicon-32.png apple-touch-icon.png bg og _site/
+          node tools/build-pages.mjs _site "$SITE"      # a page per channel, sitemap.xml, robots.txt
           # preview of the accounts branch at /preview/, on the test database (Supabase project tba-test), accounts on
           if git fetch -q --depth 1 origin accounts 2>/dev/null; then
             mkdir -p _site/preview
